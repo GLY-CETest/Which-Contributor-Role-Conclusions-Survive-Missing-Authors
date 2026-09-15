@@ -1,0 +1,11 @@
+﻿sample,variant,n,nonempty_outputs,single_outputs,mixed_outputs,empty_outputs,reported_labels,changed_sets_vs_original,labels_added_vs_original,labels_removed_vs_original
+study-frame population,original_selected_S,13501,2423,2203,220,11078,2650,0,0,0
+study-frame population,all_eligible_E,13501,2423,1137,1286,11078,4008,1135,1358,0
+study-frame population,remove_general_and_CONF_keep_frozen_function_gates,13501,2433,2213,220,11068,2660,10,10,0
+study-frame population,remove_CONF_only_keep_general_and_frozen_function_gates,13501,2433,2213,220,11068,2660,10,10,0
+study-frame population,count_rule_comparator_without_shared_gates,13501,2524,2303,221,10977,2752,101,102,0
+72-case holdout,original_selected_S,72,50,38,12,22,63,0,0,0
+72-case holdout,all_eligible_E,72,50,16,34,22,105,28,42,0
+72-case holdout,remove_general_and_CONF_keep_frozen_function_gates,72,50,38,12,22,63,0,0,0
+72-case holdout,remove_CONF_only_keep_general_and_frozen_function_gates,72,50,38,12,22,63,0,0,0
+72-case holdout,count_rule_comparator_without_shared_gates,72,51,39,12,21,64,1,1,0

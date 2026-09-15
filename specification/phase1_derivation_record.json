@@ -1,0 +1,9 @@
+{
+  "phase1_case_count": 72,
+  "qa_status": "PASS",
+  "status": "Derived coded-vector package; not the original workbook lock manifest",
+  "build_time_check": "Both valid original returns matched the retained Phase 1 lock hashes; all 72 Supported-only sets, sufficiency, primary labels and persistence ratings matched the archived case vectors.",
+  "runtime_check": "Only package coded-vector checksums can be verified without the controlled workbooks.",
+  "excluded_return": "An invalidated AI-assisted Reviewer A Phase 1 return was excluded. The valid no-AI re-evaluation is the retained A input.",
+  "reviewer_role_independence": "Not established by file hashes or case/output blinding."
+}

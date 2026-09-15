@@ -1,0 +1,10 @@
+{
+  "status": "PASS_LIMITED_SCAN",
+  "plaintext_files_scanned": 143,
+  "binary_files_checked": 14,
+  "original_identifier_values_checked": 13501,
+  "pattern_matches": [],
+  "prohibited_files": [],
+  "excluded_materials": "No original identity crosswalk, expert workbook, notes, password archive, or invalidated return is included",
+  "boundary": "A scoped direct-identifier and file/metadata scan, not a certification against high-dimensional re-identification. Author permission and disclosure review remain pending."
+}

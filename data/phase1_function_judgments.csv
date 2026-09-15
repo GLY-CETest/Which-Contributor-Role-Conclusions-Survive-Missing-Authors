@@ -1,0 +1,721 @@
+﻿case_id,reviewer,function,judgment
+C036,A,B,Not supported
+C036,A,C,Supported
+C036,A,D,Not supported
+C036,A,E,Not supported
+C036,A,F,Not supported
+C001,A,B,Not supported
+C001,A,C,Not supported
+C001,A,D,Not supported
+C001,A,E,Not supported
+C001,A,F,Supported
+C010,A,B,Not supported
+C010,A,C,Not supported
+C010,A,D,Not supported
+C010,A,E,Not supported
+C010,A,F,Not supported
+C030,A,B,Supported
+C030,A,C,Not supported
+C030,A,D,Supported
+C030,A,E,Not supported
+C030,A,F,Not supported
+C029,A,B,Not supported
+C029,A,C,Supported
+C029,A,D,Not supported
+C029,A,E,Not supported
+C029,A,F,Not supported
+C067,A,B,Supported
+C067,A,C,Not supported
+C067,A,D,Not supported
+C067,A,E,Not supported
+C067,A,F,Not supported
+C042,A,B,Supported
+C042,A,C,Not supported
+C042,A,D,Supported
+C042,A,E,Not supported
+C042,A,F,Supported
+C037,A,B,Supported
+C037,A,C,Not supported
+C037,A,D,Not supported
+C037,A,E,Not supported
+C037,A,F,Supported
+C050,A,B,Supported
+C050,A,C,Not supported
+C050,A,D,Supported
+C050,A,E,Not supported
+C050,A,F,Not supported
+C039,A,B,Supported
+C039,A,C,Supported
+C039,A,D,Supported
+C039,A,E,Not supported
+C039,A,F,Supported
+C064,A,B,Supported
+C064,A,C,Not supported
+C064,A,D,Not supported
+C064,A,E,Not supported
+C064,A,F,Supported
+C022,A,B,Not supported
+C022,A,C,Supported
+C022,A,D,Not supported
+C022,A,E,Not supported
+C022,A,F,Not supported
+C052,A,B,Supported
+C052,A,C,Supported
+C052,A,D,Supported
+C052,A,E,Not supported
+C052,A,F,Supported
+C015,A,B,Supported
+C015,A,C,Supported
+C015,A,D,Supported
+C015,A,E,Not supported
+C015,A,F,Not supported
+C009,A,B,Supported
+C009,A,C,Not supported
+C009,A,D,Not supported
+C009,A,E,Not supported
+C009,A,F,Not supported
+C034,A,B,Supported
+C034,A,C,Not supported
+C034,A,D,Supported
+C034,A,E,Not supported
+C034,A,F,Not supported
+C032,A,B,Supported
+C032,A,C,Not supported
+C032,A,D,Supported
+C032,A,E,Not supported
+C032,A,F,Not supported
+C057,A,B,Supported
+C057,A,C,Not supported
+C057,A,D,Supported
+C057,A,E,Not supported
+C057,A,F,Not supported
+C031,A,B,Supported
+C031,A,C,Supported
+C031,A,D,Supported
+C031,A,E,Supported
+C031,A,F,Not supported
+C011,A,B,Not supported
+C011,A,C,Not supported
+C011,A,D,Not supported
+C011,A,E,Not supported
+C011,A,F,Not supported
+C027,A,B,Supported
+C027,A,C,Not supported
+C027,A,D,Supported
+C027,A,E,Not supported
+C027,A,F,Not supported
+C058,A,B,Supported
+C058,A,C,Not supported
+C058,A,D,Supported
+C058,A,E,Not supported
+C058,A,F,Not supported
+C066,A,B,Supported
+C066,A,C,Not supported
+C066,A,D,Not supported
+C066,A,E,Not supported
+C066,A,F,Not supported
+C014,A,B,Supported
+C014,A,C,Supported
+C014,A,D,Supported
+C014,A,E,Supported
+C014,A,F,Supported
+C028,A,B,Supported
+C028,A,C,Not supported
+C028,A,D,Supported
+C028,A,E,Supported
+C028,A,F,Not supported
+C071,A,B,Not supported
+C071,A,C,Not supported
+C071,A,D,Not supported
+C071,A,E,Not supported
+C071,A,F,Not supported
+C054,A,B,Supported
+C054,A,C,Not supported
+C054,A,D,Supported
+C054,A,E,Not supported
+C054,A,F,Not supported
+C041,A,B,Not supported
+C041,A,C,Not supported
+C041,A,D,Not supported
+C041,A,E,Supported
+C041,A,F,Supported
+C038,A,B,Supported
+C038,A,C,Not supported
+C038,A,D,Supported
+C038,A,E,Supported
+C038,A,F,Not supported
+C043,A,B,Not supported
+C043,A,C,Not supported
+C043,A,D,Not supported
+C043,A,E,Not supported
+C043,A,F,Supported
+C002,A,B,Supported
+C002,A,C,Not supported
+C002,A,D,Supported
+C002,A,E,Not supported
+C002,A,F,Supported
+C004,A,B,Supported
+C004,A,C,Not supported
+C004,A,D,Supported
+C004,A,E,Not supported
+C004,A,F,Not supported
+C012,A,B,Not supported
+C012,A,C,Supported
+C012,A,D,Not supported
+C012,A,E,Not supported
+C012,A,F,Not supported
+C055,A,B,Supported
+C055,A,C,Not supported
+C055,A,D,Not supported
+C055,A,E,Not supported
+C055,A,F,Supported
+C060,A,B,Supported
+C060,A,C,Not supported
+C060,A,D,Not supported
+C060,A,E,Not supported
+C060,A,F,Not supported
+C033,A,B,Supported
+C033,A,C,Not supported
+C033,A,D,Supported
+C033,A,E,Not supported
+C033,A,F,Not supported
+C053,A,B,Not supported
+C053,A,C,Not supported
+C053,A,D,Not supported
+C053,A,E,Not supported
+C053,A,F,Not supported
+C069,A,B,Supported
+C069,A,C,Not supported
+C069,A,D,Not supported
+C069,A,E,Not supported
+C069,A,F,Supported
+C044,A,B,Supported
+C044,A,C,Not supported
+C044,A,D,Supported
+C044,A,E,Not supported
+C044,A,F,Not supported
+C020,A,B,Supported
+C020,A,C,Supported
+C020,A,D,Supported
+C020,A,E,Supported
+C020,A,F,Not supported
+C046,A,B,Supported
+C046,A,C,Not supported
+C046,A,D,Supported
+C046,A,E,Supported
+C046,A,F,Supported
+C061,A,B,Supported
+C061,A,C,Supported
+C061,A,D,Supported
+C061,A,E,Supported
+C061,A,F,Supported
+C019,A,B,Not supported
+C019,A,C,Not supported
+C019,A,D,Not supported
+C019,A,E,Not supported
+C019,A,F,Not supported
+C068,A,B,Supported
+C068,A,C,Not supported
+C068,A,D,Supported
+C068,A,E,Supported
+C068,A,F,Not supported
+C051,A,B,Not supported
+C051,A,C,Not supported
+C051,A,D,Not supported
+C051,A,E,Not supported
+C051,A,F,Not supported
+C056,A,B,Supported
+C056,A,C,Not supported
+C056,A,D,Supported
+C056,A,E,Not supported
+C056,A,F,Not supported
+C040,A,B,Not supported
+C040,A,C,Not supported
+C040,A,D,Not supported
+C040,A,E,Not supported
+C040,A,F,Not supported
+C048,A,B,Supported
+C048,A,C,Not supported
+C048,A,D,Supported
+C048,A,E,Supported
+C048,A,F,Not supported
+C024,A,B,Supported
+C024,A,C,Supported
+C024,A,D,Supported
+C024,A,E,Supported
+C024,A,F,Supported
+C059,A,B,Not supported
+C059,A,C,Not supported
+C059,A,D,Not supported
+C059,A,E,Not supported
+C059,A,F,Not supported
+C023,A,B,Supported
+C023,A,C,Not supported
+C023,A,D,Not supported
+C023,A,E,Not supported
+C023,A,F,Not supported
+C049,A,B,Supported
+C049,A,C,Not supported
+C049,A,D,Supported
+C049,A,E,Not supported
+C049,A,F,Supported
+C003,A,B,Not supported
+C003,A,C,Not supported
+C003,A,D,Not supported
+C003,A,E,Not supported
+C003,A,F,Not supported
+C072,A,B,Supported
+C072,A,C,Not supported
+C072,A,D,Not supported
+C072,A,E,Not supported
+C072,A,F,Supported
+C062,A,B,Supported
+C062,A,C,Not supported
+C062,A,D,Supported
+C062,A,E,Not supported
+C062,A,F,Not supported
+C045,A,B,Not supported
+C045,A,C,Not supported
+C045,A,D,Not supported
+C045,A,E,Not supported
+C045,A,F,Not supported
+C018,A,B,Supported
+C018,A,C,Not supported
+C018,A,D,Supported
+C018,A,E,Supported
+C018,A,F,Supported
+C025,A,B,Supported
+C025,A,C,Not supported
+C025,A,D,Supported
+C025,A,E,Not supported
+C025,A,F,Supported
+C035,A,B,Supported
+C035,A,C,Not supported
+C035,A,D,Not supported
+C035,A,E,Not supported
+C035,A,F,Not supported
+C007,A,B,Supported
+C007,A,C,Supported
+C007,A,D,Supported
+C007,A,E,Not supported
+C007,A,F,Not supported
+C026,A,B,Not supported
+C026,A,C,Not supported
+C026,A,D,Not supported
+C026,A,E,Not supported
+C026,A,F,Not supported
+C016,A,B,Not supported
+C016,A,C,Not supported
+C016,A,D,Not supported
+C016,A,E,Not supported
+C016,A,F,Not supported
+C063,A,B,Supported
+C063,A,C,Not supported
+C063,A,D,Not supported
+C063,A,E,Not supported
+C063,A,F,Not supported
+C017,A,B,Not supported
+C017,A,C,Not supported
+C017,A,D,Not supported
+C017,A,E,Not supported
+C017,A,F,Not supported
+C006,A,B,Supported
+C006,A,C,Supported
+C006,A,D,Supported
+C006,A,E,Not supported
+C006,A,F,Not supported
+C008,A,B,Supported
+C008,A,C,Not supported
+C008,A,D,Supported
+C008,A,E,Not supported
+C008,A,F,Not supported
+C021,A,B,Not supported
+C021,A,C,Not supported
+C021,A,D,Not supported
+C021,A,E,Not supported
+C021,A,F,Not supported
+C065,A,B,Supported
+C065,A,C,Not supported
+C065,A,D,Not supported
+C065,A,E,Not supported
+C065,A,F,Not supported
+C070,A,B,Supported
+C070,A,C,Supported
+C070,A,D,Supported
+C070,A,E,Not supported
+C070,A,F,Not supported
+C005,A,B,Supported
+C005,A,C,Not supported
+C005,A,D,Not supported
+C005,A,E,Not supported
+C005,A,F,Not supported
+C047,A,B,Supported
+C047,A,C,Not supported
+C047,A,D,Supported
+C047,A,E,Not supported
+C047,A,F,Supported
+C013,A,B,Not supported
+C013,A,C,Not supported
+C013,A,D,Not supported
+C013,A,E,Not supported
+C013,A,F,Not supported
+C035,B,B,Unclear
+C035,B,C,Not supported
+C035,B,D,Not supported
+C035,B,E,Not supported
+C035,B,F,Not supported
+C032,B,B,Supported
+C032,B,C,Not supported
+C032,B,D,Supported
+C032,B,E,Not supported
+C032,B,F,Not supported
+C050,B,B,Not supported
+C050,B,C,Not supported
+C050,B,D,Unclear
+C050,B,E,Not supported
+C050,B,F,Not supported
+C031,B,B,Supported
+C031,B,C,Supported
+C031,B,D,Supported
+C031,B,E,Supported
+C031,B,F,Not supported
+C004,B,B,Supported
+C004,B,C,Not supported
+C004,B,D,Supported
+C004,B,E,Not supported
+C004,B,F,Not supported
+C027,B,B,Supported
+C027,B,C,Not supported
+C027,B,D,Supported
+C027,B,E,Not supported
+C027,B,F,Not supported
+C063,B,B,Supported
+C063,B,C,Not supported
+C063,B,D,Not supported
+C063,B,E,Not supported
+C063,B,F,Not supported
+C057,B,B,Supported
+C057,B,C,Not supported
+C057,B,D,Supported
+C057,B,E,Not supported
+C057,B,F,Not supported
+C018,B,B,Supported
+C018,B,C,Not supported
+C018,B,D,Supported
+C018,B,E,Supported
+C018,B,F,Supported
+C036,B,B,Not supported
+C036,B,C,Supported
+C036,B,D,Not supported
+C036,B,E,Not supported
+C036,B,F,Not supported
+C003,B,B,Not supported
+C003,B,C,Not supported
+C003,B,D,Not supported
+C003,B,E,Not supported
+C003,B,F,Not supported
+C056,B,B,Supported
+C056,B,C,Not supported
+C056,B,D,Supported
+C056,B,E,Not supported
+C056,B,F,Not supported
+C025,B,B,Supported
+C025,B,C,Not supported
+C025,B,D,Supported
+C025,B,E,Not supported
+C025,B,F,Supported
+C049,B,B,Supported
+C049,B,C,Not supported
+C049,B,D,Supported
+C049,B,E,Not supported
+C049,B,F,Unclear
+C002,B,B,Supported
+C002,B,C,Not supported
+C002,B,D,Supported
+C002,B,E,Not supported
+C002,B,F,Supported
+C017,B,B,Not supported
+C017,B,C,Not supported
+C017,B,D,Not supported
+C017,B,E,Not supported
+C017,B,F,Not supported
+C026,B,B,Not supported
+C026,B,C,Not supported
+C026,B,D,Not supported
+C026,B,E,Not supported
+C026,B,F,Not supported
+C034,B,B,Supported
+C034,B,C,Not supported
+C034,B,D,Supported
+C034,B,E,Not supported
+C034,B,F,Not supported
+C009,B,B,Supported
+C009,B,C,Not supported
+C009,B,D,Not supported
+C009,B,E,Not supported
+C009,B,F,Not supported
+C070,B,B,Supported
+C070,B,C,Supported
+C070,B,D,Supported
+C070,B,E,Not supported
+C070,B,F,Not supported
+C011,B,B,Not supported
+C011,B,C,Not supported
+C011,B,D,Not supported
+C011,B,E,Not supported
+C011,B,F,Not supported
+C008,B,B,Supported
+C008,B,C,Not supported
+C008,B,D,Supported
+C008,B,E,Not supported
+C008,B,F,Not supported
+C023,B,B,Unclear
+C023,B,C,Not supported
+C023,B,D,Not supported
+C023,B,E,Not supported
+C023,B,F,Not supported
+C067,B,B,Supported
+C067,B,C,Not supported
+C067,B,D,Not supported
+C067,B,E,Not supported
+C067,B,F,Not supported
+C043,B,B,Not supported
+C043,B,C,Not supported
+C043,B,D,Not supported
+C043,B,E,Not supported
+C043,B,F,Unclear
+C059,B,B,Unable to judge
+C059,B,C,Unable to judge
+C059,B,D,Unable to judge
+C059,B,E,Unable to judge
+C059,B,F,Unable to judge
+C071,B,B,Unable to judge
+C071,B,C,Unable to judge
+C071,B,D,Unable to judge
+C071,B,E,Unable to judge
+C071,B,F,Unable to judge
+C045,B,B,Not supported
+C045,B,C,Not supported
+C045,B,D,Not supported
+C045,B,E,Not supported
+C045,B,F,Not supported
+C055,B,B,Supported
+C055,B,C,Not supported
+C055,B,D,Not supported
+C055,B,E,Not supported
+C055,B,F,Supported
+C012,B,B,Not supported
+C012,B,C,Supported
+C012,B,D,Not supported
+C012,B,E,Not supported
+C012,B,F,Not supported
+C006,B,B,Supported
+C006,B,C,Supported
+C006,B,D,Supported
+C006,B,E,Not supported
+C006,B,F,Not supported
+C021,B,B,Not supported
+C021,B,C,Not supported
+C021,B,D,Not supported
+C021,B,E,Not supported
+C021,B,F,Not supported
+C028,B,B,Supported
+C028,B,C,Not supported
+C028,B,D,Supported
+C028,B,E,Supported
+C028,B,F,Not supported
+C066,B,B,Supported
+C066,B,C,Not supported
+C066,B,D,Not supported
+C066,B,E,Not supported
+C066,B,F,Not supported
+C029,B,B,Not supported
+C029,B,C,Supported
+C029,B,D,Not supported
+C029,B,E,Not supported
+C029,B,F,Not supported
+C020,B,B,Supported
+C020,B,C,Supported
+C020,B,D,Supported
+C020,B,E,Supported
+C020,B,F,Not supported
+C052,B,B,Unclear
+C052,B,C,Supported
+C052,B,D,Supported
+C052,B,E,Not supported
+C052,B,F,Unclear
+C061,B,B,Supported
+C061,B,C,Supported
+C061,B,D,Supported
+C061,B,E,Supported
+C061,B,F,Supported
+C046,B,B,Supported
+C046,B,C,Not supported
+C046,B,D,Supported
+C046,B,E,Supported
+C046,B,F,Supported
+C040,B,B,Unable to judge
+C040,B,C,Unable to judge
+C040,B,D,Unable to judge
+C040,B,E,Unable to judge
+C040,B,F,Unable to judge
+C042,B,B,Supported
+C042,B,C,Not supported
+C042,B,D,Supported
+C042,B,E,Not supported
+C042,B,F,Unclear
+C010,B,B,Unable to judge
+C010,B,C,Unable to judge
+C010,B,D,Unable to judge
+C010,B,E,Unable to judge
+C010,B,F,Unable to judge
+C022,B,B,Not supported
+C022,B,C,Supported
+C022,B,D,Not supported
+C022,B,E,Not supported
+C022,B,F,Not supported
+C044,B,B,Supported
+C044,B,C,Not supported
+C044,B,D,Supported
+C044,B,E,Not supported
+C044,B,F,Not supported
+C037,B,B,Supported
+C037,B,C,Not supported
+C037,B,D,Not supported
+C037,B,E,Not supported
+C037,B,F,Supported
+C030,B,B,Supported
+C030,B,C,Not supported
+C030,B,D,Supported
+C030,B,E,Not supported
+C030,B,F,Not supported
+C041,B,B,Not supported
+C041,B,C,Not supported
+C041,B,D,Not supported
+C041,B,E,Supported
+C041,B,F,Unclear
+C013,B,B,Not supported
+C013,B,C,Not supported
+C013,B,D,Not supported
+C013,B,E,Not supported
+C013,B,F,Not supported
+C039,B,B,Not supported
+C039,B,C,Supported
+C039,B,D,Supported
+C039,B,E,Not supported
+C039,B,F,Supported
+C064,B,B,Supported
+C064,B,C,Not supported
+C064,B,D,Not supported
+C064,B,E,Not supported
+C064,B,F,Supported
+C015,B,B,Supported
+C015,B,C,Supported
+C015,B,D,Supported
+C015,B,E,Not supported
+C015,B,F,Not supported
+C019,B,B,Not supported
+C019,B,C,Not supported
+C019,B,D,Not supported
+C019,B,E,Not supported
+C019,B,F,Not supported
+C051,B,B,Not supported
+C051,B,C,Not supported
+C051,B,D,Not supported
+C051,B,E,Not supported
+C051,B,F,Not supported
+C060,B,B,Supported
+C060,B,C,Not supported
+C060,B,D,Not supported
+C060,B,E,Not supported
+C060,B,F,Not supported
+C014,B,B,Not supported
+C014,B,C,Supported
+C014,B,D,Supported
+C014,B,E,Unclear
+C014,B,F,Unclear
+C033,B,B,Supported
+C033,B,C,Not supported
+C033,B,D,Supported
+C033,B,E,Not supported
+C033,B,F,Not supported
+C065,B,B,Supported
+C065,B,C,Not supported
+C065,B,D,Not supported
+C065,B,E,Not supported
+C065,B,F,Not supported
+C016,B,B,Not supported
+C016,B,C,Not supported
+C016,B,D,Not supported
+C016,B,E,Not supported
+C016,B,F,Not supported
+C047,B,B,Supported
+C047,B,C,Not supported
+C047,B,D,Supported
+C047,B,E,Not supported
+C047,B,F,Supported
+C024,B,B,Supported
+C024,B,C,Unclear
+C024,B,D,Supported
+C024,B,E,Supported
+C024,B,F,Unclear
+C005,B,B,Supported
+C005,B,C,Not supported
+C005,B,D,Not supported
+C005,B,E,Not supported
+C005,B,F,Not supported
+C001,B,B,Not supported
+C001,B,C,Not supported
+C001,B,D,Not supported
+C001,B,E,Not supported
+C001,B,F,Unclear
+C058,B,B,Not supported
+C058,B,C,Not supported
+C058,B,D,Supported
+C058,B,E,Not supported
+C058,B,F,Not supported
+C007,B,B,Not supported
+C007,B,C,Supported
+C007,B,D,Supported
+C007,B,E,Not supported
+C007,B,F,Not supported
+C038,B,B,Supported
+C038,B,C,Not supported
+C038,B,D,Supported
+C038,B,E,Supported
+C038,B,F,Not supported
+C072,B,B,Supported
+C072,B,C,Not supported
+C072,B,D,Not supported
+C072,B,E,Not supported
+C072,B,F,Unclear
+C068,B,B,Supported
+C068,B,C,Not supported
+C068,B,D,Supported
+C068,B,E,Supported
+C068,B,F,Not supported
+C048,B,B,Supported
+C048,B,C,Not supported
+C048,B,D,Supported
+C048,B,E,Supported
+C048,B,F,Not supported
+C062,B,B,Not supported
+C062,B,C,Not supported
+C062,B,D,Unclear
+C062,B,E,Not supported
+C062,B,F,Not supported
+C054,B,B,Supported
+C054,B,C,Not supported
+C054,B,D,Supported
+C054,B,E,Not supported
+C054,B,F,Not supported
+C053,B,B,Unable to judge
+C053,B,C,Unable to judge
+C053,B,D,Unable to judge
+C053,B,E,Unable to judge
+C053,B,F,Unable to judge
+C069,B,B,Supported
+C069,B,C,Not supported
+C069,B,D,Not supported
+C069,B,E,Not supported
+C069,B,F,Supported

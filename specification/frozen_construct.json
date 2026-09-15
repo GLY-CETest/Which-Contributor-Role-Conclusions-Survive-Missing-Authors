@@ -1,0 +1,123 @@
+{
+  "domain_instantiation": "Open-source developer governance contribution",
+  "formal_evidence_condition_gate": {
+    "CONF_floor": 0.4
+  },
+  "framework": "Evidence-Bounded Construct Engineering (EBCE)",
+  "freeze_id": "EBCE-OSG-FT-20260728",
+  "freeze_timestamp_utc": "2026-07-28T05:35:28Z",
+  "functional_dimension_gates": {
+    "B": ">=3 direct issue-handling events across >=2 issues",
+    "C": ">=2 direct review/gatekeeping events across >=2 merge requests",
+    "D": ">=2 direct close/merge/release/successful-CI events across >=2 objects",
+    "E": ">=2 attributed governance-document events across >=2 objects",
+    "F": ">=2 direct bridge events across >=2 bridge objects and >=2 projects"
+  },
+  "functional_profile_rules": {
+    "eligible_dimension": "Formal evidence-condition gate passed AND dimension-specific direct-evidence gate passed AND dimension score >=0.30",
+    "membership_cap": null,
+    "mixed_membership": "Include every eligible B-F dimension within 0.07 of the highest eligible dimension",
+    "primary_dimension": "Highest eligible B-F dimension; deterministic tie order B, C, D, E, F",
+    "statuses": [
+      "single functional interpretation",
+      "mixed functional interpretation",
+      "functionally unclassified",
+      "insufficient evidence",
+      "automation/bot actor"
+    ],
+    "unclassified_definition": "Formally eligible, but no B-F dimension satisfies both its direct-evidence gate and the 0.30 score floor; this status does not by itself imply low contribution or taxonomy failure."
+  },
+  "general_evidence_gate": {
+    "exclude_bots_from_human_interpretation": true,
+    "min_complete_events": 2,
+    "min_distinct_event_dates": 2,
+    "min_identity_reliability_H5": 0.6,
+    "min_total_events": 3
+  },
+  "layer_roles": {
+    "A_temporal_persistence": {
+      "enters_functional_score": false,
+      "enters_profile_membership": false,
+      "output": "Continuous PersistenceScore plus a reportability status; no High/Medium/Low bins are used in the frozen specification.",
+      "role": "Temporal modifier describing how observed governance activity persists across time."
+    },
+    "B_F_governance_functions": {
+      "dimensions": {
+        "B": "Issue response and responsibility flow",
+        "C": "Procedural review and gatekeeping",
+        "D": "Delivery closure and operational support",
+        "E": "Institutional document and taxonomy maintenance",
+        "F": "Cross-project and ecosystem bridging"
+      },
+      "enters_functional_score": true,
+      "enters_profile_membership": true,
+      "role": "Functional layer describing what governance work does."
+    },
+    "G_diagnostic_context": {
+      "enters_scores_or_membership": false,
+      "role": "Role activation, trust, recognition, organizational context, and automation diagnostics."
+    },
+    "H_evidence_conditions": {
+      "enters_functional_score": false,
+      "forms_CONF": true,
+      "role": "Coverage, cross-source consistency, critical gaps, contextual fit, and identity reliability."
+    }
+  },
+  "persistence_output_rules": {
+    "categorical_bins": null,
+    "functional_independence": "PersistenceScore cannot create a functional profile, change the primary B-F function, or enter mixed membership.",
+    "primary_output": "Continuous PersistenceScore with reportability status",
+    "reportability": "PersistenceScore is substantively reportable only for non-bot developers who pass the general gate, the CONF floor, and the temporal evidence gate.",
+    "statuses": [
+      "reportable temporal persistence",
+      "insufficient temporal evidence",
+      "insufficient general evidence",
+      "not applicable: automation/bot"
+    ],
+    "temporal_evidence_gate": {
+      "min_active_months": 3,
+      "min_presence_span_days": 60,
+      "min_total_events": 5
+    }
+  },
+  "revision_scope": {
+    "freeze_principle": "This freeze isolates the ontological revision from threshold optimization. Any later threshold or variable change requires a new freeze ID and hash.",
+    "primary_change": "A is removed from the functional profile space and retained as a separate temporal-persistence layer; B-F remain the governance-function layer.",
+    "unchanged_components": [
+      "Existing zero-preserving normalized A-F dimension scores",
+      "G1-G5 diagnostic variables",
+      "H1-H5 evidence-condition variables and geometric CONF formula",
+      "General evidence gate, CONF floor, B-F direct-evidence gates, functional profile floor, and mixed-membership delta"
+    ]
+  },
+  "scores": {
+    "AdjFunctionalGCS": {
+      "formula": "FunctionalGCS * CONF",
+      "interpretation": "Evidence-adjusted functional score; FunctionalGCS and CONF must also be reported separately."
+    },
+    "CONF": {
+      "formula": "[H1 * H2 * (1 - H3) * H4 * H5]^(1/5)",
+      "interpretation": "Evidence-condition score, not a probability that the functional interpretation is correct."
+    },
+    "FunctionalGCS": {
+      "formula": "(B + C + D + E + F) / 5",
+      "interpretation": "Functional governance-contribution strength; reported separately from persistence and evidence conditions.",
+      "weighting": "equal"
+    },
+    "PersistenceScore": {
+      "formula": "A",
+      "interpretation": "Continuous temporal-persistence attribute; never multiplied into FunctionalGCS and never used to determine functional profile membership."
+    }
+  },
+  "source_artifacts": {
+    "developer_score_substrate_sha256": "9b539d23e0be4dd4bfef0c01961dfa2c886ed6df495ccb66188c979a27509610",
+    "previous_parameter_file_sha256": "b50abe0e35c06d8fd7ea1fcfe6d93e3d633efbc7b36ea25a43658c80ad78e595",
+    "source_manuscript_sha256": "8b503e90f5c3511ac132cefbfe49e46c7c10e94ad16c44914aa45a051edc490a"
+  },
+  "status": "FROZEN_FOR_FULL_POPULATION_RERUN_AND_NEW_HOLDOUT_VALIDATION",
+  "validation_boundary": {
+    "confirmatory_requirement": "A new holdout sample must be generated only after this freeze and evaluated without changing the frozen rules.",
+    "development_evidence": "Existing population results and existing expert cases may motivate and diagnose this revision but cannot independently validate it.",
+    "post_freeze_change_rule": "Any change to roles, formulas, gates, thresholds, labels, tie order, or output statuses invalidates this freeze and requires a new freeze ID, timestamp, and hash."
+  }
+}

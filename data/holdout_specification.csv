@@ -1,0 +1,73 @@
+﻿case_id,_selection_stratum,functional_profile_status_ebce_ft,functional_profile_ebce_ft,functional_membership_dimensions_ebce_ft,primary_function_dimension_ebce_ft,PersistenceScore_ebce_ft,persistence_reportability_status_ebce_ft,CONF_recomputed_ebce_ft
+C001,SINGLE_F_TEMP_INSUFFICIENT,single functional interpretation,Ecosystem bridge,F,F,0.70235538108288276,insufficient temporal evidence,0.51372710567869628
+C002,SINGLE_F_PERSIST_REPORTABLE,single functional interpretation,Ecosystem bridge,F,F,0.92844974446337314,reportable temporal persistence,0.76657825343249342
+C003,UNCLASSIFIED_TEMP_INSUFFICIENT_T2,functionally unclassified,Functionally unclassified,,,0.75057403155321833,insufficient temporal evidence,0.52553882276707431
+C004,MIXED_Issue_responder_Delivery_closer,mixed functional interpretation,Mixed: Issue responder + Delivery closer,B;D,B,0.9305977335012221,reportable temporal persistence,0.70929525027623941
+C005,INSUFFICIENT_LOW_DISTINCT_DATES,insufficient evidence,Insufficient evidence,,,0.028034960373305683,insufficient general evidence,0.53806570044253588
+C006,SINGLE_C_PERSIST_REPORTABLE,single functional interpretation,Procedural gatekeeper,C,C,0.94230057032812387,reportable temporal persistence,0.72047145715736849
+C007,SINGLE_C_TEMP_INSUFFICIENT,single functional interpretation,Procedural gatekeeper,C,C,0.72165024812976819,insufficient temporal evidence,0.61260530482462272
+C008,MIXED_Issue_responder_Delivery_closer,mixed functional interpretation,Mixed: Issue responder + Delivery closer,B;D,B,0.83260499222279827,insufficient temporal evidence,0.66488150127766377
+C009,SINGLE_B_TEMP_INSUFFICIENT,single functional interpretation,Issue responder,B,B,0.75442559810384413,insufficient temporal evidence,0.53806570044253588
+C010,INSUFFICIENT_LOW_IDENTITY_RELIABILITY,insufficient evidence,Insufficient evidence,,,0.30660691800607365,insufficient general evidence,0
+C011,UNCLASSIFIED_TEMP_INSUFFICIENT_T2,functionally unclassified,Functionally unclassified,,,0.58906747648322344,insufficient temporal evidence,0.46841339861057324
+C012,SINGLE_C_TEMP_INSUFFICIENT,single functional interpretation,Procedural gatekeeper,C,C,0.79549662987926817,insufficient temporal evidence,0.69527392026839963
+C013,UNCLASSIFIED_PERSIST_Q2,functionally unclassified,Functionally unclassified,,,0.80319976298051998,reportable temporal persistence,0.46841339861057318
+C014,SINGLE_C_PERSIST_REPORTABLE,single functional interpretation,Procedural gatekeeper,C,C,0.96015109991852454,reportable temporal persistence,0.78050253108915602
+C015,MIXED_Issue_responder_Procedural_gatekeeper,mixed functional interpretation,Mixed: Issue responder + Procedural gatekeeper,B;C,B,0.99325975853640469,reportable temporal persistence,0.76834699911665283
+C016,INSUFFICIENT_LOW_TOTAL_EVENTS,insufficient evidence,Insufficient evidence,,,0.56758758610473303,insufficient general evidence,0.53806570044253588
+C017,UNCLASSIFIED_PERSIST_Q2,functionally unclassified,Functionally unclassified,,,0.79149692615361822,reportable temporal persistence,0.46841339861057324
+C018,MIXED_Delivery_closer_Ecosystem_bridge,mixed functional interpretation,Mixed: Delivery closer + Ecosystem bridge,D;F,D,0.98740834012295386,reportable temporal persistence,0.89385077360242593
+C019,UNCLASSIFIED_TEMP_INSUFFICIENT_T3,functionally unclassified,Functionally unclassified,,,0.78290497000222203,insufficient temporal evidence,0.54104141883155621
+C020,MIXED_E_CONTAINING_1,mixed functional interpretation,Mixed: Procedural gatekeeper + Institutional maintainer,C;E,C,0.91808014221168799,reportable temporal persistence,0.75999148175229503
+C021,UNCLASSIFIED_TEMP_INSUFFICIENT_T1,functionally unclassified,Functionally unclassified,,,0.74209317828309018,insufficient temporal evidence,0.48460350626431276
+C022,SINGLE_C_PERSIST_REPORTABLE,single functional interpretation,Procedural gatekeeper,C,C,0.80779201540626622,reportable temporal persistence,0.46841339861057318
+C023,UNCLASSIFIED_PERSIST_Q3,functionally unclassified,Functionally unclassified,,,0.86386193615287754,reportable temporal persistence,0.62809759372939833
+C024,SINGLE_E_PERSIST_REPORTABLE,single functional interpretation,Institutional maintainer,E,E,0.96207688319383744,reportable temporal persistence,0.88229636736414019
+C025,SINGLE_F_PERSIST_REPORTABLE,single functional interpretation,Ecosystem bridge,F,F,0.92504258943781947,reportable temporal persistence,0.67163376365039018
+C026,UNCLASSIFIED_TEMP_INSUFFICIENT_T1,functionally unclassified,Functionally unclassified,,,0.65780312569439303,insufficient temporal evidence,0.52553882276707431
+C027,SINGLE_D_TEMP_INSUFFICIENT,single functional interpretation,Delivery closer,D,D,0.77816458040145176,insufficient temporal evidence,0.66024237273746567
+C028,SINGLE_E_PERSIST_REPORTABLE,single functional interpretation,Institutional maintainer,E,E,0.98474187097252053,reportable temporal persistence,0.75261238606511605
+C029,SINGLE_C_PERSIST_REPORTABLE,single functional interpretation,Procedural gatekeeper,C,C,0.84156729131175467,reportable temporal persistence,0.46841339861057396
+C030,SINGLE_D_TEMP_INSUFFICIENT,single functional interpretation,Delivery closer,D,D,0.74016739500777717,insufficient temporal evidence,0.61304951631414928
+C031,SINGLE_E_PERSIST_REPORTABLE,single functional interpretation,Institutional maintainer,E,E,0.99474113028664546,reportable temporal persistence,0.72896586123486129
+C032,SINGLE_D_TEMP_INSUFFICIENT,single functional interpretation,Delivery closer,D,D,0.71950225909191912,insufficient temporal evidence,0.64521207312650264
+C033,SINGLE_D_PERSIST_REPORTABLE,single functional interpretation,Delivery closer,D,D,0.93244944818902309,reportable temporal persistence,0.6890246790798199
+C034,SINGLE_B_TEMP_INSUFFICIENT,single functional interpretation,Issue responder,B,B,0.88786015850677724,insufficient temporal evidence,0.65201858265486068
+C035,INSUFFICIENT_LOW_DISTINCT_DATES,insufficient evidence,Insufficient evidence,,,0.67650544404118218,insufficient general evidence,0.61304951631414928
+C036,SINGLE_C_TEMP_INSUFFICIENT,single functional interpretation,Procedural gatekeeper,C,C,0.72287237982371677,insufficient temporal evidence,0.59495515721347525
+C037,MIXED_Issue_responder_Ecosystem_bridge,mixed functional interpretation,Mixed: Issue responder + Ecosystem bridge,B;F,B,0.7466113621213244,insufficient temporal evidence,0.64395304849488832
+C038,MIXED_E_CONTAINING_2,mixed functional interpretation,Mixed: Issue responder + Delivery closer + Institutional maintainer,B;D;E,E,0.98451966520998446,reportable temporal persistence,0.67621269411739471
+C039,MIXED_Procedural_gatekeeper_Ecosystem_bridge,mixed functional interpretation,Mixed: Procedural gatekeeper + Ecosystem bridge,C;F,F,0.94452262795348496,reportable temporal persistence,0.77027339477424805
+C040,INSUFFICIENT_LOW_COMPLETE_EVENTS,insufficient evidence,Insufficient evidence,,,0.30660691800607365,insufficient general evidence,0
+C041,SINGLE_E_PERSIST_REPORTABLE,single functional interpretation,Institutional maintainer,E,E,0.85778831197689065,reportable temporal persistence,0.63088741681090577
+C042,SINGLE_B_PERSIST_REPORTABLE,single functional interpretation,Issue responder,B,B,0.99148211243611584,reportable temporal persistence,0.72620954087225287
+C043,SINGLE_F_TEMP_INSUFFICIENT,single functional interpretation,Ecosystem bridge,F,F,0.76905414413747131,insufficient temporal evidence,0.54024417536057012
+C044,SINGLE_D_TEMP_INSUFFICIENT,single functional interpretation,Delivery closer,D,D,0.64865565513665657,insufficient temporal evidence,0.63943816010404253
+C045,UNCLASSIFIED_PERSIST_Q1,functionally unclassified,Functionally unclassified,,,0.77757203170135547,reportable temporal persistence,0.46841339861057324
+C046,SINGLE_F_PERSIST_REPORTABLE,single functional interpretation,Ecosystem bridge,F,F,0.9968150507369824,reportable temporal persistence,0.79760107685081361
+C047,SINGLE_F_PERSIST_REPORTABLE,single functional interpretation,Ecosystem bridge,F,F,0.94385601066587665,reportable temporal persistence,0.82401401304250366
+C048,SINGLE_E_PERSIST_REPORTABLE,single functional interpretation,Institutional maintainer,E,E,0.91926523961188056,reportable temporal persistence,0.66519556920299117
+C049,SINGLE_B_PERSIST_REPORTABLE,single functional interpretation,Issue responder,B,B,0.90815495148507519,reportable temporal persistence,0.73018076186320424
+C050,UNCLASSIFIED_TEMP_INSUFFICIENT_T3,functionally unclassified,Functionally unclassified,,,0.71950225909191912,insufficient temporal evidence,0.52553882276707431
+C051,UNCLASSIFIED_PERSIST_Q1,functionally unclassified,Functionally unclassified,,,0.76986889860010366,reportable temporal persistence,0.46841339861057324
+C052,SINGLE_C_TEMP_INSUFFICIENT,single functional interpretation,Procedural gatekeeper,C,C,0.86526923931560629,insufficient temporal evidence,0.8209617738758106
+C053,INSUFFICIENT_LOW_IDENTITY_RELIABILITY,insufficient evidence,Insufficient evidence,,,0.30660691800607365,insufficient general evidence,0
+C054,SINGLE_D_PERSIST_REPORTABLE,single functional interpretation,Delivery closer,D,D,0.87075031479149689,reportable temporal persistence,0.63210893230996468
+C055,SINGLE_F_TEMP_INSUFFICIENT,single functional interpretation,Ecosystem bridge,F,F,0.79534849270424413,insufficient temporal evidence,0.65353140306003654
+C056,SINGLE_D_PERSIST_REPORTABLE,single functional interpretation,Delivery closer,D,D,0.99822235389971115,reportable temporal persistence,0.85137562625147978
+C057,MIXED_Issue_responder_Delivery_closer,mixed functional interpretation,Mixed: Issue responder + Delivery closer,B;D,B,0.9120065180357011,reportable temporal persistence,0.64518716411960131
+C058,SINGLE_D_PERSIST_REPORTABLE,single functional interpretation,Delivery closer,D,D,0.82942004295978078,reportable temporal persistence,0.60410422624930027
+C059,INSUFFICIENT_LOW_TOTAL_EVENTS,insufficient evidence,Insufficient evidence,,,0.30660691800607365,insufficient general evidence,0
+C060,UNCLASSIFIED_PERSIST_Q3,functionally unclassified,Functionally unclassified,,,0.85104807051329534,reportable temporal persistence,0.61807518497866842
+C061,MIXED_Procedural_gatekeeper_Ecosystem_bridge,mixed functional interpretation,Mixed: Procedural gatekeeper + Ecosystem bridge,C;F,F,0.98874157469817048,reportable temporal persistence,0.80540164197367081
+C062,UNCLASSIFIED_PERSIST_Q4,functionally unclassified,Functionally unclassified,,,0.91415450707355006,reportable temporal persistence,0.54244079442492099
+C063,SINGLE_B_TEMP_INSUFFICIENT,single functional interpretation,Issue responder,B,B,0.80527368343085692,insufficient temporal evidence,0.6292524580578801
+C064,SINGLE_F_TEMP_INSUFFICIENT,single functional interpretation,Ecosystem bridge,F,F,0.70339234130805128,insufficient temporal evidence,0.59594346026646927
+C065,SINGLE_B_TEMP_INSUFFICIENT,single functional interpretation,Issue responder,B,B,0.71772461299163026,insufficient temporal evidence,0.40020811665791173
+C066,SINGLE_B_PERSIST_REPORTABLE,single functional interpretation,Issue responder,B,B,0.91319161543589367,reportable temporal persistence,0.68286378728571084
+C067,SINGLE_B_PERSIST_REPORTABLE,single functional interpretation,Issue responder,B,B,0.93911562106510627,reportable temporal persistence,0.52262121421909846
+C068,SINGLE_E_PERSIST_REPORTABLE,single functional interpretation,Institutional maintainer,E,E,0.97814976668394937,reportable temporal persistence,0.71762709532604441
+C069,MIXED_Issue_responder_Ecosystem_bridge,mixed functional interpretation,Mixed: Issue responder + Ecosystem bridge,B;F,F,0.77016517295015186,insufficient temporal evidence,0.67028509058716168
+C070,MIXED_Issue_responder_Procedural_gatekeeper,mixed functional interpretation,Mixed: Issue responder + Procedural gatekeeper,B;C,B,0.9868898600103696,reportable temporal persistence,0.77888852500317285
+C071,INSUFFICIENT_LOW_COMPLETE_EVENTS,insufficient evidence,Insufficient evidence,,,0.30660691800607365,insufficient general evidence,0
+C072,UNCLASSIFIED_PERSIST_Q4,functionally unclassified,Functionally unclassified,,,0.91467298718613432,reportable temporal persistence,0.70025249028516079

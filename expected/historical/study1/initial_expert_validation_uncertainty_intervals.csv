@@ -1,0 +1,33 @@
+﻿section,metric,estimate,ci_low,ci_high,n,method,numerator
+Phase 1 profile,Primary-label exact agreement,0.7222222222222222,0.5600751000260289,0.841516620598654,36,Wilson,26
+Phase 1 profile,Primary-label Cohen's kappa,0.6610169491525424,0.4822564958579637,0.82421875,36,"20,000 case bootstrap",
+Phase 1 profile,Primary+secondary set exact agreement,0.6111111111111112,0.44864459096605147,0.75215126934629,36,Wilson,22
+Phase 1 profile,At least one shared function/status,0.9166666666666666,0.7817330875072737,0.9712513886640066,36,Wilson,33
+Phase 1 profile,Mean set Jaccard,0.7546296296296295,0.6435185185185185,0.8611111111111112,36,"20,000 case bootstrap",
+Phase 1 profile,Profile-type exact agreement,0.6666666666666666,0.5033399787115652,0.7978538117569468,36,Wilson,24
+Phase 1 profile,Profile-type Cohen's kappa,0.3854907539118065,0.16483516483516486,0.6129032258064517,36,"20,000 case bootstrap",
+Phase 1 profile,Evidence-sufficiency exact agreement,0.75,0.5892954623327166,0.8624952233700517,36,Wilson,27
+Phase 1 profile,Evidence-sufficiency linear weighted kappa,0.617021276595745,0.3715559890596084,0.816949152542374,36,"20,000 case bootstrap",
+Phase 1 profile,Evidence-sufficiency quadratic weighted kappa,0.719723183391005,0.4902511175987612,0.8697225572979506,36,"20,000 case bootstrap",
+Phase 1 profile,Confidence-score Spearman rho,0.8701616317905605,0.7294222370555017,0.9566161381768398,36,"20,000 case bootstrap",
+Phase 1 profile,Evidence-quality Spearman rho,0.7332741840295453,0.505933675211172,0.8789304159401535,36,"20,000 case bootstrap",
+Phase 1 low-activity,Governance-support exact agreement,0.85,0.6395811352592431,0.9476312541037835,20,Wilson,17
+Phase 1 low-activity,Governance-support nominal kappa,0.7333333333333333,0.3684210526315788,1.0,20,"20,000 case bootstrap",
+Phase 1 low-activity,Governance-support linear kappa,0.8064516129032269,0.4623655913978518,1.0,20,"20,000 case bootstrap",
+Phase 1 low-activity,Governance-support quadratic kappa,0.8800000000000028,0.5569268635724339,1.0,20,"20,000 case bootstrap",
+Phase 1 low-activity,Primary-function exact agreement,0.85,0.6395811352592431,0.9476312541037835,20,Wilson,17
+Phase 1 low-activity,Primary-function Cohen's kappa,0.7297297297297297,0.3684210526315788,1.0,20,"20,000 case bootstrap",
+Phase 1 low-activity,At least one shared function/status,1.0,0.8388748419471806,1.0,20,Wilson,20
+Phase 1 low-activity,Mean function-set Jaccard,0.825,0.725,0.925,20,"20,000 case bootstrap",
+Phase 2 profile,Support-category exact agreement,0.6111111111111112,0.44864459096605147,0.75215126934629,36,Wilson,22
+Phase 2 profile,Support-category nominal kappa,0.3628318584070797,0.10263929618768332,0.6000123304562259,36,"20,000 case bootstrap",
+Phase 2 profile,Support-category linear weighted kappa,0.41105769230769174,0.12384716732542819,0.6577086801048075,35,"20,000 case bootstrap",
+Phase 2 profile,Both reviewers at least partially support,0.8333333333333334,0.6810920568872054,0.9212955240498188,36,Wilson,30
+Algorithm alignment,Reviewer A: exact set match,0.2222222222222222,0.11716331975796462,0.3808470294611818,36,Wilson,8
+Algorithm alignment,Reviewer A: primary membership coverage,0.75,0.5892954623327166,0.8624952233700517,36,Wilson,27
+Algorithm alignment,Reviewer A: any overlap,0.8055555555555556,0.6497195700482261,0.9024690458107127,36,Wilson,29
+Algorithm alignment,Reviewer A: full expert-set containment,0.5277777777777778,0.37005938022987594,0.6801395848482095,36,Wilson,19
+Algorithm alignment,Reviewer B: exact set match,0.1111111111111111,0.04406640300315648,0.25314808590364857,36,Wilson,4
+Algorithm alignment,Reviewer B: primary membership coverage,0.7222222222222222,0.5600751000260289,0.841516620598654,36,Wilson,26
+Algorithm alignment,Reviewer B: any overlap,0.8055555555555556,0.6497195700482261,0.9024690458107127,36,Wilson,29
+Algorithm alignment,Reviewer B: full expert-set containment,0.25,0.13750477662994837,0.4107045376672835,36,Wilson,9

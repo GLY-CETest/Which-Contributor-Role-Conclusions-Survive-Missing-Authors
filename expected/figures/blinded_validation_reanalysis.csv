@@ -1,0 +1,27 @@
+﻿group,reviewer,metric,count,n,estimate,ci_low,ci_high,notes
+gate,A,Qualified above gate,57,64,0.890625,0.7910135867310387,0.945998866555832,
+gate,A,Qualified below gate,2,8,0.25,0.071479212752109,0.5907245696898311,
+gate,A,Function assigned above gate,55,64,0.859375,0.7538371825842297,0.9242142744396914,
+gate,A,Function assigned below gate,2,8,0.25,0.071479212752109,0.5907245696898311,
+gate,A,Gate-status agreement,63,72,0.875,0.7791894627583916,0.9328221577942649,
+gate,A,Fisher exact p value,,72,0.0002538727421213159,,,Qualified versus unqualified by gate status; two-sided
+system-human,A,Primary exact agreement,43,72,0.5972222222222222,0.48180671684951565,0.7027888884789509,
+system-human,A,Exact function-set match,32,72,0.4444444444444444,0.33539070561321394,0.559126091341948,
+system-human,A,Any overlap or joint stopping state,65,72,0.9027777777777778,0.8126495420487314,0.9521036800263443,
+system-human,A,System-set containment overall,72,72,1.0,0.9493488274035422,1.0,Empty system sets count as contained
+system-human,A,System-set containment among functional outputs,50,50,1.0,0.9286524008666414,1.0,
+system-human,A,Micro precision,63,63,1.0,0.9425288004111484,1.0,
+system-human,A,Micro recall,63,133,0.47368421052631576,0.3907618062476648,0.5580841059464441,
+gate,B,Qualified above gate,58,64,0.90625,0.810171204003544,0.9563217474148016,
+gate,B,Qualified below gate,1,8,0.125,0.02241749145005667,0.4708881822128535,
+gate,B,Function assigned above gate,50,64,0.78125,0.6656721604337418,0.8649768059328052,
+gate,B,Function assigned below gate,1,8,0.125,0.02241749145005667,0.4708881822128535,
+gate,B,Gate-status agreement,65,72,0.9027777777777778,0.8126495420487314,0.9521036800263443,
+gate,B,Fisher exact p value,,72,8.566368116192926e-06,,,Qualified versus unqualified by gate status; two-sided
+system-human,B,Primary exact agreement,45,72,0.625,0.5095289902692696,0.7278082165816159,
+system-human,B,Exact function-set match,36,72,0.5,0.3874709230948976,0.6125290769051024,
+system-human,B,Any overlap or joint stopping state,67,72,0.9305555555555556,0.8475202051632649,0.9699746184342299,
+system-human,B,System-set containment overall,70,72,0.9722222222222222,0.9042582477856177,0.9923489780955054,Empty system sets count as contained
+system-human,B,System-set containment among functional outputs,48,50,0.96,0.8653990931249297,0.9889611156723802,
+system-human,B,Micro precision,61,63,0.9682539682539683,0.8914352295339257,0.9912504724384196,
+system-human,B,Micro recall,61,111,0.5495495495495496,0.4568803105775983,0.6389039132816152,

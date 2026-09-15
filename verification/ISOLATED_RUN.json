@@ -1,0 +1,473 @@
+{
+  "status": "PASS",
+  "test_date": "2026-09-15",
+  "execution": "Copied versioned candidate without prior outputs to a fresh temporary directory outside the project; ran python -B run_all.py --with-figures",
+  "environment_boundary": "Existing documented Python/NumPy/Matplotlib environment; not a fresh dependency installation or independent machine",
+  "network": "No network operations or uploads are performed by these entry points",
+  "source_archive_copied": false,
+  "tests_passed": 16,
+  "run_report": {
+    "status": "PASS",
+    "scope": "Frozen-input downstream reproduction, not raw-source reconstruction",
+    "software": {
+      "python": "3.12.0",
+      "numpy": "2.5.0"
+    },
+    "elapsed_seconds": 22.697,
+    "inventory": {
+      "versioned_files_verified": 99,
+      "status": "PASS",
+      "boundary": "Integrity check only, not a signature, ethics review, or data-release authorization"
+    },
+    "input_checks": {
+      "all_13501_frozen_decisions_recomputed": true,
+      "all_23_output_fields_within_1e_15": true,
+      "numerical_serialization_differences": 9,
+      "original_upstream_scores_and_semantic_gates_reconstructed": false,
+      "public_coded_vectors_verified": true
+    },
+    "completed": [
+      {
+        "entry_point": "-m unittest discover -s tests -v",
+        "exit_code": 0,
+        "tests_passed": 16
+      },
+      {
+        "entry_point": "src/reproduce_summaries.py",
+        "exit_code": 0
+      },
+      {
+        "entry_point": "src/complete_reviewer_diagnostics.py",
+        "exit_code": 0
+      },
+      {
+        "entry_point": "src/deep_review_metrics_diagnostics.py",
+        "exit_code": 0
+      },
+      {
+        "entry_point": "src/deep_review_selection_diagnostics.py",
+        "exit_code": 0
+      },
+      {
+        "entry_point": "plotting/run_figures.py",
+        "exit_code": 0
+      }
+    ],
+    "diagnostic_tables": {
+      "architecture_ablation_holdout.csv": {
+        "rows": 8,
+        "columns": 15,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "6574b10639881ba0b7054b2bcdc78ae087d37b7e29a0174d65a606c9fe6e2d95"
+      },
+      "architecture_ablation_proxy.csv": {
+        "rows": 18,
+        "columns": 17,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "338a68640c13d54cce3317b934a3ed099a007b1a338668a2b04ffb491d37df7d"
+      },
+      "architecture_ablation_study_frame.csv": {
+        "rows": 4,
+        "columns": 9,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "139ea891f13be3e46e05ad2827b77d2eabfabd068675b98eddb78a2864f253dd"
+      },
+      "metrics_case_decomposition.csv": {
+        "rows": 10,
+        "columns": 5,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "6ea6ace4ec25d8f10f46bf6a95e97f9992f1175d39b2cbde505a1c87651c3b4c"
+      },
+      "metrics_function_alignment.csv": {
+        "rows": 32,
+        "columns": 12,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "51704e31c521b09e4ab8d518aeafae4478ee9decb30b928842bedce84ea84a18"
+      },
+      "metrics_label_counts.csv": {
+        "rows": 12,
+        "columns": 10,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "549963ec952259d36526dded3f0f7d62c5f612a4a2253f74e40de26de7b940ad"
+      },
+      "metrics_persistence.csv": {
+        "rows": 8,
+        "columns": 16,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "ba1a90a6611cc3a184ed7e36026322d523d66f17ab20ae423d6d673054ba0aa2"
+      },
+      "metrics_strata.csv": {
+        "rows": 27,
+        "columns": 4,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "4ddcefe55287c10f9e542ddfa84df557c48a2bb071f98e317d25daa43c3c1e7a"
+      },
+      "metrics_sufficiency.csv": {
+        "rows": 8,
+        "columns": 23,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "fb461373f86abfa9e7ee92aa4a82187b2da87159735278ddef88f6b205e23e99"
+      },
+      "sampling_frame_audit.csv": {
+        "rows": 10,
+        "columns": 5,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "90332832cfcfed26d9b6b3d8dc8b496309e8858e509842686baadf7d76965536"
+      },
+      "selection_coverage.csv": {
+        "rows": 10,
+        "columns": 11,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "6c14f28792cc5c01321dbc3cbebb967387fabfbfbcc9b4cdbf6d0b563aa7502d"
+      },
+      "selection_dimension_opportunities.csv": {
+        "rows": 72,
+        "columns": 9,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "4b47e2038e353765d866e9587fcacda3c2b14a9c13b5225f50c4bf17cde76a19"
+      },
+      "selection_examples.csv": {
+        "rows": 3,
+        "columns": 56,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "17692c800ed50cf6a9c74caec0f0edf663679461f7b9f9545c55dad3b9855152"
+      },
+      "selection_gate_definition_differences.csv": {
+        "rows": 10,
+        "columns": 5,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "a2ee34e688c1bb098b764b55cbf3bfdc9f4851c5dc43e9871944703e81078c40"
+      },
+      "selection_gate_summary.csv": {
+        "rows": 2,
+        "columns": 10,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "fdcc3164caab93479a84ec6afe95c1c7e9662dcfc41c43dee3d749788d6ae9f8"
+      },
+      "selection_holdout_metrics.csv": {
+        "rows": 10,
+        "columns": 21,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "21b1ce21116629be6ada1de569b55947f06b3d020cf645d080afe25e8ee85d45"
+      },
+      "selection_omission_attribution.csv": {
+        "rows": 72,
+        "columns": 8,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "911656d10d09bafece0d531e59cdfc8879f7f3e2d1e03aa5f6b0918ccc2bc01e"
+      },
+      "selection_omission_flag_patterns.csv": {
+        "rows": 10,
+        "columns": 10,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "fe5acb29ed78321de722bb76afe1cad15d11d91bbc8a64d197bb9aadf78d137d"
+      },
+      "threshold_provenance.csv": {
+        "rows": 9,
+        "columns": 7,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "3f092273406a3bd03fe64027b3d4e74a61ccb40a70d464c5c0ad1e0e0625a984"
+      },
+      "threshold_sensitivity_extended.csv": {
+        "rows": 28,
+        "columns": 20,
+        "all_cells_identical": true,
+        "byte_identical": true,
+        "sha256": "ae620ff95421f6c0b0817b02bd7b0289a68eddf82347481b93ed7ea7f435caed"
+      }
+    },
+    "diagnostic_table_count": 20,
+    "diagnostic_data_cells": 3991,
+    "with_figures": true,
+    "source_access": "Package-local files only; no original workbook or private archive path is configured"
+  },
+  "summary_point_estimates": {
+    "phase1": {
+      "point_estimates_checked": 46,
+      "absolute_tolerance": 1e-12,
+      "all_passed": true,
+      "historical_intervals_recomputed": false
+    },
+    "phase2_secondary": {
+      "point_estimates_checked": 103,
+      "absolute_tolerance": 1e-12,
+      "all_passed": true,
+      "historical_intervals_recomputed": false
+    },
+    "correlation_denominator": 4345,
+    "phase1_detailed_judgments_checked": 720
+  },
+  "plot_verification": {
+    "scope": "Redraw supplied frozen plot tables; no upstream data reconstruction",
+    "input_checks": {
+      "figure3_evidence_qualification.csv": {
+        "sha256": "6908772118a2cbd03dca4d0de8781901f03037ad64357184d15746a18dee67c8",
+        "rows": 8,
+        "columns": [
+          "stage",
+          "count",
+          "share_of_attributed"
+        ]
+      },
+      "figure4_a_primary_migration.csv": {
+        "sha256": "1457a122a32481c103a80b7b0dc431a233eee856cc58ca9a763c72be08947129",
+        "rows": 6,
+        "columns": [
+          "destination",
+          "display_label",
+          "count",
+          "share_of_a_primary"
+        ]
+      },
+      "figure5_architecture_comparison.csv": {
+        "sha256": "35fa1915983194b46040085ad740b7938fafb5f8f24a3d71fcf1a6e3c4af44b2",
+        "rows": 6,
+        "columns": [
+          "architecture",
+          "status",
+          "count",
+          "share_of_attributed",
+          "share_of_formally_qualified"
+        ]
+      },
+      "figure6_function_time_summary.csv": {
+        "sha256": "574bf307b1df0121474c98b0e6f8fa3140b47fbe16b251eaa55f87585a7b5a75",
+        "rows": 6,
+        "columns": [
+          "group",
+          "display_label",
+          "n",
+          "persistence_reportable_n",
+          "persistence_reportable_rate",
+          "reportability_ci_low",
+          "reportability_ci_high"
+        ]
+      },
+      "figure6_persistence_values.csv": {
+        "sha256": "736a42468c920fd102bab0c258267a546461a30767f16e27bed6fea4cee16001",
+        "rows": 2476,
+        "columns": [
+          "group",
+          "persistence_score"
+        ]
+      },
+      "figure7_validation_metrics.csv": {
+        "sha256": "7c76f5a805c067f05772deae871cfd880281de7a46019f838f89cc664bc6303c",
+        "rows": 17,
+        "columns": [
+          "panel",
+          "reviewer",
+          "metric",
+          "estimate",
+          "ci_low",
+          "ci_high",
+          "n"
+        ]
+      },
+      "PROXY_MODEL_PERFORMANCE.csv": {
+        "sha256": "6910a019e9fd227a14a983adfff26ce1d96c6cf2b2cb63fe467b486288a81a8e",
+        "rows": 21,
+        "columns": [
+          "target",
+          "model",
+          "n",
+          "positive_cases",
+          "prevalence",
+          "oof_roc_auc",
+          "fold_auc_mean",
+          "auc_ci_low",
+          "auc_ci_high",
+          "oof_pr_auc",
+          "fold_pr_mean",
+          "pr_ci_low",
+          "pr_ci_high",
+          "oof_log_loss",
+          "fold_log_loss_mean",
+          "log_loss_ci_low",
+          "log_loss_ci_high",
+          "oof_brier",
+          "fold_brier_mean",
+          "brier_ci_low",
+          "brier_ci_high"
+        ]
+      },
+      "THRESHOLD_SENSITIVITY_SUMMARY.csv": {
+        "sha256": "f97f150329851c7e702f23323543e3f132b21a54551a1f891747e5d2f7f18142",
+        "rows": 14,
+        "columns": [
+          "scenario",
+          "interpretation",
+          "general_eligible",
+          "formal_eligible",
+          "functionally_interpreted",
+          "single",
+          "mixed",
+          "functionally_unclassified",
+          "insufficient_evidence",
+          "automation_bot",
+          "persistence_reportable",
+          "persistence_insufficient_temporal",
+          "persistence_insufficient_general",
+          "persistence_bot",
+          "gained_interpreted",
+          "dropped_interpreted",
+          "functional_status_change_n",
+          "membership_change_n",
+          "primary_change_n",
+          "persistence_status_change_n",
+          "assignment_change_rate",
+          "mean_membership_jaccard",
+          "effective_adjfunctional_rank_rho",
+          "effective_persistence_rank_rho",
+          "B_membership_n",
+          "C_membership_n",
+          "D_membership_n",
+          "E_membership_n",
+          "F_membership_n",
+          "conf_floor",
+          "functional_floor",
+          "mixed_delta",
+          "min_total",
+          "max_members",
+          "p_months",
+          "p_span",
+          "p_total"
+        ]
+      }
+    },
+    "round_trip_rows": {
+      "figure3_evidence_qualification.csv": 8,
+      "figure4_a_primary_migration.csv": 6,
+      "figure5_architecture_comparison.csv": 6,
+      "figure6_function_time_summary.csv": 6,
+      "figure6_persistence_values.csv": 2476,
+      "figure7_validation_metrics.csv": 17
+    },
+    "artifacts": [
+      "figure3_ipm.pdf",
+      "figure3_ipm.png",
+      "figure4_ipm.pdf",
+      "figure4_ipm.png",
+      "figure5_ipm.pdf",
+      "figure5_ipm.png",
+      "figure6_ipm.pdf",
+      "figure6_ipm.png",
+      "figure7_ipm.pdf",
+      "figure7_ipm.png",
+      "figureE1.pdf",
+      "figureE1.png",
+      "figureE2.pdf",
+      "figureE2.png"
+    ]
+  },
+  "computational_payload_sha256": {
+    "data/developer_substrate.csv": "bfc1c31952ceaa76bbc22eec624dc78fb724ed40d7e05ac2f828eec903f9afa0",
+    "data/fixed_proxy_folds.csv": "9757f81bf89232fdabfc4b0caea213900777215b73f76454a1081d732bc44bf9",
+    "data/holdout_mapping.csv": "bb599760ef7c139ff0558a3103136afba40bbab2534e0d240c4e8f39dad32be0",
+    "data/holdout_specification.csv": "4d21d56ddfdb45869ee463e89383b5d45660b11c9a6e9468c9f3f869037aff00",
+    "data/INPUT_MANIFEST.json": "b14be875fe33c565f0582ed3b2f292224e9bb5666bb34a19606589112553ffa4",
+    "data/phase1_coded.csv": "0358135235322d93171bd294a4dd9d4e373e68120bde116b98f496a9ad757296",
+    "data/phase1_function_judgments.csv": "7f7ed05527b43576c9c07bbbc7ad7e72e86fc3a17944bd0b62f54200f866867d",
+    "data/phase2_revealed_coded.csv": "2e745dabe94999c3566b4ddc85f2be297c4d080ba51edb2613b1d09263d298b3",
+    "data/proxy_counts.csv": "f83a4a504f9eaf0a7a12e05b7e89fc1018e619e22e7960ed39d81b2412984aa6",
+    "expected/developer_results.csv": "9304f4ad8d1c8d18b8952923627dcbe34c859949e7433d9e34d93defb4d9bbd1",
+    "expected/diagnostics/architecture_ablation_holdout.csv": "6574b10639881ba0b7054b2bcdc78ae087d37b7e29a0174d65a606c9fe6e2d95",
+    "expected/diagnostics/architecture_ablation_proxy.csv": "338a68640c13d54cce3317b934a3ed099a007b1a338668a2b04ffb491d37df7d",
+    "expected/diagnostics/architecture_ablation_study_frame.csv": "139ea891f13be3e46e05ad2827b77d2eabfabd068675b98eddb78a2864f253dd",
+    "expected/diagnostics/metrics_case_decomposition.csv": "6ea6ace4ec25d8f10f46bf6a95e97f9992f1175d39b2cbde505a1c87651c3b4c",
+    "expected/diagnostics/metrics_function_alignment.csv": "51704e31c521b09e4ab8d518aeafae4478ee9decb30b928842bedce84ea84a18",
+    "expected/diagnostics/metrics_label_counts.csv": "549963ec952259d36526dded3f0f7d62c5f612a4a2253f74e40de26de7b940ad",
+    "expected/diagnostics/metrics_persistence.csv": "ba1a90a6611cc3a184ed7e36026322d523d66f17ab20ae423d6d673054ba0aa2",
+    "expected/diagnostics/metrics_strata.csv": "4ddcefe55287c10f9e542ddfa84df557c48a2bb071f98e317d25daa43c3c1e7a",
+    "expected/diagnostics/metrics_sufficiency.csv": "fb461373f86abfa9e7ee92aa4a82187b2da87159735278ddef88f6b205e23e99",
+    "expected/diagnostics/reviewer_issue_closure_manifest.json": "534d99480b48c74e22408481afe1ce3c51b95c053616f8d81aba3fb6a4465dd6",
+    "expected/diagnostics/sampling_frame_audit.csv": "90332832cfcfed26d9b6b3d8dc8b496309e8858e509842686baadf7d76965536",
+    "expected/diagnostics/selection_coverage.csv": "6c14f28792cc5c01321dbc3cbebb967387fabfbfbcc9b4cdbf6d0b563aa7502d",
+    "expected/diagnostics/selection_dimension_opportunities.csv": "4b47e2038e353765d866e9587fcacda3c2b14a9c13b5225f50c4bf17cde76a19",
+    "expected/diagnostics/selection_examples.csv": "17692c800ed50cf6a9c74caec0f0edf663679461f7b9f9545c55dad3b9855152",
+    "expected/diagnostics/selection_gate_definition_differences.csv": "a2ee34e688c1bb098b764b55cbf3bfdc9f4851c5dc43e9871944703e81078c40",
+    "expected/diagnostics/selection_gate_summary.csv": "fdcc3164caab93479a84ec6afe95c1c7e9662dcfc41c43dee3d749788d6ae9f8",
+    "expected/diagnostics/selection_holdout_metrics.csv": "21b1ce21116629be6ada1de569b55947f06b3d020cf645d080afe25e8ee85d45",
+    "expected/diagnostics/selection_omission_attribution.csv": "911656d10d09bafece0d531e59cdfc8879f7f3e2d1e03aa5f6b0918ccc2bc01e",
+    "expected/diagnostics/selection_omission_flag_patterns.csv": "fe5acb29ed78321de722bb76afe1cad15d11d91bbc8a64d197bb9aadf78d137d",
+    "expected/diagnostics/threshold_provenance.csv": "3f092273406a3bd03fe64027b3d4e74a61ccb40a70d464c5c0ad1e0e0625a984",
+    "expected/diagnostics/threshold_sensitivity_extended.csv": "ae620ff95421f6c0b0817b02bd7b0289a68eddf82347481b93ed7ea7f435caed",
+    "expected/figures/architecture_ablation_holdout.csv": "6574b10639881ba0b7054b2bcdc78ae087d37b7e29a0174d65a606c9fe6e2d95",
+    "expected/figures/blinded_validation_reanalysis.csv": "2ef316f435cce4bc78baa3f917cb7744939f5b2fcee1301dc4b864eacd58121f",
+    "expected/figures/figure3_evidence_qualification.csv": "6908772118a2cbd03dca4d0de8781901f03037ad64357184d15746a18dee67c8",
+    "expected/figures/figure4_a_primary_migration.csv": "1457a122a32481c103a80b7b0dc431a233eee856cc58ca9a763c72be08947129",
+    "expected/figures/figure5_architecture_comparison.csv": "35fa1915983194b46040085ad740b7938fafb5f8f24a3d71fcf1a6e3c4af44b2",
+    "expected/figures/figure6_function_time_summary.csv": "574bf307b1df0121474c98b0e6f8fa3140b47fbe16b251eaa55f87585a7b5a75",
+    "expected/figures/figure6_persistence_values.csv": "736a42468c920fd102bab0c258267a546461a30767f16e27bed6fea4cee16001",
+    "expected/figures/figure7_validation_metrics.csv": "7c76f5a805c067f05772deae871cfd880281de7a46019f838f89cc664bc6303c",
+    "expected/figures/PROXY_MODEL_PERFORMANCE.csv": "6910a019e9fd227a14a983adfff26ce1d96c6cf2b2cb63fe467b486288a81a8e",
+    "expected/figures/THRESHOLD_SENSITIVITY_SUMMARY.csv": "f97f150329851c7e702f23323543e3f132b21a54551a1f891747e5d2f7f18142",
+    "expected/historical/phase1_metrics.csv": "5409c4a9ddbec4e2b78f6852338de1c184de05a2a31bef1aee0de718b3490357",
+    "expected/historical/phase2_metrics.csv": "e057e8b5e1f42d1d1baf306f51141ed0f781d3176fa1ed8935e82c04a798c878",
+    "expected/historical/study1/initial_A_dimension_status_summary.csv": "7d1360d6c2e1162ca47212f08f9e9bbfc1b5044154558042e4236dfd4be9bab7",
+    "expected/historical/study1/initial_A_primary_migration.csv": "4f23fefbb9f85024e422eaaa9206bd2261f421dc68ace02945e555ccbb48173c",
+    "expected/historical/study1/initial_construct_diagnostic_summary.json": "afdd806bff6d740bd5fb66b3d7598f7f242d9a74d08ef571401acb9691f1304f",
+    "expected/historical/study1/initial_expert_validation_uncertainty_intervals.csv": "52afa1b1564e12ebd01fb143b05bc0d0d18e8eab459c605d30501fd8c2190eaa",
+    "expected/historical/study1/initial_residual_discrimination_uncertainty.csv": "a57ca80743de0b8226c3e15bee1199ad766eb2af871189ca0d57c5be3f3a970f",
+    "expected/population/A_primary_migration.csv": "3462bd724a3f5950c979bfaaeca523c3db7192a0194d474d9507ec83a3875f7d",
+    "expected/population/eligibility_funnel.csv": "c36aa9b9fec90bbb3554e4b6cfcc8b0f057b31a2e55fb56215238a2c9f32adf8",
+    "expected/population/functional_dimension_membership_counts.csv": "b4a65bda1a66efe4280cc90edc39f4f5a29d106ea68be06963436cd11c7f0087",
+    "expected/population/functional_profile_counts.csv": "8467f8828d5730d13f2bd476be47cccc141c1c25e9c1dad35b35d761fc09270c",
+    "expected/population/functional_status_counts.csv": "1ca6e0ccc4478799b5706a66ef8cae0e1a800f7816753eabbd94321d1f6cfced",
+    "expected/population/old_to_revised_status_migration.csv": "1d2ee59c82b87b4259d44ba844cfbb6b523b193dff70d796565b2ad0f9c9b14c",
+    "expected/population/persistence_by_primary_function.csv": "4db90a1a0caf8233a8d3cc91f7299ddbdaf7d1aaaa21e230f6b003872aeade00",
+    "expected/population/persistence_reason_counts.csv": "dafc740c227c31ad75b57ab461b0b1a70ddddd900cba4cde5458a6c694c6821d",
+    "expected/population/persistence_score_summary.csv": "e6915a227496ca730c522d11d139007c7437cd69d3e7089f4b22352f93a659d9",
+    "expected/population/persistence_status_counts.csv": "3a179bf8c13f319a89ca3125bb9337b1d60412b85ab20f767a640a893ce941ef",
+    "expected/population/qa_checks.csv": "5460307fb9542e876e59f50039bd308eea0b1b5eb0b9325275d707ccb24c7a19",
+    "expected/population/score_summaries.csv": "744e763b3e6e37dae4e9323eb61cf9115aa75abc5d879caa1b4d3345d125bf33",
+    "plotting/_shared/plot_common.py": "f55eafdc0c597b2100823eab4927d52c2bcc6c384a5a985c69674e326f67f850",
+    "plotting/_shared/plot_supplementary_common.py": "2d566f78ebb1c0e874b94548f7bc1e0256ef25e438ef5e4f27506febaca6a3f5",
+    "plotting/figure3/plot_figure3.py": "cd0586850fb1af6009b4795b123ae8fa419e17c7c3c97ea23f7a43dde3e35054",
+    "plotting/figure4/plot_figure4.py": "b116e002a0081b47a9dae7ad579a5a9e34c98ef4276fbd1b3c702b5376f14c1d",
+    "plotting/figure5/plot_figure5.py": "e6d1a602166e29f3d691b18fc4e5f5ab64e66678ba8797d2b5989b17db0fc089",
+    "plotting/figure6/plot_figure6.py": "547d924d7899c52f254865cac7cca5b26de03d35deff02ce44fdd96f9c148e38",
+    "plotting/figure7/plot_figure7.py": "e59bafb4352397eebd9b6418055760b27d2ef463b31a740321288a4e03fc5262",
+    "plotting/figureS1/plot_figureS1.py": "20fde7bf04f5f5d99356a921a9b30fa0d73eba1dd4c85aacee38f3f93bd726dd",
+    "plotting/figureS2/plot_figureS2.py": "159b0a816368e119c65a1e6a3c0a7240df5f5817b1c23f5d87e89df262942e55",
+    "plotting/plot_data_manifest.json": "c7d06e8c17c82f85413d16392707ce3ef64ee97b4cd912173b1274f6b129bd1a",
+    "plotting/README.md": "8e770e7274c84aedb5e4c558f6296141b9f63cf6ddd1970a10c8d9a1fdf653c0",
+    "plotting/run_figures.py": "3d5abf660eca16f90844cef43e8b33634fc08f20d8b2540214903b5b744b3c61",
+    "requirements-figures.txt": "4de08c61edd0edbcb0cd27900216cf637988a226dd0a5c7ad5aa3e763c1fcd7e",
+    "requirements.txt": "0e420a97337c4c264f6ec470ca512b743a76833fee9127982b988137387b0430",
+    "run_all.py": "5623714131e14ca46988553488d437ed89e7f6527f00302473e27330729a7c5a",
+    "specification/frozen_construct.json": "bbc738ab6ec9082a384725b046e134d08a4e1b21538aeacaded7fa58f49f486b",
+    "specification/holdout_protocol.json": "f2854379430a62d9e9f8a9e872af6d5cf984e2b5f9fb5113083f0816eb8d77f7",
+    "specification/initial_parameters.json": "b50abe0e35c06d8fd7ea1fcfe6d93e3d633efbc7b36ea25a43658c80ad78e595",
+    "specification/phase1_derivation_record.json": "913219e1e1de1eed31fd43af2edc2e9d38a730e265b6a66c5592847107622bef",
+    "src/blinded_algorithms.py": "326d821f49518db8cd55cac5818a55ef1f8194160c6140bedee41f6b9a29b1d3",
+    "src/complete_archive_inputs.py": "62ef69650fcab4c3ab689ce84113b73ec5212fe89e1245f4a796b12dba58d5d8",
+    "src/complete_reviewer_diagnostics.py": "a36a37dfe0a04c93d39bfda7216462badbe1f22ceda9eb82a6d434f8c15563a7",
+    "src/deep_review_metrics_diagnostics.py": "6c4e5a5f4d1f3d3f5beb17bfd0178c9e7f80aacb51a28615ca31d432722b7791",
+    "src/deep_review_selection_diagnostics.py": "246ddcffc48510b8fee68c8d6ee457e83dbcb321bacfe231ea20b5e98d7e646c",
+    "src/frozen_core.py": "a554aa528c49c745d4a191b74c0f57150e4e97827704b8c1ca18ae7edd78932f",
+    "src/reproduce_summaries.py": "11f0eb54e488e076b4a3228f4a7f1102713320db9919af0f3e84f6c83360db45",
+    "tests/test_analysis_algorithms.py": "68ac27f35b61fc5792b3364f464b0f96fd69733c56f18fcf50e33191870f3abb",
+    "tests/test_release_inputs.py": "61ee01a94bef93bf6fc48fd9e046f4bb4d1ea6ed3cb6d193fb295aa9de5cb0f5",
+    "verify_release.py": "01f797cd67dc3725aaefe48e0d9d6e30ae2cb596b2a17c3d0120c0e8ed816a39"
+  }
+}

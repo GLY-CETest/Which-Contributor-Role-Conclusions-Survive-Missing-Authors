@@ -1,0 +1,29 @@
+﻿check,passed,observed,expected,severity
+input SHA-256 matches frozen specification,True,9b539d23e0be4dd4bfef0c01961dfa2c886ed6df495ccb66188c979a27509610,9b539d23e0be4dd4bfef0c01961dfa2c886ed6df495ccb66188c979a27509610,fatal
+row count,True,13501,13501,fatal
+unique canonical developer IDs,True,13501,13501,fatal
+general gate preserved from archived field,True,0,0,fatal
+formal gate preserved from archived field,True,0,0,fatal
+B frozen gate preserved from archived field,True,0,0,fatal
+C frozen gate preserved from archived field,True,0,0,fatal
+D frozen gate preserved from archived field,True,0,0,fatal
+E frozen gate preserved from archived field,True,0,0,fatal
+F frozen gate preserved from archived field,True,0,0,fatal
+B frozen gate implies its documented aggregate count minima,True,0,0,fatal
+C frozen gate implies its documented aggregate count minima,True,0,0,fatal
+D frozen gate implies its documented aggregate count minima,True,0,0,fatal
+E frozen gate implies its documented aggregate count minima,True,0,0,fatal
+F frozen gate implies its documented aggregate count minima,True,0,0,fatal
+recomputed CONF matches substrate geometric CONF,True,1.1102230246251565e-16,<=1e-12,fatal
+functional statuses are exhaustive,True,13501,13501,fatal
+functional statuses are mutually exclusive,True,13501,13501,fatal
+A excluded from functional membership,True,0,0,fatal
+all bots assigned automation status,True,0,0,fatal
+insufficient evidence implies formal gate failure,True,0,0,fatal
+classified records have eligible B-F dimension,True,0,0,fatal
+functionally unclassified records have no eligible B-F dimension,True,0,0,fatal
+reportable persistence satisfies all gates,True,0,0,fatal
+"all revised scores bounded in [0,1]",True,0,0,fatal
+functional memberships are subsets of eligible dimensions,True,0,0,fatal
+revised B-F classified count matches archived no-A diagnostic,True,2423,2423,diagnostic
+revised functionally unclassified count matches archived no-A diagnostic,True,1922,1922,diagnostic

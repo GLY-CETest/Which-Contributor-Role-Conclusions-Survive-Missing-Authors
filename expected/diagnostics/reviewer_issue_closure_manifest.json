@@ -1,0 +1,29 @@
+{
+  "outputs": {
+    "threshold_sensitivity_extended.csv": {
+      "sha256": "ae620ff95421f6c0b0817b02bd7b0289a68eddf82347481b93ed7ea7f435caed",
+      "rows": 28
+    },
+    "architecture_ablation_study_frame.csv": {
+      "sha256": "139ea891f13be3e46e05ad2827b77d2eabfabd068675b98eddb78a2864f253dd",
+      "rows": 4
+    },
+    "architecture_ablation_holdout.csv": {
+      "sha256": "6574b10639881ba0b7054b2bcdc78ae087d37b7e29a0174d65a606c9fe6e2d95",
+      "rows": 8
+    },
+    "architecture_ablation_proxy.csv": {
+      "sha256": "338a68640c13d54cce3317b934a3ed099a007b1a338668a2b04ffb491d37df7d",
+      "rows": 18
+    },
+    "threshold_provenance.csv": {
+      "sha256": "3f092273406a3bd03fe64027b3d4e74a61ccb40a70d464c5c0ad1e0e0625a984",
+      "rows": 9
+    },
+    "sampling_frame_audit.csv": {
+      "sha256": "90332832cfcfed26d9b6b3d8dc8b496309e8858e509842686baadf7d76965536",
+      "rows": 10
+    }
+  },
+  "role": "Historical result regression references; no private inputs or paths included"
+}

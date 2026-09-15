@@ -1,0 +1,55 @@
+{
+  "blinding": {
+    "expert_A_order": "SHA-256 rank with EXPERT_A_ORDER",
+    "expert_B_order": "SHA-256 rank with EXPERT_B_ORDER",
+    "hide_from_experts": [
+      "canonical developer ID",
+      "username",
+      "organization",
+      "all scores",
+      "all gates and thresholds",
+      "selection stratum",
+      "specification output",
+      "prior model output"
+    ]
+  },
+  "evidence_material": "De-identified structured aggregate evidence summaries from the frozen developer substrate plus supplementary proxy counts. The supplied package lacks the unified event table, so new event-level excerpts cannot be regenerated without an additional source file.",
+  "exclusion_rules": {
+    "all prior formal profile and low-activity validation cases": true,
+    "bots": true,
+    "pilot_case_caveat": "The supplied package does not include canonical IDs for the 26 instrument-development pilot developers. Before forwarding, authors must compare the selected IDs with the pilot list. Any overlap must be replaced by the next SHA-256-ranked candidate in the same stratum and logged; no other change is permitted.",
+    "prior low-activity case reconstruction": "Exact/tolerance matching of archived 20-case CoreGCS/CONF/AdjGCS/activity/profile rows; all cases map uniquely.",
+    "prior profile case reconstruction": "Exact/tolerance matching of archived 36-case A-F/CoreGCS/CONF/AdjGCS/activity rows to the archived developer substrate. For three non-unique archived rows, all possible matches are excluded.",
+    "prior template/evidence-chain IDs": true
+  },
+  "freeze_id": "EBCE-OSG-FT-HOLDOUT-20260728-03",
+  "freeze_timestamp_utc": "2026-07-28T06:17:30Z",
+  "parent_construct_freeze_id": "EBCE-OSG-FT-20260728",
+  "parent_developer_output_sha256": "851236363f992d4e51c03cc01e5211136f27c898877bc294135dab76bbf939ac",
+  "phase1_lock_rule": "Phase 1 must be returned and hashed before Phase 2 release.",
+  "post_freeze_change_rule": "No quota, evidence field, order, label, or response scale may be changed after sampling. Only documented pilot-overlap replacement by next-ranked same-stratum candidate is allowed.",
+  "ranking_seed": "EBCE-OSG-FT-HOLDOUT-20260728-03|SHA256-RANK",
+  "selection_method": "Deterministic SHA-256 ranking within prespecified strata; no manual replacement based on case content.",
+  "strata_and_quotas": {
+    "functionally_unclassified_insufficient_temporal_by_functional_score_tertile": 6,
+    "functionally_unclassified_reportable_persistence_by_quartile": 8,
+    "insufficient_evidence_by_primary_failure_reason": 8,
+    "mixed_BC": 2,
+    "mixed_BD": 3,
+    "mixed_BF": 2,
+    "mixed_CF": 2,
+    "mixed_DF": 1,
+    "mixed_E_containing_distinct_profiles": 2,
+    "single_B_insufficient_temporal": 4,
+    "single_B_reportable_persistence": 4,
+    "single_C_insufficient_temporal": 4,
+    "single_C_reportable_persistence": 4,
+    "single_D_insufficient_temporal": 4,
+    "single_D_reportable_persistence": 4,
+    "single_E_insufficient_temporal": 0,
+    "single_E_reportable_persistence": 6,
+    "single_F_insufficient_temporal": 4,
+    "single_F_reportable_persistence": 4
+  },
+  "target_sample_size": 72
+}

@@ -1,0 +1,11 @@
+﻿sample,reviewer,variant,n,predicted_labels,reviewer_labels,true_positive_labels,false_positive_labels,false_negative_labels,nonempty_outputs,exact_set_cases,joint_empty_cases,overlap_or_joint_empty_cases,unsupported_addition_cases,omitted_function_cases,contained_nonempty_output_cases,micro_precision,micro_recall,exact_set_rate,mean_jaccard,containment_nonempty
+72-case holdout,A,original_selected_S,72,63,133,63,0,70,50,32,15,65,0,40,50,1.0,0.47368421052631576,0.4444444444444444,0.6349537037037037,1.0
+72-case holdout,A,all_eligible_E,72,105,133,105,0,28,50,52,15,65,0,20,50,1.0,0.7894736842105263,0.7222222222222222,0.8236111111111111,1.0
+72-case holdout,A,remove_general_and_CONF_keep_frozen_function_gates,72,63,133,63,0,70,50,32,15,65,0,40,50,1.0,0.47368421052631576,0.4444444444444444,0.6349537037037037,1.0
+72-case holdout,A,remove_CONF_only_keep_general_and_frozen_function_gates,72,63,133,63,0,70,50,32,15,65,0,40,50,1.0,0.47368421052631576,0.4444444444444444,0.6349537037037037,1.0
+72-case holdout,A,count_rule_comparator_without_shared_gates,72,64,133,64,0,69,51,33,15,66,0,39,51,1.0,0.48120300751879697,0.4583333333333333,0.6488425925925926,1.0
+72-case holdout,B,original_selected_S,72,63,111,61,2,50,50,36,19,67,2,34,48,0.9682539682539683,0.5495495495495496,0.5,0.6953703703703703,0.96
+72-case holdout,B,all_eligible_E,72,105,111,103,2,8,50,62,19,67,2,8,48,0.9809523809523809,0.9279279279279279,0.8611111111111112,0.9016203703703705,0.96
+72-case holdout,B,remove_general_and_CONF_keep_frozen_function_gates,72,63,111,61,2,50,50,36,19,67,2,34,48,0.9682539682539683,0.5495495495495496,0.5,0.6953703703703703,0.96
+72-case holdout,B,remove_CONF_only_keep_general_and_frozen_function_gates,72,63,111,61,2,50,50,36,19,67,2,34,48,0.9682539682539683,0.5495495495495496,0.5,0.6953703703703703,0.96
+72-case holdout,B,count_rule_comparator_without_shared_gates,72,64,111,62,2,49,51,37,19,68,2,33,49,0.96875,0.5585585585585585,0.5138888888888888,0.7092592592592593,0.9607843137254902

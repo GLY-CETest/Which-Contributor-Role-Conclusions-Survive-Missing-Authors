@@ -1,0 +1,139 @@
+{
+  "description": "Input snapshot for plot-only reproduction. Figure tables contain no original actor identifiers or reviewer free-text.",
+  "files": {
+    "figure3_evidence_qualification.csv": {
+      "sha256": "6908772118a2cbd03dca4d0de8781901f03037ad64357184d15746a18dee67c8",
+      "rows": 8,
+      "columns": [
+        "stage",
+        "count",
+        "share_of_attributed"
+      ]
+    },
+    "figure4_a_primary_migration.csv": {
+      "sha256": "1457a122a32481c103a80b7b0dc431a233eee856cc58ca9a763c72be08947129",
+      "rows": 6,
+      "columns": [
+        "destination",
+        "display_label",
+        "count",
+        "share_of_a_primary"
+      ]
+    },
+    "figure5_architecture_comparison.csv": {
+      "sha256": "35fa1915983194b46040085ad740b7938fafb5f8f24a3d71fcf1a6e3c4af44b2",
+      "rows": 6,
+      "columns": [
+        "architecture",
+        "status",
+        "count",
+        "share_of_attributed",
+        "share_of_formally_qualified"
+      ]
+    },
+    "figure6_function_time_summary.csv": {
+      "sha256": "574bf307b1df0121474c98b0e6f8fa3140b47fbe16b251eaa55f87585a7b5a75",
+      "rows": 6,
+      "columns": [
+        "group",
+        "display_label",
+        "n",
+        "persistence_reportable_n",
+        "persistence_reportable_rate",
+        "reportability_ci_low",
+        "reportability_ci_high"
+      ]
+    },
+    "figure6_persistence_values.csv": {
+      "sha256": "736a42468c920fd102bab0c258267a546461a30767f16e27bed6fea4cee16001",
+      "rows": 2476,
+      "columns": [
+        "group",
+        "persistence_score"
+      ]
+    },
+    "figure7_validation_metrics.csv": {
+      "sha256": "7c76f5a805c067f05772deae871cfd880281de7a46019f838f89cc664bc6303c",
+      "rows": 17,
+      "columns": [
+        "panel",
+        "reviewer",
+        "metric",
+        "estimate",
+        "ci_low",
+        "ci_high",
+        "n"
+      ]
+    },
+    "PROXY_MODEL_PERFORMANCE.csv": {
+      "sha256": "6910a019e9fd227a14a983adfff26ce1d96c6cf2b2cb63fe467b486288a81a8e",
+      "rows": 21,
+      "columns": [
+        "target",
+        "model",
+        "n",
+        "positive_cases",
+        "prevalence",
+        "oof_roc_auc",
+        "fold_auc_mean",
+        "auc_ci_low",
+        "auc_ci_high",
+        "oof_pr_auc",
+        "fold_pr_mean",
+        "pr_ci_low",
+        "pr_ci_high",
+        "oof_log_loss",
+        "fold_log_loss_mean",
+        "log_loss_ci_low",
+        "log_loss_ci_high",
+        "oof_brier",
+        "fold_brier_mean",
+        "brier_ci_low",
+        "brier_ci_high"
+      ]
+    },
+    "THRESHOLD_SENSITIVITY_SUMMARY.csv": {
+      "sha256": "f97f150329851c7e702f23323543e3f132b21a54551a1f891747e5d2f7f18142",
+      "rows": 14,
+      "columns": [
+        "scenario",
+        "interpretation",
+        "general_eligible",
+        "formal_eligible",
+        "functionally_interpreted",
+        "single",
+        "mixed",
+        "functionally_unclassified",
+        "insufficient_evidence",
+        "automation_bot",
+        "persistence_reportable",
+        "persistence_insufficient_temporal",
+        "persistence_insufficient_general",
+        "persistence_bot",
+        "gained_interpreted",
+        "dropped_interpreted",
+        "functional_status_change_n",
+        "membership_change_n",
+        "primary_change_n",
+        "persistence_status_change_n",
+        "assignment_change_rate",
+        "mean_membership_jaccard",
+        "effective_adjfunctional_rank_rho",
+        "effective_persistence_rank_rho",
+        "B_membership_n",
+        "C_membership_n",
+        "D_membership_n",
+        "E_membership_n",
+        "F_membership_n",
+        "conf_floor",
+        "functional_floor",
+        "mixed_delta",
+        "min_total",
+        "max_members",
+        "p_months",
+        "p_span",
+        "p_total"
+      ]
+    }
+  }
+}

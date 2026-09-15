@@ -1,0 +1,39 @@
+{
+  "version": "KY-IPM v2.2 deterministic full-population rerun",
+  "freeze_date": "2026-06-21",
+  "general_gate": {
+    "min_total_events": 3,
+    "min_complete_events": 2,
+    "min_distinct_dates": 2,
+    "min_identity_reliability": 0.6,
+    "exclude_bots": true
+  },
+  "confidence": {
+    "source_field": "CONF_base_geometric",
+    "formal_floor": 0.4,
+    "ineligible_value": 0.0
+  },
+  "profile_assignment": {
+    "min_dimension_score": 0.3,
+    "mixed_delta": 0.07,
+    "dimension_order": ["A", "B", "C", "D", "E", "F"],
+    "labels": {
+      "A": "Sustained steward",
+      "B": "Issue responder",
+      "C": "Procedural gatekeeper",
+      "D": "Delivery closer",
+      "E": "Institutional maintainer",
+      "F": "Ecosystem bridge"
+    }
+  },
+  "serialization": {
+    "encoding": "utf-8-sig",
+    "line_terminator": "LF",
+    "column_order": "v2.1 score-substrate columns followed by the ten v2.2 fields",
+    "float_policy": "preserve frozen substrate strings for CONF and AdjGCS; Python binary64 repr for newly calculated margins"
+  },
+  "comparison": {
+    "numeric_absolute_tolerance": 1e-15,
+    "empty_string_is_missing": true
+  }
+}
