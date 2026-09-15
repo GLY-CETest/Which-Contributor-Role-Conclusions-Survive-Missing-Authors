@@ -1,6 +1,6 @@
 {
-  "version": "2026-09-15-release-candidate-1",
-  "status": "LOCAL_CANDIDATE_NOT_AUTHORIZED_FOR_PUBLICATION",
+  "version": "2026-09-16-anonymous-peer-review-1",
+  "status": "ANONYMOUS_PEER_REVIEW_RELEASE",
   "hash_algorithm": "SHA-256",
   "excluded": [
     "RELEASE_MANIFEST.json",
@@ -13,6 +13,10 @@
     ".gitignore": {
       "sha256": "3dc8638656e2e99d32ea838d43ec0d3e61fee54e337f862632e0a58963bccae5",
       "bytes": 79
+    },
+    "LICENSE": {
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "bytes": 11558
     },
     "data/developer_substrate.csv": {
       "sha256": "bfc1c31952ceaa76bbc22eec624dc78fb724ed40d7e05ac2f828eec903f9afa0",
@@ -59,12 +63,12 @@
       "bytes": 5004
     },
     "docs/RELEASE_CHECKLIST.md": {
-      "sha256": "182b1ca1293e3a51887aea849838bdbf5dcecce2f62de5496454d75714749a69",
-      "bytes": 11229
+      "sha256": "14cc2c49b396029940169bfdd4074082da63edb4d302d46462f31e26c0814f1a",
+      "bytes": 11352
     },
     "docs/REPRODUCIBILITY_SCOPE.md": {
-      "sha256": "6415ca3b0005111c996d8687cd695916b66961cf8acf10e51b92141494b0db71",
-      "bytes": 17466
+      "sha256": "8cfce3338077c686eb64ad5bbec404cbddd4aec698748eeba85fd3c69d5de576",
+      "bytes": 17499
     },
     "docs/RESULT_MAP.md": {
       "sha256": "188e53ae19aa0af2ebcdc309be782cc6774fe3c8f1cd6ff21b5c66c65e1f8589",
@@ -323,8 +327,8 @@
       "bytes": 3975
     },
     "README.md": {
-      "sha256": "eac003658c83b74df9a737bb5ec816824c41a5562f7a1fca19a25fdc6f225bb3",
-      "bytes": 5659
+      "sha256": "1c6faecae94e29df3d1803270d1ca5dcae05fb3c18f06381c899f35b1b98c235",
+      "bytes": 5881
     },
     "requirements-figures.txt": {
       "sha256": "4de08c61edd0edbcb0cd27900216cf637988a226dd0a5c7ad5aa3e763c1fcd7e",

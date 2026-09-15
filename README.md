@@ -1,9 +1,11 @@
-# EBCE reproducibility materials — release candidate
+# EBCE reproducibility materials — anonymous peer-review release
 
-This is a **local, pseudonymized release candidate**, prepared for review of the
-current EBCE manuscript. It has not been uploaded or approved for unrestricted
-redistribution. Before sharing it, complete [the release checklist](docs/RELEASE_CHECKLIST.md).
-No software or data license is granted by assembling this directory.
+This is a **pseudonymized reproducibility package** prepared for anonymous peer
+review of the current EBCE manuscript. The peer-review copy is available at
+<https://anonymous.4open.science/r/ebce-reproducibility-materials-B452/>. It is
+not approved as an unrestricted data release. The included software is supplied
+under the Apache License 2.0 in `LICENSE`; no separate data license is granted
+unless one is explicitly identified for a data file.
 
 The package supports decisions and analyses **from retained frozen developer
 inputs onward**. It does not reconstruct raw platform collection, identity
@@ -81,20 +83,21 @@ Use [RESULT_MAP.md](docs/RESULT_MAP.md) to locate evidence for manuscript result
   in code and data for numerical compatibility. Their interpretation follows
   the current manuscript, not a probability-of-correctness or ranking claim.
 - Original file hashes in historical specifications refer to the controlled
-  unredacted archive. Checksums in this candidate's manifest refer to the
+  unredacted archive. Checksums in this package's manifest refer to the
   transformed files. They must not be substituted for one another.
 
 ## Release and attribution status
 
-There is no public URL, DOI, finalized code license, or approved data license in
-this candidate. Those require author decisions, ownership/permission checks,
-and an actual release. The manuscript availability statement must describe the
-access route that is eventually supplied. Do not publish the complete author
-archive, the private build audit, or an existing repository's history with this
-folder.
+An anonymous peer-review copy is available at
+<https://anonymous.4open.science/r/ebce-reproducibility-materials-B452/>. This
+review release has no DOI or approved data license and should not be treated as
+an unrestricted archival data release. The included software is supplied under
+the Apache License 2.0; data permissions remain separate. Do not publish the
+complete author archive, the private build audit, or an existing repository's
+history with this folder.
 
 The packaging, documentation, portable input adapters, and supplementary checks
 were prepared with AI assistance. Retained source algorithms and numerical
 outputs were checked against the designated archive. Authors must review and
-take responsibility for any eventual release; this note does not substitute for
+take responsibility for this peer-review package and any later release; this note does not substitute for
 the manuscript's own disclosure and ethics requirements.
