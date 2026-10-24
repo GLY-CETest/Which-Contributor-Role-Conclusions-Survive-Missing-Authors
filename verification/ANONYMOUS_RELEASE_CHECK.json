@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-24",
+  "status": "passed",
+  "python_version": "3.12.14",
+  "checks": {
+    "paper_matches_revised_manuscript": true,
+    "distribution_integrity": true,
+    "retained_numerical_targets": 133,
+    "focused_unit_tests": 42,
+    "fresh_synthetic_fixtures": 646,
+    "fresh_synthetic_complete_assignments": 318481,
+    "fresh_synthetic_receipt_matches_retained": true
+  },
+  "anonymity_scan": {
+    "checked_text_files_before_final_manifest": 2045,
+    "author_identity_or_private_path_matches": 0,
+    "credential_pattern_matches": 0,
+    "unclassified_email_matches": 0,
+    "pdf_author_fields": 0,
+    "git_history_in_release_archive": false,
+    "scope": "Release files only; local .git metadata, remote configuration and hosted commit history are excluded.",
+    "third_party_template_notices_retained": true,
+    "public_research_identifiers_retained": true
+  },
+  "inputs": {
+    "raw_input_paths_bundled": 0,
+    "separately_required_paths": 103,
+    "check_only_exit_before_acquisition": 2
+  },
+  "test_environment": "Unit tests used a writable temporary directory in the local validation workspace.",
+  "scope": "Local file/package checks and fresh synthetic replay. No new 100-graph empirical execution, hosting check, or formal proof certification. Private local paths and Git identities are not included in this receipt."
+}

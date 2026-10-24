@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "analysis_id": "tp_remaining_order_5_63_six_resource_v1",
+  "decision": "DELIVERY_VALIDATED",
+  "T": {
+    "full_domain_F_upper": -93,
+    "status": "CERTIFIED_STRICT_NONREVERSAL"
+  },
+  "P": {
+    "full_domain_F_upper": 10,
+    "status": "UNKNOWN_FIXED_FAMILY_STOP",
+    "reversal_claimed": false
+  },
+  "sharpness_claimed": false,
+  "minimum_budget_claimed": false,
+  "promotion_performed": false,
+  "same_original_graphs": 100,
+  "model_graph_rows": 200,
+  "subset_bounds": 12600,
+  "original_input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "scientific_output_sha256": {
+    "CERTIFICATE.json": "768fb73b90708c9875272c8e09a7c9d19c4e91c40e44b24c644ec6348e204459",
+    "SUMMARY.json": "47392b6a138b300d593c67528cbf76c96e4b7a4ed49840b35b0d96063bae98c2"
+  },
+  "portable_runtime_depends_on_old_reports": false,
+  "portable_runtime_uses_only_python_standard_library": true,
+  "relocation_scientific_outputs_byte_identical": true,
+  "relocation_verification_byte_identical": true,
+  "substantive_and_guard_tamper_tests_rejected": 21,
+  "additional_independent_symlink_guard_tests_rejected": 2,
+  "all_103_source_inputs_hash_unchanged": true,
+  "files": {
+    "INTEGRATION.md": {
+      "bytes": 3193,
+      "sha256": "cc0179ae238e18f9a98157aaf6d2a1f7bc633813bf71d5367370520f51c02a0f"
+    },
+    "PROOF.md": {
+      "bytes": 8189,
+      "sha256": "171731364e099a5551e33889be70f5631da6bf305b7f192656da299ec280e911"
+    },
+    "README.md": {
+      "bytes": 4878,
+      "sha256": "582116f2e941087cf26b37819ef5dc2b297586e2f7a18bf844fd4dd08cf9fc64"
+    },
+    "SCHEMA.md": {
+      "bytes": 2842,
+      "sha256": "76cd42b1f164d10b1478b0b23cbefe144b2de6194f99d9f29ef16333f9934f10"
+    },
+    "produce.py": {
+      "bytes": 14408,
+      "sha256": "86c7e617555ebcce6b4c9c685aea4cec631a1f564d92a2f5b4c132aac631546e"
+    },
+    "test_portability.py": {
+      "bytes": 3605,
+      "sha256": "a082c0ebb92f12ad8d0c85ee684ecd550dc56edc81fd0f62da1df443f0924b5e"
+    },
+    "test_tampering.py": {
+      "bytes": 7368,
+      "sha256": "e1e49713f10bcd6abd27af925221096333dba13d65283cb08d83b0e7417601b4"
+    },
+    "validation/INDEPENDENT_AUDIT_SUMMARY.json": {
+      "bytes": 2840,
+      "sha256": "ec7e6d2530fe6ce89c1c7bacd56bd98ee212c268f0b450f625ac52b979137a46"
+    },
+    "validation/INDEPENDENT_CERTIFICATE_BINDING.json": {
+      "bytes": 2460,
+      "sha256": "7a70fa48a3617f3ae218612f0ea08059df7b78298e819368944282efabe60448"
+    },
+    "validation/INDEPENDENT_SMALL_SEMANTICS.json": {
+      "bytes": 690,
+      "sha256": "9104ac820d8ede2633d5222c30f05415180ed7119ff4a84b2e45e88a1b0959ec"
+    },
+    "validation/PORTABILITY_RESULT.json": {
+      "bytes": 1165,
+      "sha256": "6f5702d40e7ea76ea3a3d4a9dc55978f5374674388ba89ec74a7ed60897c905d"
+    },
+    "validation/PORTABLE_PATH_GUARD_TEST.json": {
+      "bytes": 394,
+      "sha256": "361823150c6e76c8492969de63bf55135c2fa4cd506994134a8ef1e10d7d53e2"
+    },
+    "validation/RESEARCH_TO_PORTABLE_REGRESSION.json": {
+      "bytes": 284,
+      "sha256": "d2338b776334ad2a03282c03f3eae426215c1c45bd8b3e0cb4d7e6b0e0d88d46"
+    },
+    "validation/SMALL_TP_CHECKS.json": {
+      "bytes": 859,
+      "sha256": "e025935951863aad9593a2769a09131adbb2198297cc8d979bc253b32641d43c"
+    },
+    "validation/TAMPER_RESULT.json": {
+      "bytes": 3659,
+      "sha256": "a0f712316417f76ab88d14061beb5589c90adaec6bafe4361109b606ff8d3b7e"
+    },
+    "validation/VERIFICATION.json": {
+      "bytes": 2289,
+      "sha256": "6bd3745c940438e6bf4a55ca5f9e21dc0dd1b4c46c9c37953bdc2eeed78e1eb7"
+    },
+    "verify.py": {
+      "bytes": 20352,
+      "sha256": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3"
+    }
+  }
+}

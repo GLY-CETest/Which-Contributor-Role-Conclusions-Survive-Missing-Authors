@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/ky-universal",
+  "source_sha256": "2693a04cfb745b0c6340ceff45bd5efccd194b3223615bf9a9199624d9b5d4ea",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 19,
+    "N": 30,
+    "U": 31
+  },
+  "maximum_stats": {
+    "Q": 19,
+    "N": 30,
+    "U": 31
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "deterministically_pruned": {
+    "assignments": {
+      "100": -1,
+      "101": -1,
+      "102": -1,
+      "103": -1,
+      "104": -1,
+      "105": -1,
+      "106": -1,
+      "109": -1,
+      "112": -1,
+      "113": -1,
+      "114": -1,
+      "115": -1,
+      "116": -1,
+      "118": -1,
+      "119": -1,
+      "121": -1,
+      "77": -1,
+      "78": 146,
+      "79": 152,
+      "80": 155,
+      "82": -1,
+      "83": 156,
+      "85": 158,
+      "90": 162,
+      "91": -1,
+      "92": -1,
+      "96": -1,
+      "98": -1,
+      "99": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 146,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          78
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 152,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          79
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 155,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          80
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 156,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          83
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 158,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          85
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 162,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          90
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MDJmZTFlYmJmZDU5Nzk5Yjg3NTM1YmFmODMzMzJkNmJlNzMyNWNjOA=="
+        ],
+        "object_index": 78,
+        "object_type": "COMMIT",
+        "recipient_index": 146
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MTVmMDRlZjMzZTQxNGY5N2Y3NzgyOWEwZmRhOTBlYjY4NGRhMWJhZA=="
+        ],
+        "object_index": 79,
+        "object_type": "COMMIT",
+        "recipient_index": 152
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MTkyYzI2YmRjYjhjZTg3OGM2N2RhMGU4NmIzMmUxZTk4M2ZlNDk2NA=="
+        ],
+        "object_index": 80,
+        "object_type": "COMMIT",
+        "recipient_index": 155
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MWY2Mjg5MDA4MDcxMjNmZmQxMTE5ZWRiNWE5OTlhZTUwY2I3ZmE1ZQ=="
+        ],
+        "object_index": 83,
+        "object_type": "COMMIT",
+        "recipient_index": 156
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6N2JiMzA2MzgzNmU0YmMwNDkzMzM1YzVjYTMzOWRjYzFiNmVkZWYyMg=="
+        ],
+        "object_index": 85,
+        "object_type": "COMMIT",
+        "recipient_index": 158
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6NTgyMTc0OWE1ZTAzY2E4ZmI0NWU4MDYyNDA3ODQzNTZjMDU5MTU4Zg=="
+        ],
+        "object_index": 90,
+        "object_type": "COMMIT",
+        "recipient_index": 162
+      }
+    ],
+    "receiving_accounts": [
+      146,
+      152,
+      155,
+      156,
+      158,
+      162
+    ],
+    "summary": {
+      "D0": 11,
+      "anchor_counts": {
+        "cross": 4,
+        "margin": 11,
+        "multi": 5,
+        "nonempty": 21,
+        "population": 22,
+        "single": 16,
+        "zero_profile": 1
+      },
+      "anchor_nonempty_denominator": 21,
+      "attained_D": -1,
+      "attained_counts": {
+        "cross": 10,
+        "margin": -1,
+        "multi": 11,
+        "nonempty": 21,
+        "population": 22,
+        "single": 10,
+        "zero_profile": 1
+      },
+      "attained_nonempty_denominator": 21,
+      "budget": 6,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 6,
+      "changed_role_transitions": {
+        "reporter -> developer+reporter": 6
+      },
+      "distinct_receiving_accounts": 6,
+      "internal_object_types": {
+        "COMMIT": 6
+      },
+      "lower_bound_ceil_D0_over_2": 6,
+      "multi_change": 6,
+      "new_direct_role_types": {
+        "developer": 6
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -6,
+      "single_to_multi_accounts": 6,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "existing_certificate_pool_sources": 20,
+  "existing_certificate_unique_assignments": 4,
+  "existing_smallest_budget": {
+    "assignments": {
+      "100": -1,
+      "101": -1,
+      "102": -1,
+      "103": -1,
+      "104": -1,
+      "105": -1,
+      "106": -1,
+      "109": -1,
+      "112": -1,
+      "113": -1,
+      "114": -1,
+      "115": -1,
+      "116": -1,
+      "118": -1,
+      "119": -1,
+      "121": -1,
+      "77": -1,
+      "78": 146,
+      "79": 152,
+      "80": 155,
+      "82": -1,
+      "83": 156,
+      "85": 158,
+      "90": 162,
+      "91": 163,
+      "92": 153,
+      "96": 164,
+      "98": 159,
+      "99": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 146,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          78
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 152,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          79
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 153,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          92
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 155,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          80
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 156,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          83
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 158,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          85
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 159,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter",
+          "cheerleader"
+        ],
+        "before": [
+          "reporter",
+          "cheerleader"
+        ],
+        "received_objects": [
+          98
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 162,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          90
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 163,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          91
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 164,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          96
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MDJmZTFlYmJmZDU5Nzk5Yjg3NTM1YmFmODMzMzJkNmJlNzMyNWNjOA=="
+        ],
+        "object_index": 78,
+        "object_type": "COMMIT",
+        "recipient_index": 146
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MTVmMDRlZjMzZTQxNGY5N2Y3NzgyOWEwZmRhOTBlYjY4NGRhMWJhZA=="
+        ],
+        "object_index": 79,
+        "object_type": "COMMIT",
+        "recipient_index": 152
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MTkyYzI2YmRjYjhjZTg3OGM2N2RhMGU4NmIzMmUxZTk4M2ZlNDk2NA=="
+        ],
+        "object_index": 80,
+        "object_type": "COMMIT",
+        "recipient_index": 155
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6MWY2Mjg5MDA4MDcxMjNmZmQxMTE5ZWRiNWE5OTlhZTUwY2I3ZmE1ZQ=="
+        ],
+        "object_index": 83,
+        "object_type": "COMMIT",
+        "recipient_index": 156
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6N2JiMzA2MzgzNmU0YmMwNDkzMzM1YzVjYTMzOWRjYzFiNmVkZWYyMg=="
+        ],
+        "object_index": 85,
+        "object_type": "COMMIT",
+        "recipient_index": 158
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6NTgyMTc0OWE1ZTAzY2E4ZmI0NWU4MDYyNDA3ODQzNTZjMDU5MTU4Zg=="
+        ],
+        "object_index": 90,
+        "object_type": "COMMIT",
+        "recipient_index": 162
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6NjE2ZWE5ODkwNWE0Yzk3MzI0MTA2ZGI1OGQ2YjE2MjgxMmYyZDBiYg=="
+        ],
+        "object_index": 91,
+        "object_type": "COMMIT",
+        "recipient_index": 163
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6NmE5MmEzZjQ4MzNjNWUyYzcxZGJjN2E5YzFjYTM2YTljMDNkOTY2Yw=="
+        ],
+        "object_index": 92,
+        "object_type": "COMMIT",
+        "recipient_index": 153
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6ODQ2MjUzNDkxMzFhYjI3YTRiYjQ2NTVkZTQ4ZWJiYThkNTIxZThkZA=="
+        ],
+        "object_index": 96,
+        "object_type": "COMMIT",
+        "recipient_index": 164
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NDkwMzQwOTY6OGQ1ZGQ1ODIyZDdjYzliNGIyYzRkM2IxN2FhOWY1MDhlMzRhNmI2ZA=="
+        ],
+        "object_index": 98,
+        "object_type": "COMMIT",
+        "recipient_index": 159
+      }
+    ],
+    "receiving_accounts": [
+      146,
+      152,
+      153,
+      155,
+      156,
+      158,
+      159,
+      162,
+      163,
+      164
+    ],
+    "source_paths": [
+      "coherent_completions/results/project_98.json/endpoints/coding_and_noncoding/maximum_certificate",
+      "coherent_completions/results/project_98.json/endpoints/new_coding_and_noncoding/maximum_certificate"
+    ],
+    "summary": {
+      "D0": 11,
+      "anchor_counts": {
+        "cross": 4,
+        "margin": 11,
+        "multi": 5,
+        "nonempty": 21,
+        "population": 22,
+        "single": 16,
+        "zero_profile": 1
+      },
+      "anchor_nonempty_denominator": 21,
+      "attained_D": -7,
+      "attained_counts": {
+        "cross": 14,
+        "margin": -7,
+        "multi": 14,
+        "nonempty": 21,
+        "population": 22,
+        "single": 7,
+        "zero_profile": 1
+      },
+      "attained_nonempty_denominator": 21,
+      "budget": 10,
+      "budget_status": "attained_upper_bound_only",
+      "changed_accounts": 10,
+      "changed_role_transitions": {
+        "cheerleader -> developer+cheerleader": 2,
+        "reporter -> developer+reporter": 7,
+        "reporter+cheerleader -> developer+reporter+cheerleader": 1
+      },
+      "distinct_receiving_accounts": 10,
+      "internal_object_types": {
+        "COMMIT": 10
+      },
+      "lower_bound_ceil_D0_over_2": 6,
+      "multi_change": 9,
+      "new_direct_role_types": {
+        "developer": 10
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -9,
+      "single_to_multi_accounts": 9,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "index": 98,
+  "interpretation": "Conditional admissible assignments, not recovered authors or observed errors.",
+  "model": "T",
+  "pruning_log": [
+    {
+      "accepted_removal": true,
+      "object_index": 98,
+      "pass": 1,
+      "previous_recipient": 159,
+      "trial_margin": -7
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 96,
+      "pass": 1,
+      "previous_recipient": 164,
+      "trial_margin": -5
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 92,
+      "pass": 1,
+      "previous_recipient": 153,
+      "trial_margin": -3
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 91,
+      "pass": 1,
+      "previous_recipient": 163,
+      "trial_margin": -1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 90,
+      "pass": 1,
+      "previous_recipient": 162,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 85,
+      "pass": 1,
+      "previous_recipient": 158,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 83,
+      "pass": 1,
+      "previous_recipient": 156,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 80,
+      "pass": 1,
+      "previous_recipient": 155,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 79,
+      "pass": 1,
+      "previous_recipient": 152,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 78,
+      "pass": 1,
+      "previous_recipient": 146,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 90,
+      "pass": 2,
+      "previous_recipient": 162,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 85,
+      "pass": 2,
+      "previous_recipient": 158,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 83,
+      "pass": 2,
+      "previous_recipient": 156,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 80,
+      "pass": 2,
+      "previous_recipient": 155,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 79,
+      "pass": 2,
+      "previous_recipient": 152,
+      "trial_margin": 1
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 78,
+      "pass": 2,
+      "previous_recipient": 146,
+      "trial_margin": 1
+    }
+  ],
+  "pruning_passes": 2,
+  "repo": "darlanrod/input-range-scss",
+  "source_graph": "public_graphs_pinned/graphs/98__darlanrod__input-range-scss__graph.json",
+  "source_graph_sha256": "8fcb78ce8baa458994f3905cb95d89219f911ae38ded755ac4dface0ee08f95a"
+}

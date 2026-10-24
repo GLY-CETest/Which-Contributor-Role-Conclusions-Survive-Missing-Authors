@@ -1,0 +1,31 @@
+{
+  "status": "constructor completed; verify_tp.py must independently verify all branches",
+  "models": {
+    "T": {
+      "anchor_difference": -1693,
+      "envelope_upper": -171,
+      "no_issue_upper": -250,
+      "typed_upper": -286,
+      "best_gain": 1367,
+      "exact_endpoint_claim": -326,
+      "typed_slack": 40,
+      "singleton_candidate_edges": 418759,
+      "multi_object_columns": 37,
+      "m": 3037,
+      "branch_count": 137
+    },
+    "P": {
+      "anchor_difference": -1689,
+      "envelope_upper": -179,
+      "no_issue_upper": -253,
+      "typed_upper": -286,
+      "best_gain": 1394,
+      "exact_endpoint_claim": -295,
+      "typed_slack": 9,
+      "singleton_candidate_edges": 418863,
+      "multi_object_columns": 0,
+      "m": 3037,
+      "branch_count": 100
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "project": "imsnif/synp",
+  "source_sha256": "d099100529d8ba7adb78c89fb10d956a6c86da5a99b0e027af4bd51740cfcb44",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 35,
+    "N": 46,
+    "U": 46
+  },
+  "maximum_stats": {
+    "Q": 35,
+    "N": 46,
+    "U": 46
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "joint_full_match_count": 1,
+  "joint_full_matches": [
+    "include_bot__exclusive_merged_commit__other_all_parents__absence_is_other"
+  ],
+  "source_hashes": {
+    "variant_comparisons.csv": "c459b3128ff3aab3174667baaa505fe70c3cab153f010339826e973074d47fc8",
+    "variant_groups.csv": "273ed332487d5966d3c102d43ce97ad9e04b8f62497ca0bc7d5f76a0fed0c976"
+  },
+  "variants": [
+    {
+      "histogram_l1": 0,
+      "histogram_matches": 100,
+      "quantity_matches": 1200,
+      "variant": "include_bot__exclusive_merged_commit__other_all_parents__absence_is_other"
+    },
+    {
+      "histogram_l1": 59,
+      "histogram_matches": 88,
+      "quantity_matches": 1150,
+      "variant": "include_bot__exclusive_merged_commit__other_all_parents__positive_other_witness"
+    },
+    {
+      "histogram_l1": 1009,
+      "histogram_matches": 29,
+      "quantity_matches": 1032,
+      "variant": "include_bot__exclusive_merged_commit__other_issue_only__absence_is_other"
+    },
+    {
+      "histogram_l1": 1037,
+      "histogram_matches": 29,
+      "quantity_matches": 1016,
+      "variant": "include_bot__exclusive_merged_commit__other_issue_only__positive_other_witness"
+    },
+    {
+      "histogram_l1": 6,
+      "histogram_matches": 97,
+      "quantity_matches": 1099,
+      "variant": "include_bot__literal_commit_overlap__other_all_parents__absence_is_other"
+    },
+    {
+      "histogram_l1": 65,
+      "histogram_matches": 86,
+      "quantity_matches": 1049,
+      "variant": "include_bot__literal_commit_overlap__other_all_parents__positive_other_witness"
+    },
+    {
+      "histogram_l1": 1015,
+      "histogram_matches": 29,
+      "quantity_matches": 931,
+      "variant": "include_bot__literal_commit_overlap__other_issue_only__absence_is_other"
+    },
+    {
+      "histogram_l1": 1043,
+      "histogram_matches": 29,
+      "quantity_matches": 915,
+      "variant": "include_bot__literal_commit_overlap__other_issue_only__positive_other_witness"
+    },
+    {
+      "histogram_l1": 44,
+      "histogram_matches": 69,
+      "quantity_matches": 1104,
+      "variant": "user_only__exclusive_merged_commit__other_all_parents__absence_is_other"
+    },
+    {
+      "histogram_l1": 105,
+      "histogram_matches": 63,
+      "quantity_matches": 1053,
+      "variant": "user_only__exclusive_merged_commit__other_all_parents__positive_other_witness"
+    },
+    {
+      "histogram_l1": 1028,
+      "histogram_matches": 25,
+      "quantity_matches": 950,
+      "variant": "user_only__exclusive_merged_commit__other_issue_only__absence_is_other"
+    },
+    {
+      "histogram_l1": 1057,
+      "histogram_matches": 25,
+      "quantity_matches": 932,
+      "variant": "user_only__exclusive_merged_commit__other_issue_only__positive_other_witness"
+    },
+    {
+      "histogram_l1": 48,
+      "histogram_matches": 68,
+      "quantity_matches": 1039,
+      "variant": "user_only__literal_commit_overlap__other_all_parents__absence_is_other"
+    },
+    {
+      "histogram_l1": 109,
+      "histogram_matches": 62,
+      "quantity_matches": 988,
+      "variant": "user_only__literal_commit_overlap__other_all_parents__positive_other_witness"
+    },
+    {
+      "histogram_l1": 1034,
+      "histogram_matches": 25,
+      "quantity_matches": 885,
+      "variant": "user_only__literal_commit_overlap__other_issue_only__absence_is_other"
+    },
+    {
+      "histogram_l1": 1063,
+      "histogram_matches": 25,
+      "quantity_matches": 867,
+      "variant": "user_only__literal_commit_overlap__other_issue_only__positive_other_witness"
+    }
+  ]
+}

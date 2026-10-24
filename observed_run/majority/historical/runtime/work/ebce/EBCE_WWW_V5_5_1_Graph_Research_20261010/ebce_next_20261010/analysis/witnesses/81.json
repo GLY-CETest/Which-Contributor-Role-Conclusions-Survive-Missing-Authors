@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/react-router-util",
+  "source_sha256": "3509290903ad9ac9b79dee48fd5a19636f6795d1cb3eec27c23db0bda08432bc",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 9,
+    "N": 17,
+    "U": 17
+  },
+  "maximum_stats": {
+    "Q": 9,
+    "N": 17,
+    "U": 17
+  }
+}

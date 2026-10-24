@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "224": 393
+    },
+    "counts": {
+      "cross": 12,
+      "margin": 51,
+      "multi": 25,
+      "nonempty": 101,
+      "population": 101,
+      "single": 76,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_22.json/endpoints/nonempty/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "224": 383
+    },
+    "counts": {
+      "cross": 12,
+      "margin": 48,
+      "multi": 26,
+      "nonempty": 100,
+      "population": 101,
+      "single": 74,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_22.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/fast-cli"
+}

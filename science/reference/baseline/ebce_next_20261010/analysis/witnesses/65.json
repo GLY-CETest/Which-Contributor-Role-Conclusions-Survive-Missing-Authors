@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/electron-reloader",
+  "source_sha256": "fb5d294c217a801115db2eb655b720d3bbad127ab914951a2a4ce98ee2537c59",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 21,
+    "N": 27,
+    "U": 27
+  },
+  "maximum_stats": {
+    "Q": 21,
+    "N": 27,
+    "U": 27
+  }
+}

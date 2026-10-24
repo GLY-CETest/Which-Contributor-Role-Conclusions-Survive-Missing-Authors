@@ -1,0 +1,576 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        72,
+        73
+      ],
+      "exact": false,
+      "attained_min": 72,
+      "attained_max": 72
+    },
+    "single": {
+      "range": [
+        0,
+        73
+      ],
+      "exact": false,
+      "attained_min": 10,
+      "attained_max": 38
+    },
+    "multi": {
+      "range": [
+        34,
+        73
+      ],
+      "exact": false,
+      "attained_min": 34,
+      "attained_max": 62
+    },
+    "coding_and_noncoding": {
+      "range": [
+        26,
+        73
+      ],
+      "exact": false,
+      "attained_min": 26,
+      "attained_max": 51
+    },
+    "single_minus_multi": {
+      "range": [
+        -73,
+        5
+      ],
+      "exact": false,
+      "attained_min": -52,
+      "attained_max": 4
+    },
+    "retained_multi": {
+      "range": [
+        34,
+        34
+      ],
+      "exact": false,
+      "attained_min": 34,
+      "attained_max": 34
+    },
+    "new_multi": {
+      "range": [
+        0,
+        39
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 28
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        26,
+        26
+      ],
+      "exact": false,
+      "attained_min": 26,
+      "attained_max": 26
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        47
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 25
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "1196": -1,
+        "1203": -1,
+        "1207": -1,
+        "1208": -1,
+        "1210": -1,
+        "1213": -1,
+        "1229": -1,
+        "1341": -1,
+        "1343": -1,
+        "1368": -1,
+        "1377": -1,
+        "1389": -1,
+        "1401": -1,
+        "1405": -1,
+        "1432": -1,
+        "1445": -1,
+        "1446": -1,
+        "1457": -1,
+        "1469": -1,
+        "1510": -1,
+        "1515": -1,
+        "1533": -1,
+        "1539": -1,
+        "1545": -1,
+        "1558": -1,
+        "1580": -1,
+        "1588": -1,
+        "1593": -1,
+        "1598": -1,
+        "1613": -1,
+        "1614": -1,
+        "1641": -1,
+        "1646": -1,
+        "1670": -1,
+        "1686": -1,
+        "1702": -1,
+        "1706": -1,
+        "1710": -1,
+        "1723": -1,
+        "1750": -1,
+        "1786": -1,
+        "1845": -1,
+        "1889": -1,
+        "1899": -1,
+        "1921": -1,
+        "1938": -1,
+        "1996": -1,
+        "1998": -1,
+        "2022": -1,
+        "2026": -1,
+        "2051": -1,
+        "2070": -1,
+        "2088": -1,
+        "2115": -1,
+        "2165": -1,
+        "2181": -1,
+        "2189": -1,
+        "2195": -1,
+        "2221": -1
+      },
+      "endpoint_values": {
+        "nonempty": 72,
+        "single": 38,
+        "multi": 34,
+        "coding_and_noncoding": 26,
+        "single_minus_multi": 4,
+        "retained_multi": 34,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 26,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "1196": -1,
+        "1203": -1,
+        "1207": -1,
+        "1208": -1,
+        "1210": -1,
+        "1213": -1,
+        "1229": -1,
+        "1341": 2557,
+        "1343": 2558,
+        "1368": 2559,
+        "1377": 2561,
+        "1389": 2564,
+        "1401": 2572,
+        "1405": 2578,
+        "1432": 2579,
+        "1445": 2586,
+        "1446": 2587,
+        "1457": 2593,
+        "1469": 2595,
+        "1510": 2601,
+        "1515": 2605,
+        "1533": 2606,
+        "1539": 2608,
+        "1545": 2609,
+        "1558": 2610,
+        "1580": 2612,
+        "1588": 2614,
+        "1593": 2616,
+        "1598": 2617,
+        "1613": 2618,
+        "1614": 2620,
+        "1641": 2621,
+        "1646": 2628,
+        "1670": 2560,
+        "1686": -1,
+        "1702": -1,
+        "1706": -1,
+        "1710": -1,
+        "1723": -1,
+        "1750": -1,
+        "1786": -1,
+        "1845": -1,
+        "1889": -1,
+        "1899": -1,
+        "1921": -1,
+        "1938": -1,
+        "1996": -1,
+        "1998": -1,
+        "2022": -1,
+        "2026": -1,
+        "2051": -1,
+        "2070": -1,
+        "2088": -1,
+        "2115": -1,
+        "2165": -1,
+        "2181": -1,
+        "2189": -1,
+        "2195": 2562,
+        "2221": -1
+      },
+      "endpoint_values": {
+        "nonempty": 72,
+        "single": 10,
+        "multi": 62,
+        "coding_and_noncoding": 51,
+        "single_minus_multi": -52,
+        "retained_multi": 34,
+        "new_multi": 28,
+        "retained_coding_and_noncoding": 26,
+        "new_coding_and_noncoding": 25
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 2557,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2558,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2559,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2560,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 2561,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2562,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 2564,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2572,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2578,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2579,
+          "before": [
+            "reviewer"
+          ],
+          "after": [
+            "developer",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 2586,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2587,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2593,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2595,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2601,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2605,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2606,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2608,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 2609,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2610,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2612,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2614,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2616,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2617,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2618,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2620,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2621,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2628,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "madlabsinc/mevn-cli",
+  "source_inventory": {
+    "source_path": "inputs/graphs/51__madlabsinc__mevn-cli__graph.json",
+    "source_sha256": "0f9a98bb4b4e0e48463a546c3d6b632686debc686c3996fa4ad35a9adcb2da8a",
+    "users": 73,
+    "baseline_counts": {
+      "nonempty": 72,
+      "single": 38,
+      "multi": 34,
+      "coding_and_noncoding": 26
+    },
+    "missing_author_nodes": 59,
+    "missing_types": {
+      "COMMENT": 7,
+      "COMMIT": 52
+    },
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 72,
+    "single": 38,
+    "multi": 34,
+    "coding_and_noncoding": 26,
+    "single_minus_multi": 4,
+    "retained_multi": 34,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 26,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 5,
+    "generic_role_mask_classes": 20,
+    "retained_representative_accounts": 73,
+    "original_accounts": 73,
+    "missing_objects": 59
+  },
+  "quotient_assignments": "192606732705880508138303165129171270891951231683030125996296974238495711578947569589234612013165893468683239424",
+  "elapsed_seconds": 0.0049,
+  "majority_classification": {
+    "status": "both_majority_answers_attained",
+    "sound_margin_range": [
+      -73,
+      5
+    ],
+    "range_exact": false,
+    "attained_margin_min": -52,
+    "attained_margin_max": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "project": "flexdinesh/npm-module-boilerplate",
+  "source_sha256": "1d1eda8d0f7eac767c5fb3e726b66e2eab2f75dea8f355bfe31c0a25e70a1132",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 9,
+    "N": 12,
+    "U": 12
+  },
+  "maximum_stats": {
+    "Q": 9,
+    "N": 12,
+    "U": 12
+  }
+}

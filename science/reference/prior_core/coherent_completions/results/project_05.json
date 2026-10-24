@@ -1,0 +1,729 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        573,
+        576
+      ],
+      "exact": false,
+      "attained_min": 573,
+      "attained_max": 573
+    },
+    "single": {
+      "range": [
+        383,
+        479
+      ],
+      "exact": false,
+      "attained_min": 386,
+      "attained_max": 431
+    },
+    "multi": {
+      "range": [
+        142,
+        190
+      ],
+      "exact": false,
+      "attained_min": 142,
+      "attained_max": 187
+    },
+    "coding_and_noncoding": {
+      "range": [
+        25,
+        73
+      ],
+      "exact": false,
+      "attained_min": 25,
+      "attained_max": 70
+    },
+    "single_minus_multi": {
+      "range": [
+        193,
+        292
+      ],
+      "exact": false,
+      "attained_min": 199,
+      "attained_max": 289
+    },
+    "retained_multi": {
+      "range": [
+        142,
+        142
+      ],
+      "exact": false,
+      "attained_min": 142,
+      "attained_max": 142
+    },
+    "new_multi": {
+      "range": [
+        0,
+        48
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 45
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        25,
+        25
+      ],
+      "exact": false,
+      "attained_min": 25,
+      "attained_max": 25
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        48
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 45
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "687": -1,
+        "1048": -1,
+        "1066": -1,
+        "1068": -1,
+        "1089": -1,
+        "1125": -1,
+        "1129": -1,
+        "1131": -1,
+        "1133": -1,
+        "1135": -1,
+        "1141": -1,
+        "1146": -1,
+        "1149": -1,
+        "1159": -1,
+        "1175": -1,
+        "1180": -1,
+        "1200": -1,
+        "1201": -1,
+        "1202": -1,
+        "1208": -1,
+        "1217": -1,
+        "1234": -1,
+        "1243": -1,
+        "1245": -1,
+        "1247": -1,
+        "1254": -1,
+        "1267": -1,
+        "1268": -1,
+        "1270": -1,
+        "1277": -1,
+        "1285": -1,
+        "1301": -1,
+        "1306": -1,
+        "1315": -1,
+        "1316": -1,
+        "1323": -1,
+        "1325": -1,
+        "1356": -1,
+        "1365": -1,
+        "1371": -1,
+        "1377": -1,
+        "1380": -1,
+        "1384": -1,
+        "1385": -1,
+        "1388": -1,
+        "1592": -1,
+        "1774": -1,
+        "1775": -1
+      },
+      "endpoint_values": {
+        "nonempty": 573,
+        "single": 431,
+        "multi": 142,
+        "coding_and_noncoding": 25,
+        "single_minus_multi": 289,
+        "retained_multi": 142,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 25,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "687": -1,
+        "1048": 1806,
+        "1066": 1807,
+        "1068": 1809,
+        "1089": 1810,
+        "1125": 1811,
+        "1129": 1812,
+        "1131": 1816,
+        "1133": 1817,
+        "1135": 1819,
+        "1141": 1821,
+        "1146": 1822,
+        "1149": 1823,
+        "1159": 1824,
+        "1175": 1827,
+        "1180": 1828,
+        "1200": 1829,
+        "1201": 1834,
+        "1202": 1836,
+        "1208": 1837,
+        "1217": 1838,
+        "1234": 1841,
+        "1243": 1843,
+        "1245": 1844,
+        "1247": 1845,
+        "1254": 1846,
+        "1267": 1851,
+        "1268": 1852,
+        "1270": 1853,
+        "1277": 1854,
+        "1285": 1855,
+        "1301": 1857,
+        "1306": 1858,
+        "1315": 1860,
+        "1316": 1861,
+        "1323": 1862,
+        "1325": 1863,
+        "1356": 1864,
+        "1365": 1865,
+        "1371": 1867,
+        "1377": 1868,
+        "1380": 1869,
+        "1384": 1870,
+        "1385": 1872,
+        "1388": 1873,
+        "1592": -1,
+        "1774": 1876,
+        "1775": -1
+      },
+      "endpoint_values": {
+        "nonempty": 573,
+        "single": 386,
+        "multi": 187,
+        "coding_and_noncoding": 70,
+        "single_minus_multi": 199,
+        "retained_multi": 142,
+        "new_multi": 45,
+        "retained_coding_and_noncoding": 25,
+        "new_coding_and_noncoding": 45
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 1806,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1807,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1809,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1810,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1811,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1812,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1816,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1817,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1819,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1821,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1822,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1823,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1824,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1827,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1828,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1829,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1834,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1836,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1837,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1838,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1841,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1843,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1844,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1845,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1846,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1851,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1852,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1853,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1854,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1855,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1857,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1858,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1860,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1861,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1862,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1863,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1864,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1865,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1867,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1868,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1869,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1870,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1872,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1873,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1876,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "pastelsky/bundlephobia",
+  "source_inventory": {
+    "source_path": "inputs/graphs/05__pastelsky__bundlephobia__graph.json",
+    "source_sha256": "bc8dc156e52e9822af403c21d2e744a6243c2594e0181ea04ca7d631f3aba359",
+    "users": 576,
+    "baseline_counts": {
+      "nonempty": 573,
+      "single": 431,
+      "multi": 142,
+      "coding_and_noncoding": 25
+    },
+    "missing_author_nodes": 48,
+    "missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 44,
+      "ISSUE": 1,
+      "PULL": 2
+    },
+    "missing_comparison_objects": 2,
+    "comparison_types": {
+      "ISSUE": 1,
+      "PULL": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 573,
+    "single": 431,
+    "multi": 142,
+    "coding_and_noncoding": 25,
+    "single_minus_multi": 289,
+    "retained_multi": 142,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 25,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 2,
+    "generic_role_mask_classes": 23,
+    "retained_representative_accounts": 289,
+    "original_accounts": 576,
+    "missing_objects": 48
+  },
+  "quotient_assignments": "15671259391994553286269466628053939798819183268421277818043959164621761000000000000000000000000000000000000000000000000",
+  "elapsed_seconds": 0.0105,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      193,
+      292
+    ],
+    "range_exact": false,
+    "attained_margin_min": 199,
+    "attained_margin_max": 289
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "101": -1,
+      "116": -1
+    },
+    "counts": {
+      "cross": 2,
+      "margin": 4,
+      "multi": 4,
+      "nonempty": 12,
+      "population": 12,
+      "single": 8,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "101": 166,
+      "116": -1
+    },
+    "counts": {
+      "cross": 3,
+      "margin": 2,
+      "multi": 5,
+      "nonempty": 12,
+      "population": 12,
+      "single": 7,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_85.json/endpoints/coding_and_noncoding/maximum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+}

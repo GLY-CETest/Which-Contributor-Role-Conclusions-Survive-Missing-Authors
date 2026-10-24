@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "368": 531
+    },
+    "counts": {
+      "cross": 8,
+      "margin": 60,
+      "multi": 13,
+      "nonempty": 86,
+      "population": 88,
+      "single": 73,
+      "zero_profile": 2
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_88.json/endpoints/nonempty/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "368": 559
+    },
+    "counts": {
+      "cross": 9,
+      "margin": 57,
+      "multi": 14,
+      "nonempty": 85,
+      "population": 88,
+      "single": 71,
+      "zero_profile": 3
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_88.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "wcoder/highlightjs-line-numbers.js"
+}

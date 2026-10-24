@@ -1,0 +1,8 @@
+{
+  "decision": "PASS",
+  "research_to_portable_all_200_rows_identical": true,
+  "research_to_portable_both_model_summaries_identical": true,
+  "direct_and_relocated_verification_byte_identical": true,
+  "portable_output_metadata_only_reframed": true,
+  "P_UNKNOWN_preserved": true
+}

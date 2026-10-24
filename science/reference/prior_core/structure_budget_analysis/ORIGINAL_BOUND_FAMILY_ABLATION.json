@@ -1,0 +1,902 @@
+[
+  {
+    "aggregate_lower": 1141,
+    "aggregate_upper": 2069,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 0,
+    "original_status": "robust_majority",
+    "repo": "netlify/netlify-cms"
+  },
+  {
+    "aggregate_lower": 479,
+    "aggregate_upper": 527,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 1,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/got"
+  },
+  {
+    "aggregate_lower": 96,
+    "aggregate_upper": 111,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 2,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ky"
+  },
+  {
+    "aggregate_lower": 255,
+    "aggregate_upper": 278,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 3,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/np"
+  },
+  {
+    "aggregate_lower": 205,
+    "aggregate_upper": 286,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 4,
+    "original_status": "robust_majority",
+    "repo": "filamentgroup/tablesaw"
+  },
+  {
+    "aggregate_lower": 193,
+    "aggregate_upper": 292,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 5,
+    "original_status": "robust_majority",
+    "repo": "pastelsky/bundlephobia"
+  },
+  {
+    "aggregate_lower": 256,
+    "aggregate_upper": 295,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 6,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/query-string"
+  },
+  {
+    "aggregate_lower": 1123,
+    "aggregate_upper": 1512,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 7,
+    "original_status": "robust_majority",
+    "repo": "angular-translate/angular-translate"
+  },
+  {
+    "aggregate_lower": 362,
+    "aggregate_upper": 362,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 8,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/npm-run-all"
+  },
+  {
+    "aggregate_lower": 3300,
+    "aggregate_upper": 3409,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 9,
+    "original_status": "robust_majority",
+    "repo": "ngx-translate/core"
+  },
+  {
+    "aggregate_lower": 76,
+    "aggregate_upper": 82,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 10,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/speed-test"
+  },
+  {
+    "aggregate_lower": 2009,
+    "aggregate_upper": 2072,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 11,
+    "original_status": "robust_majority",
+    "repo": "vuejs/eslint-plugin-vue"
+  },
+  {
+    "aggregate_lower": 5,
+    "aggregate_upper": 115,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 12,
+    "original_status": "robust_majority",
+    "repo": "niieani/hashids.js"
+  },
+  {
+    "aggregate_lower": 26,
+    "aggregate_upper": 26,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 13,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ow"
+  },
+  {
+    "aggregate_lower": 210,
+    "aggregate_upper": 210,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 14,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/modern-normalize"
+  },
+  {
+    "aggregate_lower": 15,
+    "aggregate_upper": 15,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 15,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/type-fest"
+  },
+  {
+    "aggregate_lower": 301,
+    "aggregate_upper": 410,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 16,
+    "original_status": "robust_majority",
+    "repo": "ocombe/ocLazyLoad"
+  },
+  {
+    "aggregate_lower": 232,
+    "aggregate_upper": 256,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 17,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-store"
+  },
+  {
+    "aggregate_lower": 59,
+    "aggregate_upper": 61,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 18,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/trash"
+  },
+  {
+    "aggregate_lower": 3,
+    "aggregate_upper": 19,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 19,
+    "original_status": "robust_majority",
+    "repo": "reactopt/reactopt"
+  },
+  {
+    "aggregate_lower": 17,
+    "aggregate_upper": 17,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 20,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/slugify"
+  },
+  {
+    "aggregate_lower": 29,
+    "aggregate_upper": 32,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 21,
+    "original_status": "robust_majority",
+    "repo": "sandoche/Darkmode.js"
+  },
+  {
+    "aggregate_lower": 52,
+    "aggregate_upper": 55,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 22,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/fast-cli"
+  },
+  {
+    "aggregate_lower": 28,
+    "aggregate_upper": 56,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 23,
+    "original_status": "robust_majority",
+    "repo": "yeoman/update-notifier"
+  },
+  {
+    "aggregate_lower": -8,
+    "aggregate_upper": 6,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 24,
+    "original_status": "both_attained",
+    "repo": "susam/texme"
+  },
+  {
+    "aggregate_lower": 25,
+    "aggregate_upper": 25,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 25,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/on-change"
+  },
+  {
+    "aggregate_lower": -6,
+    "aggregate_upper": -6,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 26,
+    "original_status": "robust_nonmajority",
+    "repo": "bokub/chalk-animation"
+  },
+  {
+    "aggregate_lower": -58,
+    "aggregate_upper": 26,
+    "first_stage_original_bound_family": "existing_exact",
+    "first_stage_retrospective_role_lattice": "role_floor_ceiling",
+    "index": 27,
+    "original_status": "robust_majority",
+    "repo": "airtap/airtap"
+  },
+  {
+    "aggregate_lower": 5,
+    "aggregate_upper": 5,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 28,
+    "original_status": "robust_majority",
+    "repo": "teenyicons/teenyicons"
+  },
+  {
+    "aggregate_lower": -4,
+    "aggregate_upper": 112,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 29,
+    "original_status": "both_attained",
+    "repo": "tulios/kafkajs"
+  },
+  {
+    "aggregate_lower": 3,
+    "aggregate_upper": 9,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 30,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pageres-cli"
+  },
+  {
+    "aggregate_lower": 75,
+    "aggregate_upper": 75,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 31,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/p-queue"
+  },
+  {
+    "aggregate_lower": 49,
+    "aggregate_upper": 51,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 32,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/emittery"
+  },
+  {
+    "aggregate_lower": -65,
+    "aggregate_upper": 13,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 33,
+    "original_status": "both_attained",
+    "repo": "styfle/packagephobia"
+  },
+  {
+    "aggregate_lower": 274,
+    "aggregate_upper": 313,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 34,
+    "original_status": "robust_majority",
+    "repo": "ankeetmaini/react-infinite-scroll-component"
+  },
+  {
+    "aggregate_lower": 3,
+    "aggregate_upper": 10,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 35,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/is"
+  },
+  {
+    "aggregate_lower": 10,
+    "aggregate_upper": 10,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 36,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/capture-website"
+  },
+  {
+    "aggregate_lower": 36,
+    "aggregate_upper": 36,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 37,
+    "original_status": "robust_majority",
+    "repo": "afc163/fanyi"
+  },
+  {
+    "aggregate_lower": -55,
+    "aggregate_upper": 23,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 38,
+    "original_status": "both_attained",
+    "repo": "sierra-library/sierra"
+  },
+  {
+    "aggregate_lower": 4,
+    "aggregate_upper": 4,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 39,
+    "original_status": "robust_majority",
+    "repo": "Annihil/github-spray"
+  },
+  {
+    "aggregate_lower": -13,
+    "aggregate_upper": -11,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 40,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-util"
+  },
+  {
+    "aggregate_lower": 6,
+    "aggregate_upper": 6,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 41,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/terminal-image"
+  },
+  {
+    "aggregate_lower": 115,
+    "aggregate_upper": 115,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 42,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/eslint-plugin-node"
+  },
+  {
+    "aggregate_lower": -1,
+    "aggregate_upper": -1,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 43,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/node-module-boilerplate"
+  },
+  {
+    "aggregate_lower": 7,
+    "aggregate_upper": 7,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 44,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-extras"
+  },
+  {
+    "aggregate_lower": 14,
+    "aggregate_upper": 14,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 45,
+    "original_status": "robust_majority",
+    "repo": "waud/waud"
+  },
+  {
+    "aggregate_lower": -71,
+    "aggregate_upper": 26,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 46,
+    "original_status": "both_attained",
+    "repo": "sindresorhus/conf"
+  },
+  {
+    "aggregate_lower": 6,
+    "aggregate_upper": 6,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 47,
+    "original_status": "robust_majority",
+    "repo": "ziyasal/scientist.js"
+  },
+  {
+    "aggregate_lower": -3,
+    "aggregate_upper": -3,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 48,
+    "original_status": "robust_nonmajority",
+    "repo": "nastyox/Rando.js"
+  },
+  {
+    "aggregate_lower": 38,
+    "aggregate_upper": 42,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 49,
+    "original_status": "robust_majority",
+    "repo": "nikhilk/node-tensorflow"
+  },
+  {
+    "aggregate_lower": 3,
+    "aggregate_upper": 3,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 50,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pretty-ms"
+  },
+  {
+    "aggregate_lower": -73,
+    "aggregate_upper": 5,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 51,
+    "original_status": "both_attained",
+    "repo": "madlabsinc/mevn-cli"
+  },
+  {
+    "aggregate_lower": 0,
+    "aggregate_upper": 0,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 52,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/capture-website-cli"
+  },
+  {
+    "aggregate_lower": 55,
+    "aggregate_upper": 57,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 53,
+    "original_status": "robust_majority",
+    "repo": "75lb/command-line-args"
+  },
+  {
+    "aggregate_lower": 0,
+    "aggregate_upper": 0,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 54,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/crypto-hash"
+  },
+  {
+    "aggregate_lower": 5,
+    "aggregate_upper": 15,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 55,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/strip-json-comments"
+  },
+  {
+    "aggregate_lower": 19,
+    "aggregate_upper": 30,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 56,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/normalize-url"
+  },
+  {
+    "aggregate_lower": -101,
+    "aggregate_upper": -21,
+    "first_stage_original_bound_family": "original_aggregate_fixed_evidence",
+    "first_stage_retrospective_role_lattice": "role_floor_ceiling",
+    "index": 57,
+    "original_status": "robust_nonmajority",
+    "repo": "IgniteUI/ignite-ui"
+  },
+  {
+    "aggregate_lower": 14,
+    "aggregate_upper": 14,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 58,
+    "original_status": "robust_majority",
+    "repo": "imsnif/synp"
+  },
+  {
+    "aggregate_lower": 13,
+    "aggregate_upper": 13,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 59,
+    "original_status": "robust_majority",
+    "repo": "ModelDepot/tfjs-yolo-tiny"
+  },
+  {
+    "aggregate_lower": -107,
+    "aggregate_upper": -7,
+    "first_stage_original_bound_family": "original_aggregate_fixed_evidence",
+    "first_stage_retrospective_role_lattice": "role_floor_ceiling",
+    "index": 60,
+    "original_status": "robust_nonmajority",
+    "repo": "canonical-web-and-design/vanilla-framework"
+  },
+  {
+    "aggregate_lower": 5,
+    "aggregate_upper": 5,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 61,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/sindresorhus-cli"
+  },
+  {
+    "aggregate_lower": 11,
+    "aggregate_upper": 13,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 62,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-better-ipc"
+  },
+  {
+    "aggregate_lower": 4,
+    "aggregate_upper": 4,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 63,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/figures"
+  },
+  {
+    "aggregate_lower": 4,
+    "aggregate_upper": 4,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 64,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/negative-array"
+  },
+  {
+    "aggregate_lower": 9,
+    "aggregate_upper": 9,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 65,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-reloader"
+  },
+  {
+    "aggregate_lower": -2,
+    "aggregate_upper": 343,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 66,
+    "original_status": "both_attained",
+    "repo": "cloudinary/cloudinary_npm"
+  },
+  {
+    "aggregate_lower": -67,
+    "aggregate_upper": 99,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 67,
+    "original_status": "both_attained",
+    "repo": "Klemen1337/node-thermal-printer"
+  },
+  {
+    "aggregate_lower": 185,
+    "aggregate_upper": 188,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 68,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/cpx"
+  },
+  {
+    "aggregate_lower": -4,
+    "aggregate_upper": -4,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 69,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/ky-universal"
+  },
+  {
+    "aggregate_lower": 4,
+    "aggregate_upper": 4,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 70,
+    "original_status": "robust_majority",
+    "repo": "flexdinesh/npm-module-boilerplate"
+  },
+  {
+    "aggregate_lower": -9,
+    "aggregate_upper": -5,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 71,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/eslint-formatter-pretty"
+  },
+  {
+    "aggregate_lower": -8,
+    "aggregate_upper": -5,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 72,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/conduct"
+  },
+  {
+    "aggregate_lower": -26,
+    "aggregate_upper": 41,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 73,
+    "original_status": "unknown",
+    "repo": "jkrup/meteor-now"
+  },
+  {
+    "aggregate_lower": 4,
+    "aggregate_upper": 6,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 74,
+    "original_status": "robust_majority",
+    "repo": "kenshinji/yddict"
+  },
+  {
+    "aggregate_lower": 16,
+    "aggregate_upper": 16,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 75,
+    "original_status": "robust_majority",
+    "repo": "nobrainr/typescript-webpack-starter"
+  },
+  {
+    "aggregate_lower": -1,
+    "aggregate_upper": -1,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 76,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-timber"
+  },
+  {
+    "aggregate_lower": -3,
+    "aggregate_upper": -3,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 77,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/terminal-link"
+  },
+  {
+    "aggregate_lower": 51,
+    "aggregate_upper": 75,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 78,
+    "original_status": "robust_majority",
+    "repo": "lucagrulla/node-tail"
+  },
+  {
+    "aggregate_lower": -151,
+    "aggregate_upper": 67,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 79,
+    "original_status": "both_attained",
+    "repo": "fulls1z3/ngx-meta"
+  },
+  {
+    "aggregate_lower": 19,
+    "aggregate_upper": 19,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 80,
+    "original_status": "robust_majority",
+    "repo": "shuiRong/vue-drag-tree"
+  },
+  {
+    "aggregate_lower": 1,
+    "aggregate_upper": 1,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 81,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-router-util"
+  },
+  {
+    "aggregate_lower": 18,
+    "aggregate_upper": 18,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 82,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-emoj"
+  },
+  {
+    "aggregate_lower": 13,
+    "aggregate_upper": 13,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 83,
+    "original_status": "robust_majority",
+    "repo": "Rob--/memoryjs"
+  },
+  {
+    "aggregate_lower": -9,
+    "aggregate_upper": 25,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 84,
+    "original_status": "both_attained",
+    "repo": "squirrellyjs/squirrelly"
+  },
+  {
+    "aggregate_lower": -4,
+    "aggregate_upper": 0,
+    "first_stage_original_bound_family": "original_aggregate_fixed_evidence",
+    "first_stage_retrospective_role_lattice": "role_floor_ceiling",
+    "index": 85,
+    "original_status": "robust_nonmajority",
+    "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+  },
+  {
+    "aggregate_lower": 7,
+    "aggregate_upper": 7,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 86,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-npms"
+  },
+  {
+    "aggregate_lower": 46,
+    "aggregate_upper": 60,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 87,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/grunt-php"
+  },
+  {
+    "aggregate_lower": 57,
+    "aggregate_upper": 60,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 88,
+    "original_status": "robust_majority",
+    "repo": "wcoder/highlightjs-line-numbers.js"
+  },
+  {
+    "aggregate_lower": -1,
+    "aggregate_upper": 3,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 89,
+    "original_status": "both_attained",
+    "repo": "wasmerio/wasmer-js"
+  },
+  {
+    "aggregate_lower": -2,
+    "aggregate_upper": -2,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 90,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/class-names"
+  },
+  {
+    "aggregate_lower": 3,
+    "aggregate_upper": 3,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 91,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/bitbar"
+  },
+  {
+    "aggregate_lower": 10,
+    "aggregate_upper": 10,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 92,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-serve"
+  },
+  {
+    "aggregate_lower": 3,
+    "aggregate_upper": 3,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 93,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/term-img"
+  },
+  {
+    "aggregate_lower": 17,
+    "aggregate_upper": 23,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 94,
+    "original_status": "robust_majority",
+    "repo": "tinify/tinify-nodejs"
+  },
+  {
+    "aggregate_lower": -1,
+    "aggregate_upper": -1,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 95,
+    "original_status": "robust_nonmajority",
+    "repo": "crewdevio/Trex"
+  },
+  {
+    "aggregate_lower": 55,
+    "aggregate_upper": 55,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 96,
+    "original_status": "robust_majority",
+    "repo": "shelfio/jest-mongodb"
+  },
+  {
+    "aggregate_lower": -4,
+    "aggregate_upper": 2,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 97,
+    "original_status": "both_attained",
+    "repo": "kabirvirji/singlespotify"
+  },
+  {
+    "aggregate_lower": -22,
+    "aggregate_upper": 12,
+    "first_stage_original_bound_family": "undecided_by_bounds",
+    "first_stage_retrospective_role_lattice": "not_decided_by_simple_or_role_bounds",
+    "index": 98,
+    "original_status": "both_attained",
+    "repo": "darlanrod/input-range-scss"
+  },
+  {
+    "aggregate_lower": 27,
+    "aggregate_upper": 35,
+    "first_stage_original_bound_family": "simple_2m",
+    "first_stage_retrospective_role_lattice": "simple_2m",
+    "index": 99,
+    "original_status": "robust_majority",
+    "repo": "dalenguyen/firestore-backup-restore"
+  }
+]

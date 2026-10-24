@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "test_script_sha256": "c11f5f7d92ed7e6c4d7e8aada17f52d9195915c9d207d0751d5bed2aafd06e60",
+  "tests": 3,
+  "rows": [
+    {
+      "case": "inside_package",
+      "returncode": 2,
+      "path_unchanged": true,
+      "stderr": "TAMPER TESTS FAILED: --out must be outside the input package"
+    },
+    {
+      "case": "inside_certificate",
+      "returncode": 2,
+      "path_unchanged": true,
+      "stderr": "TAMPER TESTS FAILED: --out must not overlap the certificate directory"
+    },
+    {
+      "case": "existing_out",
+      "returncode": 2,
+      "path_unchanged": true,
+      "stderr": "TAMPER TESTS FAILED: --out must not exist"
+    }
+  ]
+}

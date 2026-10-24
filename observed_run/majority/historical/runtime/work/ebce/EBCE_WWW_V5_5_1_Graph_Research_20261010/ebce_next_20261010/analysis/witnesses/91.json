@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/bitbar",
+  "source_sha256": "474636d2a946494c787a2d417f78361cbef47233b5e8c7d64e3e17f53c095ca8",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 11,
+    "N": 21,
+    "U": 21
+  },
+  "maximum_stats": {
+    "Q": 11,
+    "N": 21,
+    "U": 21
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "1636": -1,
+      "2156": -1
+    },
+    "counts": {
+      "cross": 13,
+      "margin": 2,
+      "multi": 18,
+      "nonempty": 38,
+      "population": 38,
+      "single": 20,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "1636": 2770,
+      "2156": 2775
+    },
+    "counts": {
+      "cross": 15,
+      "margin": -2,
+      "multi": 20,
+      "nonempty": 38,
+      "population": 38,
+      "single": 18,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_89.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "wasmerio/wasmer-js"
+}

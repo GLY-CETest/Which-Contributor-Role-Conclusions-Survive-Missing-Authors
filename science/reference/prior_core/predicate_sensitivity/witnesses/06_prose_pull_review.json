@@ -1,0 +1,60 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "1194": -1,
+      "1260": -1,
+      "1299": -1,
+      "1316": -1,
+      "1329": -1,
+      "1461": -1,
+      "1597": -1,
+      "512": -1,
+      "514": -1,
+      "907": -1,
+      "908": -1,
+      "910": -1,
+      "912": -1
+    },
+    "counts": {
+      "cross": 56,
+      "margin": 278,
+      "multi": 110,
+      "nonempty": 498,
+      "population": 542,
+      "single": 388,
+      "zero_profile": 44
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "1194": 1736,
+      "1260": 1737,
+      "1299": 1738,
+      "1316": 1740,
+      "1329": 1741,
+      "1461": -1,
+      "1597": -1,
+      "512": -1,
+      "514": -1,
+      "907": -1,
+      "908": -1,
+      "910": -1,
+      "912": -1
+    },
+    "counts": {
+      "cross": 60,
+      "margin": 268,
+      "multi": 115,
+      "nonempty": 498,
+      "population": 542,
+      "single": 383,
+      "zero_profile": 44
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_06.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/query-string"
+}

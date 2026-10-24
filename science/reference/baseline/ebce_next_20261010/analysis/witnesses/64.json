@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/negative-array",
+  "source_sha256": "157631636a1bc860b5494d1182392c99eb076f4a023bdf812409424e68bccdc1",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 8,
+    "N": 16,
+    "U": 16
+  },
+  "maximum_stats": {
+    "Q": 8,
+    "N": 16,
+    "U": 16
+  }
+}

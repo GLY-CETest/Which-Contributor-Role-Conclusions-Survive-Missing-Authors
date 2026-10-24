@@ -1,3 +1,0 @@
-﻿sample,n,automation_bots,general_pass,general_fail_humans,general_pass_CONF_fail,formal_pass,shared_fail_any_frozen_function_gate,H5_ge_0.90,H5_eq_1.00
-study-frame population,13501,31,4389,9081,44,4345,20,9658,0
-72-case holdout,72,0,64,8,0,64,0,70,0

@@ -1,0 +1,24 @@
+{
+  "project": "tinify/tinify-nodejs",
+  "source_sha256": "03faab2f24879cebf63338a75bfd33f84905fd4938d13290daf329625c801d8b",
+  "minimum_candidate": {
+    "135": 217,
+    "144": 218,
+    "196": -1
+  },
+  "maximum_candidate": {
+    "135": -1,
+    "144": -1,
+    "196": -1
+  },
+  "minimum_stats": {
+    "Q": 38,
+    "N": 43,
+    "U": 43
+  },
+  "maximum_stats": {
+    "Q": 40,
+    "N": 43,
+    "U": 43
+  }
+}

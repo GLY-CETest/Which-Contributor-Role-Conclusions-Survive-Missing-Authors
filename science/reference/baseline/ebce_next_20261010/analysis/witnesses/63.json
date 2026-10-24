@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/figures",
+  "source_sha256": "8c9102cd5814797e94c9109401f4d50c04e280b3af6948f43a2465d39494c87c",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 16,
+    "N": 30,
+    "U": 30
+  },
+  "maximum_stats": {
+    "Q": 16,
+    "N": 30,
+    "U": 30
+  }
+}

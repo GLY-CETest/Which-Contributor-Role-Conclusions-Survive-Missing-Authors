@@ -1,0 +1,118 @@
+{
+  "complete_witness": {
+    "assignments": {
+      "101": 158,
+      "116": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 158,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reviewer"
+        ],
+        "before": [
+          "reviewer"
+        ],
+        "received_objects": [
+          101
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTQwODA1MTcwOjgwMDU1ZWM0YzViMjk2Njg2OGRmMmViYzU1NjI4OTE2YzhlZmJlYzY="
+        ],
+        "object_index": 101,
+        "object_type": "COMMIT",
+        "recipient_index": 158
+      }
+    ],
+    "receiving_accounts": [
+      158
+    ],
+    "summary": {
+      "D0": 2,
+      "anchor_counts": {
+        "cross": 3,
+        "margin": 2,
+        "multi": 5,
+        "nonempty": 12,
+        "population": 12,
+        "single": 7,
+        "zero_profile": 0
+      },
+      "anchor_nonempty_denominator": 12,
+      "attained_D": 0,
+      "attained_counts": {
+        "cross": 3,
+        "margin": 0,
+        "multi": 6,
+        "nonempty": 12,
+        "population": 12,
+        "single": 6,
+        "zero_profile": 0
+      },
+      "attained_nonempty_denominator": 12,
+      "budget": 1,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 1,
+      "changed_role_transitions": {
+        "reviewer -> developer+reviewer": 1
+      },
+      "distinct_receiving_accounts": 1,
+      "internal_object_types": {
+        "COMMIT": 1
+      },
+      "lower_bound_ceil_D0_over_2": 1,
+      "multi_change": 1,
+      "new_direct_role_types": {
+        "developer": 1
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -1,
+      "single_to_multi_accounts": 1,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "every_assignment_changes_margin_by_minus_two": true,
+  "failure": null,
+  "full_graph_step_replays": [
+    {
+      "delta_D": -2,
+      "direct_role": "developer",
+      "new_D": 0,
+      "no_role_removed": true,
+      "nonempty": 12,
+      "object_index": 101,
+      "object_type": "COMMIT",
+      "previous_D": 2,
+      "recipient_index": 158,
+      "single_receiver_became_two_role": true
+    }
+  ],
+  "index": 85,
+  "lower_bound": 1,
+  "model": "P",
+  "new_classification": "both_attained",
+  "old_classification": "unknown",
+  "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+  "selection_safe_capacity": 1,
+  "source_graph": "public_graphs_pinned/graphs/85__aravindnc__A-to-Z-List-of-Useful-Node.js-Modules__graph.json",
+  "source_graph_sha256": "202a4fec3402860ea14d0c1431e1308ed2f8245da8e5e4dc57500ec5d66547ed",
+  "success": true
+}

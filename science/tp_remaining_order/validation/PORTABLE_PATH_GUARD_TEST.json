@@ -1,0 +1,17 @@
+{
+  "decision": "PASS",
+  "tests": [
+    {
+      "test": "external_manifest_symlink",
+      "rejected": true,
+      "output_not_created": true
+    },
+    {
+      "test": "external_pinned_input_symlink",
+      "rejected": true,
+      "output_not_created": true
+    }
+  ],
+  "verifier_sha256": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3",
+  "private_fixtures_only": true
+}

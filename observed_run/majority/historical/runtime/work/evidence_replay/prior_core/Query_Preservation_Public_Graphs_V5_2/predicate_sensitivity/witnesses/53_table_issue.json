@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "719": -1
+    },
+    "counts": {
+      "cross": 8,
+      "margin": 55,
+      "multi": 20,
+      "nonempty": 95,
+      "population": 96,
+      "single": 75,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "719": -1
+    },
+    "counts": {
+      "cross": 8,
+      "margin": 55,
+      "multi": 20,
+      "nonempty": 95,
+      "population": 96,
+      "single": 75,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "75lb/command-line-args"
+}

@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 7,
+      "margin": 10,
+      "multi": 9,
+      "nonempty": 28,
+      "population": 28,
+      "single": 19,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 7,
+      "margin": 10,
+      "multi": 9,
+      "nonempty": 28,
+      "population": 28,
+      "single": 19,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/electron-serve"
+}

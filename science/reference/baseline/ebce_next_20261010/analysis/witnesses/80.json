@@ -1,0 +1,16 @@
+{
+  "project": "shuiRong/vue-drag-tree",
+  "source_sha256": "46056aea56f8ddaea410794e24d496bcbd8c6f40c2d39d31968812191beb5dc4",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 23,
+    "N": 33,
+    "U": 34
+  },
+  "maximum_stats": {
+    "Q": 23,
+    "N": 33,
+    "U": 34
+  }
+}

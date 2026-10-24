@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "implementation": "Reconstructed independent checker, not original checker bytes",
+  "graphs": 100,
+  "full_assignments": 3629164,
+  "quotient_assignments": 179551,
+  "metric_intervals": 54,
+  "direct_dp_graphs": 25,
+  "direct_dp_metric_intervals": 225,
+  "source_sha256": "428962600d7f65180dd17197fcde75df2e5c656401011a58eb04ee9b00252628",
+  "unrestored_claims": [
+    "Exact historical 2736 generic-account-signature test specification/source"
+  ],
+  "scope": "R full/quotient enumeration, direct-allocation DP and structural domain checks, not whole-paper reproduction"
+}

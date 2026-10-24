@@ -1,0 +1,50 @@
+{
+  "R": {
+    "graphs_verified": 100,
+    "all_decomposition_fields_match": true,
+    "all_NC_bounds_match": true,
+    "NC_attained_candidate_replayed_and_saved": true,
+    "initial_COM_minus_COM_CHE_margin": 1665,
+    "certified_margin_loss_upper_bound": 1497,
+    "certified_margin_lower_bound": 168,
+    "gain2_accounts": 0,
+    "Q0": 24334,
+    "Q_safe_lower_bound": 22547,
+    "Q_safe_upper_bound": 24552,
+    "Q_attained_low_candidate": 22838,
+    "NC_bounds_claimed_sharp": false,
+    "exhaustive_tiny_assignments": 64000
+  },
+  "T": {
+    "graphs_verified": 100,
+    "all_decomposition_fields_match": true,
+    "all_NC_bounds_match": true,
+    "NC_attained_candidate_replayed_and_saved": true,
+    "initial_COM_minus_COM_CHE_margin": 1593,
+    "certified_margin_loss_upper_bound": 1455,
+    "certified_margin_lower_bound": 138,
+    "gain2_accounts": 0,
+    "Q0": 24108,
+    "Q_safe_lower_bound": 22331,
+    "Q_safe_upper_bound": 24411,
+    "Q_attained_low_candidate": 22622,
+    "NC_bounds_claimed_sharp": false,
+    "exhaustive_tiny_assignments": 27000
+  },
+  "P": {
+    "graphs_verified": 100,
+    "all_decomposition_fields_match": true,
+    "all_NC_bounds_match": true,
+    "NC_attained_candidate_replayed_and_saved": true,
+    "initial_COM_minus_COM_CHE_margin": 1608,
+    "certified_margin_loss_upper_bound": 1449,
+    "certified_margin_lower_bound": 159,
+    "gain2_accounts": 0,
+    "Q0": 23700,
+    "Q_safe_lower_bound": 21938,
+    "Q_safe_upper_bound": 23921,
+    "Q_attained_low_candidate": 22229,
+    "NC_bounds_claimed_sharp": false,
+    "exhaustive_tiny_assignments": 27000
+  }
+}

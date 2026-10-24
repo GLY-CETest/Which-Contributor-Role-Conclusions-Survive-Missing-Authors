@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/alfred-npms",
+  "source_sha256": "7fa559d21a23188ea205286de17210a91c38cdd4e48f6c2b311a666822b00fb0",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 24,
+    "N": 31,
+    "U": 31
+  },
+  "maximum_stats": {
+    "Q": 24,
+    "N": 31,
+    "U": 31
+  }
+}

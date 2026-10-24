@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 1,
+      "margin": 5,
+      "multi": 2,
+      "nonempty": 9,
+      "population": 10,
+      "single": 7,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 1,
+      "margin": 5,
+      "multi": 2,
+      "nonempty": 9,
+      "population": 10,
+      "single": 7,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "ziyasal/scientist.js"
+}

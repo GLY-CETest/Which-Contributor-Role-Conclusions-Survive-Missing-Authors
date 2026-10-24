@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/electron-timber",
+  "source_sha256": "b363231fb293eb254513441b4b7df24e502adca5cac694687c1ecc83ce1f03c5",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 10,
+    "N": 15,
+    "U": 15
+  },
+  "maximum_stats": {
+    "Q": 10,
+    "N": 15,
+    "U": 15
+  }
+}

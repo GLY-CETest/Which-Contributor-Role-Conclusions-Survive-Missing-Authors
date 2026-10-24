@@ -1,0 +1,16 @@
+{
+  "project": "afc163/fanyi",
+  "source_sha256": "d8d25ee1480cd6256e18d8acd94f50812c038b09ce0b5bb7d9973ab81d39394e",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 58,
+    "N": 70,
+    "U": 70
+  },
+  "maximum_stats": {
+    "Q": 58,
+    "N": 70,
+    "U": 70
+  }
+}

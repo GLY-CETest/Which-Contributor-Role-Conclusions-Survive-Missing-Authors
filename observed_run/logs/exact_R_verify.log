@@ -1,0 +1,28 @@
+{
+  "status": "all certificate, edge-regeneration, domain and full-role replay checks passed",
+  "graphs": 100,
+  "totals": {
+    "r": 4988,
+    "b": 3565,
+    "f": 552,
+    "p": 4123,
+    "c": 226,
+    "t": 2705,
+    "m": 3037,
+    "anchor_difference": -1423,
+    "envelope_upper": 89,
+    "no_issue_upper": 15,
+    "typed_upper": -18,
+    "matching_size": 1405,
+    "exact_upper_claim": -18,
+    "typed_slack": 0,
+    "candidate_edges": 423520,
+    "singleton_witness_evaluations": 3167046,
+    "account_profiles_checked": 28368
+  },
+  "eligible_reactor_bundles_all_singleton": 7,
+  "attained_REP_only": 3627,
+  "attained_COM_only": 3609,
+  "checker_sha256": "9b5c094089a2e52fc62b1c4612e6f1383f61da35f8e852a526ecd0e9f1fb2b0d",
+  "independence_scope": "Separate raw parser and role evaluator; no import of construction code."
+}

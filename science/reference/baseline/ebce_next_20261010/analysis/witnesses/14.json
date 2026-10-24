@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/modern-normalize",
+  "source_sha256": "3931736d12bdb90afb2db6f54863c1257633a5857cd5c661617bf9a2957b2a74",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 276,
+    "N": 292,
+    "U": 295
+  },
+  "maximum_stats": {
+    "Q": 276,
+    "N": 292,
+    "U": 295
+  }
+}

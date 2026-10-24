@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 14,
+      "margin": 10,
+      "multi": 23,
+      "nonempty": 56,
+      "population": 56,
+      "single": 33,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 14,
+      "margin": 10,
+      "multi": 23,
+      "nonempty": 56,
+      "population": 56,
+      "single": 33,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/capture-website"
+}

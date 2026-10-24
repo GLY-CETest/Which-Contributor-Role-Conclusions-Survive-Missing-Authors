@@ -1,0 +1,16 @@
+{
+  "project": "crewdevio/Trex",
+  "source_sha256": "b88e0bf1251e6e684eb58b50f4db5d775e515f00f436043474ea1fb746400d3d",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 6,
+    "N": 9,
+    "U": 9
+  },
+  "maximum_stats": {
+    "Q": 6,
+    "N": 9,
+    "U": 9
+  }
+}

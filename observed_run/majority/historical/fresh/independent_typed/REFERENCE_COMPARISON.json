@@ -1,0 +1,22 @@
+[
+  {
+    "byte_identical": true,
+    "file": "per_graph.csv",
+    "sha256": "4b3a0fa422f986a85f494abb2016a6473f21b5916cb7ae0a7769d4289df843b6"
+  },
+  {
+    "byte_identical": true,
+    "file": "per_account_envelopes.csv",
+    "sha256": "ff29ae39b0237c3a13ee8815484296d79b007e6656492e4d1ffd1e1adb337e35"
+  },
+  {
+    "byte_identical": true,
+    "file": "totals.json",
+    "sha256": "6f0917947f493fbbac79fc3ad397bd4d8305ea3c9c6959d4b9c3ab382352fd5a"
+  },
+  {
+    "byte_identical": true,
+    "file": "solver_validation.json",
+    "sha256": "f216ca0a0ad45844fd840ba193ee4bdb88a9f1da413c16f915ec7cbe3011ae81"
+  }
+]

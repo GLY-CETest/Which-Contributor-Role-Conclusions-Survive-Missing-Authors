@@ -1,0 +1,20 @@
+{
+  "project": "wcoder/highlightjs-line-numbers.js",
+  "source_sha256": "2abc99e944df5740cd5618587d398f8a3ce84fc8d6ba394ef14ab64e79669aa4",
+  "minimum_candidate": {
+    "368": 473
+  },
+  "maximum_candidate": {
+    "368": -1
+  },
+  "minimum_stats": {
+    "Q": 72,
+    "N": 87,
+    "U": 88
+  },
+  "maximum_stats": {
+    "Q": 73,
+    "N": 87,
+    "U": 88
+  }
+}

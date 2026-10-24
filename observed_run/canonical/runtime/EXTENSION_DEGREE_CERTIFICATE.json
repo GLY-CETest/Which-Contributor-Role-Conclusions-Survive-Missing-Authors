@@ -1,0 +1,58 @@
+[
+  {
+    "graph": "00__netlify__netlify-cms__graph.json",
+    "q": 23,
+    "che_free": 2518,
+    "min_degree": 2514,
+    "requested": 23,
+    "greedy_guarantee": true
+  },
+  {
+    "graph": "03__sindresorhus__np__graph.json",
+    "q": 2,
+    "che_free": 323,
+    "min_degree": 323,
+    "requested": 2,
+    "greedy_guarantee": true
+  },
+  {
+    "graph": "04__filamentgroup__tablesaw__graph.json",
+    "q": 1,
+    "che_free": 37,
+    "min_degree": 37,
+    "requested": 1,
+    "greedy_guarantee": true
+  },
+  {
+    "graph": "05__pastelsky__bundlephobia__graph.json",
+    "q": 1,
+    "che_free": 156,
+    "min_degree": 156,
+    "requested": 1,
+    "greedy_guarantee": true
+  },
+  {
+    "graph": "06__sindresorhus__query-string__graph.json",
+    "q": 1,
+    "che_free": 171,
+    "min_degree": 171,
+    "requested": 1,
+    "greedy_guarantee": true
+  },
+  {
+    "graph": "07__angular-translate__angular-translate__graph.json",
+    "q": 19,
+    "che_free": 435,
+    "min_degree": 435,
+    "requested": 19,
+    "greedy_guarantee": true
+  },
+  {
+    "graph": "09__ngx-translate__core__graph.json",
+    "q": 8,
+    "che_free": 3034,
+    "min_degree": 3034,
+    "requested": 7,
+    "greedy_guarantee": true
+  }
+]

@@ -1,0 +1,2 @@
+# Optional, already-installed figure environment used for this release
+matplotlib==3.10.8

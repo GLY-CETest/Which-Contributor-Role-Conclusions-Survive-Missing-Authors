@@ -1,0 +1,20 @@
+{
+  "project": "sindresorhus/electron-util",
+  "source_sha256": "2568d7c786d74d91c29319b10598df40d9f5631129c5ffded845183b60050af3",
+  "minimum_candidate": {
+    "258": 385
+  },
+  "maximum_candidate": {
+    "258": -1
+  },
+  "minimum_stats": {
+    "Q": 10,
+    "N": 27,
+    "U": 27
+  },
+  "maximum_stats": {
+    "Q": 11,
+    "N": 27,
+    "U": 27
+  }
+}

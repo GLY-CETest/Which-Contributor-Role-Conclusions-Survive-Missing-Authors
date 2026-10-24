@@ -1,0 +1,567 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        417,
+        422
+      ],
+      "exact": false,
+      "attained_min": 417,
+      "attained_max": 417
+    },
+    "single": {
+      "range": [
+        311,
+        387
+      ],
+      "exact": false,
+      "attained_min": 318,
+      "attained_max": 349
+    },
+    "multi": {
+      "range": [
+        68,
+        106
+      ],
+      "exact": false,
+      "attained_min": 68,
+      "attained_max": 99
+    },
+    "coding_and_noncoding": {
+      "range": [
+        19,
+        57
+      ],
+      "exact": false,
+      "attained_min": 19,
+      "attained_max": 48
+    },
+    "single_minus_multi": {
+      "range": [
+        205,
+        286
+      ],
+      "exact": false,
+      "attained_min": 219,
+      "attained_max": 281
+    },
+    "retained_multi": {
+      "range": [
+        68,
+        68
+      ],
+      "exact": false,
+      "attained_min": 68,
+      "attained_max": 68
+    },
+    "new_multi": {
+      "range": [
+        0,
+        38
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 31
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        19,
+        19
+      ],
+      "exact": false,
+      "attained_min": 19,
+      "attained_max": 19
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        38
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 29
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "644": -1,
+        "645": -1,
+        "961": -1,
+        "1015": -1,
+        "1187": -1,
+        "1191": -1,
+        "1351": -1,
+        "1370": -1,
+        "1371": -1,
+        "1394": -1,
+        "1440": -1,
+        "1507": -1,
+        "1516": -1,
+        "1518": -1,
+        "1520": -1,
+        "1538": -1,
+        "1555": -1,
+        "1576": -1,
+        "1581": -1,
+        "1603": -1,
+        "1618": -1,
+        "1619": -1,
+        "1657": -1,
+        "1661": -1,
+        "1665": -1,
+        "1679": -1,
+        "1699": -1,
+        "1703": -1,
+        "1758": -1,
+        "1768": -1,
+        "1800": -1,
+        "1804": -1,
+        "1817": -1,
+        "1842": -1,
+        "1854": -1,
+        "1912": -1,
+        "1946": -1,
+        "2064": -1
+      },
+      "endpoint_values": {
+        "nonempty": 417,
+        "single": 349,
+        "multi": 68,
+        "coding_and_noncoding": 19,
+        "single_minus_multi": 281,
+        "retained_multi": 68,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 19,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "644": -1,
+        "645": -1,
+        "961": -1,
+        "1015": -1,
+        "1187": -1,
+        "1191": -1,
+        "1351": 2281,
+        "1370": 2283,
+        "1371": 2284,
+        "1394": 2285,
+        "1440": 2287,
+        "1507": 2288,
+        "1516": 2282,
+        "1518": 2289,
+        "1520": 2290,
+        "1538": 2294,
+        "1555": 2295,
+        "1576": 2296,
+        "1581": 2298,
+        "1603": 2300,
+        "1618": 2301,
+        "1619": 2302,
+        "1657": 2303,
+        "1661": 2304,
+        "1665": 2305,
+        "1679": 2306,
+        "1699": 2307,
+        "1703": 2309,
+        "1758": 2310,
+        "1768": 2311,
+        "1800": 2312,
+        "1804": 2313,
+        "1817": 2314,
+        "1842": 2315,
+        "1854": 2316,
+        "1912": -1,
+        "1946": 2293,
+        "2064": 2317
+      },
+      "endpoint_values": {
+        "nonempty": 417,
+        "single": 318,
+        "multi": 99,
+        "coding_and_noncoding": 48,
+        "single_minus_multi": 219,
+        "retained_multi": 68,
+        "new_multi": 31,
+        "retained_coding_and_noncoding": 19,
+        "new_coding_and_noncoding": 29
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 2281,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 2282,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 2283,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2284,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2285,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2287,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2288,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2289,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2290,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2293,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2294,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2295,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2296,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2298,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2300,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2301,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2302,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 2303,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2304,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 2305,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2306,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2307,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2309,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2310,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2311,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2312,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2313,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2314,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2315,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2316,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 2317,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "reporter",
+            "cheerleader"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "filamentgroup/tablesaw",
+  "source_inventory": {
+    "source_path": "inputs/graphs/04__filamentgroup__tablesaw__graph.json",
+    "source_sha256": "4bf8b55ad45c4f745c6ba6797495995672cb5a6ff1c6b22248b3fab2575f8f1d",
+    "users": 422,
+    "baseline_counts": {
+      "nonempty": 417,
+      "single": 349,
+      "multi": 68,
+      "coding_and_noncoding": 19
+    },
+    "missing_author_nodes": 38,
+    "missing_types": {
+      "COMMENT": 6,
+      "COMMIT": 29,
+      "ISSUE": 3
+    },
+    "missing_comparison_objects": 1,
+    "comparison_types": {
+      "ISSUE": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 3
+  },
+  "baseline": {
+    "nonempty": 417,
+    "single": 349,
+    "multi": 68,
+    "coding_and_noncoding": 19,
+    "single_minus_multi": 281,
+    "retained_multi": 68,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 19,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 3,
+    "generic_role_mask_classes": 20,
+    "retained_representative_accounts": 207,
+    "original_accounts": 422,
+    "missing_objects": 38
+  },
+  "quotient_assignments": "12201317505567631293402634186353170868675619674543327129635787768296561582051072287965184",
+  "elapsed_seconds": 0.0072,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      205,
+      286
+    ],
+    "range_exact": false,
+    "attained_margin_min": 219,
+    "attained_margin_max": 281
+  }
+}

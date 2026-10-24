@@ -1,0 +1,50 @@
+{
+  "models": {
+    "R": {
+      "source": "ARCHIVED_INTERMEDIATE_FEATURES_NOT_RAW_REGENERATED",
+      "projects": 100,
+      "old_upper": 89,
+      "issue_excluded_upper": 15,
+      "typed_supply_upper": -18
+    },
+    "T": {
+      "source": "ARCHIVED_INTERMEDIATE_FEATURES_NOT_RAW_REGENERATED",
+      "projects": 100,
+      "old_upper": -171,
+      "issue_excluded_upper": -250,
+      "typed_supply_upper": -286
+    },
+    "P": {
+      "source": "ARCHIVED_INTERMEDIATE_FEATURES_NOT_RAW_REGENERATED",
+      "projects": 100,
+      "old_upper": -179,
+      "issue_excluded_upper": -253,
+      "typed_supply_upper": -286
+    }
+  },
+  "synthetic_validation": {
+    "R": {
+      "archived_fixtures": 1000,
+      "archived_assignments": 64000,
+      "new_stress_fixtures": 500,
+      "new_stress_assignments": 128000,
+      "all_properties_and_bound_pass": true
+    },
+    "T": {
+      "archived_fixtures": 1000,
+      "archived_assignments": 27000,
+      "new_stress_fixtures": 500,
+      "new_stress_assignments": 40500,
+      "all_properties_and_bound_pass": true
+    },
+    "P": {
+      "archived_fixtures": 1000,
+      "archived_assignments": 27000,
+      "new_stress_fixtures": 500,
+      "new_stress_assignments": 40500,
+      "all_properties_and_bound_pass": true
+    }
+  },
+  "raw_graph_replay": "NOT_RUN_MISSING_RAW_GRAPHS",
+  "seconds": 4.2895026206970215
+}

@@ -1,0 +1,51 @@
+{
+  "R_current_adjacent_counts": {
+    "reversal_attained": 5,
+    "strict_order_certified": 3,
+    "unresolved": 1
+  },
+  "T_P_statuses_unchanged": true,
+  "canonical_receipt_sha256": "5e25dfc9511946f6bbdafd1f58d4f2f6391307bc6f810f032132e5f475af3529",
+  "canonical_result_sha256": "407252eb6ac9bc25fe107b61dae945d72d7a282293ad062a99ede23b8d2b47dc",
+  "current_summary_schema_version": 2,
+  "general_weighted_optimizer_claimed": false,
+  "graphs": 100,
+  "historical_MILP_rerun": false,
+  "longest_uniform_prefix_RTP": 3,
+  "longest_universally_guaranteed_strict_identity_prefix_R": 3,
+  "minimum_ranking_budget_claimed": false,
+  "missing_native_objects": 3037,
+  "observed_utc": "2026-10-23T05:18:33.049201+00:00",
+  "prefix_evidence": "Universal top-three evidence from prior run and separately verified deterministic808 canonical run. This script constructs282 only. Does not claim independently longest T/P prefix.",
+  "prior_receipt_sha256": "c357391f91347ddfdc372949d0981b357b367f8a66bab0144c38200ec90a8395",
+  "results": [
+    {
+      "A": 1,
+      "B": 50,
+      "added_objects": 132,
+      "attained_A": 622,
+      "attained_B": 623,
+      "matching_size": 266,
+      "model": "R",
+      "new_budget": 282,
+      "new_difference": 1,
+      "new_role_changes": {
+        "1->17": 18,
+        "1->3": 14,
+        "34->50": 72,
+        "48->50": 28
+      },
+      "new_types": {
+        "COMMENT": 90,
+        "ISSUE": 42
+      },
+      "old_budget": 150,
+      "old_comparison_excluded_new_Issues": 0,
+      "old_difference": -131,
+      "vertex_cover_size": 266
+    }
+  ],
+  "source_sha256": "3ffe66607ba923a503ab3604f176a6213ec06fb98cd0bb2a4d1cc17def8ae3f6",
+  "status": "passed",
+  "summary_builder_sha256": "602d2a1ab46bb716077102ee1b26f3b228fba68ee76f1a2359cffdaac227d1ac"
+}

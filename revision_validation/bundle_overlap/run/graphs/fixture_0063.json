@@ -1,0 +1,211 @@
+[
+  "synthetic-overlap-v1",
+  {
+    "graphJSON": [
+      "synthetic-sourcecred-shape-v1",
+      {
+        "edges": [
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "AUTHORS",
+              "0"
+            ],
+            "dstIndex": 4,
+            "srcIndex": 0
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "AUTHORS",
+              "1"
+            ],
+            "dstIndex": 5,
+            "srcIndex": 0
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "HAS_PARENT",
+              "2"
+            ],
+            "dstIndex": 4,
+            "srcIndex": 6
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "HAS_PARENT",
+              "3"
+            ],
+            "dstIndex": 4,
+            "srcIndex": 7
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "HAS_PARENT",
+              "4"
+            ],
+            "dstIndex": 4,
+            "srcIndex": 8
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "5"
+            ],
+            "dstIndex": 6,
+            "srcIndex": 1
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "6"
+            ],
+            "dstIndex": 7,
+            "srcIndex": 1
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "7"
+            ],
+            "dstIndex": 8,
+            "srcIndex": 2
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "8"
+            ],
+            "dstIndex": 6,
+            "srcIndex": 3
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "9"
+            ],
+            "dstIndex": 7,
+            "srcIndex": 3
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "10"
+            ],
+            "dstIndex": 8,
+            "srcIndex": 3
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0
+          },
+          {
+            "index": 1
+          },
+          {
+            "index": 2
+          },
+          {
+            "index": 3
+          },
+          {
+            "index": 4
+          },
+          {
+            "index": 5
+          },
+          {
+            "index": 6
+          },
+          {
+            "index": 7
+          },
+          {
+            "index": 8
+          }
+        ],
+        "sortedNodeAddresses": [
+          [
+            "sourcecred",
+            "github",
+            "USERLIKE",
+            "USER",
+            "0"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "USERLIKE",
+            "USER",
+            "1"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "USERLIKE",
+            "USER",
+            "2"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "USERLIKE",
+            "USER",
+            "3"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "ISSUE",
+            "parent"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "COMMIT",
+            "known-unmerged"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "COMMENT",
+            "0"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "COMMENT",
+            "1"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "COMMENT",
+            "2"
+          ]
+        ]
+      }
+    ]
+  }
+]

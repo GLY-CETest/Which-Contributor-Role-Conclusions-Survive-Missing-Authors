@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "scope": "Synthetic fixture and entry-point rejection tests; no new scientific observation and no downloads.",
+  "cases": [
+    {
+      "case": "missing_check_fails",
+      "exit_code": 2,
+      "expected": 2
+    },
+    {
+      "case": "local_verified_install",
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "case": "existing_good_no_network",
+      "exit_code": 0,
+      "expected": 0
+    },
+    {
+      "case": "bad_existing_input_rejected",
+      "exit_code": 1,
+      "expected": 1
+    },
+    {
+      "case": "corrupt_check_fails",
+      "exit_code": 1,
+      "expected": 1
+    },
+    {
+      "case": "inside_package_output_rejected",
+      "exit_code": 2,
+      "expected": 2
+    },
+    {
+      "case": "existing_output_rejected",
+      "exit_code": 2,
+      "expected": 2
+    },
+    {
+      "case": "optimized_python_rejected",
+      "exit_code": 2,
+      "expected": 2
+    },
+    {
+      "case": "missing_execution_pin_fails",
+      "exit_code": 1,
+      "expected": 1
+    }
+  ]
+}

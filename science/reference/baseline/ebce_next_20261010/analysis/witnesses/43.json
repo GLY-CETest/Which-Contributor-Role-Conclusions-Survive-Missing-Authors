@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/node-module-boilerplate",
+  "source_sha256": "935e60c45fb1bf433fc7306869616468e9a677a809c29009ed65e164b5d33e05",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 4,
+    "N": 17,
+    "U": 18
+  },
+  "maximum_stats": {
+    "Q": 4,
+    "N": 17,
+    "U": 18
+  }
+}

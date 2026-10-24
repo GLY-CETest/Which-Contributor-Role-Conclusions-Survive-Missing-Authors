@@ -1,0 +1,14 @@
+[
+  {
+    "path": "science/RANKING_EXTENSION_SCOPE.md",
+    "original_sha256": "f72033b9a062b62278824f30dabc43a4bb39384038402808e70b45f7ca20b6f8",
+    "change": "Add explicit historical-stage qualification and current result cross-reference; preserve original explanation below.",
+    "current_sha256": "43c4e15b7623e8144750b4ed118c0948c6c220415ce252cd5a0271803be1f460"
+  },
+  {
+    "path": "science/RANKING_SUMMARY_SCHEMA.md",
+    "original_sha256": "537b1ea1cb81902508899a1aadd2b0ab31d6ca497d0d99930a3a0c14135095aa",
+    "change": "Add explicit historical-stage qualification and current result cross-reference; preserve original explanation below.",
+    "current_sha256": "77dcc033c041a8fcda74eafec319df0e71514998cd05f0d34163c4db41b1d22e"
+  }
+]

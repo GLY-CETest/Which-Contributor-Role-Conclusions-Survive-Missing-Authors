@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 2,
+      "margin": 9,
+      "multi": 9,
+      "nonempty": 27,
+      "population": 27,
+      "single": 18,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 2,
+      "margin": 9,
+      "multi": 9,
+      "nonempty": 27,
+      "population": 27,
+      "single": 18,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/electron-reloader"
+}

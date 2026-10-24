@@ -1,0 +1,16 @@
+{
+  "project": "bokub/chalk-animation",
+  "source_sha256": "2dd547e8bf8681f580077bbee775a112ec7b65a999e37b321e798466f50a7268",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 6,
+    "N": 14,
+    "U": 14
+  },
+  "maximum_stats": {
+    "Q": 6,
+    "N": 14,
+    "U": 14
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "baseline_scientific_payload_checks": [
+    {
+      "canonical_sha256": "5793c577c22741cc164bbc0fa2970d20e0c68ecd2134ed793d446e1dfa7ff929",
+      "file": "complete_author_assignments.json",
+      "stage": "r_build"
+    },
+    {
+      "canonical_sha256": "7bb50a60a3d911caffc042be57c85baefa1c74c60489ae6a61e0e6acef472f8e",
+      "file": "matching_vertex_cover_certificates.json",
+      "stage": "r_build"
+    },
+    {
+      "canonical_sha256": "47235ac047e68a63575580b11c0ac8b2632ac3888db49e74d41a33d1bb974a29",
+      "file": "per_graph_comparison.json",
+      "stage": "r_build"
+    },
+    {
+      "canonical_sha256": "0eba8b11861e6a9b097fa0ffe0a7d60532247d961367c0d61a2c761efeb2c8b9",
+      "file": "independent_per_graph_verification.json",
+      "stage": "r_verify"
+    },
+    {
+      "canonical_sha256": "780b167330128107ea80e7464793f5762e7942a86e0a2136360f7efd146cb115",
+      "file": "independently_replayed_account_profiles.json",
+      "stage": "r_verify"
+    },
+    {
+      "canonical_sha256": "2359067fb5dabd95d86e3a7d133da77a54eac949e59b6b11f952de52ff1df473",
+      "file": "all_branch_author_assignments.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "36636ec39f70a7658fd6fd4904517efc965d9dde1523c1f2f47de98966290423",
+      "file": "all_matching_cover_certificates.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "bf36dd0dc0a31b64f8cfe6a9842ba0f0740ea65a8538b20e899374486e747064",
+      "file": "per_graph_comparison.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "1183fe6ac5de09017fe210366fd31ff2a253fca7d372fd8696a7bc0bdbe656bf",
+      "file": "selected_complete_author_assignments.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "b6e85197997e129691fcea0f04675c1068e2e799fdaf86e068c645eebc01f022",
+      "file": "independent_all_branch_verification.json",
+      "stage": "tp_verify"
+    },
+    {
+      "canonical_sha256": "c0b7e5724c550c2b71607351316a1bae66eaed3ef61275b3b97a5c3eab568ce1",
+      "file": "independent_per_graph_verification.json",
+      "stage": "tp_verify"
+    },
+    {
+      "canonical_sha256": "739af2c055120a01ab3763579a22f3df71688b7f0b8132a7f660430f79c9af78",
+      "file": "independently_replayed_selected_profiles.json",
+      "stage": "tp_verify"
+    }
+  ],
+  "graph_paths_required_by_runtime": 100,
+  "input_paths_unchanged": 103,
+  "negative_tests": [
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "duplicate_matching_account"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "duplicate_matching_object"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "invalid_author_domain"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "attempted_known_author_override"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "incomplete_vertex_cover"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "missing_author_assignment"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "false_input_identity"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "omitted_T_branch"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "reused_fixed_bundle_resource"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "incomplete_fixed_bundle"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "nonpositive_matching_pair"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "BOT_internal_recipient"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "optimized_build_r.py"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "optimized_verify_r.py"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "optimized_build_tp.py"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "optimized_verify_tp.py"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "corrupted_input"
+    },
+    {
+      "rejected": true,
+      "returncode": 1,
+      "test": "missing_input"
+    },
+    {
+      "rejected": true,
+      "returncode": 2,
+      "test": "nonempty_output"
+    },
+    {
+      "rejected": true,
+      "returncode": 2,
+      "test": "output_inside_package"
+    }
+  ],
+  "python_version": [
+    3,
+    12,
+    14
+  ],
+  "reference_csv_required_by_runtime": 0,
+  "relocated_scientific_payload_checks": [
+    {
+      "canonical_sha256": "5793c577c22741cc164bbc0fa2970d20e0c68ecd2134ed793d446e1dfa7ff929",
+      "file": "complete_author_assignments.json",
+      "stage": "r_build"
+    },
+    {
+      "canonical_sha256": "7bb50a60a3d911caffc042be57c85baefa1c74c60489ae6a61e0e6acef472f8e",
+      "file": "matching_vertex_cover_certificates.json",
+      "stage": "r_build"
+    },
+    {
+      "canonical_sha256": "47235ac047e68a63575580b11c0ac8b2632ac3888db49e74d41a33d1bb974a29",
+      "file": "per_graph_comparison.json",
+      "stage": "r_build"
+    },
+    {
+      "canonical_sha256": "0eba8b11861e6a9b097fa0ffe0a7d60532247d961367c0d61a2c761efeb2c8b9",
+      "file": "independent_per_graph_verification.json",
+      "stage": "r_verify"
+    },
+    {
+      "canonical_sha256": "780b167330128107ea80e7464793f5762e7942a86e0a2136360f7efd146cb115",
+      "file": "independently_replayed_account_profiles.json",
+      "stage": "r_verify"
+    },
+    {
+      "canonical_sha256": "2359067fb5dabd95d86e3a7d133da77a54eac949e59b6b11f952de52ff1df473",
+      "file": "all_branch_author_assignments.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "36636ec39f70a7658fd6fd4904517efc965d9dde1523c1f2f47de98966290423",
+      "file": "all_matching_cover_certificates.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "bf36dd0dc0a31b64f8cfe6a9842ba0f0740ea65a8538b20e899374486e747064",
+      "file": "per_graph_comparison.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "1183fe6ac5de09017fe210366fd31ff2a253fca7d372fd8696a7bc0bdbe656bf",
+      "file": "selected_complete_author_assignments.json",
+      "stage": "tp_build"
+    },
+    {
+      "canonical_sha256": "b6e85197997e129691fcea0f04675c1068e2e799fdaf86e068c645eebc01f022",
+      "file": "independent_all_branch_verification.json",
+      "stage": "tp_verify"
+    },
+    {
+      "canonical_sha256": "c0b7e5724c550c2b71607351316a1bae66eaed3ef61275b3b97a5c3eab568ce1",
+      "file": "independent_per_graph_verification.json",
+      "stage": "tp_verify"
+    },
+    {
+      "canonical_sha256": "739af2c055120a01ab3763579a22f3df71688b7f0b8132a7f660430f79c9af78",
+      "file": "independently_replayed_selected_profiles.json",
+      "stage": "tp_verify"
+    }
+  ],
+  "relocation_read_only_source_tree_unchanged": true,
+  "restricted_access_runs": [
+    {
+      "audited_read_count": 115,
+      "forbidden_read_count": 0,
+      "stage": "r_build"
+    },
+    {
+      "audited_read_count": 118,
+      "forbidden_read_count": 0,
+      "stage": "r_verify"
+    },
+    {
+      "audited_read_count": 115,
+      "forbidden_read_count": 0,
+      "stage": "tp_build"
+    },
+    {
+      "audited_read_count": 118,
+      "forbidden_read_count": 0,
+      "stage": "tp_verify"
+    }
+  ],
+  "scientific_fixture_programs": 3,
+  "scope": "R/T/P REP-COM endpoints only; no ranking-status or manuscript changes",
+  "standalone_program_hashes": {
+    "build_r.py": "2ac1ca4f65e079b7ac090a9ec239bbe0faff7439f441471c1e39a4c37050bca2",
+    "build_tp.py": "1db16bd15cb3d874e2f962d0ebdf402a96b7f9dc49a180b183ae90696425544b",
+    "verify_r.py": "9b5c094089a2e52fc62b1c4612e6f1383f61da35f8e852a526ecd0e9f1fb2b0d",
+    "verify_tp.py": "8eb8bdd10bcb0510e9feeac32e0e1bdd6e8bc53d2d2d2553a4fec1c6a350b126"
+  },
+  "status": "all portability, regression, fixture, access-isolation and rejection checks passed"
+}

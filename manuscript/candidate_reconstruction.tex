@@ -1,0 +1,27 @@
+\section{The Finite Reconstruction Candidate Family}\label{app:candidates}
+Four binary factors were explored against known released outputs. $B=1$ admits USER and BOT actors and BOT authors as other-author witnesses; $B=0$ restricts both of those domains to USER. $E=1$ routes a merged-commit authoring edge exclusively to MER; $E=0$ also gives DEV from that edge (other edges can still give DEV in either case). $C=1$ admits commenter actions on others' Issues, Pulls, or Reviews; $C=0$ admits only Issues. $A=1$ treats absence of the actor from the valid author set as otherness, including an empty set; $A=0$ requires a different valid author witness. The last choice changes commenter and reactor tests. With multiple authors these rules could also differ when the actor and another author are both present; the fixed graphs have no such eligible objects. Actions are counted once per qualifying raw action edge and role; participant counts deduplicate actors per project and role, and configuration histograms exclude empty role sets.
+
+These factors address the paper's bot exclusion, merged-commit overlap, Table~3's Issue restriction and otherness on authorless targets~\cite{canovas2022}. The initial three-factor family's best candidate matched 1,150/1,200 quantities and 88/100 histograms. The fourth factor was added after inspecting discrepancies. Re-execution reproduces all 19,200 quantity rows and 1,600 histograms byte-for-byte. Table~\ref{tab:candidate-matrix} reports every candidate; 1111 is the unique full match and defines R. This output-compatible selection neither recovers original code nor independently validates semantics. T/P are separate sensitivity models: both retain known BOT other-author witnesses outside USER, give own membership precedence, and P additionally changes reviewer routing.
+
+\begin{table}[t]\centering\small
+\caption{All reconstructed candidates. Quantity matches are out of 1,200; histogram matches out of 100. $L_1$ sums absolute histogram discrepancies. The initial literal candidate is 0000.}\label{tab:candidate-matrix}
+\begin{tabular}{@{}lrrr@{}}\toprule
+$BECA$ & Quantities & Histograms & $L_1$\\\midrule
+1111 & 1200 & 100 & 0\\
+1110 & 1150 & 88 & 59\\
+1101 & 1032 & 29 & 1009\\
+1100 & 1016 & 29 & 1037\\
+1011 & 1099 & 97 & 6\\
+1010 & 1049 & 86 & 65\\
+1001 & 931 & 29 & 1015\\
+1000 & 915 & 29 & 1043\\
+0111 & 1104 & 69 & 44\\
+0110 & 1053 & 63 & 105\\
+0101 & 950 & 25 & 1028\\
+0100 & 932 & 25 & 1057\\
+0011 & 1039 & 68 & 48\\
+0010 & 988 & 62 & 109\\
+0001 & 885 & 25 & 1034\\
+0000 & 867 & 25 & 1063\\
+\bottomrule\end{tabular}
+\end{table}

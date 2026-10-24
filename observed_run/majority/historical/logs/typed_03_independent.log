@@ -1,0 +1,187 @@
+001/100 00__netlify__netlify-cms__graph.json
+002/100 01__sindresorhus__got__graph.json
+003/100 02__sindresorhus__ky__graph.json
+004/100 03__sindresorhus__np__graph.json
+005/100 04__filamentgroup__tablesaw__graph.json
+006/100 05__pastelsky__bundlephobia__graph.json
+007/100 06__sindresorhus__query-string__graph.json
+008/100 07__angular-translate__angular-translate__graph.json
+009/100 08__mysticatea__npm-run-all__graph.json
+010/100 09__ngx-translate__core__graph.json
+011/100 10__sindresorhus__speed-test__graph.json
+012/100 11__vuejs__eslint-plugin-vue__graph.json
+013/100 12__niieani__hashids.js__graph.json
+014/100 13__sindresorhus__ow__graph.json
+015/100 14__sindresorhus__modern-normalize__graph.json
+016/100 15__sindresorhus__type-fest__graph.json
+017/100 16__ocombe__ocLazyLoad__graph.json
+018/100 17__sindresorhus__electron-store__graph.json
+019/100 18__sindresorhus__trash__graph.json
+020/100 19__reactopt__reactopt__graph.json
+021/100 20__sindresorhus__slugify__graph.json
+022/100 21__sandoche__Darkmode.js__graph.json
+023/100 22__sindresorhus__fast-cli__graph.json
+024/100 23__yeoman__update-notifier__graph.json
+025/100 24__susam__texme__graph.json
+026/100 25__sindresorhus__on-change__graph.json
+027/100 26__bokub__chalk-animation__graph.json
+028/100 27__airtap__airtap__graph.json
+029/100 28__teenyicons__teenyicons__graph.json
+030/100 29__tulios__kafkajs__graph.json
+031/100 30__sindresorhus__pageres-cli__graph.json
+032/100 31__sindresorhus__p-queue__graph.json
+033/100 32__sindresorhus__emittery__graph.json
+034/100 33__styfle__packagephobia__graph.json
+035/100 34__ankeetmaini__react-infinite-scroll-component__graph.json
+036/100 35__sindresorhus__is__graph.json
+037/100 36__sindresorhus__capture-website__graph.json
+038/100 37__afc163__fanyi__graph.json
+039/100 38__sierra-library__sierra__graph.json
+040/100 39__Annihil__github-spray__graph.json
+041/100 40__sindresorhus__electron-util__graph.json
+042/100 41__sindresorhus__terminal-image__graph.json
+043/100 42__mysticatea__eslint-plugin-node__graph.json
+044/100 43__sindresorhus__node-module-boilerplate__graph.json
+045/100 44__sindresorhus__react-extras__graph.json
+046/100 45__waud__waud__graph.json
+047/100 46__sindresorhus__conf__graph.json
+048/100 47__ziyasal__scientist.js__graph.json
+049/100 48__nastyox__Rando.js__graph.json
+050/100 49__nikhilk__node-tensorflow__graph.json
+051/100 50__sindresorhus__pretty-ms__graph.json
+052/100 51__madlabsinc__mevn-cli__graph.json
+053/100 52__sindresorhus__capture-website-cli__graph.json
+054/100 53__75lb__command-line-args__graph.json
+055/100 54__sindresorhus__crypto-hash__graph.json
+056/100 55__sindresorhus__strip-json-comments__graph.json
+057/100 56__sindresorhus__normalize-url__graph.json
+058/100 57__IgniteUI__ignite-ui__graph.json
+059/100 58__imsnif__synp__graph.json
+060/100 59__ModelDepot__tfjs-yolo-tiny__graph.json
+061/100 60__canonical-web-and-design__vanilla-framework__graph.json
+062/100 61__sindresorhus__sindresorhus-cli__graph.json
+063/100 62__sindresorhus__electron-better-ipc__graph.json
+064/100 63__sindresorhus__figures__graph.json
+065/100 64__sindresorhus__negative-array__graph.json
+066/100 65__sindresorhus__electron-reloader__graph.json
+067/100 66__cloudinary__cloudinary_npm__graph.json
+068/100 67__Klemen1337__node-thermal-printer__graph.json
+069/100 68__mysticatea__cpx__graph.json
+070/100 69__sindresorhus__ky-universal__graph.json
+071/100 70__flexdinesh__npm-module-boilerplate__graph.json
+072/100 71__sindresorhus__eslint-formatter-pretty__graph.json
+073/100 72__sindresorhus__conduct__graph.json
+074/100 73__jkrup__meteor-now__graph.json
+075/100 74__kenshinji__yddict__graph.json
+076/100 75__nobrainr__typescript-webpack-starter__graph.json
+077/100 76__sindresorhus__electron-timber__graph.json
+078/100 77__sindresorhus__terminal-link__graph.json
+079/100 78__lucagrulla__node-tail__graph.json
+080/100 79__fulls1z3__ngx-meta__graph.json
+081/100 80__shuiRong__vue-drag-tree__graph.json
+082/100 81__sindresorhus__react-router-util__graph.json
+083/100 82__sindresorhus__alfred-emoj__graph.json
+084/100 83__Rob--__memoryjs__graph.json
+085/100 84__squirrellyjs__squirrelly__graph.json
+086/100 85__aravindnc__A-to-Z-List-of-Useful-Node.js-Modules__graph.json
+087/100 86__sindresorhus__alfred-npms__graph.json
+088/100 87__sindresorhus__grunt-php__graph.json
+089/100 88__wcoder__highlightjs-line-numbers.js__graph.json
+090/100 89__wasmerio__wasmer-js__graph.json
+091/100 90__sindresorhus__class-names__graph.json
+092/100 91__sindresorhus__bitbar__graph.json
+093/100 92__sindresorhus__electron-serve__graph.json
+094/100 93__sindresorhus__term-img__graph.json
+095/100 94__tinify__tinify-nodejs__graph.json
+096/100 95__crewdevio__Trex__graph.json
+097/100 96__shelfio__jest-mongodb__graph.json
+098/100 97__kabirvirji__singlespotify__graph.json
+099/100 98__darlanrod__input-range-scss__graph.json
+100/100 99__dalenguyen__firestore-backup-restore__graph.json
+{
+  "graphs": 100,
+  "missing_by_type": {
+    "COMMENT": 226,
+    "COMMIT": 2668,
+    "ISSUE": 106,
+    "PULL": 18,
+    "REVIEW": 19
+  },
+  "models": {
+    "R": {
+      "population": 28368,
+      "anchor_empty": 587,
+      "anchor_single": 21157,
+      "anchor_multi": 6624,
+      "a_rep_only": 4988,
+      "b_com_only": 3565,
+      "anchor_difference": -1423,
+      "r_prime_exact": 4436,
+      "c_prime_exact": 543,
+      "c_prime_envelope": 558,
+      "c_missing_comment": 226,
+      "k_missing_commit_pull_review": 2705,
+      "missing_issue": 106,
+      "missing_total": 3037,
+      "typed_upper": -18,
+      "typed_upper_envelope": -18,
+      "sampled_completions": 224,
+      "anchor_strict_single_majorities": 84,
+      "graphs_upper_negative": 64,
+      "graphs_upper_zero": 8,
+      "graphs_upper_positive": 28,
+      "graphs_envelope_differs": 3
+    },
+    "T": {
+      "population": 28324,
+      "anchor_empty": 803,
+      "anchor_single": 21131,
+      "anchor_multi": 6390,
+      "a_rep_only": 5032,
+      "b_com_only": 3339,
+      "anchor_difference": -1693,
+      "r_prime_exact": 4474,
+      "c_prime_exact": 695,
+      "c_prime_envelope": 710,
+      "c_missing_comment": 226,
+      "k_missing_commit_pull_review": 2705,
+      "missing_issue": 106,
+      "missing_total": 3037,
+      "typed_upper": -286,
+      "typed_upper_envelope": -286,
+      "sampled_completions": 224,
+      "anchor_strict_single_majorities": 85,
+      "graphs_upper_negative": 67,
+      "graphs_upper_zero": 9,
+      "graphs_upper_positive": 24,
+      "graphs_envelope_differs": 3
+    },
+    "P": {
+      "population": 28324,
+      "anchor_empty": 587,
+      "anchor_single": 21091,
+      "anchor_multi": 6646,
+      "a_rep_only": 4988,
+      "b_com_only": 3299,
+      "anchor_difference": -1689,
+      "r_prime_exact": 4436,
+      "c_prime_exact": 540,
+      "c_prime_envelope": 557,
+      "c_missing_comment": 226,
+      "k_missing_commit_pull_review": 2705,
+      "missing_issue": 106,
+      "missing_total": 3037,
+      "typed_upper": -286,
+      "typed_upper_envelope": -286,
+      "sampled_completions": 224,
+      "anchor_strict_single_majorities": 85,
+      "graphs_upper_negative": 67,
+      "graphs_upper_zero": 9,
+      "graphs_upper_positive": 24,
+      "graphs_envelope_differs": 4
+    }
+  },
+  "proof": "proof.md",
+  "account_possibilities": "exact per account, not jointly attainable claims",
+  "validation": "direct evaluator vs symbolic DNF at anchor and deterministic common completions"
+}

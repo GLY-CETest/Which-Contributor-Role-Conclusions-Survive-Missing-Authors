@@ -1,0 +1,86 @@
+{
+  "files": {
+    "CERTIFICATE_SCHEMA.md": {
+      "bytes": 5543,
+      "sha256": "184449f52dba786849234f6d65c724dab056fb8b76b4d78b45c7eb9fc7f6a582"
+    },
+    "README.md": {
+      "bytes": 5510,
+      "sha256": "01915b5930dbe4a3742cba7e069fd12ce46d8468bd3489a0b5e3c62da6b1d032"
+    },
+    "SEMANTIC_SCOPE.md": {
+      "bytes": 6550,
+      "sha256": "1f00b87e78e35ab5be396a99bbff793cc7a6afd82f67d7c25aba30c8af9cd88a"
+    },
+    "SOURCE_PROVENANCE.json": {
+      "bytes": 2782,
+      "sha256": "43e62434a3da5384a6d95dbd335859403042262b69629eeecd90b8172a6e3b14"
+    },
+    "build_r.py": {
+      "bytes": 14680,
+      "sha256": "2ac1ca4f65e079b7ac090a9ec239bbe0faff7439f441471c1e39a4c37050bca2"
+    },
+    "build_tp.py": {
+      "bytes": 22361,
+      "sha256": "1db16bd15cb3d874e2f962d0ebdf402a96b7f9dc49a180b183ae90696425544b"
+    },
+    "qa/ACCEPTANCE.json": {
+      "bytes": 7873,
+      "sha256": "983a38f27e7b0266bcc5178c8acf961a50e53f1ea16c4e475a8ea9eb53883075"
+    },
+    "qa/FIXTURE_RESULTS.json": {
+      "bytes": 3331,
+      "sha256": "615fc41052389db573c3d0bb373c44c6c023ccf7fce24c8ecbc588d61efedcb0"
+    },
+    "qa/INPUT_BASELINE.json": {
+      "bytes": 20733,
+      "sha256": "5a3a7582a6638c7bdab802bf58c248d0d1515b325739a9ad3b711528f4827784"
+    },
+    "qa/PRIOR_VERSION_PRESERVATION.json": {
+      "bytes": 879,
+      "sha256": "c1aeb787a718d0c97f8f7b84d6acadcc2247b74d33d7e40dd73602c40f408d61"
+    },
+    "qa/README.md": {
+      "bytes": 2648,
+      "sha256": "ad69a8c63808f5d799b895934463471b76908997e09ba99440f6a168eb42f6a6"
+    },
+    "qa/REGRESSION_OUTPUT_IDENTITIES.json": {
+      "bytes": 1700,
+      "sha256": "67f431f735076bf1222011a0dcba619e16390cfcb2511d8bb1216ae8f72c9c00"
+    },
+    "tests/GOLDEN_PAYLOAD_HASHES.json": {
+      "bytes": 1706,
+      "sha256": "3110a41557d380784c38a0c4e99e6b1935331c73504bf6aa63096d4c9bce15cb"
+    },
+    "tests/check_3dm_reduction.py": {
+      "bytes": 8856,
+      "sha256": "baa5f988ed0c829e4af264fb2c6103f95375b6a00e9659e880eb1d688cac6c9a"
+    },
+    "tests/check_r_bundles.py": {
+      "bytes": 10644,
+      "sha256": "2bbcbe993b7f169e41d6d3b02fb61310a09b0f05612b298a2ba837e530438e3c"
+    },
+    "tests/check_tp_bundles.py": {
+      "bytes": 11025,
+      "sha256": "dc6bd162315e1d9a520314e6895f06b6dda94744eacd092e00759b78a64995a2"
+    },
+    "tests/isolated_run.py": {
+      "bytes": 2635,
+      "sha256": "358eb166ba6344d5224668cd4fc7729bc77f693b8bcacc4a250b2e9d0a499974"
+    },
+    "tests/test_portability.py": {
+      "bytes": 17175,
+      "sha256": "4e45456ca222f996d9f4a64ba10336c66cea0100273a3b49d637c34764a836f1"
+    },
+    "verify_r.py": {
+      "bytes": 18233,
+      "sha256": "9b5c094089a2e52fc62b1c4612e6f1383f61da35f8e852a526ecd0e9f1fb2b0d"
+    },
+    "verify_tp.py": {
+      "bytes": 23984,
+      "sha256": "8eb8bdd10bcb0510e9feeac32e0e1bdd6e8bc53d2d2d2553a4fec1c6a350b126"
+    }
+  },
+  "schema_version": "bundle-endpoints-module-manifest-v1",
+  "scope": "Four standard-library endpoint programs, independent checks and portable documentation; excludes this manifest itself."
+}

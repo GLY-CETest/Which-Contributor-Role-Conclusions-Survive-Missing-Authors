@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "graphs": 100,
+  "individual_account_stage_masks_compared": 85104,
+  "errors": 0,
+  "seconds": 3.126749156999722,
+  "scope": "New reproduction check: pointwise comparison of actor-local Raw.evaluate and freshly generated object/edge ACCOUNT_ROLES. The preceding independent checker separately checks histograms and assignments; this additional check does not reinterpret historical logs.",
+  "inputs": {
+    "compare_masks.py": "ad5f367ad3522ad28501883c38dcb2b8fd853b789cd703dda033633729d0b2b8",
+    "independent_tight_budget.py": "65e293e847fa936db974c4a765dd653635930e97e17b3e53f4274794860f89b1",
+    "ACCOUNT_ROLES.json": "92122a2984ddbf9983ddcff80a36d6e0153e0d734dbd129377cae1aa80c9f2f8",
+    "CANONICAL_CONSTRUCTION.json": "37bde790422f2b70eb5abf40dee6392cfcd9306c0619fa14b0c9fb6892cb5e52"
+  }
+}

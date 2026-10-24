@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "229": 384
+    },
+    "counts": {
+      "cross": 8,
+      "margin": 31,
+      "multi": 24,
+      "nonempty": 79,
+      "population": 79,
+      "single": 55,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_21.json/endpoints/nonempty/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "229": 458
+    },
+    "counts": {
+      "cross": 9,
+      "margin": 28,
+      "multi": 25,
+      "nonempty": 78,
+      "population": 79,
+      "single": 53,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_21.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "sandoche/Darkmode.js"
+}

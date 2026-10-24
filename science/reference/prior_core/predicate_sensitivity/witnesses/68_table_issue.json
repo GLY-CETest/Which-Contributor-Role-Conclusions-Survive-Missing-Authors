@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "365": 580
+    },
+    "counts": {
+      "cross": 6,
+      "margin": 192,
+      "multi": 25,
+      "nonempty": 242,
+      "population": 250,
+      "single": 217,
+      "zero_profile": 8
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_68.json/endpoints/nonempty/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "365": 655
+    },
+    "counts": {
+      "cross": 7,
+      "margin": 189,
+      "multi": 26,
+      "nonempty": 241,
+      "population": 250,
+      "single": 215,
+      "zero_profile": 9
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_68.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "mysticatea/cpx"
+}

@@ -1,0 +1,62 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "1054": -1,
+      "402": -1,
+      "405": -1,
+      "792": -1,
+      "814": -1,
+      "834": -1,
+      "837": -1,
+      "841": -1,
+      "875": -1,
+      "880": -1,
+      "942": -1,
+      "944": -1,
+      "947": -1,
+      "972": -1
+    },
+    "counts": {
+      "cross": 39,
+      "margin": 55,
+      "multi": 73,
+      "nonempty": 201,
+      "population": 201,
+      "single": 128,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "1054": -1,
+      "402": -1,
+      "405": -1,
+      "792": 1226,
+      "814": 1227,
+      "834": -1,
+      "837": 1228,
+      "841": 1229,
+      "875": 1231,
+      "880": 1232,
+      "942": 1235,
+      "944": 1239,
+      "947": 1230,
+      "972": 1244
+    },
+    "counts": {
+      "cross": 48,
+      "margin": 35,
+      "multi": 83,
+      "nonempty": 201,
+      "population": 201,
+      "single": 118,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 1,
+    "source": "project_23.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "yeoman/update-notifier"
+}

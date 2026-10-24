@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "manifest_sha256": "cd65f54f7c8b59c29b6f02282ba6bddeb9a7b8ebc86c995ce6a1c5b85ba36872",
+      "verified_file_count": 8,
+      "version_group": "R_frozen_derivation"
+    },
+    {
+      "manifest_sha256": "c64b4d70cf4fb3702000aa76acc206b28596c9dad2a3302e23ddbc89a390ed7c",
+      "verified_file_count": 13,
+      "version_group": "R_result_manifest"
+    },
+    {
+      "manifest_sha256": "fe9d74eadbd525951271274f47191596fd9e248227d378754172d575b6758f5c",
+      "verified_file_count": 9,
+      "version_group": "TP_frozen_derivation"
+    },
+    {
+      "manifest_sha256": "d1151e94238acd7b10b763fc2a5fce270c1a3429e4f6f3d47314b592da150984",
+      "verified_file_count": 26,
+      "version_group": "TP_result_manifest"
+    }
+  ],
+  "status": "Prior research scripts, frozen derivations and result files were unchanged. They are not runtime dependencies."
+}

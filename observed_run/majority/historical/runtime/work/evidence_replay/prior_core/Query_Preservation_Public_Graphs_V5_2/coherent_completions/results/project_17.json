@@ -1,0 +1,196 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        384,
+        392
+      ],
+      "exact": false,
+      "attained_min": 384,
+      "attained_max": 384
+    },
+    "single": {
+      "range": [
+        308,
+        324
+      ],
+      "exact": false,
+      "attained_min": 316,
+      "attained_max": 316
+    },
+    "multi": {
+      "range": [
+        68,
+        76
+      ],
+      "exact": false,
+      "attained_min": 68,
+      "attained_max": 68
+    },
+    "coding_and_noncoding": {
+      "range": [
+        10,
+        18
+      ],
+      "exact": false,
+      "attained_min": 10,
+      "attained_max": 10
+    },
+    "single_minus_multi": {
+      "range": [
+        232,
+        256
+      ],
+      "exact": false,
+      "attained_min": 248,
+      "attained_max": 248
+    },
+    "retained_multi": {
+      "range": [
+        68,
+        68
+      ],
+      "exact": false,
+      "attained_min": 68,
+      "attained_max": 68
+    },
+    "new_multi": {
+      "range": [
+        0,
+        8
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 0
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        10,
+        10
+      ],
+      "exact": false,
+      "attained_min": 10,
+      "attained_max": 10
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        8
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 0
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "89": -1,
+        "193": -1,
+        "195": -1,
+        "266": -1,
+        "340": -1,
+        "343": -1,
+        "345": -1,
+        "662": -1
+      },
+      "endpoint_values": {
+        "nonempty": 384,
+        "single": 316,
+        "multi": 68,
+        "coding_and_noncoding": 10,
+        "single_minus_multi": 248,
+        "retained_multi": 68,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 10,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "89": -1,
+        "193": -1,
+        "195": -1,
+        "266": -1,
+        "340": -1,
+        "343": -1,
+        "345": -1,
+        "662": -1
+      },
+      "endpoint_values": {
+        "nonempty": 384,
+        "single": 316,
+        "multi": 68,
+        "coding_and_noncoding": 10,
+        "single_minus_multi": 248,
+        "retained_multi": 68,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 10,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "sindresorhus/electron-store",
+  "source_inventory": {
+    "source_path": "inputs/graphs/17__sindresorhus__electron-store__graph.json",
+    "source_sha256": "9819e19121059cb9495d8b05e0108f31105f330ca73439ff05540f0238d6f720",
+    "users": 397,
+    "baseline_counts": {
+      "nonempty": 384,
+      "single": 316,
+      "multi": 68,
+      "coding_and_noncoding": 10
+    },
+    "missing_author_nodes": 8,
+    "missing_types": {
+      "COMMENT": 7,
+      "ISSUE": 1
+    },
+    "missing_comparison_objects": 2,
+    "comparison_types": {
+      "COMMENT": 1,
+      "ISSUE": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 1
+  },
+  "baseline": {
+    "nonempty": 384,
+    "single": 316,
+    "multi": 68,
+    "coding_and_noncoding": 10,
+    "single_minus_multi": 248,
+    "retained_multi": 68,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 10,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 4,
+    "generic_role_mask_classes": 20,
+    "retained_representative_accounts": 81,
+    "original_accounts": 397,
+    "missing_objects": 8
+  },
+  "quotient_assignments": "2044140858654976",
+  "elapsed_seconds": 0.005,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      232,
+      256
+    ],
+    "range_exact": false,
+    "attained_margin_min": 248,
+    "attained_margin_max": 248
+  }
+}

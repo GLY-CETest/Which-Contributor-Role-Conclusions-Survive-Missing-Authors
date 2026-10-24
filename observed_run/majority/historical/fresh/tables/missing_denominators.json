@@ -1,0 +1,36 @@
+{
+  "by_type": {
+    "COMMENT": {
+      "eligible": 89484,
+      "missing": 226,
+      "missing_percent": 0.2525591167136024
+    },
+    "COMMIT": {
+      "eligible": 38502,
+      "missing": 2668,
+      "missing_percent": 6.929510155316607
+    },
+    "ISSUE": {
+      "eligible": 13941,
+      "missing": 106,
+      "missing_percent": 0.7603471773904311
+    },
+    "PULL": {
+      "eligible": 12312,
+      "missing": 18,
+      "missing_percent": 0.14619883040935672
+    },
+    "REVIEW": {
+      "eligible": 15567,
+      "missing": 19,
+      "missing_percent": 0.12205306096229203
+    }
+  },
+  "dangling_only_authorship_nodes": 0,
+  "definition": "Present COMMIT/COMMENT/ISSUE/PULL/REVIEW nodes; missing iff no raw incoming AUTHORS edge before dangling-edge filtering. Counts are graph-object instances.",
+  "eligible_total": 169806,
+  "graphs": 100,
+  "graphs_with_missing": 56,
+  "missing_percent": 1.7885115955855506,
+  "missing_total": 3037
+}

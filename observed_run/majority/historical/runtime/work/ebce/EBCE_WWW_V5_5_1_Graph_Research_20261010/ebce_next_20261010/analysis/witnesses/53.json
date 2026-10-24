@@ -1,0 +1,20 @@
+{
+  "project": "75lb/command-line-args",
+  "source_sha256": "63463081ae387aa3ef7eb39bf3117c185b0dc10084666a597e870f6d1f2a7852",
+  "minimum_candidate": {
+    "719": -1
+  },
+  "maximum_candidate": {
+    "719": -1
+  },
+  "minimum_stats": {
+    "Q": 81,
+    "N": 97,
+    "U": 97
+  },
+  "maximum_stats": {
+    "Q": 81,
+    "N": 97,
+    "U": 97
+  }
+}

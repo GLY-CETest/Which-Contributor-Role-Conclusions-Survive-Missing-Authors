@@ -1,0 +1,213 @@
+[
+  {
+    "D0": 24,
+    "anchor_counts": {
+      "cross": 31,
+      "margin": 24,
+      "multi": 60,
+      "nonempty": 144,
+      "population": 148,
+      "single": 84,
+      "zero_profile": 4
+    },
+    "anchor_nonempty_denominator": 144,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 41,
+      "margin": 0,
+      "multi": 72,
+      "nonempty": 144,
+      "population": 148,
+      "single": 72,
+      "zero_profile": 4
+    },
+    "attained_nonempty_denominator": 144,
+    "budget": 12,
+    "budget_status": "certified_global_minimum",
+    "changed_accounts": 12,
+    "changed_role_transitions": {
+      "cheerleader -> merger+cheerleader": 1,
+      "commenter -> merger+commenter": 1,
+      "commenter -> reviewer+commenter": 3,
+      "developer -> developer+reviewer": 2,
+      "reporter -> reporter+merger": 1,
+      "reporter -> reporter+reviewer": 4
+    },
+    "distinct_receiving_accounts": 12,
+    "index": 46,
+    "internal_object_types": {
+      "COMMIT": 3,
+      "REVIEW": 9
+    },
+    "lower_bound_ceil_D0_over_2": 12,
+    "model": "T",
+    "multi_change": 12,
+    "new_direct_role_types": {
+      "merger": 3,
+      "reviewer": 9
+    },
+    "new_status": "both_attained",
+    "nonempty_denominator_change": 0,
+    "old_status": "unknown",
+    "roles_removed_instances": 0,
+    "single_change": -12,
+    "single_to_multi_accounts": 12,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 25,
+    "anchor_counts": {
+      "cross": 33,
+      "margin": 25,
+      "multi": 61,
+      "nonempty": 147,
+      "population": 148,
+      "single": 86,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 147,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 44,
+      "margin": -1,
+      "multi": 74,
+      "nonempty": 147,
+      "population": 148,
+      "single": 73,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 147,
+    "budget": 13,
+    "budget_status": "certified_global_minimum",
+    "changed_accounts": 13,
+    "changed_role_transitions": {
+      "cheerleader -> merger+cheerleader": 1,
+      "commenter -> merger+commenter": 1,
+      "commenter -> reviewer+commenter": 4,
+      "developer -> developer+reviewer": 2,
+      "reporter -> reporter+merger": 1,
+      "reporter -> reporter+reviewer": 4
+    },
+    "distinct_receiving_accounts": 13,
+    "index": 46,
+    "internal_object_types": {
+      "COMMIT": 3,
+      "REVIEW": 10
+    },
+    "lower_bound_ceil_D0_over_2": 13,
+    "model": "P",
+    "multi_change": 13,
+    "new_direct_role_types": {
+      "merger": 3,
+      "reviewer": 10
+    },
+    "new_status": "both_attained",
+    "nonempty_denominator_change": 0,
+    "old_status": "unknown",
+    "roles_removed_instances": 0,
+    "single_change": -13,
+    "single_to_multi_accounts": 13,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 4,
+    "anchor_counts": {
+      "cross": 2,
+      "margin": 4,
+      "multi": 4,
+      "nonempty": 12,
+      "population": 12,
+      "single": 8,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 12,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 3,
+      "margin": 0,
+      "multi": 6,
+      "nonempty": 12,
+      "population": 12,
+      "single": 6,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 12,
+    "budget": 2,
+    "budget_status": "certified_global_minimum",
+    "changed_accounts": 2,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 1,
+      "reviewer -> developer+reviewer": 1
+    },
+    "distinct_receiving_accounts": 2,
+    "index": 85,
+    "internal_object_types": {
+      "COMMIT": 2
+    },
+    "lower_bound_ceil_D0_over_2": 2,
+    "model": "T",
+    "multi_change": 2,
+    "new_direct_role_types": {
+      "developer": 2
+    },
+    "new_status": "both_attained",
+    "nonempty_denominator_change": 0,
+    "old_status": "unknown",
+    "roles_removed_instances": 0,
+    "single_change": -2,
+    "single_to_multi_accounts": 2,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 2,
+    "anchor_counts": {
+      "cross": 3,
+      "margin": 2,
+      "multi": 5,
+      "nonempty": 12,
+      "population": 12,
+      "single": 7,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 12,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 3,
+      "margin": 0,
+      "multi": 6,
+      "nonempty": 12,
+      "population": 12,
+      "single": 6,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 12,
+    "budget": 1,
+    "budget_status": "certified_global_minimum",
+    "changed_accounts": 1,
+    "changed_role_transitions": {
+      "reviewer -> developer+reviewer": 1
+    },
+    "distinct_receiving_accounts": 1,
+    "index": 85,
+    "internal_object_types": {
+      "COMMIT": 1
+    },
+    "lower_bound_ceil_D0_over_2": 1,
+    "model": "P",
+    "multi_change": 1,
+    "new_direct_role_types": {
+      "developer": 1
+    },
+    "new_status": "both_attained",
+    "nonempty_denominator_change": 0,
+    "old_status": "unknown",
+    "roles_removed_instances": 0,
+    "single_change": -1,
+    "single_to_multi_accounts": 1,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  }
+]

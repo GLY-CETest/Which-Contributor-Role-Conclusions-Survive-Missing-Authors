@@ -1,0 +1,406 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        147,
+        148
+      ],
+      "exact": false,
+      "attained_min": 147,
+      "attained_max": 147
+    },
+    "single": {
+      "range": [
+        38,
+        132
+      ],
+      "exact": false,
+      "attained_min": 72,
+      "attained_max": 85
+    },
+    "multi": {
+      "range": [
+        61,
+        109
+      ],
+      "exact": false,
+      "attained_min": 62,
+      "attained_max": 75
+    },
+    "coding_and_noncoding": {
+      "range": [
+        31,
+        79
+      ],
+      "exact": false,
+      "attained_min": 32,
+      "attained_max": 43
+    },
+    "single_minus_multi": {
+      "range": [
+        -71,
+        26
+      ],
+      "exact": false,
+      "attained_min": -3,
+      "attained_max": 23
+    },
+    "retained_multi": {
+      "range": [
+        61,
+        62
+      ],
+      "exact": false,
+      "attained_min": 62,
+      "attained_max": 62
+    },
+    "new_multi": {
+      "range": [
+        0,
+        47
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 13
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        31,
+        32
+      ],
+      "exact": false,
+      "attained_min": 32,
+      "attained_max": 32
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        47
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 11
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "341": -1,
+        "343": -1,
+        "345": -1,
+        "347": -1,
+        "348": -1,
+        "350": -1,
+        "351": -1,
+        "353": -1,
+        "355": -1,
+        "357": -1,
+        "359": -1,
+        "362": -1,
+        "365": -1,
+        "366": -1,
+        "368": -1,
+        "370": -1,
+        "376": -1,
+        "378": -1,
+        "382": -1,
+        "384": -1,
+        "655": -1,
+        "658": -1,
+        "660": -1,
+        "664": -1,
+        "665": -1,
+        "667": -1,
+        "672": -1,
+        "673": -1,
+        "676": -1,
+        "681": -1,
+        "1007": -1,
+        "1024": -1,
+        "1080": -1,
+        "1213": -1,
+        "1214": -1,
+        "1215": -1,
+        "1216": -1,
+        "1325": -1,
+        "1328": -1,
+        "1330": -1,
+        "1334": -1,
+        "1335": -1,
+        "1337": -1,
+        "1342": -1,
+        "1343": -1,
+        "1346": -1,
+        "1349": -1
+      },
+      "endpoint_values": {
+        "nonempty": 147,
+        "single": 85,
+        "multi": 62,
+        "coding_and_noncoding": 32,
+        "single_minus_multi": 23,
+        "retained_multi": 62,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 32,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "341": -1,
+        "343": -1,
+        "345": -1,
+        "347": -1,
+        "348": -1,
+        "350": -1,
+        "351": -1,
+        "353": -1,
+        "355": -1,
+        "357": -1,
+        "359": -1,
+        "362": -1,
+        "365": -1,
+        "366": -1,
+        "368": -1,
+        "370": -1,
+        "376": -1,
+        "378": -1,
+        "382": -1,
+        "384": -1,
+        "655": -1,
+        "658": -1,
+        "660": -1,
+        "664": -1,
+        "665": -1,
+        "667": -1,
+        "672": -1,
+        "673": -1,
+        "676": -1,
+        "681": -1,
+        "1007": 1564,
+        "1024": 1565,
+        "1080": 1566,
+        "1213": -1,
+        "1214": -1,
+        "1215": -1,
+        "1216": -1,
+        "1325": 1567,
+        "1328": 1570,
+        "1330": 1571,
+        "1334": 1572,
+        "1335": 1574,
+        "1337": 1575,
+        "1342": 1576,
+        "1343": 1580,
+        "1346": 1581,
+        "1349": 1582
+      },
+      "endpoint_values": {
+        "nonempty": 147,
+        "single": 72,
+        "multi": 75,
+        "coding_and_noncoding": 43,
+        "single_minus_multi": -3,
+        "retained_multi": 62,
+        "new_multi": 13,
+        "retained_coding_and_noncoding": 32,
+        "new_coding_and_noncoding": 11
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 1564,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "reporter",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 1565,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "merger",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1566,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "merger",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1567,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "reporter",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 1570,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 1571,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "reviewer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1572,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "reporter",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 1574,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "reviewer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1575,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 1576,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "reviewer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1580,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "reporter",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 1581,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "reviewer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1582,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "reporter",
+            "reviewer"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "sindresorhus/conf",
+  "source_inventory": {
+    "source_path": "inputs/graphs/46__sindresorhus__conf__graph.json",
+    "source_sha256": "9d3bac30be279334e026428d40e4e49fab292a4c4991e21388e88200d48c47c6",
+    "users": 148,
+    "baseline_counts": {
+      "nonempty": 147,
+      "single": 85,
+      "multi": 62,
+      "coding_and_noncoding": 32
+    },
+    "missing_author_nodes": 47,
+    "missing_types": {
+      "COMMENT": 30,
+      "COMMIT": 3,
+      "PULL": 4,
+      "REVIEW": 10
+    },
+    "missing_comparison_objects": 4,
+    "comparison_types": {
+      "PULL": 4
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 30
+  },
+  "baseline": {
+    "nonempty": 147,
+    "single": 85,
+    "multi": 62,
+    "coding_and_noncoding": 32,
+    "single_minus_multi": 23,
+    "retained_multi": 62,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 32,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 3,
+    "generic_role_mask_classes": 27,
+    "retained_representative_accounts": 148,
+    "original_accounts": 148,
+    "missing_objects": 47
+  },
+  "quotient_assignments": "1379604541600142110948271095058282582514208067679812081302969299074238342604606460148461900015857559549",
+  "elapsed_seconds": 0.0047,
+  "majority_classification": {
+    "status": "both_majority_answers_attained",
+    "sound_margin_range": [
+      -71,
+      26
+    ],
+    "range_exact": false,
+    "attained_margin_min": -3,
+    "attained_margin_max": 23
+  }
+}

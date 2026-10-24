@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "test_script_sha256": "c11f5f7d92ed7e6c4d7e8aada17f52d9195915c9d207d0751d5bed2aafd06e60",
+  "verifier_sha256": "65729e181750b60fc6c73033a16996403254199eca4fe62f316bbacf11f9ec7f",
+  "tests": 17,
+  "isolated_python": true,
+  "baseline_verified": true,
+  "baseline_certificate_sha256": "981bd79aaa9d79613de104dc2b81814738d7a270fb20c0d1a4ec169292ec359d",
+  "baseline_summary_sha256": "58f4baf75020415866929654ae9dd9322f496d991ba2a9a7b00d788bbfc9b12c",
+  "baseline_certificate_unchanged": true,
+  "input_manifest_unchanged": true,
+  "all_103_pinned_inputs_unchanged": true,
+  "rows": [
+    {
+      "case": "resource_pool",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: resource pools mismatch"
+    },
+    {
+      "case": "departure_candidates",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: departure candidates mismatch"
+    },
+    {
+      "case": "all6_demand",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: all6 necessary candidates mismatch"
+    },
+    {
+      "case": "capacity_bound",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: 31 resource subset bounds mismatch"
+    },
+    {
+      "case": "selected_charged",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: selected charged accounts mismatch"
+    },
+    {
+      "case": "singleton_edge_omission",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: complete positive singleton edge set mismatch"
+    },
+    {
+      "case": "matching_account_reuse",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: matching reuses an account"
+    },
+    {
+      "case": "cover_omission",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: vertex cover misses a positive singleton edge"
+    },
+    {
+      "case": "complete_assignment",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: complete assignment differs from matching"
+    },
+    {
+      "case": "attained_histogram",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: full-replay attained histogram mismatch"
+    },
+    {
+      "case": "summary_upper",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: SUMMARY.json differs from independently recomputed values"
+    },
+    {
+      "case": "json_duplicate_key",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: duplicate JSON key: schema_version"
+    },
+    {
+      "case": "bool_instead_of_integer",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: certificate metadata/producer identity mismatch"
+    },
+    {
+      "case": "output_inside_package",
+      "returncode": 2,
+      "new_output_created": false,
+      "stderr": "VERIFICATION FAILED: --out must be outside the input package"
+    },
+    {
+      "case": "output_inside_certificate",
+      "returncode": 2,
+      "new_output_created": false,
+      "stderr": "VERIFICATION FAILED: --out must not overlap the certificate directory"
+    },
+    {
+      "case": "output_exists",
+      "returncode": 2,
+      "new_output_created": false,
+      "stderr": "VERIFICATION FAILED: --out must not exist"
+    },
+    {
+      "case": "input_manifest_tamper",
+      "returncode": 2,
+      "successful_output_exists": false,
+      "stderr": "VERIFICATION FAILED: input manifest SHA256 mismatch"
+    }
+  ]
+}

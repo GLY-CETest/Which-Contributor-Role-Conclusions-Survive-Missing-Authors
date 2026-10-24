@@ -1,0 +1,32 @@
+{
+  "project": "sindresorhus/grunt-php",
+  "source_sha256": "19121cd0a7a46a16272dbaaccf0a1814f084aca86e69bb5ddd89bd165da986f0",
+  "minimum_candidate": {
+    "322": 497,
+    "332": 498,
+    "348": 499,
+    "349": 500,
+    "370": 501,
+    "381": 502,
+    "459": -1
+  },
+  "maximum_candidate": {
+    "322": -1,
+    "332": -1,
+    "348": -1,
+    "349": -1,
+    "370": -1,
+    "381": -1,
+    "459": -1
+  },
+  "minimum_stats": {
+    "Q": 64,
+    "N": 90,
+    "U": 90
+  },
+  "maximum_stats": {
+    "Q": 70,
+    "N": 90,
+    "U": 90
+  }
+}

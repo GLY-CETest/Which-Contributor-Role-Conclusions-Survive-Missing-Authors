@@ -1,0 +1,16 @@
+{
+  "project": "mysticatea/eslint-plugin-node",
+  "source_sha256": "64f72e224d19929ec98630c20178e26416bf6c3236943b984276cfc40f3c0635",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 223,
+    "N": 271,
+    "U": 276
+  },
+  "maximum_stats": {
+    "Q": 223,
+    "N": 271,
+    "U": 276
+  }
+}

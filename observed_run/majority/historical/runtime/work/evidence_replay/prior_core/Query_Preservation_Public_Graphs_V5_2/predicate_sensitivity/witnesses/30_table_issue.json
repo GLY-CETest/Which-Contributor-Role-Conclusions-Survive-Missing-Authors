@@ -1,0 +1,40 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "272": -1,
+      "413": -1,
+      "451": -1
+    },
+    "counts": {
+      "cross": 0,
+      "margin": 9,
+      "multi": 4,
+      "nonempty": 17,
+      "population": 17,
+      "single": 13,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "272": -1,
+      "413": -1,
+      "451": -1
+    },
+    "counts": {
+      "cross": 0,
+      "margin": 9,
+      "multi": 4,
+      "nonempty": 17,
+      "population": 17,
+      "single": 13,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/pageres-cli"
+}

@@ -1,0 +1,2053 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        560,
+        591
+      ],
+      "exact": false,
+      "attained_min": 560,
+      "attained_max": 560
+    },
+    "single": {
+      "range": [
+        279,
+        591
+      ],
+      "exact": false,
+      "attained_min": 280,
+      "attained_max": 436
+    },
+    "multi": {
+      "range": [
+        124,
+        281
+      ],
+      "exact": false,
+      "attained_min": 124,
+      "attained_max": 280
+    },
+    "coding_and_noncoding": {
+      "range": [
+        36,
+        193
+      ],
+      "exact": false,
+      "attained_min": 36,
+      "attained_max": 185
+    },
+    "single_minus_multi": {
+      "range": [
+        -2,
+        343
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 312
+    },
+    "retained_multi": {
+      "range": [
+        124,
+        124
+      ],
+      "exact": false,
+      "attained_min": 124,
+      "attained_max": 124
+    },
+    "new_multi": {
+      "range": [
+        0,
+        157
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 156
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        36,
+        36
+      ],
+      "exact": false,
+      "attained_min": 36,
+      "attained_max": 36
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        157
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 149
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "1488": -1,
+        "2004": -1,
+        "2006": -1,
+        "2008": -1,
+        "2009": -1,
+        "2011": -1,
+        "2012": -1,
+        "2014": -1,
+        "2016": -1,
+        "2018": -1,
+        "2023": -1,
+        "2028": -1,
+        "2030": -1,
+        "2036": -1,
+        "2037": -1,
+        "2040": -1,
+        "2042": -1,
+        "2043": -1,
+        "2045": -1,
+        "2052": -1,
+        "2059": -1,
+        "2062": -1,
+        "2063": -1,
+        "2064": -1,
+        "2067": -1,
+        "2068": -1,
+        "2071": -1,
+        "2078": -1,
+        "2080": -1,
+        "2083": -1,
+        "2095": -1,
+        "2096": -1,
+        "2100": -1,
+        "2101": -1,
+        "2105": -1,
+        "2119": -1,
+        "2122": -1,
+        "2126": -1,
+        "2132": -1,
+        "2134": -1,
+        "2139": -1,
+        "2150": -1,
+        "2153": -1,
+        "2154": -1,
+        "2156": -1,
+        "2159": -1,
+        "2167": -1,
+        "2169": -1,
+        "2170": -1,
+        "2174": -1,
+        "2176": -1,
+        "2177": -1,
+        "2178": -1,
+        "2181": -1,
+        "2186": -1,
+        "2187": -1,
+        "2188": -1,
+        "2190": -1,
+        "2193": -1,
+        "2194": -1,
+        "2198": -1,
+        "2202": -1,
+        "2209": -1,
+        "2212": -1,
+        "2215": -1,
+        "2224": -1,
+        "2227": -1,
+        "2229": -1,
+        "2230": -1,
+        "2240": -1,
+        "2246": -1,
+        "2251": -1,
+        "2255": -1,
+        "2257": -1,
+        "2270": -1,
+        "2279": -1,
+        "2281": -1,
+        "2282": -1,
+        "2284": -1,
+        "2290": -1,
+        "2294": -1,
+        "2297": -1,
+        "2298": -1,
+        "2301": -1,
+        "2305": -1,
+        "2311": -1,
+        "2322": -1,
+        "2328": -1,
+        "2329": -1,
+        "2330": -1,
+        "2336": -1,
+        "2338": -1,
+        "2342": -1,
+        "2343": -1,
+        "2344": -1,
+        "2346": -1,
+        "2347": -1,
+        "2352": -1,
+        "2357": -1,
+        "2361": -1,
+        "2365": -1,
+        "2368": -1,
+        "2374": -1,
+        "2377": -1,
+        "2379": -1,
+        "2387": -1,
+        "2397": -1,
+        "2401": -1,
+        "2411": -1,
+        "2413": -1,
+        "2414": -1,
+        "2419": -1,
+        "2431": -1,
+        "2432": -1,
+        "2439": -1,
+        "2441": -1,
+        "2465": -1,
+        "2467": -1,
+        "2473": -1,
+        "2486": -1,
+        "2491": -1,
+        "2494": -1,
+        "2497": -1,
+        "2507": -1,
+        "2511": -1,
+        "2512": -1,
+        "2514": -1,
+        "2515": -1,
+        "2519": -1,
+        "2530": -1,
+        "2531": -1,
+        "2535": -1,
+        "2540": -1,
+        "2542": -1,
+        "2543": -1,
+        "2544": -1,
+        "2545": -1,
+        "2550": -1,
+        "2551": -1,
+        "2553": -1,
+        "2571": -1,
+        "2579": -1,
+        "2580": -1,
+        "2581": -1,
+        "2584": -1,
+        "2586": -1,
+        "2588": -1,
+        "2596": -1,
+        "2598": -1,
+        "2599": -1,
+        "2602": -1,
+        "2605": -1,
+        "2608": -1,
+        "2613": -1,
+        "2617": -1,
+        "2622": -1,
+        "2822": -1
+      },
+      "endpoint_values": {
+        "nonempty": 560,
+        "single": 436,
+        "multi": 124,
+        "coding_and_noncoding": 36,
+        "single_minus_multi": 312,
+        "retained_multi": 124,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 36,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "1488": -1,
+        "2004": 3453,
+        "2006": 3454,
+        "2008": 3456,
+        "2009": 3457,
+        "2011": 3458,
+        "2012": 3459,
+        "2014": 3460,
+        "2016": 3461,
+        "2018": 3462,
+        "2023": 3463,
+        "2028": 3465,
+        "2030": 3466,
+        "2036": 3467,
+        "2037": 3469,
+        "2040": 3470,
+        "2042": 3471,
+        "2043": 3472,
+        "2045": 3473,
+        "2052": 3475,
+        "2059": 3476,
+        "2062": 3478,
+        "2063": 3479,
+        "2064": 3480,
+        "2067": 3482,
+        "2068": 3485,
+        "2071": 3486,
+        "2078": 3487,
+        "2080": 3488,
+        "2083": 3489,
+        "2095": 3491,
+        "2096": 3492,
+        "2100": 3493,
+        "2101": 3494,
+        "2105": 3495,
+        "2119": 3497,
+        "2122": 3499,
+        "2126": 3501,
+        "2132": 3503,
+        "2134": 3504,
+        "2139": 3464,
+        "2150": 3505,
+        "2153": 3506,
+        "2154": 3507,
+        "2156": 3509,
+        "2159": 3510,
+        "2167": 3513,
+        "2169": 3514,
+        "2170": 3515,
+        "2174": 3516,
+        "2176": 3518,
+        "2177": 3519,
+        "2178": 3520,
+        "2181": 3524,
+        "2186": 3525,
+        "2187": 3526,
+        "2188": 3528,
+        "2190": 3531,
+        "2193": 3532,
+        "2194": 3533,
+        "2198": 3534,
+        "2202": 3543,
+        "2209": 3544,
+        "2212": 3545,
+        "2215": 3546,
+        "2224": 3547,
+        "2227": 3548,
+        "2229": 3502,
+        "2230": 3549,
+        "2240": 3550,
+        "2246": 3551,
+        "2251": 3552,
+        "2255": 3553,
+        "2257": 3508,
+        "2270": 3554,
+        "2279": 3556,
+        "2281": 3558,
+        "2282": 3559,
+        "2284": 3561,
+        "2290": 3562,
+        "2294": 3563,
+        "2297": 3564,
+        "2298": 3566,
+        "2301": 3567,
+        "2305": 3568,
+        "2311": 3569,
+        "2322": 3571,
+        "2328": 3573,
+        "2329": 3576,
+        "2330": 3577,
+        "2336": 3578,
+        "2338": 3511,
+        "2342": 3579,
+        "2343": 3582,
+        "2344": 3584,
+        "2346": 3585,
+        "2347": 3586,
+        "2352": 3591,
+        "2357": 3593,
+        "2361": 3594,
+        "2365": 3595,
+        "2368": 3596,
+        "2374": 3597,
+        "2377": 3598,
+        "2379": 3599,
+        "2387": 3601,
+        "2397": 3602,
+        "2401": 3603,
+        "2411": 3604,
+        "2413": 3607,
+        "2414": 3608,
+        "2419": 3610,
+        "2431": 3611,
+        "2432": 3615,
+        "2439": 3617,
+        "2441": 3618,
+        "2465": 3619,
+        "2467": 3620,
+        "2473": 3621,
+        "2486": 3622,
+        "2491": 3625,
+        "2494": 3626,
+        "2497": 3628,
+        "2507": 3629,
+        "2511": 3630,
+        "2512": 3631,
+        "2514": 3632,
+        "2515": 3633,
+        "2519": 3634,
+        "2530": 3635,
+        "2531": 3636,
+        "2535": 3637,
+        "2540": 3638,
+        "2542": 3639,
+        "2543": 3640,
+        "2544": 3641,
+        "2545": 3642,
+        "2550": 3644,
+        "2551": 3645,
+        "2553": 3647,
+        "2571": 3648,
+        "2579": 3650,
+        "2580": 3651,
+        "2581": 3652,
+        "2584": 3654,
+        "2586": 3655,
+        "2588": 3656,
+        "2596": 3658,
+        "2598": 3659,
+        "2599": 3660,
+        "2602": 3661,
+        "2605": 3664,
+        "2608": 3665,
+        "2613": 3512,
+        "2617": 3667,
+        "2622": 3668,
+        "2822": 3643
+      },
+      "endpoint_values": {
+        "nonempty": 560,
+        "single": 280,
+        "multi": 280,
+        "coding_and_noncoding": 185,
+        "single_minus_multi": 0,
+        "retained_multi": 124,
+        "new_multi": 156,
+        "retained_coding_and_noncoding": 36,
+        "new_coding_and_noncoding": 149
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 3453,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3454,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3456,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3457,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3458,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3459,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3460,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3461,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3462,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3463,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3464,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 3465,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3466,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3467,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3469,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3470,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3471,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3472,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3473,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3475,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3476,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3478,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3479,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3480,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3482,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3485,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3486,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3487,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3488,
+          "before": [
+            "reviewer"
+          ],
+          "after": [
+            "developer",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 3489,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3491,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3492,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3493,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3494,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3495,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3497,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3499,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3501,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3502,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 3503,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3504,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3505,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3506,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3507,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3508,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 3509,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3510,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3511,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 3512,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "merger"
+          ]
+        },
+        {
+          "actor_index": 3513,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3514,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3515,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3516,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3518,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3519,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3520,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3524,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3525,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3526,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3528,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3531,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3532,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3533,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3534,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3543,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3544,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3545,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3546,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3547,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3548,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3549,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3550,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3551,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3552,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3553,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3554,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3556,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3558,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3559,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3561,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3562,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3563,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3564,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3566,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3567,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3568,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3569,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3571,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3573,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3576,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3577,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3578,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3579,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3582,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3584,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3585,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3586,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3591,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3593,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3594,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3595,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3596,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3597,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3598,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3599,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3601,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3602,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3603,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3604,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3607,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3608,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3610,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3611,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3615,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3617,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3618,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3619,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3620,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3621,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3622,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3625,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3626,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3628,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3629,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3630,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3631,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3632,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3633,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3634,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3635,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3636,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3637,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3638,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3639,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3640,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3641,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3642,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3643,
+          "before": [
+            "developer"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3644,
+          "before": [
+            "reviewer"
+          ],
+          "after": [
+            "developer",
+            "reviewer"
+          ]
+        },
+        {
+          "actor_index": 3645,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3647,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3648,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3650,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3651,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3652,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3654,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 3655,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3656,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3658,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3659,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3660,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3661,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3664,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3665,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 3667,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 3668,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "cloudinary/cloudinary_npm",
+  "source_inventory": {
+    "source_path": "inputs/graphs/66__cloudinary__cloudinary_npm__graph.json",
+    "source_sha256": "de12b600ab396d9546906302280c79fb778b2fd1c0d1f30262894ec56ee3d908",
+    "users": 591,
+    "baseline_counts": {
+      "nonempty": 560,
+      "single": 436,
+      "multi": 124,
+      "coding_and_noncoding": 36
+    },
+    "missing_author_nodes": 157,
+    "missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 1
+  },
+  "baseline": {
+    "nonempty": 560,
+    "single": 436,
+    "multi": 124,
+    "coding_and_noncoding": 36,
+    "single_minus_multi": 312,
+    "retained_multi": 124,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 36,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 0,
+    "generic_role_mask_classes": 28,
+    "retained_representative_accounts": 536,
+    "original_accounts": 591,
+    "missing_objects": 157
+  },
+  "quotient_assignments": "403610870688146714829970424060214320835915650024416437089001593106791382022282442165304851074812765666821204171779036994769112291977970513408159215031708570550403859461391283630296328741426365503894457153143329825254817171251844088945806465347978963166404929311552926960557855708306551039700727138182219238890247505696898080544712124532189234052308365007574787521371893007012427438221894089598364921492174659732943056380918914617",
+  "elapsed_seconds": 0.0134,
+  "majority_classification": {
+    "status": "both_majority_answers_attained",
+    "sound_margin_range": [
+      -2,
+      343
+    ],
+    "range_exact": false,
+    "attained_margin_min": 0,
+    "attained_margin_max": 312
+  }
+}

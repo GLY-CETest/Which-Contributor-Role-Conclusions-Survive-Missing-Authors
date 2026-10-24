@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 3,
+      "margin": 14,
+      "multi": 6,
+      "nonempty": 26,
+      "population": 26,
+      "single": 20,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 3,
+      "margin": 14,
+      "multi": 6,
+      "nonempty": 26,
+      "population": 26,
+      "single": 20,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "waud/waud"
+}

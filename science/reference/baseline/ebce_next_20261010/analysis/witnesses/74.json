@@ -1,0 +1,20 @@
+{
+  "project": "kenshinji/yddict",
+  "source_sha256": "2d47bae9455a3e44672ce5393f558c9a9c10e2ae9dc61ff7516c34c8161a2ac8",
+  "minimum_candidate": {
+    "222": 279
+  },
+  "maximum_candidate": {
+    "222": -1
+  },
+  "minimum_stats": {
+    "Q": 6,
+    "N": 18,
+    "U": 18
+  },
+  "maximum_stats": {
+    "Q": 7,
+    "N": 18,
+    "U": 18
+  }
+}

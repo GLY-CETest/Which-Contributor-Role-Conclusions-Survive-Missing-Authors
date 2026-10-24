@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "started_utc": "2026-10-23T05:14:14.549843+00:00",
+  "commands": [
+    [
+      "PYTHON",
+      "PACKAGE_ROOT/science/reproduce_graph_only.py",
+      "--out",
+      "RUN_ROOT/majority/historical",
+      "--figures"
+    ],
+    [
+      "PYTHON",
+      "PACKAGE_ROOT/science/code/replay_injective_current.py",
+      "--package",
+      "PACKAGE_ROOT/science",
+      "--legacy-run",
+      "RUN_ROOT/majority/historical",
+      "--out",
+      "RUN_ROOT/majority/current"
+    ],
+    [
+      "PYTHON",
+      "PACKAGE_ROOT/science/figures/plot_minimum_budgets_current.py",
+      "--rows",
+      "RUN_ROOT/majority/current/CURRENT_MINIMUM_BUDGETS_44.json",
+      "--out",
+      "RUN_ROOT/majority/current/figures"
+    ]
+  ],
+  "steps": [
+    {
+      "command": [
+        "PYTHON",
+        "PACKAGE_ROOT/science/reproduce_graph_only.py",
+        "--out",
+        "RUN_ROOT/majority/historical",
+        "--figures"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "PYTHON",
+        "PACKAGE_ROOT/science/code/replay_injective_current.py",
+        "--package",
+        "PACKAGE_ROOT/science",
+        "--legacy-run",
+        "RUN_ROOT/majority/historical",
+        "--out",
+        "RUN_ROOT/majority/current"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "PYTHON",
+        "PACKAGE_ROOT/science/figures/plot_minimum_budgets_current.py",
+        "--rows",
+        "RUN_ROOT/majority/current/CURRENT_MINIMUM_BUDGETS_44.json",
+        "--out",
+        "RUN_ROOT/majority/current/figures"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "reference_files_unchanged": true,
+  "completed_utc": "2026-10-23T05:17:35.912307+00:00"
+}

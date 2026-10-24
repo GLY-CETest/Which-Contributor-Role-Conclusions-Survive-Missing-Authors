@@ -1,0 +1,52 @@
+\section{An Inspectable Top-Three Certificate}\label{app:rank-certificate}
+Equation~\ref{eq:rankbound} gives the following safe CHE/REP separations, not sharp endpoints.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Model & CHE & REP & Loss cap & Lower gap\\\midrule
+R & 11,759 & 4,988 & 1,395 & 5,376\\
+T & 11,913 & 5,032 & 1,405 & 5,476\\
+P & 11,759 & 4,988 & 1,395 & 5,376\\
+\bottomrule\end{tabular}\end{center}
+
+COM cannot become COM--CHE because CHE cannot be acquired. Each graph's loss cap is the smaller of its missing-object count and envelope-compatible unit-gain accounts. Table~\ref{tab:weakest-decomposition} sums project caps; resources never cross graphs.
+
+
+
+The table separates object-limited losses from ngx-meta's account-limited loss. Across only the 56 missing-author graphs, the R/T/P lower gaps are 24/7/26; complete graphs add 144/131/133. Separate raw-graph evaluation checks every model; R certificates do not transfer silently to T/P.
+
+\subsection{Typed object supply for reporter-only versus commenter-only}\label{app:typed-supply}
+Using Equation~\ref{eq:typed}'s notation, successive per-graph restrictions give these pooled bounds:
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Model & Envelope & No Issue gain & Typed supply\\\midrule
+R & 89 & 15 & $-18$\\
+T & $-171$ & $-250$ & $-286$\\
+P & $-179$ & $-253$ & $-286$\\\bottomrule
+\end{tabular}
+\end{center}
+Typed supply closes R's REP/COM ordering; the exact analysis attains its bound. For T/P, let $c_I,c_L$ count missing Issue/Pull Comments. In these inputs every feasible new COM-only recipient has anchor empty or CHE, never COM--CHE. Hence it needs an Issue Comment. A REP-only departure requires a Commit/Pull/Review or an Issue Comment; under P, a Pull Comment is also allowed. Its positive singleton alternatives cannot use an own-Review Comment because the known Review would already violate REP-only. Thus the refined gain cap is
+\[
+\min\{t+c_I+\mathbf1[J=P]c_L,\ (r-f)+\min(c_I,p-b)\}.
+\]
+Adding $b-r$ and summing per graph gives $-326/-295$, equal to the exact T/P endpoints. The anchor condition was checked from the raw graphs after exact optimization, not assumed generally: a COM--CHE account could retain COM while eliminating CHE using only neutral Comments. Generic predicate-capacity allocation can express these refinements; the empirical improvement over the earlier bound comes entirely from parent-type distinctions.
+
+\subsection{A deterministic complete ranking witness}\label{app:ranking-construction}
+Order each graph's objects and accounts by \texttt{sortedNodeAddresses}; always select the first available. Start all-external. A missing non-Comment is safe if no counted account reacts to it or authors a Comment on it under Table~\ref{tab:complete-role-rules}'s qualifying types.
+
+Assign safe direct-role objects to distinct COM--CHE anchors, processing DEV, MER, REV with fixed Commit routing; then safe Issues to distinct CHE anchors. Stop each stage when objects or recipients run out. The 632 DEV Commits, 90 MER Commits, 14 Reviews and 18 Issues give a 754-object base: COM--CHE 1,164 and REP--CHE 1,111.
+
+Visit still-external Issues in each project below and assign them to unused CHE anchors whose single-Issue replay yields REP--CHE, up to the quota. Here $q$ counts available Issues, $n$ unused CHE anchors, and $d$ their minimum eligible-recipient count, measured after the base.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Project & $q$ & $n$ & $d$ & Quota\\\midrule
+netlify/netlify-cms & 23 & 2518 & 2514 & 23\\
+sindresorhus/np & 2 & 323 & 323 & 2\\
+filamentgroup/tablesaw & 1 & 37 & 37 & 1\\
+pastelsky/bundlephobia & 1 & 156 & 156 & 1\\
+sindresorhus/query-string & 1 & 171 & 171 & 1\\
+angular-translate/angular-translate & 19 & 435 & 435 & 19\\
+ngx-translate/core & 8 & 3034 & 3034 & 7\\\bottomrule
+\end{tabular}\end{center}
+Both $q$ and $d$ meet each quota: before selection $j$, at most $j-1$ eligible recipients are used. All 54 assignments therefore exist; injectivity preserves their singleton outcomes and nonrecipients' anchor roles.
+
+The 736 COM--CHE departures and 72 CHE-to-REP--CHE transitions give $1{,}900-736=1{,}164<1{,}093+72=1{,}165$. The remaining 2,229 objects stay external. Independent object-centric recomputation checks all 3,037 assignments and all account roles on all 100 graphs. The budget 808 is a sufficient upper bound, not a minimum.

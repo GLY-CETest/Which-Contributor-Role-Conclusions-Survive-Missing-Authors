@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/type-fest",
+  "source_sha256": "d9b5c0002838e3825d2a73b4b4c1d55a40a5a98f66496f56f7544baed9494d24",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 98,
+    "N": 139,
+    "U": 139
+  },
+  "maximum_stats": {
+    "Q": 98,
+    "N": 139,
+    "U": 139
+  }
+}

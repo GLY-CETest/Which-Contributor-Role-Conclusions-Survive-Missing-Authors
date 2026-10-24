@@ -1,0 +1,20 @@
+{
+  "project": "mysticatea/cpx",
+  "source_sha256": "58b1bf0d6dedf5f3279a41821f80c88202b9c9c3b8358b87d467404f4b708b73",
+  "minimum_candidate": {
+    "365": -1
+  },
+  "maximum_candidate": {
+    "365": 413
+  },
+  "minimum_stats": {
+    "Q": 233,
+    "N": 247,
+    "U": 252
+  },
+  "maximum_stats": {
+    "Q": 234,
+    "N": 248,
+    "U": 252
+  }
+}

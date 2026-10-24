@@ -1,0 +1,100 @@
+\section{Public Graph Replay and Completion Model}\label{app:external}
+All 100 source hashes/byte sizes match pinned commit \texttt{987c7e9}. R reproduces 1,200 role quantities and 100 configuration histograms: 27,781 nonempty sets, 21,157 single, 6,624 multi, 2,046 coding/noncoding. Aggregate agreement does not recover per-account history.
+
+\begin{table*}[t]
+\centering\small
+\caption{All 44 certified minimum budgets, grouped by model. $k$ counts internally assigned missing objects, $m$ all missing objects, and $N_0$ the unchanged nonempty denominator. Every row has $k=\lceil D_0/2\rceil$ and final $D=D_0-2k\le0$. Non-positive anchors have no minimum row; R85 is a constant tie. The five injective additions are R/P73 and T29/66/73. Project names follow in the text.}
+\label{tab:all-minimum-budgets}
+\begin{minipage}[t]{.32\textwidth}
+\centering\textbf{R}\par\smallskip
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+ID & $D_0$ & $k$ & Final $D$ & $N_0$ & $m$\\\midrule
+24 & 6 & 3 & 0 & 16 & 7\\
+29 & 110 & 55 & 0 & 466 & 57\\
+33 & 11 & 6 & -1 & 63 & 178\\
+38 & 23 & 12 & -1 & 55 & 120\\
+46 & 23 & 12 & -1 & 147 & 47\\
+51 & 4 & 2 & 0 & 72 & 59\\
+66 & 312 & 156 & 0 & 560 & 157\\
+67 & 97 & 49 & -1 & 193 & 82\\
+73 & 38 & 19 & 0 & 144 & 32\\
+79 & 67 & 34 & -1 & 151 & 236\\
+84 & 25 & 13 & -1 & 137 & 17\\
+89 & 3 & 2 & -1 & 39 & 2\\
+97 & 2 & 1 & 0 & 4 & 7\\
+98 & 11 & 6 & -1 & 21 & 29\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.32\textwidth}
+\centering\textbf{T}\par\smallskip
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+ID & $D_0$ & $k$ & Final $D$ & $N_0$ & $m$\\\midrule
+24 & 7 & 4 & -1 & 15 & 7\\
+29 & 113 & 57 & -1 & 459 & 57\\
+33 & 10 & 5 & 0 & 58 & 178\\
+38 & 23 & 12 & -1 & 53 & 120\\
+46 & 24 & 12 & 0 & 144 & 47\\
+51 & 4 & 2 & 0 & 70 & 59\\
+66 & 313 & 157 & -1 & 559 & 157\\
+67 & 97 & 49 & -1 & 191 & 82\\
+73 & 37 & 19 & -1 & 143 & 32\\
+79 & 65 & 33 & -1 & 147 & 236\\
+84 & 24 & 12 & 0 & 134 & 17\\
+85 & 4 & 2 & 0 & 12 & 2\\
+89 & 4 & 2 & 0 & 38 & 2\\
+97 & 1 & 1 & -1 & 3 & 7\\
+98 & 11 & 6 & -1 & 21 & 29\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.32\textwidth}
+\centering\textbf{P}\par\smallskip
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+ID & $D_0$ & $k$ & Final $D$ & $N_0$ & $m$\\\midrule
+24 & 6 & 3 & 0 & 16 & 7\\
+29 & 109 & 55 & -1 & 465 & 57\\
+33 & 10 & 5 & 0 & 62 & 178\\
+38 & 22 & 11 & 0 & 54 & 120\\
+46 & 25 & 13 & -1 & 147 & 47\\
+51 & 3 & 2 & -1 & 71 & 59\\
+66 & 312 & 156 & 0 & 560 & 157\\
+67 & 94 & 47 & 0 & 192 & 82\\
+73 & 37 & 19 & -1 & 143 & 32\\
+79 & 66 & 33 & 0 & 148 & 236\\
+84 & 24 & 12 & 0 & 134 & 17\\
+85 & 2 & 1 & 0 & 12 & 2\\
+89 & 2 & 1 & 0 & 38 & 2\\
+97 & 1 & 1 & -1 & 3 & 7\\
+98 & 11 & 6 & -1 & 21 & 29\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{table*}
+
+\paragraph{Finite domain and consistency.}
+The source has no eligible multi-author nodes, dangling-only author relations, or comments with multiple qualifying parents; 139 missing comments also have missing-author parents. External means equivalent for counted-account tests, not one real person; no historical identity constraints are imposed. All 3,037 missing objects have distinct full SourceCred addresses across graphs, and none has an author recorded in another graph. Per-project assignments therefore have no shared-object conflict; account--project totals do not deduplicate people.
+
+\paragraph{Source-motivated sensitivity.}
+T/P count 28,324 USER nodes but keep known BOT authors outside that population. Their positive-witness recounts yield 27,487/27,702 nonempty profiles, versus 27,521/27,737 at the all-external anchors. These are distinct observations and hypothetical completions. Neither recount identifies historical code.
+
+For each account, let $L$ be fixed positive roles and $U$ a sound possibility ceiling. Its minimum possible margin contribution is bounded by $-1$ if $|U|\geq2$, otherwise $1$ if $L\ne\varnothing$ and $0$ otherwise; its maximum is $-1$ if $|L|\geq2$, otherwise $1$ if $U\ne\varnothing$ and $0$ otherwise. Sum these bounds and intersect with $D_0\pm2m$. The ceiling need not be jointly attainable. A separate object-centric implementation replays all 652 old certificates under each new predicate (1,304 total), maps 20 BOT-valued assignments per model outside USER, and reproduces every bound and classification.
+
+\paragraph{Published-configuration extension and validation.}
+Independent raw-graph evaluation checks the configuration histograms, role envelopes, complete countermodels and per-project bounds. Tiny-graph exhaustive checks supplement, rather than replace, the proofs. All nine adjacent comparisons, 60 potential top-three outsiders and complete assignments are retained, distinguishing ties from strict reversals.
+
+For DEV/REP--CHE, permanent reporter/developer membership prevents transitions between the two configurations, bounding each signed gain by one. The anchor difference $800-1{,}093=-293$ requires 293 objects for a tie and 294 for reversal; full assignments attain both. This pair-specific minimum does not minimize every possible change to DEV's rank.
+
+
+
+\paragraph{Structural and minimum-budget analysis.}
+Independent replay verifies all 44 assignments, including each missing object, recipient role and known author. Each attains $\lceil D_0/2\rceil$; threshold-crossing budgets need not minimize the numeric margin.
+
+The injective proof uses membership and nonemptiness, not locality alone. A hypothetical role requiring two internal assignments could violate singleton separability while leaving nonrecipients unchanged. Assigning an issue and its comment to the same account can likewise replace comment-only COM by own-issue REP; injectivity excludes this interaction. Independent small-graph enumeration covers parent/child changes, known parents, roleless accounts, and merged commits, supplementing the proof.
+
+\paragraph{Project key for Table~\ref{tab:all-minimum-budgets}.}
+24 texme; 29 kafkajs; 33 packagephobia; 38 sierra; 46 conf; 51 mevn-cli; 66 cloudinary\_npm; 67 node-thermal-printer; 73 meteor-now; 79 ngx-meta; 84 squirrelly; 85 A-to-Z-List; 89 wasmer-js; 97 singlespotify; 98 input-range-scss. Complete repository paths and native object addresses are retained in the certificates.
+
+

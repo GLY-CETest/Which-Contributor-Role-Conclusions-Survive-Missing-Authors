@@ -1,0 +1,22 @@
+{
+  "project": "wasmerio/wasmer-js",
+  "source_sha256": "c484b8323bf24651ba99a49a47458888a6729877ae1bbdeaf691f1918699fa2d",
+  "minimum_candidate": {
+    "1636": 2738,
+    "2156": 2739
+  },
+  "maximum_candidate": {
+    "1636": -1,
+    "2156": -1
+  },
+  "minimum_stats": {
+    "Q": 22,
+    "N": 39,
+    "U": 39
+  },
+  "maximum_stats": {
+    "Q": 24,
+    "N": 39,
+    "U": 39
+  }
+}

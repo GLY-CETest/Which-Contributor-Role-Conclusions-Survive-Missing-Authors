@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "258": -1
+    },
+    "counts": {
+      "cross": 10,
+      "margin": -11,
+      "multi": 19,
+      "nonempty": 27,
+      "population": 27,
+      "single": 8,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "258": 407
+    },
+    "counts": {
+      "cross": 11,
+      "margin": -13,
+      "multi": 20,
+      "nonempty": 27,
+      "population": 27,
+      "single": 7,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_40.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/electron-util"
+}

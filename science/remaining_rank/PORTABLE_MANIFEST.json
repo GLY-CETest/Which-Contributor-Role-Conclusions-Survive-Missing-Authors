@@ -1,0 +1,140 @@
+{
+  "status": "passed",
+  "scope": "Portable R remaining-adjacent-order producer/checker only; root integration not performed",
+  "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "pinned_inputs_verified": 103,
+  "input_bytes_unchanged": true,
+  "fresh_result": {
+    "schema_version": 1,
+    "model": "R",
+    "status": "passed",
+    "target": {
+      "A": 5,
+      "B": 63
+    },
+    "graphs": 100,
+    "pinned_inputs_checked": 103,
+    "accounts": 28368,
+    "missing": 3037,
+    "anchor_DEV_MER": 464,
+    "anchor_all6": 184,
+    "anchor_F": -280,
+    "departure_candidates": 318,
+    "all6_necessary_candidates": 3862,
+    "singleton_edges": 12469,
+    "matching_gain": 226,
+    "selected_free_allowance": 78,
+    "selected_effective_charged_allowance": 157,
+    "positive_gain_upper": 235,
+    "attained_DEV_MER": 301,
+    "attained_all6": 247,
+    "attained_F": -54,
+    "full_domain_F_upper": -45,
+    "maximum_bracket": {
+      "lower_attained": -54,
+      "upper_safe": -45
+    },
+    "sharpness_claimed": false,
+    "exact_attainable_interval_claimed": false,
+    "minimum_budget_claimed": false,
+    "current_status": "strict_order_certified",
+    "certificate_sha256": "981bd79aaa9d79613de104dc2b81814738d7a270fb20c0d1a4ec169292ec359d",
+    "producer_sha256": "55416d8aff4753573c98bc3dfe6b55351aca48dd7bd56afc67d5451cdbac0ec2",
+    "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b"
+  },
+  "independent_check_counts": {
+    "pinned_inputs_checked": 103,
+    "pinned_inputs_rechecked_after_replay": 103,
+    "graphs": 100,
+    "resource_subsets": 3100,
+    "singleton_object_account_pairs": 3167046,
+    "positive_singleton_edges": 12469,
+    "matching_cover_cardinality": 226,
+    "complete_author_assignments": 3037
+  },
+  "negative_certificate_tests": 17,
+  "relocation_byte_identical": true,
+  "no_old_report_oracle": true,
+  "witness_distinction": {
+    "historical_frozen": {
+      "DEV_MER": 279,
+      "all6": 225,
+      "F": -54
+    },
+    "fresh_deterministic": {
+      "DEV_MER": 301,
+      "all6": 247,
+      "F": -54
+    },
+    "do_not_mix_component_counts": true
+  },
+  "singleton_edge_breakdown": {
+    "DEV_MER_departure": 10705,
+    "new_all6": 1764,
+    "total": 12469
+  },
+  "claims": {
+    "full_domain_strict_order": true,
+    "exact_maximum": false,
+    "exact_attainable_interval": false,
+    "minimum_budget": false
+  },
+  "files": {
+    "INTEGRATION.md": {
+      "bytes": 2383,
+      "sha256": "9ffe30e62779346b2b9406d67f946571023d07d8a9b07c27155126fa5404046e"
+    },
+    "PROOF.md": {
+      "bytes": 5379,
+      "sha256": "73ad0694c604c113d47897d080778ada113ffa8d0b8479724097d488b1e33ef8"
+    },
+    "README.md": {
+      "bytes": 3573,
+      "sha256": "d47ad44c51f6f52d186db0867f2877c5552f3767eb595a7ed7f5f500230f7d8d"
+    },
+    "SCHEMA.md": {
+      "bytes": 4756,
+      "sha256": "53ce822a648aba198ae482a3b2de7e792977de6833bdf92594558779bdeca726"
+    },
+    "produce.py": {
+      "bytes": 16013,
+      "sha256": "55416d8aff4753573c98bc3dfe6b55351aca48dd7bd56afc67d5451cdbac0ec2"
+    },
+    "test_portability.py": {
+      "bytes": 7103,
+      "sha256": "ae8852244189724f5df5d5cda81110dedf7da4c0c538f5b2980b9d0d6fe32d3f"
+    },
+    "test_tampering.py": {
+      "bytes": 9615,
+      "sha256": "c11f5f7d92ed7e6c4d7e8aada17f52d9195915c9d207d0751d5bed2aafd06e60"
+    },
+    "validation/FRESH_SUMMARY.json": {
+      "bytes": 1105,
+      "sha256": "58f4baf75020415866929654ae9dd9322f496d991ba2a9a7b00d788bbfc9b12c"
+    },
+    "validation/FRESH_VERIFICATION.json": {
+      "bytes": 74772,
+      "sha256": "914bf5ef11bbe398af18a41c4c433abc28f89a47adbbde217ffea7a0329bb871"
+    },
+    "validation/PORTABILITY_TEST_REPORT.json": {
+      "bytes": 3400,
+      "sha256": "7733e5c86b065875f4a54ef707e184aec2abb383fe167003e8349535d8cd03c8"
+    },
+    "validation/README.md": {
+      "bytes": 375,
+      "sha256": "73651cc390391b3e5f5edb4c3f797f3590be1ef1f9c1f236bd0d7f722a2df1f1"
+    },
+    "validation/RUNNER_SAFETY.json": {
+      "bytes": 670,
+      "sha256": "913f28dd6530243125435c5f3f263c126105dcbec8804bded11af749404a1a3c"
+    },
+    "validation/TAMPER_TESTS.json": {
+      "bytes": 3818,
+      "sha256": "6285f7d025f4e62aa00db18e84c6981723aac360e721150498e0eeac0a0be290"
+    },
+    "verify.py": {
+      "bytes": 24272,
+      "sha256": "65729e181750b60fc6c73033a16996403254199eca4fe62f316bbacf11f9ec7f"
+    }
+  }
+}

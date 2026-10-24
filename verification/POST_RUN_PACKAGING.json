@@ -1,0 +1,21 @@
+{
+  "executed_manifest_sha256": "7457353d492edf68b830e98a59b07fbfae687f21e306eeee800cd9eeaa63f140",
+  "distributed_manifest_sha256": "1b0c81ce23eb4b242b3409f9ab84ccddb52c94a3f634a4801f094209fc6e5b80",
+  "changes": [
+    {
+      "path": "README.md",
+      "reason": "Add observed complete run time and explicit execution scope."
+    },
+    {
+      "path": "CLAIM_MAP.md",
+      "reason": "Remove ambiguous numeric table references; retain exact LaTeX labels. No scientific values changed."
+    },
+    {
+      "path": "requirements-observed.txt",
+      "reason": "Add observed dependency versions; no install or environment change."
+    }
+  ],
+  "scientific_python_changed": false,
+  "raw_inputs_changed": false,
+  "paper_changed": false
+}

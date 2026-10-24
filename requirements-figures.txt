@@ -1,5 +1,2 @@
-# Optional full plotting environment; installing this upgrades NumPy if needed.
-# The complete isolated analysis + plotting run was verified with these versions.
-matplotlib==3.11.0
-numpy==2.5.0
-pillow==12.2.0
+# Optional, already-installed figure environment used for this release
+matplotlib==3.10.8

@@ -1,0 +1,20 @@
+{
+  "project": "sindresorhus/emittery",
+  "source_sha256": "61834eeb366b0991b0d92adb334002d456889895dad4293d97084b6348a7fc82",
+  "minimum_candidate": {
+    "470": 642
+  },
+  "maximum_candidate": {
+    "470": -1
+  },
+  "minimum_stats": {
+    "Q": 71,
+    "N": 95,
+    "U": 95
+  },
+  "maximum_stats": {
+    "Q": 72,
+    "N": 95,
+    "U": 95
+  }
+}

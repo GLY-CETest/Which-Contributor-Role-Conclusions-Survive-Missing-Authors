@@ -1,0 +1,31 @@
+\subsection{Exact endpoints for the REP/COM query}\label{sec:exact-rep-com}
+Bounds certify an order without exhibiting its most adverse completion. We now characterize attainability for the specific objective $F(a)=H_{\mathrm{COM}}(a)-H_{\mathrm{REP}}(a)$, where each count is for an \emph{exact single-role configuration}.
+
+\begin{theorem}[Complete positive bundles for REP/COM]\label{thm:bundles}
+Fix a finite graph, counted accounts $U$, one interpretation from Table~\ref{tab:complete-role-rules}, valid edge endpoints, one known author per attributed object, and at most one qualifying parent per Comment. Keep known authors, types, topology, merges and reactions fixed. Each missing object in $\mathcal M$ receives one author in $U\cup\{\bot\}$, shared by every test; $a_0$ assigns all of them externally. Let $q_u=R_u(a_0)$ and $h_u(S)$ be $u$'s roles when precisely $S\subseteq\mathcal M$ is assigned to it.
+
+Classify a missing Comment by its singleton contribution to $u$: productive (COM), neutral (no role), or harmful (DEV, REP, MER or REV). Let $Q_u$ be $u$'s distinct missing qualifying reaction targets. The inclusion-minimal bundles giving $u$ positive gain in $F$ are exactly:
+\begin{enumerate}
+\item For $q_u=\{\mathrm{REP}\}$: the singletons that add a non-REP role.
+\item For $q_u=\varnothing$: productive singleton Comments.
+\item For $q_u=\{\mathrm{CHE}\}$ or $\{\mathrm{COM,CHE}\}$: $Q_u$ if COM is already present or $Q_u$ contains a productive Comment; otherwise $Q_u\cup\{c\}$ for each productive Comment $c$. This case requires no fixed other-author reaction witness and a nonempty $Q_u$ consisting entirely of nonharmful Comments.
+\end{enumerate}
+All other accounts have no positive bundle. Denote these families by $\mathcal B_u$. Then
+\begin{equation}\label{eq:bundle-packing}
+\max_a F(a)=F(a_0)+\max_z\sum_{u}\sum_{B\in\mathcal B_u}z_{uB},
+\end{equation}
+where $z_{uB}\in\{0,1\}$, at most one bundle is selected per account, and each object belongs to at most one selected bundle. Assigning selected bundles to their recipients and everything else externally attains the corresponding gain. If every bundle is a singleton, the optimum is a maximum bipartite matching between objects and accounts. This is a sufficient tractability condition for this query.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+Every role test depends on membership and nonemptiness, giving $R_u(a)=h_u(a^{-1}(u))$; other recipients' identities do not matter. Relative to $a_0$, REP cannot disappear and CHE cannot be acquired, so a positive gain is one. A REP-only departure contains a positive singleton. A new COM-only account must have one of the listed anchors, receive only nonharmful Comments, eliminate every CHE witness, and retain or acquire COM. These requirements give exactly the listed families (Appendix~\ref{app:exact-bundles}). Return nonpositive recipients' objects externally and shrink each positive set to a minimal bundle: other recipients are unaffected. Conversely, disjoint selected bundles lift to one legal assignment. Singleton selection is exactly matching.\end{proof}
+
+Figure~\ref{fig:toy} explains why positive bundles are not upward closed: adding the Issue to a positive Comment assignment can replace COM by REP. The theorem relies on the stated complete domain; arbitrary candidate restrictions or different role predicates require a fresh correspondence proof.
+
+\paragraph{Observed exactness and its incremental value.}
+R/P contain only singleton bundles. T has one recipient with 37 two-Comment alternatives, handled by 38 matching branches including nonselection. Matching/vertex-cover certificates and full replay attain pooled maxima $-18,-326,-295$ for R/T/P, with REP/COM counts $3{,}627/3{,}609$, $3{,}690/3{,}364$, and $3{,}625/3{,}330$. R's typed bound is already exact; the earlier T/P typed bounds have slack 40/9. Refining capacity by Comment parent type closes all that slack and matches every observed project endpoint (Appendix~\ref{app:typed-supply}). Thus the real corpus shows \emph{no numerical advantage over refined capacity}. Compilation supplies complete attaining assignments and checkable optimality certificates, not a new order classification.
+
+For general inputs, threshold attainment is NP-complete under each interpretation, and universal strict pooled REP superiority is coNP-complete (Appendix~\ref{app:exact-bundles}). These boundaries concern this query; they do not claim a new matching algorithm or a complete tractability classification~\cite{arenas2003aggregation,cygan2013packing}.
+
+\paragraph{Controlled object conflicts.}
+A separate finite check enumerates 646 constructed graphs and all 318,481 complete author assignments under R/T/P. Exact packing and raw role replay agree throughout; a size-only capacity relaxation is loose in 233 fixtures. This demonstrates incidence conflicts in a controlled family, not a corpus performance advantage or a prevalence estimate (Appendix~\ref{app:overlap-check}).

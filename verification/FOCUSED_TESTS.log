@@ -1,0 +1,34 @@
+test_aliases_decisive_evidence_and_no_minimum_claim (test_ranking_summary.SummaryTests.test_aliases_decisive_evidence_and_no_minimum_claim) ... ok
+test_all_source_paths_and_hashes_bind_actual_stored_bytes (test_ranking_summary.SummaryTests.test_all_source_paths_and_hashes_bind_actual_stored_bytes) ... ok
+test_corrupted_assignment_budget_rejected (test_ranking_summary.SummaryTests.test_corrupted_assignment_budget_rejected) ... ok
+test_corrupted_input_pair_order_rejected (test_ranking_summary.SummaryTests.test_corrupted_input_pair_order_rejected) ... ok
+test_current_witness_budget_counts (test_ranking_summary.SummaryTests.test_current_witness_budget_counts) ... ok
+test_exact_repairs_and_legacy_preserved (test_ranking_summary.SummaryTests.test_exact_repairs_and_legacy_preserved) ... ok
+test_explicit_origin_and_safe_root_required (test_ranking_summary.SummaryTests.test_explicit_origin_and_safe_root_required) ... ok
+test_figure_consumer_semantic_projection_unchanged (test_ranking_summary.SummaryTests.test_figure_consumer_semantic_projection_unchanged) ... ok
+test_nine_relations_and_status_counts (test_ranking_summary.SummaryTests.test_nine_relations_and_status_counts) ... ok
+test_no_mutation_of_evidence_or_legacy_rows (test_ranking_summary.SummaryTests.test_no_mutation_of_evidence_or_legacy_rows) ... ok
+test_nonnegative_certification_rejected (test_ranking_summary.SummaryTests.test_nonnegative_certification_rejected) ... ok
+test_pair_missing_duplicated_reordered_or_extra_rejected (test_ranking_summary.SummaryTests.test_pair_missing_duplicated_reordered_or_extra_rejected) ... ok
+test_runtime_mode_is_labeled_without_claiming_builder_replay (test_ranking_summary.SummaryTests.test_runtime_mode_is_labeled_without_claiming_builder_replay) ... ok
+test_source_bytes_hash_tracks_whitespace (test_ranking_summary.SummaryTests.test_source_bytes_hash_tracks_whitespace) ... ok
+test_source_hash_or_path_mismatch_rejected (test_ranking_summary.SummaryTests.test_source_hash_or_path_mismatch_rejected) ... ok
+test_stale_current_witness_rejected (test_ranking_summary.SummaryTests.test_stale_current_witness_rejected) ... ok
+test_wrong_current_alias_rejected (test_ranking_summary.SummaryTests.test_wrong_current_alias_rejected) ... ok
+test_T_certified_P_UNKNOWN_not_reversal (test_tp_rank_promotion.TPBaselineTests.test_T_certified_P_UNKNOWN_not_reversal) ... ok
+test_anchor_differs_is_not_reversal (test_tp_rank_promotion.TPBaselineTests.test_anchor_differs_is_not_reversal) ... ok
+test_changed_bound_even_with_matching_totals_rejected (test_tp_rank_promotion.TPBaselineTests.test_changed_bound_even_with_matching_totals_rejected) ... ok
+test_corrupt_fresh_count_rejected (test_tp_rank_promotion.TPBaselineTests.test_corrupt_fresh_count_rejected) ... ok
+test_corrupt_reference_bound_rejected_if_classification_changes (test_tp_rank_promotion.TPBaselineTests.test_corrupt_reference_bound_rejected_if_classification_changes) ... ok
+test_corrupt_reference_witness_rejected (test_tp_rank_promotion.TPBaselineTests.test_corrupt_reference_witness_rejected) ... ok
+test_false_P_certification_rejected_with_outer_hash_rebound (test_tp_rank_promotion.TPBaselineTests.test_false_P_certification_rejected_with_outer_hash_rebound) ... ok
+test_fresh_binding_and_all_reference_values_preserved (test_tp_rank_promotion.TPBaselineTests.test_fresh_binding_and_all_reference_values_preserved) ... ok
+test_missing_or_reordered_rows_rejected (test_tp_rank_promotion.TPBaselineTests.test_missing_or_reordered_rows_rejected) ... ok
+test_only_target_bound_changes_other_eight_and_all_witnesses_preserved (test_tp_rank_promotion.TPBaselineTests.test_only_target_bound_changes_other_eight_and_all_witnesses_preserved) ... ok
+test_runner_stage_order_and_no_static_seed_consumer (test_tp_rank_promotion.TPBaselineTests.test_runner_stage_order_and_no_static_seed_consumer) ... ok
+test_wrong_certificate_hash_rejected (test_tp_rank_promotion.TPBaselineTests.test_wrong_certificate_hash_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.499s
+
+OK

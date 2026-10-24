@@ -1,0 +1,402 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        5303,
+        5339
+      ],
+      "exact": false,
+      "attained_min": 5304,
+      "attained_max": 5304
+    },
+    "single": {
+      "range": [
+        4302,
+        4372
+      ],
+      "exact": false,
+      "attained_min": 4322,
+      "attained_max": 4337
+    },
+    "multi": {
+      "range": [
+        965,
+        1002
+      ],
+      "exact": false,
+      "attained_min": 967,
+      "attained_max": 982
+    },
+    "coding_and_noncoding": {
+      "range": [
+        126,
+        161
+      ],
+      "exact": false,
+      "attained_min": 126,
+      "attained_max": 141
+    },
+    "single_minus_multi": {
+      "range": [
+        3300,
+        3409
+      ],
+      "exact": false,
+      "attained_min": 3340,
+      "attained_max": 3370
+    },
+    "retained_multi": {
+      "range": [
+        965,
+        967
+      ],
+      "exact": false,
+      "attained_min": 967,
+      "attained_max": 967
+    },
+    "new_multi": {
+      "range": [
+        0,
+        35
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 15
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        126,
+        126
+      ],
+      "exact": false,
+      "attained_min": 126,
+      "attained_max": 126
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        35
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 15
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "1205": -1,
+        "1302": -1,
+        "1374": -1,
+        "1638": -1,
+        "1641": -1,
+        "1857": -1,
+        "3568": -1,
+        "3780": -1,
+        "4246": -1,
+        "4253": -1,
+        "5078": -1,
+        "5259": -1,
+        "5865": -1,
+        "5866": -1,
+        "5895": -1,
+        "5904": -1,
+        "5920": -1,
+        "5999": -1,
+        "6030": -1,
+        "6031": -1,
+        "6055": -1,
+        "6084": -1,
+        "6103": -1,
+        "6160": -1,
+        "6163": -1,
+        "6200": -1,
+        "6212": -1,
+        "6595": -1,
+        "6622": -1,
+        "6688": -1,
+        "6962": -1,
+        "7005": -1,
+        "7007": -1,
+        "7035": -1,
+        "7165": -1
+      },
+      "endpoint_values": {
+        "nonempty": 5304,
+        "single": 4337,
+        "multi": 967,
+        "coding_and_noncoding": 126,
+        "single_minus_multi": 3370,
+        "retained_multi": 967,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 126,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "1205": -1,
+        "1302": -1,
+        "1374": -1,
+        "1638": -1,
+        "1641": -1,
+        "1857": -1,
+        "3568": -1,
+        "3780": -1,
+        "4246": -1,
+        "4253": -1,
+        "5078": -1,
+        "5259": -1,
+        "5865": 7701,
+        "5866": 7703,
+        "5895": 7704,
+        "5904": 7706,
+        "5920": 7708,
+        "5999": 7709,
+        "6030": 7711,
+        "6031": 7713,
+        "6055": 7714,
+        "6084": 7715,
+        "6103": 7716,
+        "6160": 7717,
+        "6163": 7719,
+        "6200": 7720,
+        "6212": 7721,
+        "6595": -1,
+        "6622": -1,
+        "6688": -1,
+        "6962": -1,
+        "7005": -1,
+        "7007": -1,
+        "7035": -1,
+        "7165": -1
+      },
+      "endpoint_values": {
+        "nonempty": 5304,
+        "single": 4322,
+        "multi": 982,
+        "coding_and_noncoding": 141,
+        "single_minus_multi": 3340,
+        "retained_multi": 967,
+        "new_multi": 15,
+        "retained_coding_and_noncoding": 126,
+        "new_coding_and_noncoding": 15
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 7701,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "merger",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7703,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7704,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 7706,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 7708,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 7709,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7711,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7713,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7714,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7715,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7716,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7717,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7719,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 7720,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 7721,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "ngx-translate/core",
+  "source_inventory": {
+    "source_path": "inputs/graphs/09__ngx-translate__core__graph.json",
+    "source_sha256": "56e8fc6447ff13c409dfb2b7b719c79c9b496a4f10e4bdf37303f6f94bc18ef6",
+    "users": 5432,
+    "baseline_counts": {
+      "nonempty": 5304,
+      "single": 4337,
+      "multi": 967,
+      "coding_and_noncoding": 126
+    },
+    "missing_author_nodes": 35,
+    "missing_types": {
+      "COMMENT": 12,
+      "COMMIT": 15,
+      "ISSUE": 8
+    },
+    "missing_comparison_objects": 9,
+    "comparison_types": {
+      "ISSUE": 8,
+      "COMMENT": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 4
+  },
+  "baseline": {
+    "nonempty": 5304,
+    "single": 4337,
+    "multi": 967,
+    "coding_and_noncoding": 126,
+    "single_minus_multi": 3370,
+    "retained_multi": 967,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 126,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 13,
+    "generic_role_mask_classes": 39,
+    "retained_representative_accounts": 470,
+    "original_accounts": 5432,
+    "missing_objects": 35
+  },
+  "quotient_assignments": "3595271975472000924148666774015028925701143204186634854243123031918976405492252034221106986951",
+  "elapsed_seconds": 0.0776,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      3300,
+      3409
+    ],
+    "range_exact": false,
+    "attained_margin_min": 3340,
+    "attained_margin_max": 3370
+  }
+}

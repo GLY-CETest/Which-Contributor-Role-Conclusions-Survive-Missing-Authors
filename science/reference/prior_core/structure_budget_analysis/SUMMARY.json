@@ -1,0 +1,101 @@
+{
+  "budget_summary": {
+    "P": {
+      "budgets_improved": 10,
+      "existing_certified_minima": 2,
+      "pruned_budget_range": [
+        1,
+        156
+      ],
+      "pruned_certified_minima": 12,
+      "remaining_upper_bounds": [],
+      "sensitive_projects": 12
+    },
+    "R": {
+      "budgets_improved": 8,
+      "existing_certified_minima": 5,
+      "pruned_budget_range": [
+        1,
+        156
+      ],
+      "pruned_certified_minima": 13,
+      "remaining_upper_bounds": [],
+      "sensitive_projects": 13
+    },
+    "T": {
+      "budgets_improved": 8,
+      "existing_certified_minima": 2,
+      "pruned_budget_range": [
+        1,
+        49
+      ],
+      "pruned_certified_minima": 10,
+      "remaining_upper_bounds": [],
+      "sensitive_projects": 10
+    }
+  },
+  "checks": {
+    "anchor_and_floor_bound_matches": 300,
+    "certificate_sources_accounted": 2359,
+    "full_graph_replays": 2752,
+    "graph_topology": 100,
+    "source_and_census_checks": 100
+  },
+  "coverage_counts": {
+    "P": {
+      "both_attained": {
+        "not_decided_by_simple_or_role_bounds": 12
+      },
+      "robust_majority": {
+        "role_floor_ceiling": 1,
+        "simple_2m": 69
+      },
+      "robust_nonmajority": {
+        "role_floor_ceiling": 2,
+        "simple_2m": 13
+      },
+      "unknown": {
+        "not_decided_by_simple_or_role_bounds": 3
+      }
+    },
+    "R": {
+      "both_attained": {
+        "not_decided_by_simple_or_role_bounds": 13
+      },
+      "robust_majority": {
+        "role_floor_ceiling": 1,
+        "simple_2m": 69
+      },
+      "robust_nonmajority": {
+        "role_floor_ceiling": 3,
+        "simple_2m": 13
+      },
+      "unknown": {
+        "not_decided_by_simple_or_role_bounds": 1
+      }
+    },
+    "T": {
+      "both_attained": {
+        "not_decided_by_simple_or_role_bounds": 10
+      },
+      "robust_majority": {
+        "role_floor_ceiling": 1,
+        "simple_2m": 69
+      },
+      "robust_nonmajority": {
+        "role_floor_ceiling": 2,
+        "simple_2m": 13
+      },
+      "unknown": {
+        "not_decided_by_simple_or_role_bounds": 5
+      }
+    }
+  },
+  "created_at_utc": "2026-10-10T02:23:03.326091+00:00",
+  "elapsed_seconds": 9.186,
+  "model_project_rows": 300,
+  "no_frozen_inputs_changed": true,
+  "projects": 100,
+  "scope": "Fixed 100 graphs; 300 model/project descriptions; conditional complete assignments; no solver or new data",
+  "sensitive_model_project_rows": 35
+}

@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 3,
+      "margin": 13,
+      "multi": 12,
+      "nonempty": 37,
+      "population": 37,
+      "single": 25,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 3,
+      "margin": 13,
+      "multi": 12,
+      "nonempty": 37,
+      "population": 37,
+      "single": 25,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "prose_pull_review",
+  "repo": "ModelDepot/tfjs-yolo-tiny"
+}

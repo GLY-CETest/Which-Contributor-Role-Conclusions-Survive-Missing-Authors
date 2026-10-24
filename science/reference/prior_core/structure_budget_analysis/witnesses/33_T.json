@@ -1,0 +1,1960 @@
+{
+  "deterministically_pruned": {
+    "assignments": {
+      "2192": 4124,
+      "2193": 4126,
+      "2194": 4132,
+      "2206": 4136,
+      "2207": 4143,
+      "2212": -1,
+      "2214": -1,
+      "2217": -1,
+      "2220": -1,
+      "2240": -1,
+      "2241": -1,
+      "2262": -1,
+      "2279": -1,
+      "2281": -1,
+      "2282": -1,
+      "2287": -1,
+      "2292": -1,
+      "2294": -1,
+      "2295": -1,
+      "2307": -1,
+      "2311": -1,
+      "2314": -1,
+      "2318": -1,
+      "2325": -1,
+      "2329": -1,
+      "2342": -1,
+      "2370": -1,
+      "2376": -1,
+      "2381": -1,
+      "2387": -1,
+      "2391": -1,
+      "2393": -1,
+      "2394": -1,
+      "2401": -1,
+      "2403": -1,
+      "2406": -1,
+      "2407": -1,
+      "2408": -1,
+      "2411": -1,
+      "2422": -1,
+      "2424": -1,
+      "2441": -1,
+      "2445": -1,
+      "2449": -1,
+      "2451": -1,
+      "2452": -1,
+      "2453": -1,
+      "2480": -1,
+      "2487": -1,
+      "2492": -1,
+      "2493": -1,
+      "2499": -1,
+      "2509": -1,
+      "2513": -1,
+      "2514": -1,
+      "2535": -1,
+      "2549": -1,
+      "2551": -1,
+      "2559": -1,
+      "2564": -1,
+      "2569": -1,
+      "2593": -1,
+      "2596": -1,
+      "2603": -1,
+      "2608": -1,
+      "2620": -1,
+      "2628": -1,
+      "2639": -1,
+      "2641": -1,
+      "2642": -1,
+      "2648": -1,
+      "2663": -1,
+      "2664": -1,
+      "2665": -1,
+      "2667": -1,
+      "2705": -1,
+      "2707": -1,
+      "2721": -1,
+      "2725": -1,
+      "2730": -1,
+      "2731": -1,
+      "2738": -1,
+      "2748": -1,
+      "2750": -1,
+      "2751": -1,
+      "2766": -1,
+      "2785": -1,
+      "2805": -1,
+      "2809": -1,
+      "2812": -1,
+      "2816": -1,
+      "2828": -1,
+      "2829": -1,
+      "2836": -1,
+      "2854": -1,
+      "2856": -1,
+      "2862": -1,
+      "2865": -1,
+      "2870": -1,
+      "2877": -1,
+      "2883": -1,
+      "2898": -1,
+      "2905": -1,
+      "2906": -1,
+      "2916": -1,
+      "2926": -1,
+      "2929": -1,
+      "2935": -1,
+      "2943": -1,
+      "2945": -1,
+      "2950": -1,
+      "2962": -1,
+      "2967": -1,
+      "2968": -1,
+      "2973": -1,
+      "2983": -1,
+      "2990": -1,
+      "2995": -1,
+      "3007": -1,
+      "3009": -1,
+      "3018": -1,
+      "3026": -1,
+      "3035": -1,
+      "3037": -1,
+      "3051": -1,
+      "3063": -1,
+      "3065": -1,
+      "3072": -1,
+      "3074": -1,
+      "3084": -1,
+      "3101": -1,
+      "3111": -1,
+      "3125": -1,
+      "3126": -1,
+      "3128": -1,
+      "3135": -1,
+      "3147": -1,
+      "3161": -1,
+      "3168": -1,
+      "3175": -1,
+      "3179": -1,
+      "3188": -1,
+      "3195": -1,
+      "3197": -1,
+      "3198": -1,
+      "3201": -1,
+      "3203": -1,
+      "3206": -1,
+      "3214": -1,
+      "3220": -1,
+      "3230": -1,
+      "3232": -1,
+      "3235": -1,
+      "3241": -1,
+      "3245": -1,
+      "3252": -1,
+      "3260": -1,
+      "3265": -1,
+      "3284": -1,
+      "3286": -1,
+      "3287": -1,
+      "3288": -1,
+      "3293": -1,
+      "3298": -1,
+      "3301": -1,
+      "3312": -1,
+      "3313": -1,
+      "3319": -1,
+      "3320": -1,
+      "3325": -1,
+      "3338": -1,
+      "3344": -1,
+      "3347": -1,
+      "3348": -1,
+      "3359": -1,
+      "3367": -1,
+      "3385": -1,
+      "3408": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 4124,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2192
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4126,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2193
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4132,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2194
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4136,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2206
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4143,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2207
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA0YjExOGNhOTQ3YWVhZjgzNjUyZjkzMmYxZGNiNjg5Zjc0MGU4MjQ="
+        ],
+        "object_index": 2192,
+        "object_type": "COMMIT",
+        "recipient_index": 4124
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA0ZGUxYzJkMGU0NGRiNzc4Mzk4MmE5Y2I0ZmEyN2VhYmJjNmY1NTQ="
+        ],
+        "object_index": 2193,
+        "object_type": "COMMIT",
+        "recipient_index": 4126
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA0ZTNlMDQ1OWI0MDZlNzk0ZGE1MDliNDM3NGY5YWZjODU4YTkzYTg="
+        ],
+        "object_index": 2194,
+        "object_type": "COMMIT",
+        "recipient_index": 4132
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA3ZDU1ODM1NjhlZTQwNzA3NjI3NDA4YWQyOTczZGM2ODAxZjQ3MmE="
+        ],
+        "object_index": 2206,
+        "object_type": "COMMIT",
+        "recipient_index": 4136
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA3ZThjOWM4OTRmMGQzNWI2YjhjMzhiYWUwZmU5MGNiYzdhYzhjZGM="
+        ],
+        "object_index": 2207,
+        "object_type": "COMMIT",
+        "recipient_index": 4143
+      }
+    ],
+    "receiving_accounts": [
+      4124,
+      4126,
+      4132,
+      4136,
+      4143
+    ],
+    "summary": {
+      "D0": 10,
+      "anchor_counts": {
+        "cross": 7,
+        "margin": 10,
+        "multi": 24,
+        "nonempty": 58,
+        "population": 64,
+        "single": 34,
+        "zero_profile": 6
+      },
+      "anchor_nonempty_denominator": 58,
+      "attained_D": 0,
+      "attained_counts": {
+        "cross": 12,
+        "margin": 0,
+        "multi": 29,
+        "nonempty": 58,
+        "population": 64,
+        "single": 29,
+        "zero_profile": 6
+      },
+      "attained_nonempty_denominator": 58,
+      "budget": 5,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 5,
+      "changed_role_transitions": {
+        "reporter -> developer+reporter": 5
+      },
+      "distinct_receiving_accounts": 5,
+      "internal_object_types": {
+        "COMMIT": 5
+      },
+      "lower_bound_ceil_D0_over_2": 5,
+      "multi_change": 5,
+      "new_direct_role_types": {
+        "developer": 5
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -5,
+      "single_to_multi_accounts": 5,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "existing_certificate_pool_sources": 20,
+  "existing_certificate_unique_assignments": 4,
+  "existing_smallest_budget": {
+    "assignments": {
+      "2192": 4124,
+      "2193": 4126,
+      "2194": 4132,
+      "2206": 4136,
+      "2207": 4143,
+      "2212": 4145,
+      "2214": 4152,
+      "2217": 4156,
+      "2220": 4169,
+      "2240": 4173,
+      "2241": 4176,
+      "2262": 4180,
+      "2279": 4129,
+      "2281": 4147,
+      "2282": 4151,
+      "2287": 4153,
+      "2292": 4154,
+      "2294": 4166,
+      "2295": 4170,
+      "2307": 4171,
+      "2311": 4172,
+      "2314": 4174,
+      "2318": 4181,
+      "2325": 4186,
+      "2329": 4125,
+      "2342": 4131,
+      "2370": 4139,
+      "2376": 4141,
+      "2381": 4157,
+      "2387": 4159,
+      "2391": 4165,
+      "2393": 4178,
+      "2394": 4185,
+      "2401": -1,
+      "2403": -1,
+      "2406": -1,
+      "2407": -1,
+      "2408": -1,
+      "2411": -1,
+      "2422": -1,
+      "2424": -1,
+      "2441": -1,
+      "2445": -1,
+      "2449": -1,
+      "2451": -1,
+      "2452": -1,
+      "2453": -1,
+      "2480": -1,
+      "2487": -1,
+      "2492": -1,
+      "2493": -1,
+      "2499": -1,
+      "2509": -1,
+      "2513": -1,
+      "2514": -1,
+      "2535": -1,
+      "2549": -1,
+      "2551": -1,
+      "2559": -1,
+      "2564": -1,
+      "2569": -1,
+      "2593": -1,
+      "2596": -1,
+      "2603": -1,
+      "2608": -1,
+      "2620": -1,
+      "2628": -1,
+      "2639": -1,
+      "2641": -1,
+      "2642": -1,
+      "2648": -1,
+      "2663": -1,
+      "2664": -1,
+      "2665": -1,
+      "2667": -1,
+      "2705": -1,
+      "2707": -1,
+      "2721": -1,
+      "2725": -1,
+      "2730": -1,
+      "2731": -1,
+      "2738": -1,
+      "2748": -1,
+      "2750": -1,
+      "2751": -1,
+      "2766": -1,
+      "2785": -1,
+      "2805": -1,
+      "2809": -1,
+      "2812": -1,
+      "2816": -1,
+      "2828": -1,
+      "2829": -1,
+      "2836": -1,
+      "2854": -1,
+      "2856": -1,
+      "2862": -1,
+      "2865": -1,
+      "2870": -1,
+      "2877": -1,
+      "2883": -1,
+      "2898": -1,
+      "2905": -1,
+      "2906": -1,
+      "2916": -1,
+      "2926": -1,
+      "2929": -1,
+      "2935": -1,
+      "2943": -1,
+      "2945": -1,
+      "2950": -1,
+      "2962": -1,
+      "2967": -1,
+      "2968": -1,
+      "2973": -1,
+      "2983": -1,
+      "2990": -1,
+      "2995": -1,
+      "3007": -1,
+      "3009": -1,
+      "3018": -1,
+      "3026": -1,
+      "3035": -1,
+      "3037": -1,
+      "3051": -1,
+      "3063": -1,
+      "3065": -1,
+      "3072": -1,
+      "3074": -1,
+      "3084": -1,
+      "3101": -1,
+      "3111": -1,
+      "3125": -1,
+      "3126": -1,
+      "3128": -1,
+      "3135": -1,
+      "3147": -1,
+      "3161": -1,
+      "3168": -1,
+      "3175": -1,
+      "3179": -1,
+      "3188": -1,
+      "3195": -1,
+      "3197": -1,
+      "3198": -1,
+      "3201": -1,
+      "3203": -1,
+      "3206": -1,
+      "3214": -1,
+      "3220": -1,
+      "3230": -1,
+      "3232": -1,
+      "3235": -1,
+      "3241": -1,
+      "3245": -1,
+      "3252": -1,
+      "3260": -1,
+      "3265": -1,
+      "3284": -1,
+      "3286": -1,
+      "3287": -1,
+      "3288": -1,
+      "3293": -1,
+      "3298": -1,
+      "3301": -1,
+      "3312": -1,
+      "3313": -1,
+      "3319": -1,
+      "3320": -1,
+      "3325": -1,
+      "3338": -1,
+      "3344": -1,
+      "3347": -1,
+      "3348": -1,
+      "3359": -1,
+      "3367": -1,
+      "3385": -1,
+      "3408": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 4124,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2192
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4125,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2329
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4126,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2193
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4129,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2279
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4131,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2342
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4132,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2194
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4136,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2206
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4139,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2370
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4141,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2376
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4143,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2207
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4145,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2212
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4147,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2281
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4151,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2282
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4152,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2214
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4153,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2287
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4154,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2292
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4156,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2217
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4157,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2381
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4159,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2387
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4165,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2391
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4166,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2294
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4169,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2220
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4170,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer"
+        ],
+        "before": [],
+        "received_objects": [
+          2295
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4171,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer"
+        ],
+        "before": [],
+        "received_objects": [
+          2307
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4172,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer"
+        ],
+        "before": [],
+        "received_objects": [
+          2311
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4173,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2240
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4174,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2314
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4176,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2241
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4178,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2393
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4180,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2262
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4181,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          2318
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4185,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          2394
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 4186,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer"
+        ],
+        "before": [],
+        "received_objects": [
+          2325
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA0YjExOGNhOTQ3YWVhZjgzNjUyZjkzMmYxZGNiNjg5Zjc0MGU4MjQ="
+        ],
+        "object_index": 2192,
+        "object_type": "COMMIT",
+        "recipient_index": 4124
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA0ZGUxYzJkMGU0NGRiNzc4Mzk4MmE5Y2I0ZmEyN2VhYmJjNmY1NTQ="
+        ],
+        "object_index": 2193,
+        "object_type": "COMMIT",
+        "recipient_index": 4126
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA0ZTNlMDQ1OWI0MDZlNzk0ZGE1MDliNDM3NGY5YWZjODU4YTkzYTg="
+        ],
+        "object_index": 2194,
+        "object_type": "COMMIT",
+        "recipient_index": 4132
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA3ZDU1ODM1NjhlZTQwNzA3NjI3NDA4YWQyOTczZGM2ODAxZjQ3MmE="
+        ],
+        "object_index": 2206,
+        "object_type": "COMMIT",
+        "recipient_index": 4136
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA3ZThjOWM4OTRmMGQzNWI2YjhjMzhiYWUwZmU5MGNiYzdhYzhjZGM="
+        ],
+        "object_index": 2207,
+        "object_type": "COMMIT",
+        "recipient_index": 4143
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA4Y2E5NmFlM2RlNTA5MDgwODAzNmZlNTFhY2EyZTQ0MmQ0NDAxODY="
+        ],
+        "object_index": 2212,
+        "object_type": "COMMIT",
+        "recipient_index": 4145
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA5N2ExNzQzMWRmMDE5Y2RiY2E5OTkyNjcxYWY4ZWJkY2M0NTIyZjE="
+        ],
+        "object_index": 2214,
+        "object_type": "COMMIT",
+        "recipient_index": 4152
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjA5OGYxZTM2OTlmODc5ZDU2NWQyZTEyMTIwODY4OThjZGNmYWVhYmE="
+        ],
+        "object_index": 2217,
+        "object_type": "COMMIT",
+        "recipient_index": 4156
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjAwMGNkMWY1MTdmZDY2OGQ0ZTczMzZjNzU1MjMzNzY3YTc1MjI2ZmQ="
+        ],
+        "object_index": 2220,
+        "object_type": "COMMIT",
+        "recipient_index": 4169
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjBhMDJmNGZlYWFjNjM1NzJmYTMyNzE1ZmYzNDhhMzRkNGFlNDdlZTY="
+        ],
+        "object_index": 2240,
+        "object_type": "COMMIT",
+        "recipient_index": 4173
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjBhMmZkZmY3ZWQ1MTAzMGI3OWFkMTYzODg5ODRhMzk3NDNlMTU1NmI="
+        ],
+        "object_index": 2241,
+        "object_type": "COMMIT",
+        "recipient_index": 4176
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjBmYjdjYTcyMjUzNTY0NzMwZDg1NTE2M2E2NTFmMDU4ODBhNzgwMGQ="
+        ],
+        "object_index": 2262,
+        "object_type": "COMMIT",
+        "recipient_index": 4180
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjE2ZDMxMGUxOGM1MTZhNDdkMTQ2YjE0ZDY3MjFjOTQ1ZGJhYmY2Njc="
+        ],
+        "object_index": 2279,
+        "object_type": "COMMIT",
+        "recipient_index": 4129
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjE2ZGY1ODc3NDRlMTg1OTI3Nzk3MDU0ZGNmZTc3MGU0ZTkzYzU0ZmU="
+        ],
+        "object_index": 2281,
+        "object_type": "COMMIT",
+        "recipient_index": 4147
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjE3ZmYxMTZhOTM3NDRmNjM1ZGZkZWViYjA2YTU1MDcxZDI5OWQxOGQ="
+        ],
+        "object_index": 2282,
+        "object_type": "COMMIT",
+        "recipient_index": 4151
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjE5N2E4YjRiZmUzZDQ3YmM1M2ZjMzRjOTgyMTQyMjQ2ZDllNjM0OGU="
+        ],
+        "object_index": 2287,
+        "object_type": "COMMIT",
+        "recipient_index": 4153
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjEwZDBmYTIzNjdmMzc2ZjMxOWE4Mjk4MmU0ZTE1NDg1ODFlOTZhMWI="
+        ],
+        "object_index": 2292,
+        "object_type": "COMMIT",
+        "recipient_index": 4154
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjExMjNhYzJhNjkwYzU5NzU5OGZmOGFiMGM2YzJhN2JkNmRmMTZkNTA="
+        ],
+        "object_index": 2294,
+        "object_type": "COMMIT",
+        "recipient_index": 4166
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjExMjhlNzUxM2FkYWQ3YTBmNDU2NmNjOTBiYzAzZWFhMTAxZDYxY2Q="
+        ],
+        "object_index": 2295,
+        "object_type": "COMMIT",
+        "recipient_index": 4170
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjEzZDI3YmIxOTNhODgzOGU1MTc0NGVlMDNkODJjMDMzYzhjZTMxMDc="
+        ],
+        "object_index": 2307,
+        "object_type": "COMMIT",
+        "recipient_index": 4171
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjFhNjNkOGRiODdhYjY1MzUxYTYyZGZhNTIwMWRhYmZmNzEzMGQ3YzM="
+        ],
+        "object_index": 2311,
+        "object_type": "COMMIT",
+        "recipient_index": 4172
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjFhZTZhNDAzNzg0NTY3ZGNmMzE0YTAzZjU1MTE1NmVkMGJiM2FlNGM="
+        ],
+        "object_index": 2314,
+        "object_type": "COMMIT",
+        "recipient_index": 4174
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjFiZDg1Njg3NTI4NzY5ZTRkOWMxNjczZTJlNGE0OTU1MzMwOTQ3MWU="
+        ],
+        "object_index": 2318,
+        "object_type": "COMMIT",
+        "recipient_index": 4181
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjFlOWYyMGVjZWU1OTIyODhhODRhNTNhOGI5OGI1MWI4ZWJhMDRhZWQ="
+        ],
+        "object_index": 2325,
+        "object_type": "COMMIT",
+        "recipient_index": 4186
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjFmZmIwZTgyYTVlOWQxYTI4ZmM3OWY3NGNlNTdmMTNiOGNlMWRkY2I="
+        ],
+        "object_index": 2329,
+        "object_type": "COMMIT",
+        "recipient_index": 4125
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjI4NWE5MzVjNTQ0ODZiMWIwYTBhZDUxYThmZjA3MzMxOTk5NTJmMjQ="
+        ],
+        "object_index": 2342,
+        "object_type": "COMMIT",
+        "recipient_index": 4131
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjIyYjE2ZGFjNDM0MGY3OTU4ODZiY2MxZGVjZTgzNTI1YzBkYzVmMzM="
+        ],
+        "object_index": 2370,
+        "object_type": "COMMIT",
+        "recipient_index": 4139
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjJhODYwNmNlMGZjMWNhMjBlN2FmYWJlODBmZGZlMjE2OWNiMjc4MTA="
+        ],
+        "object_index": 2376,
+        "object_type": "COMMIT",
+        "recipient_index": 4141
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjJiMzU0ZWFhNmUxODk1MTk3ZDlkNTQ2N2U4ZTI1NWE5ZjlkNjY3NTI="
+        ],
+        "object_index": 2381,
+        "object_type": "COMMIT",
+        "recipient_index": 4157
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjJjM2EzODAzYmU4MGM1Yjk4YjU2ZDExNTA0ZjBmMzk5ZmM0M2UzNTE="
+        ],
+        "object_index": 2387,
+        "object_type": "COMMIT",
+        "recipient_index": 4159
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjJjOWY3NmJiNjdjZjU3NTQxNTA5MjQxZjg2MGY5ZjU3MDZjMzgyMTM="
+        ],
+        "object_index": 2391,
+        "object_type": "COMMIT",
+        "recipient_index": 4165
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjJjYmNkYzQwZWI0MWIzZmNlM2NmMTA1ZmNhNmMwYTA5YjExN2UyZGE="
+        ],
+        "object_index": 2393,
+        "object_type": "COMMIT",
+        "recipient_index": 4178
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTI1OTQ2NDgyOjJjYzBjZDJhZmFkNjdiMGRlMTc1ZjFjNjJjNDI4ZjU5MmZjNGQyOGI="
+        ],
+        "object_index": 2394,
+        "object_type": "COMMIT",
+        "recipient_index": 4185
+      }
+    ],
+    "receiving_accounts": [
+      4124,
+      4125,
+      4126,
+      4129,
+      4131,
+      4132,
+      4136,
+      4139,
+      4141,
+      4143,
+      4145,
+      4147,
+      4151,
+      4152,
+      4153,
+      4154,
+      4156,
+      4157,
+      4159,
+      4165,
+      4166,
+      4169,
+      4170,
+      4171,
+      4172,
+      4173,
+      4174,
+      4176,
+      4178,
+      4180,
+      4181,
+      4185,
+      4186
+    ],
+    "source_paths": [
+      "coherent_completions/results/project_33.json/endpoints/multi/maximum_certificate",
+      "coherent_completions/results/project_33.json/endpoints/new_multi/maximum_certificate",
+      "coherent_completions/results/project_33.json/endpoints/single/minimum_certificate",
+      "coherent_completions/results/project_33.json/endpoints/single_minus_multi/minimum_certificate"
+    ],
+    "summary": {
+      "D0": 10,
+      "anchor_counts": {
+        "cross": 7,
+        "margin": 10,
+        "multi": 24,
+        "nonempty": 58,
+        "population": 64,
+        "single": 34,
+        "zero_profile": 6
+      },
+      "anchor_nonempty_denominator": 58,
+      "attained_D": -44,
+      "attained_counts": {
+        "cross": 36,
+        "margin": -44,
+        "multi": 53,
+        "nonempty": 62,
+        "population": 64,
+        "single": 9,
+        "zero_profile": 2
+      },
+      "attained_nonempty_denominator": 62,
+      "budget": 33,
+      "budget_status": "attained_upper_bound_only",
+      "changed_accounts": 33,
+      "changed_role_transitions": {
+        "ZERO -> developer": 4,
+        "cheerleader -> developer+cheerleader": 9,
+        "commenter -> developer+commenter": 8,
+        "reporter -> developer+reporter": 12
+      },
+      "distinct_receiving_accounts": 33,
+      "internal_object_types": {
+        "COMMIT": 33
+      },
+      "lower_bound_ceil_D0_over_2": 5,
+      "multi_change": 29,
+      "new_direct_role_types": {
+        "developer": 33
+      },
+      "nonempty_denominator_change": 4,
+      "roles_removed_instances": 0,
+      "single_change": -25,
+      "single_to_multi_accounts": 29,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 4
+    }
+  },
+  "index": 33,
+  "interpretation": "Conditional admissible assignments, not recovered authors or observed errors.",
+  "model": "T",
+  "pruning_log": [
+    {
+      "accepted_removal": true,
+      "object_index": 2394,
+      "pass": 1,
+      "previous_recipient": 4185,
+      "trial_margin": -42
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2393,
+      "pass": 1,
+      "previous_recipient": 4178,
+      "trial_margin": -40
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2391,
+      "pass": 1,
+      "previous_recipient": 4165,
+      "trial_margin": -38
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2387,
+      "pass": 1,
+      "previous_recipient": 4159,
+      "trial_margin": -36
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2381,
+      "pass": 1,
+      "previous_recipient": 4157,
+      "trial_margin": -34
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2376,
+      "pass": 1,
+      "previous_recipient": 4141,
+      "trial_margin": -32
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2370,
+      "pass": 1,
+      "previous_recipient": 4139,
+      "trial_margin": -30
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2342,
+      "pass": 1,
+      "previous_recipient": 4131,
+      "trial_margin": -28
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2329,
+      "pass": 1,
+      "previous_recipient": 4125,
+      "trial_margin": -26
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2325,
+      "pass": 1,
+      "previous_recipient": 4186,
+      "trial_margin": -27
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2318,
+      "pass": 1,
+      "previous_recipient": 4181,
+      "trial_margin": -25
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2314,
+      "pass": 1,
+      "previous_recipient": 4174,
+      "trial_margin": -23
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2311,
+      "pass": 1,
+      "previous_recipient": 4172,
+      "trial_margin": -24
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2307,
+      "pass": 1,
+      "previous_recipient": 4171,
+      "trial_margin": -25
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2295,
+      "pass": 1,
+      "previous_recipient": 4170,
+      "trial_margin": -26
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2294,
+      "pass": 1,
+      "previous_recipient": 4166,
+      "trial_margin": -24
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2292,
+      "pass": 1,
+      "previous_recipient": 4154,
+      "trial_margin": -22
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2287,
+      "pass": 1,
+      "previous_recipient": 4153,
+      "trial_margin": -20
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2282,
+      "pass": 1,
+      "previous_recipient": 4151,
+      "trial_margin": -18
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2281,
+      "pass": 1,
+      "previous_recipient": 4147,
+      "trial_margin": -16
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2279,
+      "pass": 1,
+      "previous_recipient": 4129,
+      "trial_margin": -14
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2262,
+      "pass": 1,
+      "previous_recipient": 4180,
+      "trial_margin": -12
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2241,
+      "pass": 1,
+      "previous_recipient": 4176,
+      "trial_margin": -10
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2240,
+      "pass": 1,
+      "previous_recipient": 4173,
+      "trial_margin": -8
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2220,
+      "pass": 1,
+      "previous_recipient": 4169,
+      "trial_margin": -6
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2217,
+      "pass": 1,
+      "previous_recipient": 4156,
+      "trial_margin": -4
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2214,
+      "pass": 1,
+      "previous_recipient": 4152,
+      "trial_margin": -2
+    },
+    {
+      "accepted_removal": true,
+      "object_index": 2212,
+      "pass": 1,
+      "previous_recipient": 4145,
+      "trial_margin": 0
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2207,
+      "pass": 1,
+      "previous_recipient": 4143,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2206,
+      "pass": 1,
+      "previous_recipient": 4136,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2194,
+      "pass": 1,
+      "previous_recipient": 4132,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2193,
+      "pass": 1,
+      "previous_recipient": 4126,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2192,
+      "pass": 1,
+      "previous_recipient": 4124,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2207,
+      "pass": 2,
+      "previous_recipient": 4143,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2206,
+      "pass": 2,
+      "previous_recipient": 4136,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2194,
+      "pass": 2,
+      "previous_recipient": 4132,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2193,
+      "pass": 2,
+      "previous_recipient": 4126,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 2192,
+      "pass": 2,
+      "previous_recipient": 4124,
+      "trial_margin": 2
+    }
+  ],
+  "pruning_passes": 2,
+  "repo": "styfle/packagephobia",
+  "source_graph": "public_graphs_pinned/graphs/33__styfle__packagephobia__graph.json",
+  "source_graph_sha256": "52ec65e6784561815655301b33082c83f98a3f0fdc431bdf0f7a14f90624ef57"
+}

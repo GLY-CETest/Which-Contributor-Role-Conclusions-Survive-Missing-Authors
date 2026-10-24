@@ -1,0 +1,40 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "262": -1,
+      "264": -1,
+      "296": -1
+    },
+    "counts": {
+      "cross": 5,
+      "margin": 82,
+      "multi": 15,
+      "nonempty": 112,
+      "population": 112,
+      "single": 97,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "262": 344,
+      "264": 345,
+      "296": 346
+    },
+    "counts": {
+      "cross": 7,
+      "margin": 76,
+      "multi": 18,
+      "nonempty": 112,
+      "population": 112,
+      "single": 94,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_10.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/speed-test"
+}

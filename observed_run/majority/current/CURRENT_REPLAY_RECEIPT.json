@@ -1,0 +1,41 @@
+{
+  "all_300_majority_queries_classified": true,
+  "code": {
+    "injective_raw.py": "65e293e847fa936db974c4a765dd653635930e97e17b3e53f4274794860f89b1",
+    "object_evaluator.py": "44d9383b78043317723bb72424e6ca21b65d4631ee20ccac3cf926cfbd9f47a1",
+    "replay_injective_current.py": "37e6f8632764b22ceb95a718354ed8032eb8019afe1636c514570c7af2a1ee6a"
+  },
+  "current_minimum_rows": 44,
+  "current_partition_counts": {
+    "P": {
+      "both_attained": 15,
+      "robust_majority": 70,
+      "robust_nonmajority": 15,
+      "unknown": 0
+    },
+    "R": {
+      "both_attained": 14,
+      "robust_majority": 70,
+      "robust_nonmajority": 16,
+      "unknown": 0
+    },
+    "T": {
+      "both_attained": 15,
+      "robust_majority": 70,
+      "robust_nonmajority": 15,
+      "unknown": 0
+    }
+  },
+  "distinct_projects": 15,
+  "historical_intervals_reoptimized": false,
+  "historical_sharp_interval_projects": 75,
+  "inputs": {
+    "graph_manifest_sha256": "7253742eab5c442671acbb9ab7f5c3fcb59f9e26fb4407b0af8636f9324eb198",
+    "legacy_report_sha256": "d436beb55fc0c05126ef520beb74eb63b0372e2fa353f71fc0b99147ed48b904"
+  },
+  "new_certificate_count": 5,
+  "observed_utc": "2026-10-23T05:17:35.070736+00:00",
+  "proof": "INJECTIVE_COMPLETION_PROOF.md",
+  "scope": "Complete assignment replay and newly generated injective weight-two matching certificates, not a general mixed-completion optimizer. Sharpness refers only to minimum internal budget for D<=0. Prior interval routes and failed old constructions remain historical.",
+  "status": "passed"
+}

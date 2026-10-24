@@ -1,0 +1,60 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "410": -1,
+      "723": -1,
+      "741": -1,
+      "753": -1,
+      "764": -1,
+      "768": -1,
+      "780": -1,
+      "784": -1,
+      "796": -1,
+      "803": -1,
+      "820": -1,
+      "822": -1,
+      "848": -1
+    },
+    "counts": {
+      "cross": 33,
+      "margin": 288,
+      "multi": 104,
+      "nonempty": 496,
+      "population": 516,
+      "single": 392,
+      "zero_profile": 20
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "410": -1,
+      "723": -1,
+      "741": 1143,
+      "753": 1144,
+      "764": 1145,
+      "768": 1146,
+      "780": 1150,
+      "784": 1151,
+      "796": 1152,
+      "803": 1153,
+      "820": 1154,
+      "822": 1155,
+      "848": 1157
+    },
+    "counts": {
+      "cross": 43,
+      "margin": 266,
+      "multi": 115,
+      "nonempty": 496,
+      "population": 516,
+      "single": 381,
+      "zero_profile": 20
+    },
+    "mapped_bot_assignments": 1,
+    "source": "project_34.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "ankeetmaini/react-infinite-scroll-component"
+}

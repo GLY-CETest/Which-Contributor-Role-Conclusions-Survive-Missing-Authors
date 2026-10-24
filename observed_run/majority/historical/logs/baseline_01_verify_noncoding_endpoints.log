@@ -1,0 +1,50 @@
+{
+  "projects": 100,
+  "source_histograms_reproduced": 100,
+  "totals": {
+    "population": 28368,
+    "empty": 587,
+    "coding_missing": 2705,
+    "noncoding_missing": 332,
+    "missing": 3037,
+    "baseline": {
+      "dedicated": 24334,
+      "nonempty": 27781,
+      "coding": 3447
+    },
+    "minimum": {
+      "dedicated": 22838,
+      "nonempty": 27787,
+      "coding": 4949
+    },
+    "maximum": {
+      "dedicated": 24459,
+      "nonempty": 27906,
+      "coding": 3447
+    }
+  },
+  "positive_baseline_projects": 99,
+  "positive_guarantee_projects": 89,
+  "can_reach_zero": [
+    "airtap/airtap",
+    "styfle/packagephobia",
+    "sierra-library/sierra",
+    "madlabsinc/mevn-cli",
+    "IgniteUI/ignite-ui",
+    "canonical-web-and-design/vanilla-framework",
+    "fulls1z3/ngx-meta",
+    "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+    "kabirvirji/singlespotify",
+    "darlanrod/input-range-scss"
+  ],
+  "fixed_U_baseline": "12167/14184",
+  "fixed_U_minimum": "11419/14184",
+  "fixed_U_maximum": "8153/9456",
+  "pooled_nonempty_minimum": "22838/27787",
+  "pooled_nonempty_maximum": "8153/9302",
+  "tiny_exhaustive": {
+    "fixtures": 1000,
+    "assignments": 64000,
+    "all_pass": true
+  }
+}

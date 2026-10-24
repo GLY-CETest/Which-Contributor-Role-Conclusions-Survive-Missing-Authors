@@ -1,0 +1,728 @@
+{
+  "complete_witness": {
+    "assignments": {
+      "1007": 1564,
+      "1024": 1565,
+      "1080": 1566,
+      "1213": -1,
+      "1214": -1,
+      "1215": -1,
+      "1216": -1,
+      "1325": 1567,
+      "1328": 1570,
+      "1330": 1571,
+      "1334": 1572,
+      "1335": 1574,
+      "1337": 1575,
+      "1342": 1580,
+      "1343": 1581,
+      "1346": 1582,
+      "1349": 1585,
+      "341": -1,
+      "343": -1,
+      "345": -1,
+      "347": -1,
+      "348": -1,
+      "350": -1,
+      "351": -1,
+      "353": -1,
+      "355": -1,
+      "357": -1,
+      "359": -1,
+      "362": -1,
+      "365": -1,
+      "366": -1,
+      "368": -1,
+      "370": -1,
+      "376": -1,
+      "378": -1,
+      "382": -1,
+      "384": -1,
+      "655": -1,
+      "658": -1,
+      "660": -1,
+      "664": -1,
+      "665": -1,
+      "667": -1,
+      "672": -1,
+      "673": -1,
+      "676": -1,
+      "681": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 1564,
+        "actor_type": "USER",
+        "added": [
+          "merger"
+        ],
+        "after": [
+          "reporter",
+          "merger"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1007
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1565,
+        "actor_type": "USER",
+        "added": [
+          "merger"
+        ],
+        "after": [
+          "merger",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          1024
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1566,
+        "actor_type": "USER",
+        "added": [
+          "merger"
+        ],
+        "after": [
+          "merger",
+          "cheerleader"
+        ],
+        "before": [
+          "cheerleader"
+        ],
+        "received_objects": [
+          1080
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1567,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reporter",
+          "reviewer"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1325
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1570,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "developer",
+          "reviewer"
+        ],
+        "before": [
+          "developer"
+        ],
+        "received_objects": [
+          1328
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1571,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reviewer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          1330
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1572,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reporter",
+          "reviewer"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1334
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1574,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reviewer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          1335
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1575,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "developer",
+          "reviewer"
+        ],
+        "before": [
+          "developer"
+        ],
+        "received_objects": [
+          1337
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1580,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reporter",
+          "reviewer"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1342
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1581,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reviewer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          1343
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1582,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reporter",
+          "reviewer"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1346
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 1585,
+        "actor_type": "USER",
+        "added": [
+          "reviewer"
+        ],
+        "after": [
+          "reviewer",
+          "commenter"
+        ],
+        "before": [
+          "commenter"
+        ],
+        "received_objects": [
+          1349
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "merger",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NjE2NzAyMjE6MGJiNjNiMmFlZTUwOTUyNGE2Y2U1OWM5NDRlYmU0ZTFiYWFiYjgzNA=="
+        ],
+        "object_index": 1007,
+        "object_type": "COMMIT",
+        "recipient_index": 1564
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "merger",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NjE2NzAyMjE6MmIzMDE0ZGU0YjA3MmZkMWU3OWViZTI1OTNlZGE3OTg3YjllNTlkZA=="
+        ],
+        "object_index": 1024,
+        "object_type": "COMMIT",
+        "recipient_index": 1565
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "merger",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0NjE2NzAyMjE6Y2U3OTc4ZGZhNjNlZTdlNWQzYjZiNWVkODgxMjI2ZjIyOGMzZDNmYQ=="
+        ],
+        "object_index": 1080,
+        "object_type": "COMMIT",
+        "recipient_index": 1566
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "21",
+          "60338942"
+        ],
+        "object_index": 1325,
+        "object_type": "REVIEW",
+        "recipient_index": 1567
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "21",
+          "60345758"
+        ],
+        "object_index": 1328,
+        "object_type": "REVIEW",
+        "recipient_index": 1570
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "21",
+          "60528870"
+        ],
+        "object_index": 1330,
+        "object_type": "REVIEW",
+        "recipient_index": 1571
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "22",
+          "60335147"
+        ],
+        "object_index": 1334,
+        "object_type": "REVIEW",
+        "recipient_index": 1572
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "22",
+          "60335379"
+        ],
+        "object_index": 1335,
+        "object_type": "REVIEW",
+        "recipient_index": 1574
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "22",
+          "60335736"
+        ],
+        "object_index": 1337,
+        "object_type": "REVIEW",
+        "recipient_index": 1575
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "22",
+          "60346500"
+        ],
+        "object_index": 1342,
+        "object_type": "REVIEW",
+        "recipient_index": 1580
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "22",
+          "60346601"
+        ],
+        "object_index": 1343,
+        "object_type": "REVIEW",
+        "recipient_index": 1581
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "22",
+          "60761283"
+        ],
+        "object_index": 1346,
+        "object_type": "REVIEW",
+        "recipient_index": 1582
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "reviewer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "REVIEW",
+          "sindresorhus",
+          "conf",
+          "27",
+          "64737977"
+        ],
+        "object_index": 1349,
+        "object_type": "REVIEW",
+        "recipient_index": 1585
+      }
+    ],
+    "receiving_accounts": [
+      1564,
+      1565,
+      1566,
+      1567,
+      1570,
+      1571,
+      1572,
+      1574,
+      1575,
+      1580,
+      1581,
+      1582,
+      1585
+    ],
+    "summary": {
+      "D0": 25,
+      "anchor_counts": {
+        "cross": 33,
+        "margin": 25,
+        "multi": 61,
+        "nonempty": 147,
+        "population": 148,
+        "single": 86,
+        "zero_profile": 1
+      },
+      "anchor_nonempty_denominator": 147,
+      "attained_D": -1,
+      "attained_counts": {
+        "cross": 44,
+        "margin": -1,
+        "multi": 74,
+        "nonempty": 147,
+        "population": 148,
+        "single": 73,
+        "zero_profile": 1
+      },
+      "attained_nonempty_denominator": 147,
+      "budget": 13,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 13,
+      "changed_role_transitions": {
+        "cheerleader -> merger+cheerleader": 1,
+        "commenter -> merger+commenter": 1,
+        "commenter -> reviewer+commenter": 4,
+        "developer -> developer+reviewer": 2,
+        "reporter -> reporter+merger": 1,
+        "reporter -> reporter+reviewer": 4
+      },
+      "distinct_receiving_accounts": 13,
+      "internal_object_types": {
+        "COMMIT": 3,
+        "REVIEW": 10
+      },
+      "lower_bound_ceil_D0_over_2": 13,
+      "multi_change": 13,
+      "new_direct_role_types": {
+        "merger": 3,
+        "reviewer": 10
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -13,
+      "single_to_multi_accounts": 13,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "every_assignment_changes_margin_by_minus_two": true,
+  "failure": null,
+  "full_graph_step_replays": [
+    {
+      "delta_D": -2,
+      "direct_role": "merger",
+      "new_D": 23,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1007,
+      "object_type": "COMMIT",
+      "previous_D": 25,
+      "recipient_index": 1564,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "merger",
+      "new_D": 21,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1024,
+      "object_type": "COMMIT",
+      "previous_D": 23,
+      "recipient_index": 1565,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "merger",
+      "new_D": 19,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1080,
+      "object_type": "COMMIT",
+      "previous_D": 21,
+      "recipient_index": 1566,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 17,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1325,
+      "object_type": "REVIEW",
+      "previous_D": 19,
+      "recipient_index": 1567,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 15,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1328,
+      "object_type": "REVIEW",
+      "previous_D": 17,
+      "recipient_index": 1570,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 13,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1330,
+      "object_type": "REVIEW",
+      "previous_D": 15,
+      "recipient_index": 1571,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 11,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1334,
+      "object_type": "REVIEW",
+      "previous_D": 13,
+      "recipient_index": 1572,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 9,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1335,
+      "object_type": "REVIEW",
+      "previous_D": 11,
+      "recipient_index": 1574,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 7,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1337,
+      "object_type": "REVIEW",
+      "previous_D": 9,
+      "recipient_index": 1575,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 5,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1342,
+      "object_type": "REVIEW",
+      "previous_D": 7,
+      "recipient_index": 1580,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 3,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1343,
+      "object_type": "REVIEW",
+      "previous_D": 5,
+      "recipient_index": 1581,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": 1,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1346,
+      "object_type": "REVIEW",
+      "previous_D": 3,
+      "recipient_index": 1582,
+      "single_receiver_became_two_role": true
+    },
+    {
+      "delta_D": -2,
+      "direct_role": "reviewer",
+      "new_D": -1,
+      "no_role_removed": true,
+      "nonempty": 147,
+      "object_index": 1349,
+      "object_type": "REVIEW",
+      "previous_D": 1,
+      "recipient_index": 1585,
+      "single_receiver_became_two_role": true
+    }
+  ],
+  "index": 46,
+  "lower_bound": 13,
+  "model": "P",
+  "new_classification": "both_attained",
+  "old_classification": "unknown",
+  "repo": "sindresorhus/conf",
+  "selection_safe_capacity": 13,
+  "source_graph": "public_graphs_pinned/graphs/46__sindresorhus__conf__graph.json",
+  "source_graph_sha256": "9d3bac30be279334e026428d40e4e49fab292a4c4991e21388e88200d48c47c6",
+  "success": true
+}

@@ -1,0 +1,86 @@
+\documentclass[sigconf,anonymous,review]{acmart}
+\InputIfFileExists{local-acm-fontmaps.tex}{}{}
+\setcopyright{none}
+\settopmatter{printacmref=false,printfolios=true}
+\acmConference[WWW '27]{The ACM Web Conference 2027}{May 10--14, 2027}{Dublin, Ireland}
+\acmYear{2027}\copyrightyear{2027}\acmDOI{}\acmISBN{}
+\usepackage{booktabs,tabularx,array,graphicx,tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\setlength{\emergencystretch}{2em}
+\newcommand{\Eset}{\mathcal E}
+\newcommand{\Sset}{\mathcal S}
+\newcommand{\Dset}{\mathcal D}
+\newcommand{\conf}{\mathrm{CONF}}
+\begin{document}
+\title[Which Contributor-Role Conclusions Survive Missing Authors?]{Which Contributor-Role Conclusions Survive Missing Authors?}
+\input{abstract.tex}
+\ccsdesc[500]{Information systems~Web applications}
+\ccsdesc[300]{Human-centered computing~Collaborative and social computing}
+\keywords{contributor profiles, Web collaboration, measurement validity, roles, evaluation, open source}
+\maketitle
+
+\section{Introduction}
+Web collaboration logs support claims about who contributes and how communities divide work, but missing author attribution can change the full role combinations behind those claims. Consider an authorless Issue and its authorless Comment (Figure~\ref{fig:toy}). If Ada receives only the Comment, these objects supply commenter; if she also receives its parent Issue, they supply reporter instead. The two individually possible roles cannot be combined freely: the same Issue author must govern every own/other test. We study which role-composition conclusions can still be reported under this shared uncertainty.
+\input{toy_roles.tex}
+
+Web collaboration research uses full role configurations to describe specialization and overlapping contributions. C\'anovas Izquierdo and Cabot report that the three most frequent pooled configurations are single noncoding roles, while the developer-only configuration ranks sixth \cite{canovas2022}. These statements motivate different reporting commitments: preserving the prominence of dedicated noncoding participation does not require preserving every configuration's exact position. We ask \emph{which published composition statements and derived project judgments remain definite for the observed accounts when source authorship is incomplete?}
+
+We fix known authors, graph topology, role predicates, and counted accounts in 100 released npm-package graphs. Every authorless object receives one shared author assignment from the fixed population or an uncounted external class. Within this broad conditional domain, all three declared role interpretations retain the original pooled top three in the strict order reactor-only, reporter-only, commenter-only. Under the output-compatible interpretation, four of the original top ten's nine adjacent orderings are guaranteed and five have opposing complete assignments. A completion exchanges fourth and fifth place, making three the longest universally stable ordered prefix. These results retain dedicated noncoding participation while qualifying the fine-grained ranking; they do not recover authors.
+
+Our contributions have three scopes. First, recipient locality, role envelopes and object-resource bounds certify composition queries, while complete shared-author assignments establish counterexamples. Second, specifically for \emph{commenter-only minus reporter-only}, we characterize every minimal positive recipient bundle and its correspondence to a legal completion (Theorem~\ref{thm:bundles}); singleton bundles reduce the exact endpoint to standard matching. This is not an exact optimizer for arbitrary role rankings. Third, we separate new reporting guarantees, attained counterexamples, exactness and interval tightening. On these graphs, refined parent-type capacity already reaches the same REP/COM endpoints: compilation adds attainable witnesses and a complete semantic characterization, not a further numerical gain. A controlled overlap check isolates conflicts beyond this corpus, and a reporting example translates certificates into revised research claims.
+
+\section{Related Work}
+\paragraph{Independent references and role conditions.}
+Bock et al. distinguish ordinary reviews from privileged actions, reconcile event actors, and compare core-developer predictions with project-reported lists \cite{bock2023}. Joblin et al. compare operationalizations with developer self/peer perceptions and warn that agreeing methods can be jointly wrong \cite{joblin2017}. Such references test the interpretation of an operational role. C\'anovas Izquierdo and Cabot already define roles through qualifying own/other actions and study full overlapping configurations \cite{canovas2022}. Their existential definitions accommodate alternative witnesses. We audit actual missing-author inputs and query preservation, rather than introduce that logic. Attribution-source omissions and over-inclusion are also established concerns \cite{young2021}.
+
+\paragraph{Result and conclusion stability.}
+Hoess et al.'s revised preprint explicitly separates baseline data, analysis results, and study conclusions, replicating three studies with four mining tools \cite{hoess2026stability}. It finds high-level conclusions stable in two studies despite lower-level differences, formalizes study-specific verdicts, and provides a practical checklist. These distinctions and the advice to inspect final conclusions are therefore established. Our object differs: a fixed source graph and declared missing-author domain, rather than observed tool substitutions. We supply universal query certificates, coherent countermodels, and minimum object-assignment budgets for that domain. 
+
+Tool repairs also propagate to downstream metrics \cite{hoess2025}. Trace construction and intended interpretation govern validity \cite{howison2011validity,kalliamvakou2014promises,kane2013validating,jacobs2021measurement}; our certificates depend on both.
+
+\paragraph{Incomplete sources and bounded answers.}
+Partial identification separates conclusions supported by observed data from those requiring assumptions about missing values \cite{manski2005partial}; certain-answer semantics asks what holds across permitted completions \cite{libkin2016certain}. Feng et al. bound ranking and window queries over uncertain data using attribute and multiplicity ranges; their approximation can relax correlations \cite{feng2023ranking}. Liang et al. express overlapping predicate-frequency constraints through integer allocation \cite{liang2020predicate}. Arenas et al. derive matching-solvable and three-dimensional-matching-hard aggregation cases over database repairs \cite{arenas2003aggregation}. Recent work characterizes aggregate rewriting over primary-key repairs for self-join-free conjunctive bodies, including range bounds and least upper bounds~\cite{amezian2024range,amezian2026lub}. Our author choices can likewise be represented as key blocks, one choice per object. The direct role-configuration query, however, combines repeated authorship tests, own/other conditions and absence of unwanted roles; those rewriting results do not directly settle this query. We derive its positive recipient bundles and show how compatible selections lift to a common author assignment. The contribution is this predicate-to-assignment correspondence and its consequences for the published rankings, not new matching algorithms. Refined capacity already reaches the observed exact endpoints.
+
+\input{audit_protocol.tex}
+
+\input{public_role_study.tex}
+
+\section{Implications, Scope, and Ethics}
+\subsection{Match the report to the certified query}
+These rankings order role-configuration frequencies, not contributor merit or project quality. Researchers can retain the three leading participation profiles, in order, under the declared completion domain. The fourth identity is not guaranteed: finer rank claims require qualification or additional author evidence. This supports dedicated noncoding participation, not socially separated communities, stable identities, or interaction structure. The result concerns pooled Table~4(a), not every project or its original subgroup and migration analyses.
+
+Table~\ref{tab:method-gains} separates reporting gains from sharper intervals; Table~\ref{tab:reuse} states the reuse conditions.
+
+\paragraph{A concrete reporting decision.}
+The released table places COM--CHE fourth and REP--CHE fifth. A researcher can report: ``The leading three exact configurations remain reactor-only, reporter-only and commenter-only, in that order, for all completions in our fixed-account domain. Fourth and fifth are the anchor order; an admissible completion exchanges them.'' Retaining the stronger fourth-place claim requires a justified narrower author domain and a new certificate over \emph{all} its completions. The 808-object witness supplies inspectable object addresses for targeted evidence collection: archived author edges or source-linked actor records, together with timestamps and identity linkage that justify excluding candidates. Invalidating that one witness is insufficient; another reversal may remain. Without such evidence, retain the qualified wording rather than interpret 808 as historical risk or the minimum evidence-collection cost.
+
+With counted accounts fixed, broad-domain guarantees survive sound domain restriction; countermodels and minimum budgets need not. No independently verified historical candidate-author sets are available here, so narrower-domain sensitivity remains unevaluated. Adding counted authors changes the target and denominators. Changing role predicates requires rechecking locality, envelopes and the positive-bundle characterization; restricting author candidates requires checking which reductions and lifted assignments remain legal. A new query requires its own gain and resource argument. The historical sample supports no prevalence claim about current repositories or other platforms.
+
+\begin{table}[t]
+\caption{Reuse conditions and the evidence each method supplies. All rows fix counted accounts and shared object authors. Failure of a sufficient condition is not a proof of impossibility.}\label{tab:reuse}\small
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}p{.40\columnwidth}>{\raggedright\arraybackslash}X@{}}\toprule
+Condition & Guarantee and limitation\\\midrule
+Actor-local rules; all-external anchor & Recipient locality and $2k$ margin bound; not arbitrary anchors.\\
+Membership-vector/nonemptiness rules; distinct recipients & Singleton gains compose; matching constructs witnesses, not a general optimizer.\\
+Complete positive-bundle family; all bundles singleton & Exact REP/COM endpoint by matching. T uses 38 branches for one two-object recipient.\\
+R routing; eligible parents for missing Comments & Sharp dedicated-count range; T/P dedicated-count bounds need not be sharp.\\\bottomrule
+\end{tabularx}
+\end{table}
+\input{boundary_cases_compact.tex}
+
+\subsection{Resources, limits, and responsibility}
+A supplementary package has been prepared with pinned-input download instructions, role evaluators, bounds, complete assignments, matching/resource certificates and the separate synthetic validation. Anonymous access details will be added before submission. Appendix~\ref{app:contract} gives the inventory and reproduction commands. Checks establish computational consistency, not runtime superiority or measured adaptation costs.
+% TODO(author): insert the verified anonymous URL or submission-system supplementary-material locator here and in Appendix D; no public endpoint is currently claimed.
+
+Accounts and public pseudonyms can be linked but do not establish people. A snapshot role does not imply permanence, formal privilege, work quality, or suitability for selection. We did not evaluate cognitive cost, recognition, compensation, or benefits for users' decisions \cite{meluso2025}. The logical distinctions in Section~\ref{sec:complements} provide no empirical construct validation or account-level permission inference.
+
+The reported graph analysis uses released collaboration records; human reference judgments are not evidence for its conclusions. ChatGPT assisted design, source inspection, reconstruction, analysis, and writing. No new human annotation was collected. Public availability does not remove risks from linking accounts or repurposing role labels. Authors retain responsibility. No known conflicts are declared; funding details are withheld for anonymous review.
+
+\section{Conclusion}
+Within fixed observed account populations, incomplete authorship permits selective retention of role conclusions. All three interpretations preserve the top three in strict order; typed supply resolves an order left open by account envelopes. A complete fourth/fifth exchange makes three the exact common guaranteed prefix. R's nine adjacent orders divide into four guarantees and five reversals. All models retain 70 project majorities, including 36 facing missing authors. The result separates stable composition claims from rankings that require additional author evidence.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\appendix
+\input{appendix.tex}
+\end{document}

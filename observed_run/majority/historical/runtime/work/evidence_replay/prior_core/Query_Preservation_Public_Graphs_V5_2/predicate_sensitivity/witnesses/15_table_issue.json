@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 24,
+      "margin": 19,
+      "multi": 58,
+      "nonempty": 135,
+      "population": 139,
+      "single": 77,
+      "zero_profile": 4
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 24,
+      "margin": 19,
+      "multi": 58,
+      "nonempty": 135,
+      "population": 139,
+      "single": 77,
+      "zero_profile": 4
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/type-fest"
+}

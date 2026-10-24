@@ -1,0 +1,13 @@
+{
+  "A": 5,
+  "B": 63,
+  "anchor_B_minus_A": -280,
+  "positive_gain_histogram": {
+    "1": 12469
+  },
+  "maximum_injective_gain": 226,
+  "sum_cover_sizes": 226,
+  "best_injective_B_minus_A": -54,
+  "script_sha256": "65a75f313c863521d8c68cc079345df1b415d9b91d92ca1c4e69ae4cf150515a",
+  "scope": "All-external anchor, all missing objects, all legal R recipients, positive single-object edges; all weight1. Matching plus equal-size vertex covers certifies maximum injective-subdomain gain. Not full-domain bound; noninjective coassignment untested."
+}

@@ -1,0 +1,32 @@
+PASS project 10: full=1442897, quotient=21952, nine ranges match
+PASS direct-DP project 18: nine ranges match
+PASS direct-DP project 19: nine ranges match
+PASS direct-DP project 21: nine ranges match
+PASS direct-DP project 22: nine ranges match
+PASS direct-DP project 27: nine ranges match
+PASS direct-DP project 30: nine ranges match
+PASS direct-DP project 32: nine ranges match
+PASS direct-DP project 33: nine ranges match
+PASS direct-DP project 35: nine ranges match
+PASS direct-DP project 38: nine ranges match
+PASS direct-DP project 40: nine ranges match
+PASS project 49: full=2809, quotient=225, nine ranges match
+PASS project 53: full=98, quotient=13, nine ranges match
+PASS direct-DP project 55: nine ranges match
+PASS project 56: full=2097152, quotient=148877, nine ranges match
+PASS direct-DP project 57: nine ranges match
+PASS direct-DP project 62: nine ranges match
+PASS direct-DP project 67: nine ranges match
+PASS direct-DP project 68: nine ranges match
+PASS project 71: full=1024, quotient=484, nine ranges match
+PASS direct-DP project 72: nine ranges match
+PASS direct-DP project 74: nine ranges match
+PASS direct-DP project 84: nine ranges match
+PASS direct-DP project 85: nine ranges match
+PASS direct-DP project 88: nine ranges match
+PASS direct-DP project 89: nine ranges match
+PASS project 94: full=85184, quotient=8000, nine ranges match
+PASS direct-DP project 97: nine ranges match
+PASS direct-DP project 98: nine ranges match
+PASS direct-DP project 99: nine ranges match
+PASS 100 structural checks; 139 parent links; 3629164 full assignments; 179551 quotient assignments; 54 intervals

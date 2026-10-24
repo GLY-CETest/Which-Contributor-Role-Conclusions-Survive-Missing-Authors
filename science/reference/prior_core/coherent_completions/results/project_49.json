@@ -1,0 +1,610 @@
+{
+  "method": "exhaustive_author_equivalence_classes",
+  "assignments_enumerated": 225,
+  "domain": [
+    -1,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    275,
+    282,
+    294,
+    304,
+    307,
+    308
+  ],
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        52,
+        52
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "single": {
+      "range": [
+        45,
+        47
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": 264,
+          "257": 265
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 45,
+          "multi": 7,
+          "coding_and_noncoding": 3,
+          "single_minus_multi": 38,
+          "retained_multi": 5,
+          "new_multi": 2,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 264,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 265,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "multi": {
+      "range": [
+        5,
+        7
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": 264,
+          "257": 265
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 45,
+          "multi": 7,
+          "coding_and_noncoding": 3,
+          "single_minus_multi": 38,
+          "retained_multi": 5,
+          "new_multi": 2,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 264,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 265,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "coding_and_noncoding": {
+      "range": [
+        2,
+        4
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": 268,
+          "257": 264
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 45,
+          "multi": 7,
+          "coding_and_noncoding": 4,
+          "single_minus_multi": 38,
+          "retained_multi": 5,
+          "new_multi": 2,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 2
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 264,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 268,
+            "before": [
+              "developer"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "single_minus_multi": {
+      "range": [
+        38,
+        42
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": 264,
+          "257": 265
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 45,
+          "multi": 7,
+          "coding_and_noncoding": 3,
+          "single_minus_multi": 38,
+          "retained_multi": 5,
+          "new_multi": 2,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 264,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 265,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "retained_multi": {
+      "range": [
+        5,
+        5
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "new_multi": {
+      "range": [
+        0,
+        2
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": 264,
+          "257": 265
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 45,
+          "multi": 7,
+          "coding_and_noncoding": 3,
+          "single_minus_multi": 38,
+          "retained_multi": 5,
+          "new_multi": 2,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 264,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 265,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        2,
+        2
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        2
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "66": -1,
+          "257": -1
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 47,
+          "multi": 5,
+          "coding_and_noncoding": 2,
+          "single_minus_multi": 42,
+          "retained_multi": 5,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "66": 268,
+          "257": 264
+        },
+        "endpoint_values": {
+          "nonempty": 52,
+          "single": 45,
+          "multi": 7,
+          "coding_and_noncoding": 4,
+          "single_minus_multi": 38,
+          "retained_multi": 5,
+          "new_multi": 2,
+          "retained_coding_and_noncoding": 2,
+          "new_coding_and_noncoding": 2
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 264,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 268,
+            "before": [
+              "developer"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    }
+  },
+  "repo": "nikhilk/node-tensorflow",
+  "source_inventory": {
+    "source_path": "inputs/graphs/49__nikhilk__node-tensorflow__graph.json",
+    "source_sha256": "abea0fd3643fa0c61843534359eef8b4aeee461ba14bf758084c0edd88724cd4",
+    "users": 52,
+    "baseline_counts": {
+      "nonempty": 52,
+      "single": 47,
+      "multi": 5,
+      "coding_and_noncoding": 2
+    },
+    "missing_author_nodes": 2,
+    "missing_types": {
+      "COMMENT": 1,
+      "PULL": 1
+    },
+    "missing_comparison_objects": 1,
+    "comparison_types": {
+      "PULL": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 52,
+    "single": 47,
+    "multi": 5,
+    "coding_and_noncoding": 2,
+    "single_minus_multi": 42,
+    "retained_multi": 5,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 2,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 2,
+    "generic_role_mask_classes": 7,
+    "retained_representative_accounts": 14,
+    "original_accounts": 52,
+    "missing_objects": 2
+  },
+  "quotient_assignments": "225",
+  "elapsed_seconds": 0.0245,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      38,
+      42
+    ],
+    "range_exact": true,
+    "attained_margin_min": 38,
+    "attained_margin_max": 42
+  }
+}

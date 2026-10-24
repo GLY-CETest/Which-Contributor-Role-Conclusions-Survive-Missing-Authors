@@ -1,0 +1,542 @@
+{
+  "population_counts": {
+    "REPO": 100,
+    "BOT": 44,
+    "USER": 28324
+  },
+  "R": 28368,
+  "T_P": 28324,
+  "rows": [
+    {
+      "graph": "00__netlify__netlify-cms__graph.json",
+      "REPO": 1,
+      "BOT": 2,
+      "USER": 4659
+    },
+    {
+      "graph": "01__sindresorhus__got__graph.json",
+      "REPO": 1,
+      "USER": 1400
+    },
+    {
+      "graph": "02__sindresorhus__ky__graph.json",
+      "REPO": 1,
+      "USER": 376
+    },
+    {
+      "graph": "03__sindresorhus__np__graph.json",
+      "REPO": 1,
+      "USER": 786
+    },
+    {
+      "graph": "04__filamentgroup__tablesaw__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 421
+    },
+    {
+      "graph": "05__pastelsky__bundlephobia__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 575
+    },
+    {
+      "graph": "06__sindresorhus__query-string__graph.json",
+      "REPO": 1,
+      "USER": 542
+    },
+    {
+      "graph": "07__angular-translate__angular-translate__graph.json",
+      "REPO": 1,
+      "BOT": 2,
+      "USER": 2118
+    },
+    {
+      "graph": "08__mysticatea__npm-run-all__graph.json",
+      "REPO": 1,
+      "BOT": 3,
+      "USER": 552
+    },
+    {
+      "graph": "09__ngx-translate__core__graph.json",
+      "REPO": 1,
+      "USER": 5432
+    },
+    {
+      "graph": "10__sindresorhus__speed-test__graph.json",
+      "REPO": 1,
+      "USER": 112
+    },
+    {
+      "graph": "11__vuejs__eslint-plugin-vue__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 3181
+    },
+    {
+      "graph": "12__niieani__hashids.js__graph.json",
+      "REPO": 1,
+      "BOT": 2,
+      "USER": 189
+    },
+    {
+      "graph": "13__sindresorhus__ow__graph.json",
+      "REPO": 1,
+      "USER": 119
+    },
+    {
+      "graph": "14__sindresorhus__modern-normalize__graph.json",
+      "REPO": 1,
+      "USER": 295
+    },
+    {
+      "graph": "15__sindresorhus__type-fest__graph.json",
+      "REPO": 1,
+      "USER": 139
+    },
+    {
+      "graph": "16__ocombe__ocLazyLoad__graph.json",
+      "REPO": 1,
+      "USER": 586
+    },
+    {
+      "graph": "17__sindresorhus__electron-store__graph.json",
+      "REPO": 1,
+      "USER": 397
+    },
+    {
+      "graph": "18__sindresorhus__trash__graph.json",
+      "REPO": 1,
+      "USER": 111
+    },
+    {
+      "graph": "19__reactopt__reactopt__graph.json",
+      "REPO": 1,
+      "USER": 37
+    },
+    {
+      "graph": "20__sindresorhus__slugify__graph.json",
+      "REPO": 1,
+      "USER": 75
+    },
+    {
+      "graph": "21__sandoche__Darkmode.js__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 79
+    },
+    {
+      "graph": "22__sindresorhus__fast-cli__graph.json",
+      "REPO": 1,
+      "USER": 101
+    },
+    {
+      "graph": "23__yeoman__update-notifier__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 201
+    },
+    {
+      "graph": "24__susam__texme__graph.json",
+      "REPO": 1,
+      "USER": 16
+    },
+    {
+      "graph": "25__sindresorhus__on-change__graph.json",
+      "REPO": 1,
+      "USER": 71
+    },
+    {
+      "graph": "26__bokub__chalk-animation__graph.json",
+      "REPO": 1,
+      "USER": 14
+    },
+    {
+      "graph": "27__airtap__airtap__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 57
+    },
+    {
+      "graph": "28__teenyicons__teenyicons__graph.json",
+      "REPO": 1,
+      "USER": 7
+    },
+    {
+      "graph": "29__tulios__kafkajs__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 467
+    },
+    {
+      "graph": "30__sindresorhus__pageres-cli__graph.json",
+      "REPO": 1,
+      "USER": 17
+    },
+    {
+      "graph": "31__sindresorhus__p-queue__graph.json",
+      "REPO": 1,
+      "USER": 196
+    },
+    {
+      "graph": "32__sindresorhus__emittery__graph.json",
+      "REPO": 1,
+      "USER": 95
+    },
+    {
+      "graph": "33__styfle__packagephobia__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 64
+    },
+    {
+      "graph": "34__ankeetmaini__react-infinite-scroll-component__graph.json",
+      "REPO": 1,
+      "BOT": 2,
+      "USER": 516
+    },
+    {
+      "graph": "35__sindresorhus__is__graph.json",
+      "REPO": 1,
+      "USER": 112
+    },
+    {
+      "graph": "36__sindresorhus__capture-website__graph.json",
+      "REPO": 1,
+      "USER": 56
+    },
+    {
+      "graph": "37__afc163__fanyi__graph.json",
+      "REPO": 1,
+      "USER": 70
+    },
+    {
+      "graph": "38__sierra-library__sierra__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 54
+    },
+    {
+      "graph": "39__Annihil__github-spray__graph.json",
+      "REPO": 1,
+      "USER": 10
+    },
+    {
+      "graph": "40__sindresorhus__electron-util__graph.json",
+      "REPO": 1,
+      "USER": 27
+    },
+    {
+      "graph": "41__sindresorhus__terminal-image__graph.json",
+      "REPO": 1,
+      "USER": 35
+    },
+    {
+      "graph": "42__mysticatea__eslint-plugin-node__graph.json",
+      "REPO": 1,
+      "BOT": 3,
+      "USER": 273
+    },
+    {
+      "graph": "43__sindresorhus__node-module-boilerplate__graph.json",
+      "REPO": 1,
+      "USER": 18
+    },
+    {
+      "graph": "44__sindresorhus__react-extras__graph.json",
+      "REPO": 1,
+      "USER": 23
+    },
+    {
+      "graph": "45__waud__waud__graph.json",
+      "REPO": 1,
+      "USER": 26
+    },
+    {
+      "graph": "46__sindresorhus__conf__graph.json",
+      "REPO": 1,
+      "USER": 148
+    },
+    {
+      "graph": "47__ziyasal__scientist.js__graph.json",
+      "REPO": 1,
+      "USER": 10
+    },
+    {
+      "graph": "48__nastyox__Rando.js__graph.json",
+      "REPO": 1,
+      "USER": 13
+    },
+    {
+      "graph": "49__nikhilk__node-tensorflow__graph.json",
+      "REPO": 1,
+      "USER": 52
+    },
+    {
+      "graph": "50__sindresorhus__pretty-ms__graph.json",
+      "REPO": 1,
+      "USER": 51
+    },
+    {
+      "graph": "51__madlabsinc__mevn-cli__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 72
+    },
+    {
+      "graph": "52__sindresorhus__capture-website-cli__graph.json",
+      "REPO": 1,
+      "USER": 26
+    },
+    {
+      "graph": "53__75lb__command-line-args__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 96
+    },
+    {
+      "graph": "54__sindresorhus__crypto-hash__graph.json",
+      "REPO": 1,
+      "USER": 16
+    },
+    {
+      "graph": "55__sindresorhus__strip-json-comments__graph.json",
+      "REPO": 1,
+      "USER": 41
+    },
+    {
+      "graph": "56__sindresorhus__normalize-url__graph.json",
+      "REPO": 1,
+      "USER": 127
+    },
+    {
+      "graph": "57__IgniteUI__ignite-ui__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 100
+    },
+    {
+      "graph": "58__imsnif__synp__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 45
+    },
+    {
+      "graph": "59__ModelDepot__tfjs-yolo-tiny__graph.json",
+      "REPO": 1,
+      "USER": 37
+    },
+    {
+      "graph": "60__canonical-web-and-design__vanilla-framework__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 106
+    },
+    {
+      "graph": "61__sindresorhus__sindresorhus-cli__graph.json",
+      "REPO": 1,
+      "USER": 19
+    },
+    {
+      "graph": "62__sindresorhus__electron-better-ipc__graph.json",
+      "REPO": 1,
+      "USER": 63
+    },
+    {
+      "graph": "63__sindresorhus__figures__graph.json",
+      "REPO": 1,
+      "USER": 30
+    },
+    {
+      "graph": "64__sindresorhus__negative-array__graph.json",
+      "REPO": 1,
+      "USER": 16
+    },
+    {
+      "graph": "65__sindresorhus__electron-reloader__graph.json",
+      "REPO": 1,
+      "USER": 27
+    },
+    {
+      "graph": "66__cloudinary__cloudinary_npm__graph.json",
+      "REPO": 1,
+      "USER": 591
+    },
+    {
+      "graph": "67__Klemen1337__node-thermal-printer__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 194
+    },
+    {
+      "graph": "68__mysticatea__cpx__graph.json",
+      "REPO": 1,
+      "BOT": 2,
+      "USER": 250
+    },
+    {
+      "graph": "69__sindresorhus__ky-universal__graph.json",
+      "REPO": 1,
+      "USER": 31
+    },
+    {
+      "graph": "70__flexdinesh__npm-module-boilerplate__graph.json",
+      "REPO": 1,
+      "USER": 12
+    },
+    {
+      "graph": "71__sindresorhus__eslint-formatter-pretty__graph.json",
+      "REPO": 1,
+      "USER": 31
+    },
+    {
+      "graph": "72__sindresorhus__conduct__graph.json",
+      "REPO": 1,
+      "USER": 20
+    },
+    {
+      "graph": "73__jkrup__meteor-now__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 144
+    },
+    {
+      "graph": "74__kenshinji__yddict__graph.json",
+      "REPO": 1,
+      "USER": 18
+    },
+    {
+      "graph": "75__nobrainr__typescript-webpack-starter__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 27
+    },
+    {
+      "graph": "76__sindresorhus__electron-timber__graph.json",
+      "REPO": 1,
+      "USER": 15
+    },
+    {
+      "graph": "77__sindresorhus__terminal-link__graph.json",
+      "REPO": 1,
+      "USER": 15
+    },
+    {
+      "graph": "78__lucagrulla__node-tail__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 130
+    },
+    {
+      "graph": "79__fulls1z3__ngx-meta__graph.json",
+      "REPO": 1,
+      "BOT": 3,
+      "USER": 148
+    },
+    {
+      "graph": "80__shuiRong__vue-drag-tree__graph.json",
+      "REPO": 1,
+      "USER": 34
+    },
+    {
+      "graph": "81__sindresorhus__react-router-util__graph.json",
+      "REPO": 1,
+      "USER": 17
+    },
+    {
+      "graph": "82__sindresorhus__alfred-emoj__graph.json",
+      "REPO": 1,
+      "USER": 42
+    },
+    {
+      "graph": "83__Rob--__memoryjs__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 84
+    },
+    {
+      "graph": "84__squirrellyjs__squirrelly__graph.json",
+      "REPO": 1,
+      "BOT": 3,
+      "USER": 134
+    },
+    {
+      "graph": "85__aravindnc__A-to-Z-List-of-Useful-Node.js-Modules__graph.json",
+      "REPO": 1,
+      "USER": 12
+    },
+    {
+      "graph": "86__sindresorhus__alfred-npms__graph.json",
+      "REPO": 1,
+      "USER": 31
+    },
+    {
+      "graph": "87__sindresorhus__grunt-php__graph.json",
+      "REPO": 1,
+      "USER": 90
+    },
+    {
+      "graph": "88__wcoder__highlightjs-line-numbers.js__graph.json",
+      "REPO": 1,
+      "USER": 88
+    },
+    {
+      "graph": "89__wasmerio__wasmer-js__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 38
+    },
+    {
+      "graph": "90__sindresorhus__class-names__graph.json",
+      "REPO": 1,
+      "USER": 4
+    },
+    {
+      "graph": "91__sindresorhus__bitbar__graph.json",
+      "REPO": 1,
+      "USER": 21
+    },
+    {
+      "graph": "92__sindresorhus__electron-serve__graph.json",
+      "REPO": 1,
+      "USER": 28
+    },
+    {
+      "graph": "93__sindresorhus__term-img__graph.json",
+      "REPO": 1,
+      "USER": 15
+    },
+    {
+      "graph": "94__tinify__tinify-nodejs__graph.json",
+      "REPO": 1,
+      "USER": 43
+    },
+    {
+      "graph": "95__crewdevio__Trex__graph.json",
+      "REPO": 1,
+      "USER": 9
+    },
+    {
+      "graph": "96__shelfio__jest-mongodb__graph.json",
+      "REPO": 1,
+      "USER": 115
+    },
+    {
+      "graph": "97__kabirvirji__singlespotify__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 3
+    },
+    {
+      "graph": "98__darlanrod__input-range-scss__graph.json",
+      "REPO": 1,
+      "USER": 22
+    },
+    {
+      "graph": "99__dalenguyen__firestore-backup-restore__graph.json",
+      "REPO": 1,
+      "BOT": 1,
+      "USER": 66
+    }
+  ]
+}

@@ -1,103 +1,127 @@
-# EBCE reproducibility materials — anonymous peer-review release
+# Which Contributor-Role Conclusions Survive Missing Authors?
 
-This is a **pseudonymized reproducibility package** prepared for anonymous peer
-review of the current EBCE manuscript. The peer-review copy is available at
-<https://anonymous.4open.science/r/ebce-reproducibility-materials-B452/>. It is
-not approved as an unrestricted data release. The included software is supplied
-under the Apache License 2.0 in `LICENSE`; no separate data license is granted
-unless one is explicitly identified for a data file.
+## Anonymous review artifact
 
-The package supports decisions and analyses **from retained frozen developer
-inputs onward**. It does not reconstruct raw platform collection, identity
-resolution, event semantics, normalized dimension scores, or the original
-function-specific evidence gates. See [the scope statement](docs/REPRODUCIBILITY_SCOPE.md).
+This repository accompanies the current WWW 2027 manuscript in `paper.pdf`.
+Its SHA256 identity is recorded in `RELEASE_MANIFEST.json`. It contains the
+R/T/P role evaluators, retained empirical results, complete author assignments,
+matching and resource certificates, manuscript sources, and the separate
+646-graph synthetic overlap validation. See [CLAIM_MAP.md](CLAIM_MAP.md) for
+the correspondence between paper claims and executable evidence.
 
-## Quick start
+This is a **code-plus-pins** release. The original 100 graph snapshots and
+aggregate source tables are obtained separately: 102 unique files at 103
+required paths. Their fixed URLs, lengths and SHA256 hashes are included.
+The package makes no claim to recover the original historical authors.
 
-Use Python 3.12. Numerical regression was tested with NumPy 2.3.5 and 2.5.0;
-the complete isolated analysis-and-plotting run used NumPy 2.5.0.
-Dependencies contain no cloud services and execution requires no network.
-Installation, if needed, downloads normal Python packages:
+## Quick verification without downloading inputs
+
+Use Python 3.10 or newer, with assertions enabled. The numerical code uses the
+standard library. From the repository root, run:
 
 ```sh
-python -m venv .venv
-# Activate the environment using the command appropriate to your operating system.
-python -m pip install -r requirements.txt
-python -B run_all.py
+python -B verification/verify_current.py
+python -B -m unittest discover -s tests -p 'test*py' -v
 ```
 
-To regenerate Figures 3–7 and supplementary Figures S1/S2 as well:
+The first command checks the distributed files, paper binding and 133 retained
+result targets. The second runs 42 focused regression tests. These checks
+validate the supplied records; they do **not** rerun the empirical graphs.
+Do not use Python `-O`, `-OO`, or `PYTHONOPTIMIZE`.
+
+## Reproduce the empirical results
+
+The following commands explicitly acquire the pinned public inputs, then
+execute the numerical pipeline without plotting:
+
+```sh
+python -B download_inputs.py
+python -B download_inputs.py --check-only
+python -B reproduce.py --out ../run-numerical
+python -B verification/check_paper_results.py --run ../run-numerical
+```
+
+Downloading requires network access. All acquired files must match the pins;
+the downloader rejects mismatches and does not overwrite differing files.
+Before downloading, `--check-only` exits with code 2 when inputs are absent;
+this is an expected incomplete-input status, not a successful reproduction.
+The runner does not download inputs implicitly. Verified inputs from an
+existing complete package can instead be supplied using
+`python -B download_inputs.py --from-package /path/to/complete/package`.
+
+The output directory must be **new and outside this repository**. Choose a
+different directory for each run; existing output directories are rejected.
+Numerical reproduction has 19 ordered stages and 128 result checks.
+
+For figures, install the optional plotting dependency and use a separate run:
 
 ```sh
 python -m pip install -r requirements-figures.txt
-python -B run_all.py --with-figures
+python -B reproduce.py --out ../run-with-figures --figures
+python -B verification/check_paper_results.py --run ../run-with-figures
 ```
 
-The optional figure requirements pin the full tested plotting environment and
-upgrade NumPy to 2.5.0 if the numerical-only environment uses 2.3.5.
+This mode has 20 stages and 133 checks. The additional five checks concern
+figure data; numerical checks remain required in both modes. Figure 2 is
+generated from checked results. Figure 1 is a constructed illustration in the
+manuscript sources. Installing plotting dependencies is separate from the
+scientific pipeline.
 
-Alternatively run `python -B plotting/run_figures.py` in a separate plotting
-environment. See [plotting/README.md](plotting/README.md). Figures 1 and 2 are
-conceptual drawings, not computed results; they are deliberately not modified or
-included as new generated artifacts. The main manuscript remains separate.
+## Reproduce the synthetic overlap validation
 
-Outputs are written beneath `outputs/`. Re-running replaces only generated
-outputs, not inputs, specifications, or expected results. The entry point checks
-the release inventory and all input hashes, runs unit tests, reconstructs the
-frozen decision layer, runs the diagnostics, and compares results with stored
-references. A nonzero exit means verification failed; do not treat partial
-outputs as a passed run. Do not execute with Python's `-O` option, which disables
-assertions used by the retained analysis scripts.
+This independent entry point needs no empirical input download:
 
-## Start with these files
+```sh
+python -B revision_validation/bundle_overlap/check_overlap_stress.py --package-root . --out ../run-overlap
+```
 
-| Location | Purpose |
-| --- | --- |
-| `data/` | 13,501 frozen developer rows; 72-case Phase 1 coding and case linkage; 720 per-function judgments; Phase 2 secondary coding; proxy counts and fixed folds |
-| `specification/` | Original frozen construct and initial parameters, holdout protocol, and a clearly marked coded-vector derivation record |
-| `src/` | Frozen decision functions, input verification, summaries, and current post-hoc analysis code |
-| `expected/` | Pseudonymized official output and historical aggregate references; these are comparison targets, not new observations |
-| `plotting/` | Portable versions of the existing Matplotlib scripts and figure-input checksums |
-| `tests/` | Algorithm and input-integrity checks |
-| `outputs/` | Generated tables, figures, and a run report; safe to regenerate, excluded from the immutable release inventory |
-| `verification/` | Dated local acceptance evidence; not an ethics or disclosure approval |
-| `RELEASE_MANIFEST.json` | SHA-256 inventory of versioned files, excluding itself and generated outputs |
+The finite construction contains 646 graphs, 318,481 complete assignments,
+955,443 R/T/P replays and 1,292 T/P compiler checks. The retained results and
+attaining assignments are in `revision_validation/bundle_overlap/run/`.
+The experiment is separate from the empirical corpus and is not a performance
+benchmark or an independent formal proof. Refined parent-type capacity and
+exact REP/COM endpoints coincide on the empirical corpus.
 
-Use [RESULT_MAP.md](docs/RESULT_MAP.md) to locate evidence for manuscript results,
-[DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) for coding conventions, and
-[PROVENANCE.md](docs/PROVENANCE.md) for transformations and historical boundaries.
+## Manuscript and version provenance
 
-## Important interpretation points
+Editable LaTeX is in `manuscript/`; compile it separately from numerical work:
 
-- `canonical_developer_id` is a compatibility column name. Its values here are
-  random replacement tokens; the original identifiers and crosswalk are absent.
-- Exact counts and score combinations remain potentially identifying. These
-  files are **pseudonymized**, not certified anonymous. Restricted anonymous-review
-  access may be more appropriate than unrestricted public access.
-- Phase 1 is the retained valid blinded coding. Phase 2 is revealed-output
-  secondary review. The two are not interchangeable.
-- The full eligible set versus selected-profile comparison is a post-hoc
-  diagnostic on the same 72 cases. It neither changes the frozen specification
-  nor supplies new independent validation.
-- Historical names such as `CONF`, `FunctionalGCS`, and `formal_*` are retained
-  in code and data for numerical compatibility. Their interpretation follows
-  the current manuscript, not a probability-of-correctness or ranking claim.
-- Original file hashes in historical specifications refer to the controlled
-  unredacted archive. Checksums in this package's manifest refer to the
-  transformed files. They must not be substituted for one another.
+```sh
+cd manuscript
+latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex
+```
 
-## Release and attribution status
+TeX Live with the ACM class and its dependencies is required. Local font maps
+are optional; compilation never installs system packages. TeX/font versions
+may change pagination. The supplied PDF is the version bound by the release
+manifest. Anonymous access details in the manuscript remain pending until
+an actual review endpoint is established; this README does not claim a URL.
 
-An anonymous peer-review copy is available at
-<https://anonymous.4open.science/r/ebce-reproducibility-materials-B452/>. This
-review release has no DOI or approved data license and should not be treated as
-an unrestricted archival data release. The included software is supplied under
-the Apache License 2.0; data permissions remain separate. Do not publish the
-complete author archive, the private build audit, or an existing repository's
-history with this folder.
+The retained empirical run completed 20 stages on 2026-10-23 in its recorded
+Linux environment. Its historical f738 paper binding remains in the original
+receipts. The current PDF has a separate binding in `RELEASE_MANIFEST.json`.
+Rechecking retained outputs is not a fresh empirical execution. Revision
+provenance and local validation scopes are in `verification/`.
 
-The packaging, documentation, portable input adapters, and supplementary checks
-were prepared with AI assistance. Retained source algorithms and numerical
-outputs were checked against the designated archive. Authors must review and
-take responsibility for this peer-review package and any later release; this note does not substitute for
-the manuscript's own disclosure and ethics requirements.
+## Portability and distribution
+
+- On Windows, use a short checkout/output location, such as `C:/r/artifact`
+  and `C:/r/run`. Nested historical evidence paths can exceed traditional
+  path-length limits in a deep extraction directory. Run the integrity check
+  immediately after extraction to detect missing files.
+- `.gitattributes` disables newline conversion so Git preserves the bytes
+  covered by SHA256 manifests. Keep this file when uploading or cloning.
+- `.gitignore` excludes downloaded raw inputs, caches and local TeX builds.
+  The retained `observed_run/` files are evidence and must be included.
+- Tests copy report fixtures into the system temporary directory. Restricted
+  environments must provide a writable `TEMP`/`TMP` (Windows) or `TMPDIR`.
+- The release ZIP excludes Git metadata and history. A local checkout may retain
+  its own Git history and remote configuration; those are outside the release
+  inventory and anonymity scan. Verify the actual anonymous repository URL and
+  any exposed commit history separately.
+
+Public project/account/object identifiers needed for scientific verification
+and third-party bibliographic/template attribution are retained. An anonymous
+author presentation is not a claim that the underlying public project data
+are unlinkable. See [DATA_RIGHTS.md](DATA_RIGHTS.md) and
+[LICENSES.md](LICENSES.md) for source and licensing boundaries.

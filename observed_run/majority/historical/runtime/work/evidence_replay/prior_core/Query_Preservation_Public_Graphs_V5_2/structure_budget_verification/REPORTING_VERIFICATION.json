@@ -1,0 +1,14 @@
+{
+  "CSV_rows_verified": {
+    "POST_ADDENDUM_SENSITIVE_BUDGETS": 39,
+    "PROJECT_FEATURES": 300,
+    "SENSITIVE_BUDGETS": 35
+  },
+  "all_base_budget_summary_fields_verified": true,
+  "all_descriptive_groups_verified": 12,
+  "all_reporting_summary_sections_verified": true,
+  "mechanism_audit_rows_independently_supported": 39,
+  "merged_minimum_budget_rows_verified": 39,
+  "status": "passed",
+  "verifier_sha256": "08ee8cdcf20b4ad20df407b6233f4bd04bd9f9d1eaae2d790d2fa235a32936fe"
+}

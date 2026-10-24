@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 11,
+      "margin": 12,
+      "multi": 36,
+      "nonempty": 84,
+      "population": 84,
+      "single": 48,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 11,
+      "margin": 12,
+      "multi": 36,
+      "nonempty": 84,
+      "population": 84,
+      "single": 48,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "prose_pull_review",
+  "repo": "Rob--/memoryjs"
+}

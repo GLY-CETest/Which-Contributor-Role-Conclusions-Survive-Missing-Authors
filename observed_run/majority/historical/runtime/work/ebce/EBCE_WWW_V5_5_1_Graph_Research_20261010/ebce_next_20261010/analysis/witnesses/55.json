@@ -1,0 +1,28 @@
+{
+  "project": "sindresorhus/strip-json-comments",
+  "source_sha256": "7b742b719262e4ad018390e21119dc4a2ab6d645bae1e6106876d9e19aee903f",
+  "minimum_candidate": {
+    "182": 294,
+    "185": 299,
+    "217": 301,
+    "221": 303,
+    "231": 304
+  },
+  "maximum_candidate": {
+    "182": -1,
+    "185": -1,
+    "217": -1,
+    "221": -1,
+    "231": -1
+  },
+  "minimum_stats": {
+    "Q": 15,
+    "N": 41,
+    "U": 41
+  },
+  "maximum_stats": {
+    "Q": 20,
+    "N": 41,
+    "U": 41
+  }
+}

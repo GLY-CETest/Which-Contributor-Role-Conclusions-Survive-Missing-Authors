@@ -1,0 +1,16 @@
+{
+  "project": "mysticatea/npm-run-all",
+  "source_sha256": "816d6ae0f552f68c2281f2a0497e77c98bfc6a867c7201648cb712e03fc387ec",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 509,
+    "N": 548,
+    "U": 555
+  },
+  "maximum_stats": {
+    "Q": 509,
+    "N": 548,
+    "U": 555
+  }
+}

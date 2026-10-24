@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 11,
+      "margin": 19,
+      "multi": 26,
+      "nonempty": 71,
+      "population": 75,
+      "single": 45,
+      "zero_profile": 4
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 11,
+      "margin": 19,
+      "multi": 26,
+      "nonempty": 71,
+      "population": 75,
+      "single": 45,
+      "zero_profile": 4
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/slugify"
+}

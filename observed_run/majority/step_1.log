@@ -1,0 +1,39 @@
+RUN baseline_01_verify_noncoding_endpoints
+PASS baseline_01_verify_noncoding_endpoints 4.733 seconds
+RUN baseline_02_replay_parent_nc_certificates
+PASS baseline_02_replay_parent_nc_certificates 4.477 seconds
+RUN baseline_03_verify_ranking_endpoint
+PASS baseline_03_verify_ranking_endpoint 5.678 seconds
+RUN baseline_04_verify_order_bounds
+PASS baseline_04_verify_order_bounds 16.665 seconds
+RUN baseline_05_verify_count_only_baseline
+PASS baseline_05_verify_count_only_baseline 3.022 seconds
+RUN baseline_06_verify_predicate_T
+PASS baseline_06_verify_predicate_T 17.465 seconds
+RUN baseline_07_verify_predicate_P
+PASS baseline_07_verify_predicate_P 20.788 seconds
+RUN baseline_08_verify_weakest
+PASS baseline_08_verify_weakest 13.236 seconds
+RUN baseline_09a_prior_structure
+PASS baseline_09a_prior_structure 14.911 seconds
+RUN baseline_09b_prior_reporting
+PASS baseline_09b_prior_reporting 0.266 seconds
+RUN typed_01_feature_and_synthetic
+PASS typed_01_feature_and_synthetic 4.349 seconds
+RUN typed_02_raw_replay
+PASS typed_02_raw_replay 5.533 seconds
+RUN typed_03_independent
+PASS typed_03_independent 66.205 seconds
+RUN typed_04_solver_oracle
+PASS typed_04_solver_oracle 0.265 seconds
+RUN candidate_16
+PASS candidate_16 10.646 seconds
+RUN supplementary_tables
+PASS supplementary_tables 6.636 seconds
+RUN manuscript_figures
+PASS manuscript_figures 2.781 seconds
+{
+  "status": "passed",
+  "seconds": 198.17,
+  "report": "RUN_ROOT/majority/historical/REPORT.json"
+}

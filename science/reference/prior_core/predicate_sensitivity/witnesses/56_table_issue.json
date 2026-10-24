@@ -1,0 +1,40 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "175": 885,
+      "636": 903,
+      "696": 905
+    },
+    "counts": {
+      "cross": 22,
+      "margin": 33,
+      "multi": 41,
+      "nonempty": 115,
+      "population": 127,
+      "single": 74,
+      "zero_profile": 12
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_56.json/endpoints/single/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "175": 881,
+      "636": 887,
+      "696": 891
+    },
+    "counts": {
+      "cross": 23,
+      "margin": 26,
+      "multi": 44,
+      "nonempty": 114,
+      "population": 127,
+      "single": 70,
+      "zero_profile": 13
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_56.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/normalize-url"
+}

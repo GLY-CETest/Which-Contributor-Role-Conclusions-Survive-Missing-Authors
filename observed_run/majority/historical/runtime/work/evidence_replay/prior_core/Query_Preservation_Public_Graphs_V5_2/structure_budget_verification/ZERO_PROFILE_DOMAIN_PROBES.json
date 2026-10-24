@@ -1,0 +1,1048 @@
+[
+  {
+    "D": 2034,
+    "actor": 32529,
+    "after": [
+      "commenter"
+    ],
+    "index": 0,
+    "model": "R",
+    "object": 4595
+  },
+  {
+    "D": 2097,
+    "actor": 32529,
+    "after": [
+      "commenter"
+    ],
+    "index": 0,
+    "model": "T",
+    "object": 4595
+  },
+  {
+    "D": 2022,
+    "actor": 32529,
+    "after": [
+      "commenter"
+    ],
+    "index": 0,
+    "model": "P",
+    "object": 4595
+  },
+  {
+    "D": 512,
+    "actor": 14611,
+    "after": [
+      "commenter"
+    ],
+    "index": 1,
+    "model": "R",
+    "object": 3689
+  },
+  {
+    "D": 523,
+    "actor": 14611,
+    "after": [
+      "commenter"
+    ],
+    "index": 1,
+    "model": "T",
+    "object": 3689
+  },
+  {
+    "D": 510,
+    "actor": 14611,
+    "after": [
+      "commenter"
+    ],
+    "index": 1,
+    "model": "P",
+    "object": 3689
+  },
+  {
+    "D": 107,
+    "actor": 2984,
+    "after": [
+      "commenter"
+    ],
+    "index": 2,
+    "model": "R",
+    "object": 296
+  },
+  {
+    "D": 117,
+    "actor": 2984,
+    "after": [
+      "commenter"
+    ],
+    "index": 2,
+    "model": "T",
+    "object": 296
+  },
+  {
+    "D": 107,
+    "actor": 2984,
+    "after": [
+      "commenter"
+    ],
+    "index": 2,
+    "model": "P",
+    "object": 296
+  },
+  {
+    "D": 272,
+    "actor": 5206,
+    "after": [
+      "commenter"
+    ],
+    "index": 3,
+    "model": "R",
+    "object": 630
+  },
+  {
+    "D": 294,
+    "actor": 5066,
+    "after": [
+      "commenter"
+    ],
+    "index": 3,
+    "model": "T",
+    "object": 630
+  },
+  {
+    "D": 270,
+    "actor": 5206,
+    "after": [
+      "commenter"
+    ],
+    "index": 3,
+    "model": "P",
+    "object": 630
+  },
+  {
+    "D": 282,
+    "actor": 2308,
+    "after": [
+      "commenter"
+    ],
+    "index": 4,
+    "model": "R",
+    "object": 644
+  },
+  {
+    "D": 280,
+    "actor": 2308,
+    "after": [
+      "commenter"
+    ],
+    "index": 4,
+    "model": "T",
+    "object": 644
+  },
+  {
+    "D": 283,
+    "actor": 2308,
+    "after": [
+      "commenter"
+    ],
+    "index": 4,
+    "model": "P",
+    "object": 644
+  },
+  {
+    "D": 290,
+    "actor": 1881,
+    "after": [
+      "commenter"
+    ],
+    "index": 5,
+    "model": "R",
+    "object": 687
+  },
+  {
+    "D": 295,
+    "actor": 1881,
+    "after": [
+      "commenter"
+    ],
+    "index": 5,
+    "model": "T",
+    "object": 687
+  },
+  {
+    "D": 289,
+    "actor": 1881,
+    "after": [
+      "commenter"
+    ],
+    "index": 5,
+    "model": "P",
+    "object": 687
+  },
+  {
+    "D": 283,
+    "actor": 1744,
+    "after": [
+      "commenter"
+    ],
+    "index": 6,
+    "model": "R",
+    "object": 512
+  },
+  {
+    "D": 288,
+    "actor": 1741,
+    "after": [
+      "commenter"
+    ],
+    "index": 6,
+    "model": "T",
+    "object": 512
+  },
+  {
+    "D": 279,
+    "actor": 1744,
+    "after": [
+      "commenter"
+    ],
+    "index": 6,
+    "model": "P",
+    "object": 512
+  },
+  {
+    "D": 1488,
+    "actor": 14372,
+    "after": [
+      "commenter"
+    ],
+    "index": 7,
+    "model": "R",
+    "object": 1821
+  },
+  {
+    "D": 1491,
+    "actor": 14372,
+    "after": [
+      "commenter"
+    ],
+    "index": 7,
+    "model": "T",
+    "object": 1821
+  },
+  {
+    "D": 1478,
+    "actor": 14372,
+    "after": [
+      "commenter"
+    ],
+    "index": 7,
+    "model": "P",
+    "object": 1821
+  },
+  {
+    "D": 3371,
+    "actor": 7742,
+    "after": [
+      "commenter"
+    ],
+    "index": 9,
+    "model": "R",
+    "object": 1205
+  },
+  {
+    "D": 3393,
+    "actor": 7742,
+    "after": [
+      "commenter"
+    ],
+    "index": 9,
+    "model": "T",
+    "object": 1205
+  },
+  {
+    "D": 3369,
+    "actor": 7742,
+    "after": [
+      "commenter"
+    ],
+    "index": 9,
+    "model": "P",
+    "object": 1205
+  },
+  {
+    "D": 82,
+    "actor": 450,
+    "after": [
+      "developer"
+    ],
+    "index": 10,
+    "model": "T",
+    "object": 262
+  },
+  {
+    "D": 2052,
+    "actor": 8032,
+    "after": [
+      "commenter"
+    ],
+    "index": 11,
+    "model": "R",
+    "object": 2497
+  },
+  {
+    "D": 2089,
+    "actor": 8032,
+    "after": [
+      "commenter"
+    ],
+    "index": 11,
+    "model": "T",
+    "object": 2497
+  },
+  {
+    "D": 2051,
+    "actor": 8032,
+    "after": [
+      "commenter"
+    ],
+    "index": 11,
+    "model": "P",
+    "object": 2497
+  },
+  {
+    "D": 112,
+    "actor": 1277,
+    "after": [
+      "commenter"
+    ],
+    "index": 12,
+    "model": "R",
+    "object": 310
+  },
+  {
+    "D": 114,
+    "actor": 1275,
+    "after": [
+      "commenter"
+    ],
+    "index": 12,
+    "model": "T",
+    "object": 310
+  },
+  {
+    "D": 112,
+    "actor": 1277,
+    "after": [
+      "commenter"
+    ],
+    "index": 12,
+    "model": "P",
+    "object": 310
+  },
+  {
+    "D": 406,
+    "actor": 3101,
+    "after": [
+      "commenter"
+    ],
+    "index": 16,
+    "model": "R",
+    "object": 751
+  },
+  {
+    "D": 404,
+    "actor": 3101,
+    "after": [
+      "commenter"
+    ],
+    "index": 16,
+    "model": "T",
+    "object": 751
+  },
+  {
+    "D": 404,
+    "actor": 3101,
+    "after": [
+      "commenter"
+    ],
+    "index": 16,
+    "model": "P",
+    "object": 751
+  },
+  {
+    "D": 249,
+    "actor": 784,
+    "after": [
+      "commenter"
+    ],
+    "index": 17,
+    "model": "R",
+    "object": 89
+  },
+  {
+    "D": 248,
+    "actor": 784,
+    "after": [
+      "commenter"
+    ],
+    "index": 17,
+    "model": "T",
+    "object": 89
+  },
+  {
+    "D": 249,
+    "actor": 784,
+    "after": [
+      "commenter"
+    ],
+    "index": 17,
+    "model": "P",
+    "object": 89
+  },
+  {
+    "D": 32,
+    "actor": 384,
+    "after": [
+      "developer"
+    ],
+    "index": 21,
+    "model": "R",
+    "object": 229
+  },
+  {
+    "D": 30,
+    "actor": 384,
+    "after": [
+      "developer"
+    ],
+    "index": 21,
+    "model": "T",
+    "object": 229
+  },
+  {
+    "D": 31,
+    "actor": 384,
+    "after": [
+      "developer"
+    ],
+    "index": 21,
+    "model": "P",
+    "object": 229
+  },
+  {
+    "D": 55,
+    "actor": 393,
+    "after": [
+      "merger"
+    ],
+    "index": 22,
+    "model": "R",
+    "object": 224
+  },
+  {
+    "D": 59,
+    "actor": 315,
+    "after": [
+      "merger"
+    ],
+    "index": 22,
+    "model": "T",
+    "object": 224
+  },
+  {
+    "D": 51,
+    "actor": 393,
+    "after": [
+      "merger"
+    ],
+    "index": 22,
+    "model": "P",
+    "object": 224
+  },
+  {
+    "D": 59,
+    "actor": 1245,
+    "after": [
+      "commenter"
+    ],
+    "index": 23,
+    "model": "T",
+    "object": 402
+  },
+  {
+    "D": 8,
+    "actor": 229,
+    "after": [
+      "commenter"
+    ],
+    "index": 24,
+    "model": "T",
+    "object": 89
+  },
+  {
+    "D": 111,
+    "actor": 9349,
+    "after": [
+      "commenter"
+    ],
+    "index": 29,
+    "model": "R",
+    "object": 2372
+  },
+  {
+    "D": 114,
+    "actor": 9349,
+    "after": [
+      "commenter"
+    ],
+    "index": 29,
+    "model": "T",
+    "object": 2372
+  },
+  {
+    "D": 110,
+    "actor": 9349,
+    "after": [
+      "commenter"
+    ],
+    "index": 29,
+    "model": "P",
+    "object": 2372
+  },
+  {
+    "D": 52,
+    "actor": 686,
+    "after": [
+      "merger"
+    ],
+    "index": 32,
+    "model": "T",
+    "object": 470
+  },
+  {
+    "D": 12,
+    "actor": 4142,
+    "after": [
+      "developer"
+    ],
+    "index": 33,
+    "model": "R",
+    "object": 2192
+  },
+  {
+    "D": 11,
+    "actor": 4142,
+    "after": [
+      "developer"
+    ],
+    "index": 33,
+    "model": "T",
+    "object": 2192
+  },
+  {
+    "D": 11,
+    "actor": 4142,
+    "after": [
+      "developer"
+    ],
+    "index": 33,
+    "model": "P",
+    "object": 2192
+  },
+  {
+    "D": 301,
+    "actor": 1199,
+    "after": [
+      "commenter"
+    ],
+    "index": 34,
+    "model": "R",
+    "object": 410
+  },
+  {
+    "D": 310,
+    "actor": 1144,
+    "after": [
+      "commenter"
+    ],
+    "index": 34,
+    "model": "T",
+    "object": 410
+  },
+  {
+    "D": 289,
+    "actor": 1199,
+    "after": [
+      "commenter"
+    ],
+    "index": 34,
+    "model": "P",
+    "object": 410
+  },
+  {
+    "D": 10,
+    "actor": 1684,
+    "after": [
+      "developer"
+    ],
+    "index": 35,
+    "model": "R",
+    "object": 1043
+  },
+  {
+    "D": 9,
+    "actor": 1679,
+    "after": [
+      "developer"
+    ],
+    "index": 35,
+    "model": "T",
+    "object": 1043
+  },
+  {
+    "D": 10,
+    "actor": 1684,
+    "after": [
+      "developer"
+    ],
+    "index": 35,
+    "model": "P",
+    "object": 1043
+  },
+  {
+    "D": 24,
+    "actor": 733,
+    "after": [
+      "developer"
+    ],
+    "index": 38,
+    "model": "T",
+    "object": 378
+  },
+  {
+    "D": 24,
+    "actor": 1662,
+    "after": [
+      "commenter"
+    ],
+    "index": 46,
+    "model": "R",
+    "object": 341
+  },
+  {
+    "D": 24,
+    "actor": 1576,
+    "after": [],
+    "index": 46,
+    "model": "T",
+    "object": 341
+  },
+  {
+    "D": 26,
+    "actor": 1662,
+    "after": [
+      "reviewer"
+    ],
+    "index": 46,
+    "model": "P",
+    "object": 341
+  },
+  {
+    "D": 5,
+    "actor": 2570,
+    "after": [
+      "commenter"
+    ],
+    "index": 51,
+    "model": "R",
+    "object": 1196
+  },
+  {
+    "D": 4,
+    "actor": 2570,
+    "after": [],
+    "index": 51,
+    "model": "T",
+    "object": 1196
+  },
+  {
+    "D": 4,
+    "actor": 2570,
+    "after": [
+      "reviewer"
+    ],
+    "index": 51,
+    "model": "P",
+    "object": 1196
+  },
+  {
+    "D": 56,
+    "actor": 1376,
+    "after": [
+      "commenter"
+    ],
+    "index": 53,
+    "model": "T",
+    "object": 719
+  },
+  {
+    "D": 14,
+    "actor": 301,
+    "after": [
+      "developer"
+    ],
+    "index": 55,
+    "model": "T",
+    "object": 182
+  },
+  {
+    "D": 26,
+    "actor": 885,
+    "after": [
+      "commenter"
+    ],
+    "index": 56,
+    "model": "R",
+    "object": 175
+  },
+  {
+    "D": 30,
+    "actor": 885,
+    "after": [
+      "commenter"
+    ],
+    "index": 56,
+    "model": "T",
+    "object": 175
+  },
+  {
+    "D": 24,
+    "actor": 885,
+    "after": [
+      "commenter"
+    ],
+    "index": 56,
+    "model": "P",
+    "object": 175
+  },
+  {
+    "D": -22,
+    "actor": 21649,
+    "after": [
+      "developer"
+    ],
+    "index": 57,
+    "model": "T",
+    "object": 10869
+  },
+  {
+    "D": -8,
+    "actor": 23926,
+    "after": [
+      "commenter"
+    ],
+    "index": 60,
+    "model": "R",
+    "object": 7695
+  },
+  {
+    "D": -10,
+    "actor": 23926,
+    "after": [
+      "commenter"
+    ],
+    "index": 60,
+    "model": "T",
+    "object": 7695
+  },
+  {
+    "D": -15,
+    "actor": 23926,
+    "after": [
+      "commenter"
+    ],
+    "index": 60,
+    "model": "P",
+    "object": 7695
+  },
+  {
+    "D": 15,
+    "actor": 295,
+    "after": [
+      "merger"
+    ],
+    "index": 62,
+    "model": "T",
+    "object": 219
+  },
+  {
+    "D": 313,
+    "actor": 3474,
+    "after": [
+      "commenter"
+    ],
+    "index": 66,
+    "model": "R",
+    "object": 1488
+  },
+  {
+    "D": 314,
+    "actor": 3474,
+    "after": [
+      "commenter"
+    ],
+    "index": 66,
+    "model": "T",
+    "object": 1488
+  },
+  {
+    "D": 313,
+    "actor": 3474,
+    "after": [
+      "commenter"
+    ],
+    "index": 66,
+    "model": "P",
+    "object": 1488
+  },
+  {
+    "D": 98,
+    "actor": 923,
+    "after": [
+      "developer"
+    ],
+    "index": 67,
+    "model": "R",
+    "object": 559
+  },
+  {
+    "D": 98,
+    "actor": 923,
+    "after": [
+      "developer"
+    ],
+    "index": 67,
+    "model": "T",
+    "object": 559
+  },
+  {
+    "D": 95,
+    "actor": 923,
+    "after": [
+      "developer"
+    ],
+    "index": 67,
+    "model": "P",
+    "object": 559
+  },
+  {
+    "D": 188,
+    "actor": 413,
+    "after": [
+      "reporter"
+    ],
+    "index": 68,
+    "model": "R",
+    "object": 365
+  },
+  {
+    "D": 192,
+    "actor": 413,
+    "after": [
+      "reporter"
+    ],
+    "index": 68,
+    "model": "T",
+    "object": 365
+  },
+  {
+    "D": 186,
+    "actor": 413,
+    "after": [
+      "reporter"
+    ],
+    "index": 68,
+    "model": "P",
+    "object": 365
+  },
+  {
+    "D": -5,
+    "actor": 332,
+    "after": [
+      "commenter"
+    ],
+    "index": 71,
+    "model": "T",
+    "object": 81
+  },
+  {
+    "D": -5,
+    "actor": 186,
+    "after": [
+      "merger"
+    ],
+    "index": 72,
+    "model": "R",
+    "object": 110
+  },
+  {
+    "D": -4,
+    "actor": 176,
+    "after": [
+      "merger"
+    ],
+    "index": 72,
+    "model": "T",
+    "object": 110
+  },
+  {
+    "D": -5,
+    "actor": 186,
+    "after": [
+      "merger"
+    ],
+    "index": 72,
+    "model": "P",
+    "object": 110
+  },
+  {
+    "D": 39,
+    "actor": 1066,
+    "after": [
+      "commenter"
+    ],
+    "index": 73,
+    "model": "R",
+    "object": 250
+  },
+  {
+    "D": 38,
+    "actor": 1066,
+    "after": [
+      "commenter"
+    ],
+    "index": 73,
+    "model": "T",
+    "object": 250
+  },
+  {
+    "D": 38,
+    "actor": 1066,
+    "after": [
+      "commenter"
+    ],
+    "index": 73,
+    "model": "P",
+    "object": 250
+  },
+  {
+    "D": 6,
+    "actor": 282,
+    "after": [
+      "developer"
+    ],
+    "index": 74,
+    "model": "T",
+    "object": 222
+  },
+  {
+    "D": 75,
+    "actor": 864,
+    "after": [
+      "commenter"
+    ],
+    "index": 78,
+    "model": "T",
+    "object": 286
+  },
+  {
+    "D": 66,
+    "actor": 1501,
+    "after": [
+      "commenter"
+    ],
+    "index": 79,
+    "model": "T",
+    "object": 445
+  },
+  {
+    "D": 58,
+    "actor": 520,
+    "after": [
+      "merger"
+    ],
+    "index": 87,
+    "model": "T",
+    "object": 322
+  },
+  {
+    "D": 60,
+    "actor": 531,
+    "after": [
+      "developer"
+    ],
+    "index": 88,
+    "model": "R",
+    "object": 368
+  },
+  {
+    "D": 60,
+    "actor": 486,
+    "after": [
+      "developer"
+    ],
+    "index": 88,
+    "model": "T",
+    "object": 368
+  },
+  {
+    "D": 60,
+    "actor": 531,
+    "after": [
+      "developer"
+    ],
+    "index": 88,
+    "model": "P",
+    "object": 368
+  },
+  {
+    "D": 12,
+    "actor": 147,
+    "after": [
+      "merger"
+    ],
+    "index": 98,
+    "model": "R",
+    "object": 77
+  },
+  {
+    "D": 12,
+    "actor": 147,
+    "after": [
+      "merger"
+    ],
+    "index": 98,
+    "model": "T",
+    "object": 77
+  },
+  {
+    "D": 12,
+    "actor": 147,
+    "after": [
+      "merger"
+    ],
+    "index": 98,
+    "model": "P",
+    "object": 77
+  },
+  {
+    "D": 34,
+    "actor": 457,
+    "after": [
+      "developer"
+    ],
+    "index": 99,
+    "model": "T",
+    "object": 242
+  }
+]

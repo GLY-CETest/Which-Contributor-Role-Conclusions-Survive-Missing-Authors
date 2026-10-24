@@ -1,0 +1,5 @@
+# Presentation sources
+
+The entry point is main.tex. TeX compilation is separate from numerical reproduction. Use TeX Live with acmart dependencies (booktabs, tabularx, TikZ, libertine/newtx/inconsolata fonts), then pdflatex main; bibtex main; pdflatex main; pdflatex main. No installers or third-party paper fulltexts are bundled. Local font/TeX versions can change layout. Figure 1 is the constructed Issue/Comment assignment illustration in toy_roles.tex; Figure 2 uses published_rank_guarantees.pdf. The optional minimum_budgets.pdf asset is retained but is not included in the current main document. Included class/style retain public author and license notices.
+
+The revised manuscript adds the scoped REP/COM theorem in exact_rep_com.tex, reorganizes method gains, gives a reporting-decision example, and describes the separate synthetic overlap validation. The current PDF has 12 pages, with conclusion and references on page 8 and appendices from page 9. The local font-map input is optional. Anonymous access details remain pending at the two TODO(author) comments; no hosted endpoint is claimed.

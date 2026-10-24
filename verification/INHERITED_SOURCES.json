@@ -1,0 +1,440 @@
+[
+  {
+    "path": "download_inputs.py",
+    "source_exists": true,
+    "sha256": "2b516d4367fb6de3b0278087da94977cd00b1c9dab6ae671c0381617735cb14a",
+    "unchanged": true
+  },
+  {
+    "path": "reproduce.py",
+    "source_exists": true,
+    "sha256": "c1755e25c8e54402a210b08f2acc9df362ecfe1fe4484b0b802af39a5bd8e333",
+    "unchanged": true
+  },
+  {
+    "path": "census.py",
+    "source_exists": true,
+    "sha256": "5d47a3fa48f800186211cc1d75acdf797f7d92616e4eb32303d374125b84d98d",
+    "unchanged": true
+  },
+  {
+    "path": "science/reproduce_graph_only.py",
+    "source_exists": true,
+    "sha256": "25801195f861623214d1019e45c9ae05010ea7da4e9fa889b05f4da1f9f83936",
+    "unchanged": true
+  },
+  {
+    "path": "science/reproduce_latest.py",
+    "source_exists": true,
+    "sha256": "d3a60cefc12ad8ea0e96c42f3f47e0dc8f43b2084fe3ce10516ba1423f070710",
+    "unchanged": true
+  },
+  {
+    "path": "science/reproduce_current.py",
+    "source_exists": true,
+    "sha256": "8674c3fddeffb5b2b3da9a7a36f9ecab03a7964ef737761104c16b363896e68f",
+    "unchanged": true
+  },
+  {
+    "path": "figures/render_rank_figure.py",
+    "source_exists": true,
+    "sha256": "9369d388c6e7ebfa99a99f84d8b2a3a8ca2699955c4c286162d52cf28d90760e",
+    "unchanged": true
+  },
+  {
+    "path": "tests/test_ranking_summary.py",
+    "source_exists": true,
+    "sha256": "7d1e659dce1615dc897dda2f3ef883cd98f1c2c955ef16f79f2c3637d841d200",
+    "unchanged": true
+  },
+  {
+    "path": "tests/test_tp_rank_promotion.py",
+    "source_exists": true,
+    "sha256": "7f7fd1bd556a43f3ca3a5250087c0f8678e049ad6b1cebb8e1d3e8dcd4a7522a",
+    "unchanged": true
+  },
+  {
+    "path": "tests/check_capacity_gap_fixture.py",
+    "source_exists": true,
+    "sha256": "1b50cf02cbcb3f90fe7eb931e6bbde0495b7c15a930a9f2c0ad31f31ffe7cb64",
+    "unchanged": true
+  },
+  {
+    "path": "validation/run.py",
+    "source_exists": true,
+    "sha256": "428962600d7f65180dd17197fcde75df2e5c656401011a58eb04ee9b00252628",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/run.py",
+    "source_exists": true,
+    "sha256": "3b031b6b2a731f2bb494d720d486e66d9f260335023be9874d552c018053c4b9",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/compare_masks.py",
+    "source_exists": true,
+    "sha256": "ad5f367ad3522ad28501883c38dcb2b8fd853b789cd703dda033633729d0b2b8",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/build_tp.py",
+    "source_exists": true,
+    "sha256": "1db16bd15cb3d874e2f962d0ebdf402a96b7f9dc49a180b183ae90696425544b",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/build_r.py",
+    "source_exists": true,
+    "sha256": "2ac1ca4f65e079b7ac090a9ec239bbe0faff7439f441471c1e39a4c37050bca2",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/verify_r.py",
+    "source_exists": true,
+    "sha256": "9b5c094089a2e52fc62b1c4612e6f1383f61da35f8e852a526ecd0e9f1fb2b0d",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/verify_tp.py",
+    "source_exists": true,
+    "sha256": "8eb8bdd10bcb0510e9feeac32e0e1bdd6e8bc53d2d2d2553a4fec1c6a350b126",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/render_figures.py",
+    "source_exists": true,
+    "sha256": "7b17058632c7441e91fc45f6bc810f81437b11f39018bea69c4de40f46509f18",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/object_evaluator.py",
+    "source_exists": true,
+    "sha256": "44d9383b78043317723bb72424e6ca21b65d4631ee20ccac3cf926cfbd9f47a1",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/promote_tp_remaining_order.py",
+    "source_exists": true,
+    "sha256": "19504e65b77b232067d9f607ad4080757175bb8914ab99a9aa6eea5b965696ab",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/check_crossgraph_identity.py",
+    "source_exists": true,
+    "sha256": "eab02fc3e72b766fe315ef0ea0a19fa08a341f2947bbe1a5c4eb130e53f78ff7",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/replay_candidates.py",
+    "source_exists": true,
+    "sha256": "5468d3b2756d5248501f46302e8d724f4566c1e8508533cfc4ac9d84d0fe196e",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/ranking_summary.py",
+    "source_exists": true,
+    "sha256": "602d2a1ab46bb716077102ee1b26f3b228fba68ee76f1a2359cffdaac227d1ac",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/replay_injective_current.py",
+    "source_exists": true,
+    "sha256": "37e6f8632764b22ceb95a718354ed8032eb8019afe1636c514570c7af2a1ee6a",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/replay_ranking_extension.py",
+    "source_exists": true,
+    "sha256": "3ffe66607ba923a503ab3604f176a6213ec06fb98cd0bb2a4d1cc17def8ae3f6",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/injective_raw.py",
+    "source_exists": true,
+    "sha256": "65e293e847fa936db974c4a765dd653635930e97e17b3e53f4274794860f89b1",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/replay_three_factor_history.py",
+    "source_exists": true,
+    "sha256": "3fbc8b4b2de141edc629db153c81347531d1593cd647a5ea67d199688db15774",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/supplementary_checks.py",
+    "source_exists": true,
+    "sha256": "c8d81f1f23d1215a440a6bd7778f3527a6610a20401cd16eb06663cfd41809d7",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/replay_all_injective_5_63.py",
+    "source_exists": true,
+    "sha256": "65a75f313c863521d8c68cc079345df1b415d9b91d92ca1c4e69ae4cf150515a",
+    "unchanged": true
+  },
+  {
+    "path": "science/code/promote_remaining_order.py",
+    "source_exists": true,
+    "sha256": "917c53e0f07e5db2e73c338e3bd770169e81f6288b6c3eae401bb336616a4a93",
+    "unchanged": true
+  },
+  {
+    "path": "science/tp_remaining_order/produce.py",
+    "source_exists": true,
+    "sha256": "86c7e617555ebcce6b4c9c685aea4cec631a1f564d92a2f5b4c132aac631546e",
+    "unchanged": true
+  },
+  {
+    "path": "science/tp_remaining_order/verify.py",
+    "source_exists": true,
+    "sha256": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3",
+    "unchanged": true
+  },
+  {
+    "path": "science/tp_remaining_order/test_portability.py",
+    "source_exists": true,
+    "sha256": "a082c0ebb92f12ad8d0c85ee684ecd550dc56edc81fd0f62da1df443f0924b5e",
+    "unchanged": true
+  },
+  {
+    "path": "science/tp_remaining_order/test_tampering.py",
+    "source_exists": true,
+    "sha256": "e1e49713f10bcd6abd27af925221096333dba13d65283cb08d83b0e7417601b4",
+    "unchanged": true
+  },
+  {
+    "path": "science/remaining_rank/produce.py",
+    "source_exists": true,
+    "sha256": "55416d8aff4753573c98bc3dfe6b55351aca48dd7bd56afc67d5451cdbac0ec2",
+    "unchanged": true
+  },
+  {
+    "path": "science/remaining_rank/verify.py",
+    "source_exists": true,
+    "sha256": "65729e181750b60fc6c73033a16996403254199eca4fe62f316bbacf11f9ec7f",
+    "unchanged": true
+  },
+  {
+    "path": "science/remaining_rank/test_portability.py",
+    "source_exists": true,
+    "sha256": "ae8852244189724f5df5d5cda81110dedf7da4c0c538f5b2980b9d0d6fe32d3f",
+    "unchanged": true
+  },
+  {
+    "path": "science/remaining_rank/test_tampering.py",
+    "source_exists": true,
+    "sha256": "c11f5f7d92ed7e6c4d7e8aada17f52d9195915c9d207d0751d5bed2aafd06e60",
+    "unchanged": true
+  },
+  {
+    "path": "science/figures/plot_rank_guarantees.py",
+    "source_exists": true,
+    "sha256": "d22a634246a388023a59770fc5019c016de4aefe104df57b16668521cd4ed922",
+    "unchanged": true
+  },
+  {
+    "path": "science/figures/plot_rank_guarantees_current.py",
+    "source_exists": true,
+    "sha256": "30284eefd1e3e9357d943350cb209d8e1072b0d9eb35d18b941cdbc7f82bc08f",
+    "unchanged": true
+  },
+  {
+    "path": "science/figures/plot_minimum_budgets.py",
+    "source_exists": true,
+    "sha256": "86ef0bbac646b8302c5468db51e005a5cfa753ad880ae18bb9d90658a76cafb6",
+    "unchanged": true
+  },
+  {
+    "path": "science/figures/plot_minimum_budgets_current.py",
+    "source_exists": true,
+    "sha256": "a095b8ae0cd4f1f97365ee5a96a81841b9e253a080ef51eb8833dbbd11f0e9db",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/tests/isolated_run.py",
+    "source_exists": true,
+    "sha256": "358eb166ba6344d5224668cd4fc7729bc77f693b8bcacc4a250b2e9d0a499974",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/tests/test_portability.py",
+    "source_exists": true,
+    "sha256": "4e45456ca222f996d9f4a64ba10336c66cea0100273a3b49d637c34764a836f1",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/tests/check_3dm_reduction.py",
+    "source_exists": true,
+    "sha256": "baa5f988ed0c829e4af264fb2c6103f95375b6a00e9659e880eb1d688cac6c9a",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/tests/check_r_bundles.py",
+    "source_exists": true,
+    "sha256": "2bbcbe993b7f169e41d6d3b02fb61310a09b0f05612b298a2ba837e530438e3c",
+    "unchanged": true
+  },
+  {
+    "path": "science/bundle_endpoints/tests/check_tp_bundles.py",
+    "source_exists": true,
+    "sha256": "dc6bd162315e1d9a520314e6895f06b6dda94744eacd092e00759b78a64995a2",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/candidate_history/diagnose_external_graph_3factors.py",
+    "source_exists": true,
+    "sha256": "aeb3befd623a8f83717e104fd6dfcce8aa89301f9d6189be10b26918f4ebab5b",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/candidate_history/diagnose_external_graph.py",
+    "source_exists": true,
+    "sha256": "ae347385f51c04d861ded720cd5ed3477aca8d7844a923a78d5c385869795893",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/independent_typed/validate_solver.py",
+    "source_exists": true,
+    "sha256": "dc96c45bdfc585154fd45e940dbd4def420650c1d298bf4b97d04d4b0f733d73",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/independent_typed/compute.py",
+    "source_exists": true,
+    "sha256": "4c0d29f85514095e3b38391bf2789f4fa010f80d583dabc6ff9ba3bee527d516",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/typed_supply/typed_supply_raw_replay.py",
+    "source_exists": true,
+    "sha256": "e5769abc3228d82048e95bbf264025065d535cfc5cdc3f7b130d194a4788b64e",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/typed_supply/typed_supply_candidate.py",
+    "source_exists": true,
+    "sha256": "04fd437bf55f98307597a2897ada457da8e934702a6a29ffeef32febf3841564",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/candidates/diagnose_external_graph.py",
+    "source_exists": true,
+    "sha256": "15145f5f09e8ac8ae9dc7558524e8e2111025c6d5794d41bb12927a2714b29e5",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_www_20261010/coherent_completions/graph_core.py",
+    "source_exists": true,
+    "sha256": "44319521ac4d99c7aab69125cb74bebaef03f08aa0d153755adfb0eb66ffadd0",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_www_20261010/structure_budget_analysis/analyze_structure_budgets.py",
+    "source_exists": true,
+    "sha256": "f4b81306e88f34891c76d1a6c6154dee2541cb6f4ada80acebfb8fa649b55b05",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/independent/verify_ranking_endpoint.py",
+    "source_exists": true,
+    "sha256": "0df7f56fb6ad51d25ca0826e1026042f605979a74f019c5ff1d73666ca8f5acf",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/independent/replay_parent_nc_certificates.py",
+    "source_exists": true,
+    "sha256": "397621948b17fef572e2f9724f7b140b043d81f6f9e5163c3c1743e0eefceb76",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/independent/verify_count_only_baseline.py",
+    "source_exists": true,
+    "sha256": "953c036e87f8818052a718caa6c0238263682922df99276d4b224a4faf1862ea",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/independent/verify_noncoding_endpoints.py",
+    "source_exists": true,
+    "sha256": "983717a0de9ab5005f19133da2d175f7db260c9e81b3cf829cddb7a310ddd8a1",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/independent/verify_order_bounds.py",
+    "source_exists": true,
+    "sha256": "3d98579af158e6b83af140512f5fb9ae34c55968c7ec4d8f89225b15aee53691",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/ranking_sensitivity/independent/verify_weakest_decomposition.py",
+    "source_exists": true,
+    "sha256": "83ed0f782cb5317ff8080c4ffd718a51fbbde9ccdd0065516322355ec2b6b6b7",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/baseline/ebce_next_20261010/ranking_sensitivity/independent/verify_predicate_ranking.py",
+    "source_exists": true,
+    "sha256": "48e239a8d7a3ada9870821a9e9e2384f1c2cf4bfd26914af139b5caa787eb174",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/prior_core/coherent_completions/graph_core.py",
+    "source_exists": true,
+    "sha256": "44319521ac4d99c7aab69125cb74bebaef03f08aa0d153755adfb0eb66ffadd0",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/prior_core/structure_budget_verification/verify_structure_budgets.py",
+    "source_exists": true,
+    "sha256": "a4f86e1f400d05093017240c4068f9885f5a74bb9e3ac293d528ccc7e0e28f7b",
+    "unchanged": true
+  },
+  {
+    "path": "science/reference/prior_core/structure_budget_verification/verify_reporting_tables.py",
+    "source_exists": true,
+    "sha256": "08ee8cdcf20b4ad20df407b6233f4bd04bd9f9d1eaae2d790d2fa235a32936fe",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/reconstruct.py",
+    "source_exists": true,
+    "sha256": "d2663b3a59a9a5572a3a3fc3ecee1c01835e1c988de00d0d12123352eb08298a",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/audit.py",
+    "source_exists": true,
+    "sha256": "da6680814200c274002096a6eeddbe9e8eef1f5bfac6309d06f9d3cdd6d62c44",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/check_quota.py",
+    "source_exists": true,
+    "sha256": "ed77bd8d1c72af3ae1fa0736c4426ad7abbfc2158c96a29e7c628ea923d493d2",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/independent_tight_budget.py",
+    "source_exists": true,
+    "sha256": "65e293e847fa936db974c4a765dd653635930e97e17b3e53f4274794860f89b1",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/injective_lemma_test.py",
+    "source_exists": true,
+    "sha256": "edcce2498a25354665e14663adbf1a5321c5afd13d83f1a621ff46ea5238ed48",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/degree_certificate.py",
+    "source_exists": true,
+    "sha256": "b3a516aa60ac35511c6ff75c15f6d76370c73de2732ba002f1e3cda20038386e",
+    "unchanged": true
+  },
+  {
+    "path": "canonical/src/reconstruct_quotas.py",
+    "source_exists": true,
+    "sha256": "d05580f5326dc380ded1310bc516ea6d7aff66e6a252590dc345d7990511da79",
+    "unchanged": true
+  }
+]

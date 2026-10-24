@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "scope": "Synthetic two-USER worlds only; BOT known authors retained; no corpus-world enumeration",
+  "model_checks": {
+    "T": {
+      "resource_inequalities": 22365693,
+      "worlds": 355011,
+      "graphs": 1005,
+      "departure_singleton_pairs": 68,
+      "positive_departure_world_events": 3495,
+      "positive_all6_world_events": 23910
+    },
+    "P": {
+      "resource_inequalities": 22365693,
+      "worlds": 355011,
+      "graphs": 1005,
+      "departure_singleton_pairs": 38,
+      "positive_departure_world_events": 2375,
+      "positive_all6_world_events": 28064
+    }
+  },
+  "partial_OR_charge_counterexample": {
+    "correct_REVIEW_only_bound": 2,
+    "incorrect_intersection_charge_bound": 1,
+    "attained_gain": 2
+  },
+  "P_REV_persistence_counterexample_checked": true,
+  "non_upward_departure_checked": true
+}

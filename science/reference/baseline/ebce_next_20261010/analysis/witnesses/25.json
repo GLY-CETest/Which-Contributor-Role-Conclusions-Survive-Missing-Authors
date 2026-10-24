@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/on-change",
+  "source_sha256": "434d70e75913a8e9d96000e9a1bb0a1778d7a9d5d872294f85c7548a3d505dbd",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 53,
+    "N": 69,
+    "U": 71
+  },
+  "maximum_stats": {
+    "Q": 53,
+    "N": 69,
+    "U": 71
+  }
+}

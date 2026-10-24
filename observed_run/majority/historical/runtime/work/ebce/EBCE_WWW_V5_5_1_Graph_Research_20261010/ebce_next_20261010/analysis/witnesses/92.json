@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/electron-serve",
+  "source_sha256": "83727097ef34df5737cd0052da5ffa97e9bb65dbbc6e7092f399f082e53ae02d",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 21,
+    "N": 28,
+    "U": 28
+  },
+  "maximum_stats": {
+    "Q": 21,
+    "N": 28,
+    "U": 28
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "project": "sindresorhus/is",
+  "source_sha256": "12f4c3023895028e1e171f861a0e4a0c4055cacbf70027348b74b1aaee2db449",
+  "minimum_candidate": {
+    "1043": 1583,
+    "1060": 1584,
+    "1144": 1585
+  },
+  "maximum_candidate": {
+    "1043": -1,
+    "1060": -1,
+    "1144": -1
+  },
+  "minimum_stats": {
+    "Q": 69,
+    "N": 111,
+    "U": 112
+  },
+  "maximum_stats": {
+    "Q": 72,
+    "N": 111,
+    "U": 112
+  }
+}

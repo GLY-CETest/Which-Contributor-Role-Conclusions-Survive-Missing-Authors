@@ -1,0 +1,20 @@
+{
+  "project": "sindresorhus/electron-better-ipc",
+  "source_sha256": "1730e6420b5dc9407e7f75bc1c02accbbadd9e87a7b843062bd3b68b7a052542",
+  "minimum_candidate": {
+    "219": 281
+  },
+  "maximum_candidate": {
+    "219": -1
+  },
+  "minimum_stats": {
+    "Q": 48,
+    "N": 63,
+    "U": 63
+  },
+  "maximum_stats": {
+    "Q": 49,
+    "N": 63,
+    "U": 63
+  }
+}

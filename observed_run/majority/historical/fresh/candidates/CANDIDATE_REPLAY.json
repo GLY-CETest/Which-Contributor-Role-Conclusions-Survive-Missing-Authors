@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "graphs": 100,
+  "variants": 16,
+  "quantity_rows": 19200,
+  "histogram_rows": 1600,
+  "initial_literal_variant": "user_only__literal_commit_overlap__other_issue_only__positive_other_witness",
+  "initial_literal_matches": 867,
+  "outputs": {
+    "variant_comparisons.csv": {
+      "bytes": 2500330,
+      "sha256": "c459b3128ff3aab3174667baaa505fe70c3cab153f010339826e973074d47fc8",
+      "byte_identical_to_reference": true
+    },
+    "variant_groups.csv": {
+      "bytes": 186466,
+      "sha256": "273ed332487d5966d3c102d43ce97ad9e04b8f62497ca0bc7d5f76a0fed0c976",
+      "byte_identical_to_reference": true
+    }
+  },
+  "joint_full_matches": [
+    "include_bot__exclusive_merged_commit__other_all_parents__absence_is_other"
+  ],
+  "seconds": 10.54,
+  "scope": "post-hoc finite hypotheses after the released endpoints were known; not original extractor recovery, preregistration, or a semantic uniqueness result",
+  "trace_export_disabled": true
+}

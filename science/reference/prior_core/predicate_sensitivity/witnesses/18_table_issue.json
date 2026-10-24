@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "531": -1
+    },
+    "counts": {
+      "cross": 13,
+      "margin": 61,
+      "multi": 25,
+      "nonempty": 111,
+      "population": 111,
+      "single": 86,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "531": 815
+    },
+    "counts": {
+      "cross": 14,
+      "margin": 59,
+      "multi": 26,
+      "nonempty": 111,
+      "population": 111,
+      "single": 85,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_18.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/trash"
+}

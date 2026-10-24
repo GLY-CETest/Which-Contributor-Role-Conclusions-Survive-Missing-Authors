@@ -1,0 +1,94 @@
+{
+  "all_frozen_unknowns": [
+    {
+      "D0": 113,
+      "index": 29,
+      "missing_objects": 57,
+      "model": "T",
+      "repo": "tulios/kafkajs",
+      "safe_direct_distinct_singleton_conversion_capacity": 56
+    },
+    {
+      "D0": 24,
+      "index": 46,
+      "missing_objects": 47,
+      "model": "T",
+      "repo": "sindresorhus/conf",
+      "safe_direct_distinct_singleton_conversion_capacity": 13
+    },
+    {
+      "D0": 25,
+      "index": 46,
+      "missing_objects": 47,
+      "model": "P",
+      "repo": "sindresorhus/conf",
+      "safe_direct_distinct_singleton_conversion_capacity": 13
+    },
+    {
+      "D0": 313,
+      "index": 66,
+      "missing_objects": 157,
+      "model": "T",
+      "repo": "cloudinary/cloudinary_npm",
+      "safe_direct_distinct_singleton_conversion_capacity": 156
+    },
+    {
+      "D0": 38,
+      "index": 73,
+      "missing_objects": 32,
+      "model": "R",
+      "repo": "jkrup/meteor-now",
+      "safe_direct_distinct_singleton_conversion_capacity": 4
+    },
+    {
+      "D0": 37,
+      "index": 73,
+      "missing_objects": 32,
+      "model": "T",
+      "repo": "jkrup/meteor-now",
+      "safe_direct_distinct_singleton_conversion_capacity": 4
+    },
+    {
+      "D0": 37,
+      "index": 73,
+      "missing_objects": 32,
+      "model": "P",
+      "repo": "jkrup/meteor-now",
+      "safe_direct_distinct_singleton_conversion_capacity": 4
+    },
+    {
+      "D0": 4,
+      "index": 85,
+      "missing_objects": 2,
+      "model": "T",
+      "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+      "safe_direct_distinct_singleton_conversion_capacity": 2
+    },
+    {
+      "D0": 2,
+      "index": 85,
+      "missing_objects": 2,
+      "model": "P",
+      "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+      "safe_direct_distinct_singleton_conversion_capacity": 1
+    }
+  ],
+  "selected_pairs": [
+    [
+      46,
+      "T"
+    ],
+    [
+      46,
+      "P"
+    ],
+    [
+      85,
+      "T"
+    ],
+    [
+      85,
+      "P"
+    ]
+  ]
+}

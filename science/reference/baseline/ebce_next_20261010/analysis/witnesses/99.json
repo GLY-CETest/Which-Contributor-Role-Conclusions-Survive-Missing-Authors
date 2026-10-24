@@ -1,0 +1,26 @@
+{
+  "project": "dalenguyen/firestore-backup-restore",
+  "source_sha256": "0778d52cb0a23109ea6f36fa65146d66d3c950e14a0c872e8fe2124e4cbb7321",
+  "minimum_candidate": {
+    "242": 397,
+    "253": 398,
+    "262": 399,
+    "292": 400
+  },
+  "maximum_candidate": {
+    "242": -1,
+    "253": -1,
+    "262": -1,
+    "292": -1
+  },
+  "minimum_stats": {
+    "Q": 48,
+    "N": 67,
+    "U": 67
+  },
+  "maximum_stats": {
+    "Q": 52,
+    "N": 67,
+    "U": 67
+  }
+}

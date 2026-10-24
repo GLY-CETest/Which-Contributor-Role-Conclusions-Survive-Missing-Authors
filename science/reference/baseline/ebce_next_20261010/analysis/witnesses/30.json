@@ -1,0 +1,24 @@
+{
+  "project": "sindresorhus/pageres-cli",
+  "source_sha256": "8355fea198395ae9d443c20de89aed27eddae4419e1eb3ac1ddeb7351964e5f9",
+  "minimum_candidate": {
+    "272": -1,
+    "413": -1,
+    "451": -1
+  },
+  "maximum_candidate": {
+    "272": -1,
+    "413": -1,
+    "451": -1
+  },
+  "minimum_stats": {
+    "Q": 0,
+    "N": 17,
+    "U": 17
+  },
+  "maximum_stats": {
+    "Q": 0,
+    "N": 17,
+    "U": 17
+  }
+}

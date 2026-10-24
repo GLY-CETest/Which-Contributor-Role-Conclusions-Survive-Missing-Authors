@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "222": -1
+    },
+    "counts": {
+      "cross": 5,
+      "margin": 5,
+      "multi": 6,
+      "nonempty": 17,
+      "population": 18,
+      "single": 11,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "222": 293
+    },
+    "counts": {
+      "cross": 6,
+      "margin": 3,
+      "multi": 7,
+      "nonempty": 17,
+      "population": 18,
+      "single": 10,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_74.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "kenshinji/yddict"
+}

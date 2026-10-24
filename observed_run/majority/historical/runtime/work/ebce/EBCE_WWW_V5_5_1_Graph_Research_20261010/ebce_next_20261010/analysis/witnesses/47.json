@@ -1,0 +1,16 @@
+{
+  "project": "ziyasal/scientist.js",
+  "source_sha256": "8ee865959cbf9fff51e207af8fdb5c1e723c5e04dc80bbea89a6cd4a112dbf40",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 6,
+    "N": 10,
+    "U": 10
+  },
+  "maximum_stats": {
+    "Q": 6,
+    "N": 10,
+    "U": 10
+  }
+}

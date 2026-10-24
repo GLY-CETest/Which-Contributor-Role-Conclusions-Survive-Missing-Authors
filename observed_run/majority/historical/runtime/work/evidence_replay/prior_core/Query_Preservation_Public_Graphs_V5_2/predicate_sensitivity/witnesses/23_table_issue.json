@@ -1,0 +1,62 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "1054": -1,
+      "402": -1,
+      "405": -1,
+      "792": -1,
+      "814": -1,
+      "834": -1,
+      "837": -1,
+      "841": -1,
+      "875": -1,
+      "880": -1,
+      "942": -1,
+      "944": -1,
+      "947": -1,
+      "972": -1
+    },
+    "counts": {
+      "cross": 36,
+      "margin": 58,
+      "multi": 69,
+      "nonempty": 196,
+      "population": 201,
+      "single": 127,
+      "zero_profile": 5
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "1054": -1,
+      "402": -1,
+      "405": -1,
+      "792": 1226,
+      "814": 1227,
+      "834": -1,
+      "837": 1228,
+      "841": 1229,
+      "875": 1231,
+      "880": 1232,
+      "942": 1235,
+      "944": 1239,
+      "947": 1230,
+      "972": 1244
+    },
+    "counts": {
+      "cross": 45,
+      "margin": 38,
+      "multi": 79,
+      "nonempty": 196,
+      "population": 201,
+      "single": 117,
+      "zero_profile": 5
+    },
+    "mapped_bot_assignments": 1,
+    "source": "project_23.json/certificates/1"
+  },
+  "model": "table_issue",
+  "repo": "yeoman/update-notifier"
+}

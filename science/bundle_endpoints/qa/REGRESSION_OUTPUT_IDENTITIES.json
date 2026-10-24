@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 406,
+      "path": "r_build/RUN_IDENTITY.json",
+      "sha256": "ef83de05dbbc9dfc64e976f2e68e486cdd1a0aba76b58a91a8694de2132a6a05"
+    },
+    {
+      "bytes": 1239,
+      "path": "r_build/builder_summary.json",
+      "sha256": "e6b074d90c4d204654151ff1b6dd20a6b0299820685bf1f2a1c9f69a7c432ec8"
+    },
+    {
+      "bytes": 407,
+      "path": "r_verify/RUN_IDENTITY.json",
+      "sha256": "6fe8636c75101aafff7ac05353cc6756efcd05c7ab517ea548c50b09568f72e3"
+    },
+    {
+      "bytes": 3243,
+      "path": "r_verify/independent_verification_summary.json",
+      "sha256": "de2a261cecbdf3394482da023b0a79f5bc9c590c6d27533a29d5d8b51b9bd730"
+    },
+    {
+      "bytes": 407,
+      "path": "tp_build/RUN_IDENTITY.json",
+      "sha256": "a2cb2662b4d9db36bd30d4180e53b2ad9852a1bad03b6940c6548ff4a3fe2a14"
+    },
+    {
+      "bytes": 799,
+      "path": "tp_build/builder_summary.json",
+      "sha256": "4110de12982c2d6617433f7bad0e2fe9ca04909732475206a5330773c3705b30"
+    },
+    {
+      "bytes": 408,
+      "path": "tp_verify/RUN_IDENTITY.json",
+      "sha256": "f9e382d51e5830459593abb47648a2c6db379422b3e99e8bfb20ab5be38bb124"
+    },
+    {
+      "bytes": 1807,
+      "path": "tp_verify/independent_verification_summary.json",
+      "sha256": "e6a115a968b721716a3dbb1a900e8ba20fd57ae11ec58ed6672ae2d6ca037b5c"
+    },
+    {
+      "bytes": 135483,
+      "path": "tp_verify/parent_type_capacity_explanation.json",
+      "sha256": "e2dc9dd4e8b9b89f64c6aed6ac1096cbe2c524808d603aebc1f681690e77d5f5"
+    }
+  ],
+  "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "paths_relative_to": "user-selected output root for the four stages"
+}

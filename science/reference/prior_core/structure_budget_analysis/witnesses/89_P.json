@@ -1,0 +1,255 @@
+{
+  "deterministically_pruned": {
+    "assignments": {
+      "1636": 2770,
+      "2156": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 2770,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1636
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTkyMzkwODM3OjU1MzJkN2U4YzgwNjEyY2QwZmFkYjI5MWRlMDVmYjVkODg0YWNhZDI="
+        ],
+        "object_index": 1636,
+        "object_type": "COMMIT",
+        "recipient_index": 2770
+      }
+    ],
+    "receiving_accounts": [
+      2770
+    ],
+    "summary": {
+      "D0": 2,
+      "anchor_counts": {
+        "cross": 13,
+        "margin": 2,
+        "multi": 18,
+        "nonempty": 38,
+        "population": 38,
+        "single": 20,
+        "zero_profile": 0
+      },
+      "anchor_nonempty_denominator": 38,
+      "attained_D": 0,
+      "attained_counts": {
+        "cross": 14,
+        "margin": 0,
+        "multi": 19,
+        "nonempty": 38,
+        "population": 38,
+        "single": 19,
+        "zero_profile": 0
+      },
+      "attained_nonempty_denominator": 38,
+      "budget": 1,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 1,
+      "changed_role_transitions": {
+        "reporter -> developer+reporter": 1
+      },
+      "distinct_receiving_accounts": 1,
+      "internal_object_types": {
+        "COMMIT": 1
+      },
+      "lower_bound_ceil_D0_over_2": 1,
+      "multi_change": 1,
+      "new_direct_role_types": {
+        "developer": 1
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -1,
+      "single_to_multi_accounts": 1,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "existing_certificate_pool_sources": 20,
+  "existing_certificate_unique_assignments": 2,
+  "existing_smallest_budget": {
+    "assignments": {
+      "1636": 2770,
+      "2156": 2775
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 2770,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          1636
+        ],
+        "removed": []
+      },
+      {
+        "actor_index": 2775,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          2156
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTkyMzkwODM3OjU1MzJkN2U4YzgwNjEyY2QwZmFkYjI5MWRlMDVmYjVkODg0YWNhZDI="
+        ],
+        "object_index": 1636,
+        "object_type": "COMMIT",
+        "recipient_index": 2770
+      },
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0MTkyMzkwODM3OmY1YzkwZjIyODQyNGE5MjhhYmNkNTQ1MmNkNTcwOTMwNDEyNTM4NzE="
+        ],
+        "object_index": 2156,
+        "object_type": "COMMIT",
+        "recipient_index": 2775
+      }
+    ],
+    "receiving_accounts": [
+      2770,
+      2775
+    ],
+    "source_paths": [
+      "coherent_completions/results/project_89.json/endpoints/coding_and_noncoding/maximum_certificate",
+      "coherent_completions/results/project_89.json/endpoints/multi/maximum_certificate",
+      "coherent_completions/results/project_89.json/endpoints/new_coding_and_noncoding/maximum_certificate",
+      "coherent_completions/results/project_89.json/endpoints/new_multi/maximum_certificate",
+      "coherent_completions/results/project_89.json/endpoints/single/minimum_certificate",
+      "coherent_completions/results/project_89.json/endpoints/single_minus_multi/minimum_certificate",
+      "predicate_sensitivity/witnesses/89_prose_pull_review.json/minimum_margin_existing_witness"
+    ],
+    "summary": {
+      "D0": 2,
+      "anchor_counts": {
+        "cross": 13,
+        "margin": 2,
+        "multi": 18,
+        "nonempty": 38,
+        "population": 38,
+        "single": 20,
+        "zero_profile": 0
+      },
+      "anchor_nonempty_denominator": 38,
+      "attained_D": -2,
+      "attained_counts": {
+        "cross": 15,
+        "margin": -2,
+        "multi": 20,
+        "nonempty": 38,
+        "population": 38,
+        "single": 18,
+        "zero_profile": 0
+      },
+      "attained_nonempty_denominator": 38,
+      "budget": 2,
+      "budget_status": "attained_upper_bound_only",
+      "changed_accounts": 2,
+      "changed_role_transitions": {
+        "reporter -> developer+reporter": 2
+      },
+      "distinct_receiving_accounts": 2,
+      "internal_object_types": {
+        "COMMIT": 2
+      },
+      "lower_bound_ceil_D0_over_2": 1,
+      "multi_change": 2,
+      "new_direct_role_types": {
+        "developer": 2
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -2,
+      "single_to_multi_accounts": 2,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "index": 89,
+  "interpretation": "Conditional admissible assignments, not recovered authors or observed errors.",
+  "model": "P",
+  "pruning_log": [
+    {
+      "accepted_removal": true,
+      "object_index": 2156,
+      "pass": 1,
+      "previous_recipient": 2775,
+      "trial_margin": 0
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 1636,
+      "pass": 1,
+      "previous_recipient": 2770,
+      "trial_margin": 2
+    },
+    {
+      "accepted_removal": false,
+      "object_index": 1636,
+      "pass": 2,
+      "previous_recipient": 2770,
+      "trial_margin": 2
+    }
+  ],
+  "pruning_passes": 2,
+  "repo": "wasmerio/wasmer-js",
+  "source_graph": "public_graphs_pinned/graphs/89__wasmerio__wasmer-js__graph.json",
+  "source_graph_sha256": "c484b8323bf24651ba99a49a47458888a6729877ae1bbdeaf691f1918699fa2d"
+}

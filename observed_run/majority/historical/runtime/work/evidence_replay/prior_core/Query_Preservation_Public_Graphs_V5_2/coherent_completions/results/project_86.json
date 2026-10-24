@@ -1,0 +1,135 @@
+{
+  "method": "no_missing_author_objects_constant",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        31,
+        31
+      ],
+      "exact": true
+    },
+    "single": {
+      "range": [
+        19,
+        19
+      ],
+      "exact": true
+    },
+    "multi": {
+      "range": [
+        12,
+        12
+      ],
+      "exact": true
+    },
+    "coding_and_noncoding": {
+      "range": [
+        5,
+        5
+      ],
+      "exact": true
+    },
+    "single_minus_multi": {
+      "range": [
+        7,
+        7
+      ],
+      "exact": true
+    },
+    "retained_multi": {
+      "range": [
+        12,
+        12
+      ],
+      "exact": true
+    },
+    "new_multi": {
+      "range": [
+        0,
+        0
+      ],
+      "exact": true
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        5,
+        5
+      ],
+      "exact": true
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        0
+      ],
+      "exact": true
+    }
+  },
+  "constant_certificate": {
+    "assignments": {},
+    "endpoint_values": {
+      "nonempty": 31,
+      "single": 19,
+      "multi": 12,
+      "coding_and_noncoding": 5,
+      "single_minus_multi": 7,
+      "retained_multi": 12,
+      "new_multi": 0,
+      "retained_coding_and_noncoding": 5,
+      "new_coding_and_noncoding": 0
+    },
+    "changed_accounts": [],
+    "full_graph_replay_matches_actor_evaluator": true
+  },
+  "repo": "sindresorhus/alfred-npms",
+  "source_inventory": {
+    "source_path": "inputs/graphs/86__sindresorhus__alfred-npms__graph.json",
+    "source_sha256": "7fa559d21a23188ea205286de17210a91c38cdd4e48f6c2b311a666822b00fb0",
+    "users": 31,
+    "baseline_counts": {
+      "nonempty": 31,
+      "single": 19,
+      "multi": 12,
+      "coding_and_noncoding": 5
+    },
+    "missing_author_nodes": 0,
+    "missing_types": {},
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 31,
+    "single": 19,
+    "multi": 12,
+    "coding_and_noncoding": 5,
+    "single_minus_multi": 7,
+    "retained_multi": 12,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 5,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 0,
+    "generic_role_mask_classes": 11,
+    "retained_representative_accounts": 0,
+    "original_accounts": 31,
+    "missing_objects": 0
+  },
+  "quotient_assignments": "1",
+  "elapsed_seconds": 0.0004,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      7,
+      7
+    ],
+    "range_exact": true,
+    "attained_margin_min": 7,
+    "attained_margin_max": 7
+  }
+}

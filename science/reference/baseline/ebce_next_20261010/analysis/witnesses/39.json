@@ -1,0 +1,16 @@
+{
+  "project": "Annihil/github-spray",
+  "source_sha256": "5960997c7f91dfcbef8f215944cdc614f4e8b88a6c2ac25bfaa2d325c10636d9",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 7,
+    "N": 10,
+    "U": 10
+  },
+  "maximum_stats": {
+    "Q": 7,
+    "N": 10,
+    "U": 10
+  }
+}

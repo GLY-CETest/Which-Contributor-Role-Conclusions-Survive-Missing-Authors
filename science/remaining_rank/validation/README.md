@@ -1,0 +1,1 @@
+These are retained acceptance receipts for the delivered code, not runtime inputs or scientific oracles. produce.py and verify.py never read this directory. Regenerate live evidence with the commands in ../README.md; runtime integration must use that fresh SUMMARY and VERIFICATION. The complete fresh assignment is regenerated in OUT/CERTIFICATE.json, bound here by SHA256.

@@ -1,0 +1,638 @@
+{
+  "cross_predicate_status_changes": [
+    {
+      "index": 29,
+      "models": {
+        "P": {
+          "D0": 109,
+          "anchor_nonempty": 465,
+          "original_status": "both_attained",
+          "population": 467,
+          "safe_direct_distinct_singleton_conversion_capacity": 56
+        },
+        "R": {
+          "D0": 110,
+          "anchor_nonempty": 466,
+          "original_status": "both_attained",
+          "population": 468,
+          "safe_direct_distinct_singleton_conversion_capacity": 56
+        },
+        "T": {
+          "D0": 113,
+          "anchor_nonempty": 459,
+          "original_status": "unknown",
+          "population": 467,
+          "safe_direct_distinct_singleton_conversion_capacity": 56
+        }
+      },
+      "repo": "tulios/kafkajs"
+    },
+    {
+      "index": 46,
+      "models": {
+        "P": {
+          "D0": 25,
+          "anchor_nonempty": 147,
+          "original_status": "unknown",
+          "population": 148,
+          "safe_direct_distinct_singleton_conversion_capacity": 13
+        },
+        "R": {
+          "D0": 23,
+          "anchor_nonempty": 147,
+          "original_status": "both_attained",
+          "population": 148,
+          "safe_direct_distinct_singleton_conversion_capacity": 13
+        },
+        "T": {
+          "D0": 24,
+          "anchor_nonempty": 144,
+          "original_status": "unknown",
+          "population": 148,
+          "safe_direct_distinct_singleton_conversion_capacity": 13
+        }
+      },
+      "repo": "sindresorhus/conf"
+    },
+    {
+      "index": 66,
+      "models": {
+        "P": {
+          "D0": 312,
+          "anchor_nonempty": 560,
+          "original_status": "both_attained",
+          "population": 591,
+          "safe_direct_distinct_singleton_conversion_capacity": 156
+        },
+        "R": {
+          "D0": 312,
+          "anchor_nonempty": 560,
+          "original_status": "both_attained",
+          "population": 591,
+          "safe_direct_distinct_singleton_conversion_capacity": 156
+        },
+        "T": {
+          "D0": 313,
+          "anchor_nonempty": 559,
+          "original_status": "unknown",
+          "population": 591,
+          "safe_direct_distinct_singleton_conversion_capacity": 156
+        }
+      },
+      "repo": "cloudinary/cloudinary_npm"
+    },
+    {
+      "index": 85,
+      "models": {
+        "P": {
+          "D0": 2,
+          "anchor_nonempty": 12,
+          "original_status": "unknown",
+          "population": 12,
+          "safe_direct_distinct_singleton_conversion_capacity": 1
+        },
+        "R": {
+          "D0": 0,
+          "anchor_nonempty": 12,
+          "original_status": "robust_nonmajority",
+          "population": 12,
+          "safe_direct_distinct_singleton_conversion_capacity": 0
+        },
+        "T": {
+          "D0": 4,
+          "anchor_nonempty": 12,
+          "original_status": "unknown",
+          "population": 12,
+          "safe_direct_distinct_singleton_conversion_capacity": 2
+        }
+      },
+      "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+    }
+  ],
+  "missing_subgroups": {
+    "P": {
+      "both_attained": {
+        "D0_min_median_max": [
+          1,
+          16.5,
+          312
+        ],
+        "missing_min_median_max": [
+          2,
+          58.0,
+          236
+        ],
+        "n": 12,
+        "population_min_median_max": [
+          3,
+          68.0,
+          591
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": [
+          24,
+          29,
+          33,
+          38,
+          51,
+          66,
+          67,
+          79,
+          84,
+          89,
+          97,
+          98
+        ]
+      },
+      "robust_majority": {
+        "D0_min_median_max": [
+          6,
+          60.5,
+          3368
+        ],
+        "missing_min_median_max": [
+          1,
+          6.0,
+          446
+        ],
+        "n": 36,
+        "population_min_median_max": [
+          17,
+          119.5,
+          5432
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      },
+      "robust_nonmajority": {
+        "D0_min_median_max": [
+          -22,
+          -11,
+          -5
+        ],
+        "missing_min_median_max": [
+          1,
+          2,
+          506
+        ],
+        "n": 5,
+        "population_min_median_max": [
+          20,
+          31,
+          106
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      },
+      "unknown": {
+        "D0_min_median_max": [
+          2,
+          25,
+          37
+        ],
+        "missing_min_median_max": [
+          2,
+          32,
+          47
+        ],
+        "n": 3,
+        "population_min_median_max": [
+          12,
+          144,
+          148
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": [
+          46,
+          85
+        ]
+      }
+    },
+    "R": {
+      "both_attained": {
+        "D0_min_median_max": [
+          2,
+          23,
+          312
+        ],
+        "missing_min_median_max": [
+          2,
+          57,
+          236
+        ],
+        "n": 13,
+        "population_min_median_max": [
+          4,
+          73,
+          591
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": [
+          24,
+          29,
+          33,
+          38,
+          46,
+          51,
+          66,
+          67,
+          79,
+          84,
+          89,
+          97,
+          98
+        ]
+      },
+      "robust_majority": {
+        "D0_min_median_max": [
+          6,
+          60.5,
+          3370
+        ],
+        "missing_min_median_max": [
+          1,
+          6.0,
+          446
+        ],
+        "n": 36,
+        "population_min_median_max": [
+          17,
+          119.5,
+          5432
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      },
+      "robust_nonmajority": {
+        "D0_min_median_max": [
+          -21,
+          -7.5,
+          0
+        ],
+        "missing_min_median_max": [
+          1,
+          2.0,
+          506
+        ],
+        "n": 6,
+        "population_min_median_max": [
+          12,
+          29.0,
+          107
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      },
+      "unknown": {
+        "D0_min_median_max": [
+          38,
+          38,
+          38
+        ],
+        "missing_min_median_max": [
+          32,
+          32,
+          32
+        ],
+        "n": 1,
+        "population_min_median_max": [
+          145,
+          145,
+          145
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      }
+    },
+    "T": {
+      "both_attained": {
+        "D0_min_median_max": [
+          1,
+          10.5,
+          97
+        ],
+        "missing_min_median_max": [
+          2,
+          44.0,
+          236
+        ],
+        "n": 10,
+        "population_min_median_max": [
+          3,
+          59.0,
+          194
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": [
+          24,
+          33,
+          38,
+          51,
+          67,
+          79,
+          84,
+          89,
+          97,
+          98
+        ]
+      },
+      "robust_majority": {
+        "D0_min_median_max": [
+          5,
+          60.0,
+          3392
+        ],
+        "missing_min_median_max": [
+          1,
+          6.0,
+          446
+        ],
+        "n": 36,
+        "population_min_median_max": [
+          17,
+          119.5,
+          5432
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      },
+      "robust_nonmajority": {
+        "D0_min_median_max": [
+          -23,
+          -11,
+          -5
+        ],
+        "missing_min_median_max": [
+          1,
+          2,
+          506
+        ],
+        "n": 5,
+        "population_min_median_max": [
+          20,
+          31,
+          106
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": []
+      },
+      "unknown": {
+        "D0_min_median_max": [
+          4,
+          37,
+          313
+        ],
+        "missing_min_median_max": [
+          2,
+          47,
+          157
+        ],
+        "n": 5,
+        "population_min_median_max": [
+          12,
+          148,
+          591
+        ],
+        "safe_capacity_covers_flip_lower_bound_ids": [
+          46,
+          85
+        ]
+      }
+    }
+  },
+  "original_R_bound_family": {
+    "both_attained": {
+      "undecided_by_bounds": [
+        24,
+        29,
+        33,
+        38,
+        46,
+        51,
+        66,
+        67,
+        79,
+        84,
+        89,
+        97,
+        98
+      ]
+    },
+    "robust_majority": {
+      "existing_exact": [
+        27
+      ],
+      "simple_2m": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        28,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        39,
+        41,
+        42,
+        44,
+        45,
+        47,
+        49,
+        50,
+        53,
+        55,
+        56,
+        58,
+        59,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        70,
+        74,
+        75,
+        78,
+        80,
+        81,
+        82,
+        83,
+        86,
+        87,
+        88,
+        91,
+        92,
+        93,
+        94,
+        96,
+        99
+      ]
+    },
+    "robust_nonmajority": {
+      "original_aggregate_fixed_evidence": [
+        57,
+        60,
+        85
+      ],
+      "simple_2m": [
+        26,
+        40,
+        43,
+        48,
+        52,
+        54,
+        69,
+        71,
+        72,
+        76,
+        77,
+        90,
+        95
+      ]
+    },
+    "unknown": {
+      "undecided_by_bounds": [
+        73
+      ]
+    }
+  },
+  "witness_structure": {
+    "P": {
+      "added_direct_roles_total": {
+        "developer": 318,
+        "merger": 13,
+        "reporter": 1
+      },
+      "all_no_role_removal": true,
+      "all_query_denominators_unchanged": true,
+      "all_single_to_multi_with_one_object_per_recipient": true,
+      "assigned_source_types_total": {
+        "COMMIT": 331,
+        "ISSUE": 1
+      },
+      "budget_as_fraction_missing_min_median_max": [
+        0.028089887640449437,
+        0.31773399014778325,
+        0.9936305732484076
+      ],
+      "budget_median": 8.5,
+      "changed_as_fraction_nonempty_min_median_max": [
+        0.02631578947368421,
+        0.19560185185185186,
+        0.3333333333333333
+      ],
+      "negative_minimum_budget_witnesses": [
+        29,
+        51,
+        97,
+        98
+      ],
+      "tie_minimum_budget_witnesses": [
+        24,
+        33,
+        38,
+        66,
+        67,
+        79,
+        84,
+        89
+      ]
+    },
+    "R": {
+      "added_direct_roles_total": {
+        "developer": 321,
+        "merger": 20,
+        "reporter": 1,
+        "reviewer": 9
+      },
+      "all_no_role_removal": true,
+      "all_query_denominators_unchanged": true,
+      "all_single_to_multi_with_one_object_per_recipient": true,
+      "assigned_source_types_total": {
+        "COMMIT": 341,
+        "ISSUE": 1,
+        "REVIEW": 9
+      },
+      "budget_as_fraction_missing_min_median_max": [
+        0.033707865168539325,
+        0.2553191489361702,
+        1.0
+      ],
+      "budget_median": 12,
+      "changed_as_fraction_nonempty_min_median_max": [
+        0.027777777777777776,
+        0.1875,
+        0.2857142857142857
+      ],
+      "negative_minimum_budget_witnesses": [
+        33,
+        38,
+        46,
+        67,
+        79,
+        84,
+        89,
+        98
+      ],
+      "tie_minimum_budget_witnesses": [
+        24,
+        29,
+        51,
+        66,
+        97
+      ]
+    },
+    "T": {
+      "added_direct_roles_total": {
+        "developer": 117,
+        "merger": 9
+      },
+      "all_no_role_removal": true,
+      "all_query_denominators_unchanged": true,
+      "all_single_to_multi_with_one_object_per_recipient": true,
+      "assigned_source_types_total": {
+        "COMMIT": 126
+      },
+      "budget_as_fraction_missing_min_median_max": [
+        0.028089887640449437,
+        0.1748768472906404,
+        1.0
+      ],
+      "budget_median": 5.5,
+      "changed_as_fraction_nonempty_min_median_max": [
+        0.02857142857142857,
+        0.22545244512899498,
+        0.3333333333333333
+      ],
+      "negative_minimum_budget_witnesses": [
+        24,
+        38,
+        67,
+        79,
+        97,
+        98
+      ],
+      "tie_minimum_budget_witnesses": [
+        33,
+        51,
+        84,
+        89
+      ]
+    }
+  }
+}

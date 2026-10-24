@@ -1,0 +1,16 @@
+{
+  "project": "ModelDepot/tfjs-yolo-tiny",
+  "source_sha256": "71701f6ddcce1c35cfabf59d683e7eb81ec135fcfa1ac9ccc11691987b5a8be6",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 34,
+    "N": 37,
+    "U": 37
+  },
+  "maximum_stats": {
+    "Q": 34,
+    "N": 37,
+    "U": 37
+  }
+}

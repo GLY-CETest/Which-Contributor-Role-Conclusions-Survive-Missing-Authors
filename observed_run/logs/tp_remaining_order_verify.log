@@ -1,0 +1,77 @@
+Verified graphs: 10
+Verified graphs: 20
+Verified graphs: 30
+Verified graphs: 40
+Verified graphs: 50
+Verified graphs: 60
+Verified graphs: 70
+Verified graphs: 80
+Verified graphs: 90
+Verified graphs: 100
+{
+  "all_candidate_sets_and_required_OR_pools_bound": true,
+  "analysis_id": "tp_remaining_order_5_63_six_resource_v1",
+  "certificate_sha256": "768fb73b90708c9875272c8e09a7c9d19c4e91c40e44b24c644ec6348e204459",
+  "decision": "PASS",
+  "exact_endpoint_claimed": false,
+  "input_files_checked": 103,
+  "input_hashes_before_after_equal": true,
+  "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "literal_singleton_checks": {
+    "P_literal_trials": 53770,
+    "P_positive_singletons": 9721,
+    "T_literal_trials": 54915,
+    "T_positive_singletons": 9255
+  },
+  "minimum_budget_claimed": false,
+  "model_graph_rows": 200,
+  "model_status": {
+    "P": "UNKNOWN_FIXED_FAMILY_STOP",
+    "T": "CERTIFIED_STRICT_NONREVERSAL"
+  },
+  "no_corpus_world_enumeration": true,
+  "no_old_numerical_oracle": true,
+  "no_producer_import": true,
+  "promotion_performed": false,
+  "raw_graphs": 100,
+  "selected_resource_charged_free_lists_bound": true,
+  "subset_bounds_bound": 12600,
+  "summary_sha256": "47392b6a138b300d593c67528cbf76c96e4b7a4ed49840b35b0d96063bae98c2",
+  "totals": {
+    "P": {
+      "all6_necessary_candidates": 8471,
+      "anchor_DEV_MER": 458,
+      "anchor_F": -256,
+      "anchor_all6": 202,
+      "bounds_evaluated": 6300,
+      "counted_USER_accounts": 28324,
+      "departure_candidates": 314,
+      "departure_singleton_alternatives": 9721,
+      "excluded_BOT_accounts": 44,
+      "full_domain_F_upper": 10,
+      "graphs": 100,
+      "missing_author_objects": 3037,
+      "positive_gain_upper": 266,
+      "selected_effective_charged_allowance": 150,
+      "selected_free_allowance": 116
+    },
+    "T": {
+      "all6_necessary_candidates": 3861,
+      "anchor_DEV_MER": 473,
+      "anchor_F": -296,
+      "anchor_all6": 177,
+      "bounds_evaluated": 6300,
+      "counted_USER_accounts": 28324,
+      "departure_candidates": 320,
+      "departure_singleton_alternatives": 9255,
+      "excluded_BOT_accounts": 44,
+      "full_domain_F_upper": -93,
+      "graphs": 100,
+      "missing_author_objects": 3037,
+      "positive_gain_upper": 203,
+      "selected_effective_charged_allowance": 133,
+      "selected_free_allowance": 70
+    }
+  },
+  "verifier_sha256": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3"
+}

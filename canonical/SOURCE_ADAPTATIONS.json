@@ -1,0 +1,40 @@
+{
+  "changes": "Portable local module and graph paths; source hash keys reduced to basenames; removed obsolete manuscript PDF hash metadata (not computational input); degree calculation now writes fresh output while checking pinned expected rows. Scientific predicates and algorithms unchanged.",
+  "files": [
+    {
+      "file": "independent_tight_budget.py",
+      "original_sha256": "65e293e847fa936db974c4a765dd653635930e97e17b3e53f4274794860f89b1",
+      "packaged_sha256": "65e293e847fa936db974c4a765dd653635930e97e17b3e53f4274794860f89b1"
+    },
+    {
+      "file": "reconstruct_quotas.py",
+      "original_sha256": "740faf2fd571176a0982abfa363c9094869ad5e1994fcf1e5386dfe613226619",
+      "packaged_sha256": "d05580f5326dc380ded1310bc516ea6d7aff66e6a252590dc345d7990511da79"
+    },
+    {
+      "file": "degree_certificate.py",
+      "original_sha256": "67ce05e099a2d56c3519a4e83bcbe6b34ea80f458332f17d4bb51354ecb8827d",
+      "packaged_sha256": "b3a516aa60ac35511c6ff75c15f6d76370c73de2732ba002f1e3cda20038386e"
+    },
+    {
+      "file": "reconstruct.py",
+      "original_sha256": "acfa9523cf8229c6be00e66b1fc6e756c5262227ac0d0f066a35f0fbf5f4562e",
+      "packaged_sha256": "d2663b3a59a9a5572a3a3fc3ecee1c01835e1c988de00d0d12123352eb08298a"
+    },
+    {
+      "file": "check_quota.py",
+      "original_sha256": "0627b690e0f1c222e237e527763cd8b717b90974ce1bffc75d33dc0dd49e0a69",
+      "packaged_sha256": "ed77bd8d1c72af3ae1fa0736c4426ad7abbfc2158c96a29e7c628ea923d493d2"
+    },
+    {
+      "file": "audit.py",
+      "original_sha256": "86f1f08191c393b152b12e10e5751d0da434db64e77b642641b64076be337232",
+      "packaged_sha256": "da6680814200c274002096a6eeddbe9e8eef1f5bfac6309d06f9d3cdd6d62c44"
+    },
+    {
+      "file": "injective_lemma_test.py",
+      "original_sha256": "edcce2498a25354665e14663adbf1a5321c5afd13d83f1a621ff46ea5238ed48",
+      "packaged_sha256": "edcce2498a25354665e14663adbf1a5321c5afd13d83f1a621ff46ea5238ed48"
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "method": "exhaustive_author_equivalence_classes",
+  "assignments_enumerated": 148877,
+  "domain": [
+    -1,
+    880,
+    881,
+    882,
+    883,
+    884,
+    885,
+    886,
+    887,
+    888,
+    889,
+    890,
+    891,
+    892,
+    893,
+    894,
+    895,
+    896,
+    897,
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    913,
+    916,
+    921,
+    925,
+    927,
+    931,
+    932,
+    933,
+    934,
+    937,
+    951,
+    953,
+    956,
+    959,
+    960,
+    964,
+    966,
+    968,
+    970,
+    979,
+    982,
+    989,
+    992,
+    993,
+    994,
+    997,
+    999,
+    1002
+  ],
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        115,
+        118
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 885,
+          "636": 903,
+          "696": 921
+        },
+        "endpoint_values": {
+          "nonempty": 118,
+          "single": 73,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 28,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 885,
+            "before": [],
+            "after": [
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 903,
+            "before": [],
+            "after": [
+              "merger"
+            ]
+          },
+          {
+            "actor_index": 921,
+            "before": [],
+            "after": [
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "single": {
+      "range": [
+        67,
+        73
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": 881,
+          "636": 887,
+          "696": 891
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 67,
+          "multi": 48,
+          "coding_and_noncoding": 27,
+          "single_minus_multi": 19,
+          "retained_multi": 45,
+          "new_multi": 3,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 881,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 887,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "merger",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "reporter",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 885,
+          "636": 903,
+          "696": 905
+        },
+        "endpoint_values": {
+          "nonempty": 117,
+          "single": 73,
+          "multi": 44,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 29,
+          "retained_multi": 44,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 885,
+            "before": [],
+            "after": [
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 903,
+            "before": [],
+            "after": [
+              "merger"
+            ]
+          },
+          {
+            "actor_index": 905,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "multi": {
+      "range": [
+        44,
+        48
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": 905
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 71,
+          "multi": 44,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 27,
+          "retained_multi": 44,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 905,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 881,
+          "636": 887,
+          "696": 891
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 67,
+          "multi": 48,
+          "coding_and_noncoding": 27,
+          "single_minus_multi": 19,
+          "retained_multi": 45,
+          "new_multi": 3,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 881,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 887,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "merger",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "reporter",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "coding_and_noncoding": {
+      "range": [
+        26,
+        29
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 880,
+          "636": 881,
+          "696": 884
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 69,
+          "multi": 46,
+          "coding_and_noncoding": 29,
+          "single_minus_multi": 23,
+          "retained_multi": 45,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 3
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 880,
+            "before": [
+              "developer",
+              "merger"
+            ],
+            "after": [
+              "developer",
+              "merger",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 881,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "merger",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 884,
+            "before": [
+              "developer",
+              "merger"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "merger"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "single_minus_multi": {
+      "range": [
+        19,
+        29
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": 881,
+          "636": 887,
+          "696": 891
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 67,
+          "multi": 48,
+          "coding_and_noncoding": 27,
+          "single_minus_multi": 19,
+          "retained_multi": 45,
+          "new_multi": 3,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 881,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 887,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "merger",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "reporter",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 885,
+          "636": 903,
+          "696": 905
+        },
+        "endpoint_values": {
+          "nonempty": 117,
+          "single": 73,
+          "multi": 44,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 29,
+          "retained_multi": 44,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 885,
+            "before": [],
+            "after": [
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 903,
+            "before": [],
+            "after": [
+              "merger"
+            ]
+          },
+          {
+            "actor_index": 905,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "retained_multi": {
+      "range": [
+        44,
+        45
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": 905
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 71,
+          "multi": 44,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 27,
+          "retained_multi": 44,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 905,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "new_multi": {
+      "range": [
+        0,
+        3
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 881,
+          "636": 887,
+          "696": 891
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 67,
+          "multi": 48,
+          "coding_and_noncoding": 27,
+          "single_minus_multi": 19,
+          "retained_multi": 45,
+          "new_multi": 3,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 881,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 887,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "merger",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "reporter",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        26,
+        26
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        3
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "175": -1,
+          "636": -1,
+          "696": -1
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 70,
+          "multi": 45,
+          "coding_and_noncoding": 26,
+          "single_minus_multi": 25,
+          "retained_multi": 45,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "175": 880,
+          "636": 881,
+          "696": 884
+        },
+        "endpoint_values": {
+          "nonempty": 115,
+          "single": 69,
+          "multi": 46,
+          "coding_and_noncoding": 29,
+          "single_minus_multi": 23,
+          "retained_multi": 45,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 26,
+          "new_coding_and_noncoding": 3
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 880,
+            "before": [
+              "developer",
+              "merger"
+            ],
+            "after": [
+              "developer",
+              "merger",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 881,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "merger",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 884,
+            "before": [
+              "developer",
+              "merger"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "merger"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      }
+    }
+  },
+  "repo": "sindresorhus/normalize-url",
+  "source_inventory": {
+    "source_path": "inputs/graphs/56__sindresorhus__normalize-url__graph.json",
+    "source_sha256": "2140c63e4b47ac1d343e2d2dfc2604e9be90a1ce4063a5679680eb54efdea223",
+    "users": 127,
+    "baseline_counts": {
+      "nonempty": 115,
+      "single": 70,
+      "multi": 45,
+      "coding_and_noncoding": 26
+    },
+    "missing_author_nodes": 3,
+    "missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 1,
+      "ISSUE": 1
+    },
+    "missing_comparison_objects": 1,
+    "comparison_types": {
+      "ISSUE": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 1
+  },
+  "baseline": {
+    "nonempty": 115,
+    "single": 70,
+    "multi": 45,
+    "coding_and_noncoding": 26,
+    "single_minus_multi": 25,
+    "retained_multi": 45,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 26,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 2,
+    "generic_role_mask_classes": 27,
+    "retained_representative_accounts": 52,
+    "original_accounts": 127,
+    "missing_objects": 3
+  },
+  "quotient_assignments": "148877",
+  "elapsed_seconds": 32.6644,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      19,
+      29
+    ],
+    "range_exact": true,
+    "attained_margin_min": 19,
+    "attained_margin_max": 29
+  }
+}

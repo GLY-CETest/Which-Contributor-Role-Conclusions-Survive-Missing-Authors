@@ -1,0 +1,20 @@
+{
+  "project": "sindresorhus/fast-cli",
+  "source_sha256": "216b98bb2e0303a0060c5e772a1ee4196092c568d4770ae5d1d7eea350e308f3",
+  "minimum_candidate": {
+    "224": 302
+  },
+  "maximum_candidate": {
+    "224": -1
+  },
+  "minimum_stats": {
+    "Q": 80,
+    "N": 100,
+    "U": 101
+  },
+  "maximum_stats": {
+    "Q": 81,
+    "N": 100,
+    "U": 101
+  }
+}

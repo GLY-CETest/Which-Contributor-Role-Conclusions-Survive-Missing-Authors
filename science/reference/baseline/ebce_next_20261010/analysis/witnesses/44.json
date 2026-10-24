@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/react-extras",
+  "source_sha256": "5ba44ebc8b9559941ef462333e8cfd77b0844ce24c7b207306b4547c6cac2933",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 14,
+    "N": 23,
+    "U": 23
+  },
+  "maximum_stats": {
+    "Q": 14,
+    "N": 23,
+    "U": 23
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "project": "sindresorhus/trash",
+  "source_sha256": "8d4625893df0f1ed632dc328106f545dbcd25fbfe48feda0c0d0ca6f22f2ad1b",
+  "minimum_candidate": {
+    "531": 705
+  },
+  "maximum_candidate": {
+    "531": -1
+  },
+  "minimum_stats": {
+    "Q": 88,
+    "N": 111,
+    "U": 111
+  },
+  "maximum_stats": {
+    "Q": 89,
+    "N": 111,
+    "U": 111
+  }
+}

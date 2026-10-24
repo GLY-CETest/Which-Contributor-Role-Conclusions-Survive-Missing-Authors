@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/class-names",
+  "source_sha256": "7570e8dd18266889010f2ccff4c09cb800cc9297574fdbe6926aeeda74e9cf73",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 2,
+    "N": 4,
+    "U": 4
+  },
+  "maximum_stats": {
+    "Q": 2,
+    "N": 4,
+    "U": 4
+  }
+}

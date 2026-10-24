@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/p-queue",
+  "source_sha256": "a38287c81aecffd4eefaffe56bb2d974d4d8259b5d76cc844ef96610922e4bc9",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 154,
+    "N": 195,
+    "U": 196
+  },
+  "maximum_stats": {
+    "Q": 154,
+    "N": 195,
+    "U": 196
+  }
+}

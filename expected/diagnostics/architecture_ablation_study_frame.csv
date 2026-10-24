@@ -1,5 +1,0 @@
-﻿architecture,n,functionally_interpreted,functional_coverage_rate,single,mixed,functionally_unclassified,insufficient_evidence,automation_bot
-Initial A-F raw,13501,3212,0.2379083030886601,2642,570,1133,9125,31
-Initial B-F subset,13501,1394,0.10325161099177839,1297,97,2951,9125,31
-Revised B-F without general/CONF gates,13501,2524,0.18694911488037924,2303,221,10946,0,31
-Full EBCE,13501,2423,0.17946818754166358,2203,220,1922,9125,31

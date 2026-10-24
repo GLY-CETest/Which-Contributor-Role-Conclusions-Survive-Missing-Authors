@@ -1,0 +1,98 @@
+{
+  "revision_date": "2026-10-24",
+  "source_zip_sha256": "b3ca2d2562ff381c50d4d5a3ae5f9021d583ffd67650b2342f65e9a8af26e6d4",
+  "source_numeric_targets_paper_sha256": "f73803c9fd7608ef0eafd6e109466f2eb0ecc257eda68b39224a4517b5587703",
+  "raw_graph_pipeline_rerun": false,
+  "scientific_code_and_corpus_outputs_changed_for_M1_M2": false,
+  "changes": {
+    "M1": "Detect the figure option from the first recorded stage command; require exact ordered stage names and zero exits. Figure-data-only checks are conditional; numerical checks stay strict.",
+    "M2": "Load local-acm-fontmaps.tex only if present; the manuscript no longer requires this unprovided local adjustment.",
+    "binding": "Current distribution identity comes from RELEASE_MANIFEST.json; original target-source hash remains explicit and original observed execution receipts are retained."
+  },
+  "checks": {
+    "retained_full_run_result_check": {
+      "status": "passed",
+      "stages": 20,
+      "numeric_and_figure_checks": 133,
+      "source_files": 17,
+      "fresh_raw_pipeline": false
+    },
+    "no_figures_copied_report_fixture": {
+      "status": "passed",
+      "stages": 19,
+      "numerical_checks": 128,
+      "source_files": 16,
+      "fresh_raw_pipeline": false,
+      "derivation": "Copy retained bound numerical files, remove the final figure stage and --figures token in the copied first command, omit FIGURE_DATA.json; no numerical values changed."
+    },
+    "unittest_suite": {
+      "status": "passed",
+      "tests": 42,
+      "inherited_tests": 29,
+      "new_result_checker_mode_tests": 13
+    },
+    "legacy_corruption_tests": {
+      "status": "passed",
+      "cases": 6
+    },
+    "constructed_capacity_gap_fixture": {
+      "status": "passed",
+      "worlds": 46656,
+      "typed_upper": 4,
+      "size_capacity_upper": 2,
+      "exact": 1,
+      "scope": "Finite constructed example, no empirical corpus replay."
+    }
+  },
+  "new_mode_regressions": [
+    "valid 20-stage figures report",
+    "valid 19-stage no-figures report fixture",
+    "truncated figures report",
+    "missing numerical stage",
+    "duplicate stage",
+    "wrong stage order",
+    "failed stage",
+    "failed pipeline",
+    "missing figure data",
+    "corrupt figure data",
+    "no-figures corrupt rank classes",
+    "no-figures corrupt endpoint",
+    "missing figure-mode record"
+  ],
+  "source_hashes": {
+    "verification/check_paper_results.py": "41fca1406438edd9908e5af59a380971ea2fc2714ddc6a975b4ff94b4ffd0ce2",
+    "verification/verify_current.py": "2143863b05adf44322db700577d368696dacaf10efe594f0d9c057f298330d8b",
+    "tests/test_result_checker_modes.py": "7954c270f345d343153c5df3d0d5ef644d566ea77d6586dae58c6604eabc6cd3"
+  },
+  "scope": "Code repair and local report/fixture validation only; no independent formal proof, new historical data, plausible-author-domain analysis or new corpus results. Final manuscript binding and distribution integrity are checked when the revised release manifest is refreshed.",
+  "new_synthetic_overlap_validation": {
+    "scope": "Fresh finite constructed validation performed in this revision; separate from retained empirical corpus results.",
+    "results_path": "revision_validation/bundle_overlap/run/RESULTS.json",
+    "fixtures": 646,
+    "complete_author_assignments": 318481,
+    "R_T_P_replays": 955443,
+    "T_P_compiler_checks": 1292,
+    "typed_supply_slack_fixtures": 576,
+    "size_only_capacity_slack_fixtures": 233,
+    "status": "passed",
+    "script_sha256": "9d4575697612ac053479c91b355e76b2875113fb83ef1966c9644e05506fef89"
+  },
+  "manuscript_revision": {
+    "main_pages_including_references": 8,
+    "total_pages": 12,
+    "core_theorem": "Theorem 4.1; exact COM-only minus REP-only bundles only",
+    "changes": [
+      "query-specific gain comparison with zero empirical refined-capacity gap",
+      "shared Issue/Comment illustration",
+      "conditional reporting decision and evidence collection",
+      "formal theorem and proof sketch in main text",
+      "separate synthetic overlap validation",
+      "secondary count details in appendix",
+      "optional font-map input",
+      "bibliography umlaut"
+    ],
+    "anonymous_access": "Pending author-provided locator; no hosted endpoint claimed",
+    "scientific_targets_changed": false,
+    "result_checker_label_correction": "Candidate-family label corrected to current Table 9; targets unchanged"
+  }
+}

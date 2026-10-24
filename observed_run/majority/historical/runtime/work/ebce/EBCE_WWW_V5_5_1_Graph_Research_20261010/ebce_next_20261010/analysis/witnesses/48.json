@@ -1,0 +1,16 @@
+{
+  "project": "nastyox/Rando.js",
+  "source_sha256": "cb5a6de0a9f0eb35a7046c8f0bf95de88c5b814b81daaae68f6548e73859ffd9",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 8,
+    "N": 13,
+    "U": 13
+  },
+  "maximum_stats": {
+    "Q": 8,
+    "N": 13,
+    "U": 13
+  }
+}

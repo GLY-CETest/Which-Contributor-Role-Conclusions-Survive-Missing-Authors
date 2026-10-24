@@ -1,0 +1,135 @@
+{
+  "method": "no_missing_author_objects_constant",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        70,
+        70
+      ],
+      "exact": true
+    },
+    "single": {
+      "range": [
+        53,
+        53
+      ],
+      "exact": true
+    },
+    "multi": {
+      "range": [
+        17,
+        17
+      ],
+      "exact": true
+    },
+    "coding_and_noncoding": {
+      "range": [
+        5,
+        5
+      ],
+      "exact": true
+    },
+    "single_minus_multi": {
+      "range": [
+        36,
+        36
+      ],
+      "exact": true
+    },
+    "retained_multi": {
+      "range": [
+        17,
+        17
+      ],
+      "exact": true
+    },
+    "new_multi": {
+      "range": [
+        0,
+        0
+      ],
+      "exact": true
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        5,
+        5
+      ],
+      "exact": true
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        0
+      ],
+      "exact": true
+    }
+  },
+  "constant_certificate": {
+    "assignments": {},
+    "endpoint_values": {
+      "nonempty": 70,
+      "single": 53,
+      "multi": 17,
+      "coding_and_noncoding": 5,
+      "single_minus_multi": 36,
+      "retained_multi": 17,
+      "new_multi": 0,
+      "retained_coding_and_noncoding": 5,
+      "new_coding_and_noncoding": 0
+    },
+    "changed_accounts": [],
+    "full_graph_replay_matches_actor_evaluator": true
+  },
+  "repo": "afc163/fanyi",
+  "source_inventory": {
+    "source_path": "inputs/graphs/37__afc163__fanyi__graph.json",
+    "source_sha256": "d8d25ee1480cd6256e18d8acd94f50812c038b09ce0b5bb7d9973ab81d39394e",
+    "users": 70,
+    "baseline_counts": {
+      "nonempty": 70,
+      "single": 53,
+      "multi": 17,
+      "coding_and_noncoding": 5
+    },
+    "missing_author_nodes": 0,
+    "missing_types": {},
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 70,
+    "single": 53,
+    "multi": 17,
+    "coding_and_noncoding": 5,
+    "single_minus_multi": 36,
+    "retained_multi": 17,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 5,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 0,
+    "generic_role_mask_classes": 13,
+    "retained_representative_accounts": 0,
+    "original_accounts": 70,
+    "missing_objects": 0
+  },
+  "quotient_assignments": "1",
+  "elapsed_seconds": 0.0005,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      36,
+      36
+    ],
+    "range_exact": true,
+    "attained_margin_min": 36,
+    "attained_margin_max": 36
+  }
+}

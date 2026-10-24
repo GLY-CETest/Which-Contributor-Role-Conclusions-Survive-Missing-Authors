@@ -1,0 +1,12 @@
+{
+  "source_files": {
+    "plot_rank_guarantees.py": "d22a634246a388023a59770fc5019c016de4aefe104df57b16668521cd4ed922",
+    "plot_rank_guarantees_current.py": "30284eefd1e3e9357d943350cb209d8e1072b0d9eb35d18b941cdbc7f82bc08f",
+    "plot_minimum_budgets.py": "86ef0bbac646b8302c5468db51e005a5cfa753ad880ae18bb9d90658a76cafb6",
+    "plot_minimum_budgets_current.py": "a095b8ae0cd4f1f97365ee5a96a81841b9e253a080ef51eb8833dbbd11f0e9db"
+  },
+  "status": "passed",
+  "rank_plot": "same manuscript source with portable path bindings",
+  "minimum_plot": "new reconstruction from 39 freshly verified rows; not recovered historical plotting code",
+  "pdf_bytes_not_compared": "PDF creation metadata may differ; data and source hashes are bound."
+}

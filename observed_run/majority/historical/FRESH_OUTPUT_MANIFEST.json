@@ -1,0 +1,200 @@
+{
+  "files": {
+    "fresh/baseline_R/COUNT_ONLY_BASELINE_VERIFICATION.json": {
+      "bytes": 764,
+      "sha256": "b42509e2b17d53219dc678d37eab5f196a70025268b312c663beb51bdf221548"
+    },
+    "fresh/baseline_R/INDEPENDENT_MINIMUM_RANKING_CERTIFICATES.json": {
+      "bytes": 115915,
+      "sha256": "21ee21c472739cb53a8861bd85dcbb6f2c12ebef68f69c5589169d93240a2756"
+    },
+    "fresh/baseline_R/INDEPENDENT_R_ASSIGNMENTS.json": {
+      "bytes": 134327,
+      "sha256": "685a396e267e22064604eba8c29e10ef2d75503a3c94a948d697a16c1df397dd"
+    },
+    "fresh/baseline_R/INDEPENDENT_R_ROWS.json": {
+      "bytes": 52898,
+      "sha256": "8f94f2ff428810459caa9894717d3b58da888fe339724ee101fba01a3aca7dd1"
+    },
+    "fresh/baseline_R/INDEPENDENT_R_SUMMARY.json": {
+      "bytes": 1206,
+      "sha256": "e71cee35ee6d856971dfe793b803431ebe6746321a94890e022b89d0199cf26e"
+    },
+    "fresh/baseline_R/ORDER_BOUND_VERIFICATION.json": {
+      "bytes": 2113,
+      "sha256": "a79d54f51a1c760bca4ec254d8e914a7e33e9247755fabfff030f1676986eca2"
+    },
+    "fresh/baseline_R/PARENT_CERTIFICATE_VERIFICATION.json": {
+      "bytes": 11191,
+      "sha256": "5f5d35d71124a07b23305e08c7ff09782dfc66ce50ce28bd758be671dbc1ccec"
+    },
+    "fresh/baseline_R/RANKING_VERIFICATION.json": {
+      "bytes": 18450,
+      "sha256": "dbb97a9e45099ac85b03b11b9bc7bb4e8a460fafed29ccd244aee5ca7640a056"
+    },
+    "fresh/baseline_TP/NC_LOW_CANDIDATE_ASSIGNMENTS.json": {
+      "bytes": 181456,
+      "sha256": "ae7b641aa5eb40248f3b8f9d0ac9cdb0560a36a5aaf7a94777857045273a2a4d"
+    },
+    "fresh/baseline_TP/P_VERIFICATION.json": {
+      "bytes": 10660,
+      "sha256": "c71587623b411dc11349267826c9c9e346a8ae8997a7c859856cb02f193f9bc4"
+    },
+    "fresh/baseline_TP/T_VERIFICATION.json": {
+      "bytes": 10638,
+      "sha256": "27771a07992bc1ad6e0fc708c3e0975f324014b020f31bf0e3beee6b3b06597f"
+    },
+    "fresh/baseline_TP/WEAKEST_DECOMPOSITION_VERIFICATION.json": {
+      "bytes": 1602,
+      "sha256": "d20bc1e29a0b04812e0ecfb1d41da77935352acc45c124699ad2930a59722f0f"
+    },
+    "fresh/candidates/CANDIDATE_REPLAY.json": {
+      "bytes": 975,
+      "sha256": "db3c91fa7c9cecdec3266f7592fa8b2a317f97a87e5e20e476a5b36bb9ac46cc"
+    },
+    "fresh/candidates/candidate_factor_matrix.csv": {
+      "bytes": 2793,
+      "sha256": "2196a1a20b3aca0079279cd3244ba179c859c497923d9649eb0abddee5e65abf"
+    },
+    "fresh/candidates/variant_comparisons.csv": {
+      "bytes": 2500330,
+      "sha256": "c459b3128ff3aab3174667baaa505fe70c3cab153f010339826e973074d47fc8"
+    },
+    "fresh/candidates/variant_groups.csv": {
+      "bytes": 186466,
+      "sha256": "273ed332487d5966d3c102d43ce97ad9e04b8f62497ca0bc7d5f76a0fed0c976"
+    },
+    "fresh/figures/FIGURE_REPLAY.json": {
+      "bytes": 739,
+      "sha256": "705eb25318ddf4b759bfa805672b40f73c84d7db2bf5b281e4f4d813fac7042e"
+    },
+    "fresh/figures/minimum_budgets.pdf": {
+      "bytes": 15607,
+      "sha256": "6af75e0f27c995a05d6f695dd1076057abc2563849a41864684fb7662ca25d5b"
+    },
+    "fresh/figures/minimum_budgets.png": {
+      "bytes": 52653,
+      "sha256": "5f43b58741c1d0d7178de23b9037331e2a7e6325fb307d691e8bef8d1fc05753"
+    },
+    "fresh/figures/minimum_budgets_points.csv": {
+      "bytes": 1848,
+      "sha256": "1645f858c7817383f28fafd4667db0c03a2f50f6c1d8a66fd27bacabe69dea26"
+    },
+    "fresh/figures/minimum_budgets_verified_rows.json": {
+      "bytes": 49410,
+      "sha256": "1eac27a667c77d11bcb1731ed81e5281739d37e5e24f909cbb3d3476876845c8"
+    },
+    "fresh/figures/published_rank_guarantees.pdf": {
+      "bytes": 23979,
+      "sha256": "e858350229d493852e23a792583f8af3f229bf80fa5b254c3564914a1c2d25d8"
+    },
+    "fresh/figures/published_rank_guarantees.png": {
+      "bytes": 142115,
+      "sha256": "9b2cefbdd0d26fa3b5a05e0f388efaa9b448e5da00beb74fa941c0c3fc7a2408"
+    },
+    "fresh/independent_typed/REFERENCE_COMPARISON.json": {
+      "bytes": 610,
+      "sha256": "6a03eedebea4f6208c660cab7369e4234ec418ee79f8fa42689d53ce10103247"
+    },
+    "fresh/independent_typed/per_account_envelopes.csv": {
+      "bytes": 8166114,
+      "sha256": "ff29ae39b0237c3a13ee8815484296d79b007e6656492e4d1ffd1e1adb337e35"
+    },
+    "fresh/independent_typed/per_graph.csv": {
+      "bytes": 46099,
+      "sha256": "4b3a0fa422f986a85f494abb2016a6473f21b5916cb7ae0a7769d4289df843b6"
+    },
+    "fresh/independent_typed/solver_validation.json": {
+      "bytes": 127,
+      "sha256": "f216ca0a0ad45844fd840ba193ee4bdb88a9f1da413c16f915ec7cbe3011ae81"
+    },
+    "fresh/independent_typed/totals.json": {
+      "bytes": 2498,
+      "sha256": "6f0917947f493fbbac79fc3ad397bd4d8305ea3c9c6959d4b9c3ab382352fd5a"
+    },
+    "fresh/prior_core/INPUT_BINDINGS.json": {
+      "bytes": 58950,
+      "sha256": "5f5523bf733f2b81f61761a61fff8a716ae9ae048a62551c6c96dbb3def8d472"
+    },
+    "fresh/prior_core/KNOWN_BOT_OTHERNESS_WITNESSES.json": {
+      "bytes": 7744,
+      "sha256": "3f8646d93f2eff981007a88325ec81252c4efe8de98d0ff59776059cffc1b816"
+    },
+    "fresh/prior_core/REPORTING_VERIFICATION.json": {
+      "bytes": 486,
+      "sha256": "6566df2f91646831938183fba634882a5099181f3bd5627ac0b65ead1792dc17"
+    },
+    "fresh/prior_core/VERIFICATION_SUMMARY.json": {
+      "bytes": 5849,
+      "sha256": "023cbc1f9ce883de183147e31e86a68e19d8aa864a46f39815e17400e7613599"
+    },
+    "fresh/prior_core/VERIFIED_COVERAGE.json": {
+      "bytes": 39567,
+      "sha256": "5604f683f15193f1e1286e59e088932e4e416434f34f0411d4d0b83c9b8c5237"
+    },
+    "fresh/prior_core/VERIFIED_FEATURES.json": {
+      "bytes": 736591,
+      "sha256": "06b69bd55d80c3e03f756218a30e3e549cc6863c65871d37796ef019c8b0e98c"
+    },
+    "fresh/prior_core/VERIFIED_FOUR_PAIR_ADDITIONS.json": {
+      "bytes": 5238,
+      "sha256": "d9e94b066a7d229dbea04ade283feae103817dace57e0c99c08e953ad4adbff6"
+    },
+    "fresh/prior_core/VERIFIED_MINIMUM_BUDGETS.json": {
+      "bytes": 42930,
+      "sha256": "3d1840cf1bb4016f067bdf5408c2663996215c3726879367b1ff0a5686ac7a7c"
+    },
+    "fresh/prior_core/VERIFIED_ORIGINAL_R_ABLATION.json": {
+      "bytes": 1293,
+      "sha256": "89d4e2cf490e24af4a06b6de44399c504f144173798be576bd3efe13b57950c8"
+    },
+    "fresh/prior_core/ZERO_PROFILE_DOMAIN_PROBES.json": {
+      "bytes": 14021,
+      "sha256": "8397deabf92bdba11e7ab75c8744376f6cad0d51e64225f120718e9158d33faf"
+    },
+    "fresh/tables/NC_per_graph.csv": {
+      "bytes": 3310,
+      "sha256": "576b36e4183feec14ab39d61d6b1c7aff9a4b562e43e4c3cf2714128faa39df4"
+    },
+    "fresh/tables/SUPPLEMENTARY_VERIFICATION.json": {
+      "bytes": 39310,
+      "sha256": "26cb3b5d71e7b469ef0b5796ae506011257114f22c4e8b9b7a1d642cc6e545cc"
+    },
+    "fresh/tables/direct_only_routes.json": {
+      "bytes": 58741,
+      "sha256": "de61e90edcb875bc053c222e863adb4105439f69e5031a25d0fbd462d3104d4f"
+    },
+    "fresh/tables/gain_checks.json": {
+      "bytes": 1821,
+      "sha256": "05465778773740dbe8e08abaacecf4c83f7b1c9bfadcf6ac6db6877d818bb451"
+    },
+    "fresh/tables/majority_per_graph.csv": {
+      "bytes": 16695,
+      "sha256": "67148c232c87924e4df5b50786989b430735db3aaa6f2026687418d3f04b42a0"
+    },
+    "fresh/tables/missing_denominators.json": {
+      "bytes": 944,
+      "sha256": "d1839a334f416aa05c48d733896bad9ccead95e9d89bdd430a12b1e543195342"
+    },
+    "fresh/tables/missing_denominators_per_graph.csv": {
+      "bytes": 15743,
+      "sha256": "f6ca6eb2daf609c57cdb033f104abc08f9fd55d61986359c0ed34fe5cf95a96c"
+    },
+    "fresh/tables/ranking_outsider_pairs.csv": {
+      "bytes": 10960,
+      "sha256": "5ec5e8b3cb3a8bf00946d57f85590319aa402f97d1435fb3b8d64e4fa8880143"
+    },
+    "fresh/tables/typed_crosscheck_per_graph.csv": {
+      "bytes": 10579,
+      "sha256": "987d03762ceda36a0a175a36a8228ee108018ea06c16425d82354b5db734ecb6"
+    },
+    "fresh/typed_supply/TYPED_SUPPLY_CANDIDATE.json": {
+      "bytes": 150525,
+      "sha256": "99844e0b26f193104a3ea5cf2a4d609ff790ba6767e17b08e9d1eb307c6d1fb1"
+    },
+    "fresh/typed_supply/TYPED_SUPPLY_RAW_REPLAY.json": {
+      "bytes": 176497,
+      "sha256": "379aacab431a1234a959acb61204f1be902067c3c841eb87d258507790cc47f4"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/terminal-image",
+  "source_sha256": "09c4c1c01ceeb3aa2bfadb52e602a980a11a4d1297f2131eabc91ba3a689130e",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 24,
+    "N": 34,
+    "U": 35
+  },
+  "maximum_stats": {
+    "Q": 24,
+    "N": 34,
+    "U": 35
+  }
+}

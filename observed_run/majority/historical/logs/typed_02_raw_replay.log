@@ -1,0 +1,50 @@
+RECOMPUTED 10
+RECOMPUTED 20
+RECOMPUTED 30
+RECOMPUTED 40
+RECOMPUTED 50
+RECOMPUTED 60
+RECOMPUTED 70
+RECOMPUTED 80
+RECOMPUTED 90
+RECOMPUTED 100
+{
+  "scope": "New REP>COM typed-supply bound directly regenerated from fixed raw graphs; unchanged completion domain and role predicates",
+  "graphs": 100,
+  "graph_bytes": 167276340,
+  "source_commit": "987c7e9bc19b46144c4e31ee3c1070b39ce7e454",
+  "source_hashes_verified": true,
+  "matches_archived_feature_candidate": true,
+  "existing_complete_witnesses_replayed": 300,
+  "new_bound_claimed_sharp": false,
+  "model_summary": {
+    "R": {
+      "REP0": 4988,
+      "COM0": 3565,
+      "old_COM_minus_REP_upper": 89,
+      "issue_excluded_COM_minus_REP_upper": 15,
+      "typed_COM_minus_REP_upper": -18,
+      "certified_REP_minus_COM_lower": 18,
+      "existing_full_witness_COM_minus_REP": -235
+    },
+    "T": {
+      "REP0": 5032,
+      "COM0": 3339,
+      "old_COM_minus_REP_upper": -171,
+      "issue_excluded_COM_minus_REP_upper": -250,
+      "typed_COM_minus_REP_upper": -286,
+      "certified_REP_minus_COM_lower": 286,
+      "existing_full_witness_COM_minus_REP": -504
+    },
+    "P": {
+      "REP0": 4988,
+      "COM0": 3299,
+      "old_COM_minus_REP_upper": -179,
+      "issue_excluded_COM_minus_REP_upper": -253,
+      "typed_COM_minus_REP_upper": -286,
+      "certified_REP_minus_COM_lower": 286,
+      "existing_full_witness_COM_minus_REP": -501
+    }
+  },
+  "seconds": 5.387434482574463
+}

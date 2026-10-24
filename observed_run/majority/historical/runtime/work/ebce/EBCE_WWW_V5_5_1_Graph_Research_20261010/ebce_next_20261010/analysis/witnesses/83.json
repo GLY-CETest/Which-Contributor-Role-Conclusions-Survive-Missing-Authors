@@ -1,0 +1,16 @@
+{
+  "project": "Rob--/memoryjs",
+  "source_sha256": "b3893a4723f5d414a5416a4428d6d9b599f00d91080ecab49029dffea36a51aa",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 73,
+    "N": 85,
+    "U": 85
+  },
+  "maximum_stats": {
+    "Q": 73,
+    "N": 85,
+    "U": 85
+  }
+}

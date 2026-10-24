@@ -1,0 +1,139 @@
+{
+  "decision": "PASS",
+  "tests": [
+    {
+      "test": "denominator_USER",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "union_supply_recount",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "selected_resource_duplicate",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "selected_free_account_removed",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "departure_singleton_removed",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "entrant_removed",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "P_REV_pool_omits_PullComments",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "P_false_certified_status",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "pooled_anchor_F",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "missing_P_row",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "duplicate_P_row",
+      "rejected": true,
+      "expected_reason_fragment": "CERTIFICATE_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "producer_corrupt_input",
+      "rejected": true,
+      "expected_reason_fragment": "Input hash mismatch",
+      "returncode": 1
+    },
+    {
+      "test": "checker_corrupt_input",
+      "rejected": true,
+      "expected_reason_fragment": "INPUT_PIN_MISMATCH",
+      "returncode": 1
+    },
+    {
+      "test": "producer_inside_inputs",
+      "rejected": true,
+      "expected_reason_fragment": "outside",
+      "returncode": 1
+    },
+    {
+      "test": "checker_inside_inputs",
+      "rejected": true,
+      "expected_reason_fragment": "outside",
+      "returncode": 1
+    },
+    {
+      "test": "producer_no_overwrite",
+      "rejected": true,
+      "expected_reason_fragment": "exists",
+      "returncode": 1
+    },
+    {
+      "test": "checker_no_overwrite",
+      "rejected": true,
+      "expected_reason_fragment": "overwrite",
+      "returncode": 1
+    },
+    {
+      "test": "producer_no_optimized_python",
+      "rejected": true,
+      "expected_reason_fragment": "assertions",
+      "returncode": 2
+    },
+    {
+      "test": "checker_no_optimized_python",
+      "rejected": true,
+      "expected_reason_fragment": "assertions",
+      "returncode": 1
+    },
+    {
+      "test": "producer_dangling_output",
+      "rejected": true,
+      "expected_reason_fragment": "exists",
+      "returncode": 1
+    },
+    {
+      "test": "checker_dangling_output",
+      "rejected": true,
+      "expected_reason_fragment": "overwrite",
+      "returncode": 1
+    }
+  ],
+  "tests_rejected": 21,
+  "row_mutations_rehashed_outer_summary": true,
+  "all_103_original_inputs_unchanged": true,
+  "baseline_certificate_unchanged": true,
+  "all_mutations_confined_to_private_copies": true,
+  "P_family_not_expanded": true,
+  "producer_sha256": "86c7e617555ebcce6b4c9c685aea4cec631a1f564d92a2f5b4c132aac631546e",
+  "verifier_sha256": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3"
+}

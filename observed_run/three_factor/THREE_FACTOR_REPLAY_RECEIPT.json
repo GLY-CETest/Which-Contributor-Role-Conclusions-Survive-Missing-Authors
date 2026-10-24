@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "observed_utc": "2026-10-23T05:19:11.111755+00:00",
+  "seconds": 8.07,
+  "graphs": 100,
+  "variants": 8,
+  "quantity_rows": 9600,
+  "histogram_rows": 800,
+  "original_generator_sha256": "aeb3befd623a8f83717e104fd6dfcce8aa89301f9d6189be10b26918f4ebab5b",
+  "adapter_sha256": "ca87056cff70a059585e38e8adbbd5a129317e65b43a278936d21ded633d64f1",
+  "historical_summary_sha256": "89a80aaa84370d5d838dc6574f0dc4e414ebc88508a4095b05778383527bd589",
+  "all_variant_fields_equal": true,
+  "comparison_excludes": [
+    "timestamp_utc",
+    "script_sha256"
+  ],
+  "adaptation": "exactly one trace-export line disabled; BASE/SRC rebound to fresh local tree",
+  "fresh_files": {
+    "DIAGNOSIS_RESULTS.json": "647c497d5c4035fd15b890126f39ecf6b39af3576a929517499659a4d1e76b04",
+    "variant_comparisons.csv": "a22f163c3cd52c65e5060584ea27e19058d281b7440fba480c7731a8484cf681",
+    "variant_groups.csv": "0a786eed01fffb71edf9466fd8f1aa7a295f7abf13d8ccbd03d5efb95e7681fe"
+  },
+  "scope": "Current rerun of recovered post-hoc generator. Newly computed CSVs, not recovered historical CSVs. Numerical reproduction does not independently authenticate historical chronology, validate semantics, or recover original upstream extractor."
+}

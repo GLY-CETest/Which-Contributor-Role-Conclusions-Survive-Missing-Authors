@@ -1,0 +1,42 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "242": -1,
+      "253": -1,
+      "262": -1,
+      "292": -1
+    },
+    "counts": {
+      "cross": 8,
+      "margin": 33,
+      "multi": 16,
+      "nonempty": 65,
+      "population": 66,
+      "single": 49,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "242": 451,
+      "253": 454,
+      "262": 459,
+      "292": 460
+    },
+    "counts": {
+      "cross": 12,
+      "margin": 25,
+      "multi": 20,
+      "nonempty": 65,
+      "population": 66,
+      "single": 45,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_99.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "dalenguyen/firestore-backup-restore"
+}

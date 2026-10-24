@@ -1,0 +1,48 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "322": -1,
+      "332": -1,
+      "348": -1,
+      "349": -1,
+      "370": -1,
+      "381": -1,
+      "459": -1
+    },
+    "counts": {
+      "cross": 10,
+      "margin": 60,
+      "multi": 15,
+      "nonempty": 90,
+      "population": 90,
+      "single": 75,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "322": 497,
+      "332": 498,
+      "348": 499,
+      "349": 500,
+      "370": 501,
+      "381": 502,
+      "459": -1
+    },
+    "counts": {
+      "cross": 16,
+      "margin": 48,
+      "multi": 21,
+      "nonempty": 90,
+      "population": 90,
+      "single": 69,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_87.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/grunt-php"
+}

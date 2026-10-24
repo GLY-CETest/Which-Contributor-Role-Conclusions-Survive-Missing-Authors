@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 7,
+      "margin": -1,
+      "multi": 9,
+      "nonempty": 17,
+      "population": 18,
+      "single": 8,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 7,
+      "margin": -1,
+      "multi": 9,
+      "nonempty": 17,
+      "population": 18,
+      "single": 8,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/node-module-boilerplate"
+}

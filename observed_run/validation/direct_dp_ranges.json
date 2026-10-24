@@ -1,0 +1,1077 @@
+[
+  {
+    "project": 18,
+    "ranges": {
+      "nonempty": [
+        111,
+        111
+      ],
+      "single": [
+        85,
+        86
+      ],
+      "multi": [
+        25,
+        26
+      ],
+      "coding_and_noncoding": [
+        13,
+        14
+      ],
+      "single_minus_multi": [
+        59,
+        61
+      ],
+      "retained_multi": [
+        25,
+        25
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        13,
+        13
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0013699531555175781
+  },
+  {
+    "project": 19,
+    "ranges": {
+      "nonempty": [
+        37,
+        37
+      ],
+      "single": [
+        20,
+        28
+      ],
+      "multi": [
+        9,
+        17
+      ],
+      "coding_and_noncoding": [
+        2,
+        10
+      ],
+      "single_minus_multi": [
+        3,
+        19
+      ],
+      "retained_multi": [
+        9,
+        9
+      ],
+      "new_multi": [
+        0,
+        8
+      ],
+      "retained_coding_and_noncoding": [
+        2,
+        2
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        8
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0015726089477539062
+  },
+  {
+    "project": 21,
+    "ranges": {
+      "nonempty": [
+        79,
+        80
+      ],
+      "single": [
+        54,
+        56
+      ],
+      "multi": [
+        24,
+        25
+      ],
+      "coding_and_noncoding": [
+        8,
+        9
+      ],
+      "single_minus_multi": [
+        29,
+        32
+      ],
+      "retained_multi": [
+        24,
+        24
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        8,
+        8
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0009961128234863281
+  },
+  {
+    "project": 22,
+    "ranges": {
+      "nonempty": [
+        100,
+        101
+      ],
+      "single": [
+        76,
+        78
+      ],
+      "multi": [
+        23,
+        24
+      ],
+      "coding_and_noncoding": [
+        7,
+        8
+      ],
+      "single_minus_multi": [
+        52,
+        55
+      ],
+      "retained_multi": [
+        23,
+        23
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        7,
+        7
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.001188516616821289
+  },
+  {
+    "project": 27,
+    "ranges": {
+      "nonempty": [
+        58,
+        58
+      ],
+      "single": [
+        33,
+        42
+      ],
+      "multi": [
+        16,
+        25
+      ],
+      "coding_and_noncoding": [
+        12,
+        23
+      ],
+      "single_minus_multi": [
+        8,
+        26
+      ],
+      "retained_multi": [
+        16,
+        16
+      ],
+      "new_multi": [
+        0,
+        9
+      ],
+      "retained_coding_and_noncoding": [
+        12,
+        12
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        11
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0011281967163085938
+  },
+  {
+    "project": 30,
+    "ranges": {
+      "nonempty": [
+        17,
+        17
+      ],
+      "single": [
+        13,
+        13
+      ],
+      "multi": [
+        4,
+        4
+      ],
+      "coding_and_noncoding": [
+        1,
+        1
+      ],
+      "single_minus_multi": [
+        9,
+        9
+      ],
+      "retained_multi": [
+        4,
+        4
+      ],
+      "new_multi": [
+        0,
+        0
+      ],
+      "retained_coding_and_noncoding": [
+        1,
+        1
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        0
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.00012230873107910156
+  },
+  {
+    "project": 32,
+    "ranges": {
+      "nonempty": [
+        95,
+        95
+      ],
+      "single": [
+        72,
+        73
+      ],
+      "multi": [
+        22,
+        23
+      ],
+      "coding_and_noncoding": [
+        13,
+        14
+      ],
+      "single_minus_multi": [
+        49,
+        51
+      ],
+      "retained_multi": [
+        22,
+        22
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        13,
+        13
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0013179779052734375
+  },
+  {
+    "project": 33,
+    "ranges": {
+      "nonempty": [
+        63,
+        65
+      ],
+      "single": [
+        4,
+        39
+      ],
+      "multi": [
+        26,
+        59
+      ],
+      "coding_and_noncoding": [
+        8,
+        58
+      ],
+      "single_minus_multi": [
+        -55,
+        13
+      ],
+      "retained_multi": [
+        26,
+        26
+      ],
+      "new_multi": [
+        0,
+        33
+      ],
+      "retained_coding_and_noncoding": [
+        8,
+        8
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        50
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.009509086608886719
+  },
+  {
+    "project": 35,
+    "ranges": {
+      "nonempty": [
+        111,
+        112
+      ],
+      "single": [
+        57,
+        61
+      ],
+      "multi": [
+        51,
+        54
+      ],
+      "coding_and_noncoding": [
+        28,
+        31
+      ],
+      "single_minus_multi": [
+        3,
+        10
+      ],
+      "retained_multi": [
+        51,
+        51
+      ],
+      "new_multi": [
+        0,
+        3
+      ],
+      "retained_coding_and_noncoding": [
+        28,
+        28
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        3
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.005713224411010742
+  },
+  {
+    "project": 38,
+    "ranges": {
+      "nonempty": [
+        55,
+        55
+      ],
+      "single": [
+        0,
+        39
+      ],
+      "multi": [
+        16,
+        55
+      ],
+      "coding_and_noncoding": [
+        10,
+        51
+      ],
+      "single_minus_multi": [
+        -55,
+        23
+      ],
+      "retained_multi": [
+        16,
+        16
+      ],
+      "new_multi": [
+        0,
+        39
+      ],
+      "retained_coding_and_noncoding": [
+        10,
+        10
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        41
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.23922443389892578
+  },
+  {
+    "project": 40,
+    "ranges": {
+      "nonempty": [
+        27,
+        27
+      ],
+      "single": [
+        7,
+        8
+      ],
+      "multi": [
+        19,
+        20
+      ],
+      "coding_and_noncoding": [
+        10,
+        11
+      ],
+      "single_minus_multi": [
+        -13,
+        -11
+      ],
+      "retained_multi": [
+        19,
+        19
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        10,
+        10
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0002608299255371094
+  },
+  {
+    "project": 55,
+    "ranges": {
+      "nonempty": [
+        41,
+        41
+      ],
+      "single": [
+        23,
+        28
+      ],
+      "multi": [
+        13,
+        18
+      ],
+      "coding_and_noncoding": [
+        7,
+        12
+      ],
+      "single_minus_multi": [
+        5,
+        15
+      ],
+      "retained_multi": [
+        13,
+        13
+      ],
+      "new_multi": [
+        0,
+        5
+      ],
+      "retained_coding_and_noncoding": [
+        7,
+        7
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        5
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.004500150680541992
+  },
+  {
+    "project": 57,
+    "ranges": {
+      "nonempty": [
+        101,
+        101
+      ],
+      "single": [
+        10,
+        40
+      ],
+      "multi": [
+        61,
+        91
+      ],
+      "coding_and_noncoding": [
+        51,
+        87
+      ],
+      "single_minus_multi": [
+        -81,
+        -21
+      ],
+      "retained_multi": [
+        61,
+        61
+      ],
+      "new_multi": [
+        0,
+        30
+      ],
+      "retained_coding_and_noncoding": [
+        51,
+        51
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        36
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.028411865234375
+  },
+  {
+    "project": 62,
+    "ranges": {
+      "nonempty": [
+        63,
+        63
+      ],
+      "single": [
+        37,
+        38
+      ],
+      "multi": [
+        25,
+        26
+      ],
+      "coding_and_noncoding": [
+        11,
+        12
+      ],
+      "single_minus_multi": [
+        11,
+        13
+      ],
+      "retained_multi": [
+        25,
+        25
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        11,
+        11
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0007183551788330078
+  },
+  {
+    "project": 67,
+    "ranges": {
+      "nonempty": [
+        193,
+        195
+      ],
+      "single": [
+        63,
+        147
+      ],
+      "multi": [
+        48,
+        130
+      ],
+      "coding_and_noncoding": [
+        16,
+        98
+      ],
+      "single_minus_multi": [
+        -67,
+        99
+      ],
+      "retained_multi": [
+        48,
+        48
+      ],
+      "new_multi": [
+        0,
+        82
+      ],
+      "retained_coding_and_noncoding": [
+        16,
+        16
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        82
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.07013607025146484
+  },
+  {
+    "project": 68,
+    "ranges": {
+      "nonempty": [
+        247,
+        248
+      ],
+      "single": [
+        216,
+        218
+      ],
+      "multi": [
+        30,
+        31
+      ],
+      "coding_and_noncoding": [
+        7,
+        8
+      ],
+      "single_minus_multi": [
+        185,
+        188
+      ],
+      "retained_multi": [
+        30,
+        30
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        7,
+        7
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0026099681854248047
+  },
+  {
+    "project": 72,
+    "ranges": {
+      "nonempty": [
+        18,
+        19
+      ],
+      "single": [
+        5,
+        7
+      ],
+      "multi": [
+        12,
+        13
+      ],
+      "coding_and_noncoding": [
+        7,
+        8
+      ],
+      "single_minus_multi": [
+        -8,
+        -5
+      ],
+      "retained_multi": [
+        12,
+        12
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        7,
+        7
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0002155303955078125
+  },
+  {
+    "project": 74,
+    "ranges": {
+      "nonempty": [
+        18,
+        18
+      ],
+      "single": [
+        11,
+        12
+      ],
+      "multi": [
+        6,
+        7
+      ],
+      "coding_and_noncoding": [
+        5,
+        6
+      ],
+      "single_minus_multi": [
+        4,
+        6
+      ],
+      "retained_multi": [
+        6,
+        6
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        5,
+        5
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.00019431114196777344
+  },
+  {
+    "project": 84,
+    "ranges": {
+      "nonempty": [
+        137,
+        137
+      ],
+      "single": [
+        64,
+        81
+      ],
+      "multi": [
+        56,
+        73
+      ],
+      "coding_and_noncoding": [
+        40,
+        57
+      ],
+      "single_minus_multi": [
+        -9,
+        25
+      ],
+      "retained_multi": [
+        56,
+        56
+      ],
+      "new_multi": [
+        0,
+        17
+      ],
+      "retained_coding_and_noncoding": [
+        40,
+        40
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        17
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.009380817413330078
+  },
+  {
+    "project": 85,
+    "ranges": {
+      "nonempty": [
+        12,
+        12
+      ],
+      "single": [
+        6,
+        6
+      ],
+      "multi": [
+        6,
+        6
+      ],
+      "coding_and_noncoding": [
+        4,
+        5
+      ],
+      "single_minus_multi": [
+        0,
+        0
+      ],
+      "retained_multi": [
+        6,
+        6
+      ],
+      "new_multi": [
+        0,
+        0
+      ],
+      "retained_coding_and_noncoding": [
+        4,
+        4
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0001125335693359375
+  },
+  {
+    "project": 88,
+    "ranges": {
+      "nonempty": [
+        87,
+        88
+      ],
+      "single": [
+        72,
+        74
+      ],
+      "multi": [
+        14,
+        15
+      ],
+      "coding_and_noncoding": [
+        8,
+        9
+      ],
+      "single_minus_multi": [
+        57,
+        60
+      ],
+      "retained_multi": [
+        14,
+        14
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        8,
+        8
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0009405612945556641
+  },
+  {
+    "project": 89,
+    "ranges": {
+      "nonempty": [
+        39,
+        39
+      ],
+      "single": [
+        19,
+        21
+      ],
+      "multi": [
+        18,
+        20
+      ],
+      "coding_and_noncoding": [
+        12,
+        14
+      ],
+      "single_minus_multi": [
+        -1,
+        3
+      ],
+      "retained_multi": [
+        18,
+        18
+      ],
+      "new_multi": [
+        0,
+        2
+      ],
+      "retained_coding_and_noncoding": [
+        12,
+        12
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        2
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0005609989166259766
+  },
+  {
+    "project": 97,
+    "ranges": {
+      "nonempty": [
+        4,
+        4
+      ],
+      "single": [
+        2,
+        3
+      ],
+      "multi": [
+        1,
+        2
+      ],
+      "coding_and_noncoding": [
+        1,
+        2
+      ],
+      "single_minus_multi": [
+        0,
+        2
+      ],
+      "retained_multi": [
+        1,
+        1
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        1,
+        1
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 6.29425048828125e-05
+  },
+  {
+    "project": 98,
+    "ranges": {
+      "nonempty": [
+        21,
+        22
+      ],
+      "single": [
+        2,
+        17
+      ],
+      "multi": [
+        5,
+        19
+      ],
+      "coding_and_noncoding": [
+        4,
+        14
+      ],
+      "single_minus_multi": [
+        -17,
+        12
+      ],
+      "retained_multi": [
+        5,
+        5
+      ],
+      "new_multi": [
+        0,
+        14
+      ],
+      "retained_coding_and_noncoding": [
+        4,
+        4
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        10
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.006841182708740234
+  },
+  {
+    "project": 99,
+    "ranges": {
+      "nonempty": [
+        67,
+        67
+      ],
+      "single": [
+        47,
+        51
+      ],
+      "multi": [
+        16,
+        20
+      ],
+      "coding_and_noncoding": [
+        8,
+        12
+      ],
+      "single_minus_multi": [
+        27,
+        35
+      ],
+      "retained_multi": [
+        16,
+        16
+      ],
+      "new_multi": [
+        0,
+        4
+      ],
+      "retained_coding_and_noncoding": [
+        8,
+        8
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        4
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.001772165298461914
+  }
+]

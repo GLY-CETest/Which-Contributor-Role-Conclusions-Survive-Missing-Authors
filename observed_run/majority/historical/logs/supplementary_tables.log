@@ -1,0 +1,78 @@
+{
+  "gains": {
+    "COM_minus_COM_CHE_lower_R": {
+      "count_only_COM_minus_COM_CHE_lower": -1561,
+      "role_COM_minus_COM_CHE_lower": 168
+    },
+    "COM_minus_REP_upper": {
+      "P": {
+        "independent_typed_upper": -286,
+        "issue_excluded_upper": -253,
+        "old_upper": -179,
+        "typed_supply_upper": -286
+      },
+      "R": {
+        "independent_typed_upper": -18,
+        "issue_excluded_upper": 15,
+        "old_upper": 89,
+        "typed_supply_upper": -18
+      },
+      "T": {
+        "independent_typed_upper": -286,
+        "issue_excluded_upper": -250,
+        "old_upper": -171,
+        "typed_supply_upper": -286
+      }
+    },
+    "majority_R": {
+      "additional_robust_classifications_from_historical_sharp_ranges": 0,
+      "both_answers_attained": 13,
+      "historically_sharp_projects": 75,
+      "role_robust_majority": 70,
+      "role_robust_nonmajority": 16,
+      "simple_robust_majority": 69,
+      "simple_robust_nonmajority": 13,
+      "unresolved": 1
+    },
+    "minimum_certificates": {
+      "by_model": {
+        "P": 14,
+        "R": 13,
+        "T": 12
+      },
+      "distinct_graphs": 14,
+      "minimum_target": "D <= 0, including ties",
+      "model_project_rows": 39
+    },
+    "noncoding_R": {
+      "count_only_lower": 22535,
+      "count_only_positive_projects": 89,
+      "count_only_upper": 25839,
+      "role_lower": 22838,
+      "role_positive_projects": 89,
+      "role_upper": 24459
+    },
+    "top3_membership": {
+      "P": {
+        "count_only_uncertified": 11,
+        "outsider_pairs": 180,
+        "role_uncertified": 0,
+        "weakest_role_separation": 159
+      },
+      "R": {
+        "count_only_uncertified": 7,
+        "outsider_pairs": 180,
+        "role_uncertified": 0,
+        "weakest_role_separation": 168
+      },
+      "T": {
+        "count_only_uncertified": 8,
+        "outsider_pairs": 180,
+        "role_uncertified": 0,
+        "weakest_role_separation": 138
+      }
+    }
+  },
+  "graphs": 100,
+  "status": "passed"
+}

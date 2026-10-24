@@ -1,0 +1,44 @@
+{
+  "graphs_independently_replayed": 100,
+  "pair_bounds_verified": 186,
+  "explicit_gain_multiset_matches_parent": true,
+  "exhaustive_count_only_relaxation_cases": 990,
+  "top3_membership_certified_by_count_only": false,
+  "uncertified_outsider_pairs": [
+    {
+      "A": 2,
+      "B": 48,
+      "upper_B_minus_A": 353
+    },
+    {
+      "A": 16,
+      "B": 1,
+      "upper_B_minus_A": 430
+    },
+    {
+      "A": 16,
+      "B": 5,
+      "upper_B_minus_A": 149
+    },
+    {
+      "A": 16,
+      "B": 18,
+      "upper_B_minus_A": 185
+    },
+    {
+      "A": 16,
+      "B": 34,
+      "upper_B_minus_A": 761
+    },
+    {
+      "A": 16,
+      "B": 48,
+      "upper_B_minus_A": 1561
+    },
+    {
+      "A": 16,
+      "B": 50,
+      "upper_B_minus_A": 200
+    }
+  ]
+}

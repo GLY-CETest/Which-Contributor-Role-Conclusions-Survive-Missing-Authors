@@ -1,0 +1,22 @@
+{
+  "project": "nikhilk/node-tensorflow",
+  "source_sha256": "abea0fd3643fa0c61843534359eef8b4aeee461ba14bf758084c0edd88724cd4",
+  "minimum_candidate": {
+    "66": -1,
+    "257": 264
+  },
+  "maximum_candidate": {
+    "66": -1,
+    "257": -1
+  },
+  "minimum_stats": {
+    "Q": 43,
+    "N": 52,
+    "U": 52
+  },
+  "maximum_stats": {
+    "Q": 44,
+    "N": 52,
+    "U": 52
+  }
+}

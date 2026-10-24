@@ -1,0 +1,27 @@
+# Current manuscript to executable evidence
+
+The current manuscript hash is recorded in `RELEASE_MANIFEST.json`; its corpus numerical targets retain those of the source f738 manuscript. Paths below are relative to a newly generated run unless prefixed `package:`. `observed_run/` is the retained source-package result set. The root command runs 20 stages with figures or 19 without; a statement's appearance in a retained historical file is not a new execution. Revision-check provenance is in `verification/REVISION_20261024.json`.
+
+| Manuscript item | Evidence and execution route | Limit |
+|---|---|---|
+| Reuse-condition table; locality, bundle characterization, complexity | Paper proofs; `package:science/TYPED_BOUND_PROOF.md`, `INJECTIVE_COMPLETION_PROOF.md`; `tests/check_capacity_gap_fixture.py` | Mathematical arguments are not certified by pipeline completion; finite fixtures do not replace proofs. |
+| Complete role rules (label `complete-role-rules`) | `package:science/code/object_evaluator.py`, independent parsers in `bundle_endpoints/verify_*.py`, `validation/` | Declared R/T/P semantics, not recovery of upstream original extractor. |
+| Missing-object table (`missing-types`) and population | `majority/historical/fresh/tables/missing_denominators.json`, per-graph CSV; `population.json` | Fixed snapshots only, not current platform missingness incidence. |
+| Method-gain table (`method-gains`) | `majority/historical/fresh/tables/gain_checks.json`; current majority/minimum outputs override the explicitly historical 39-certificate intermediate subset; `exact_*_check/`; current ranking summaries | Gains are query-specific, not a single optimizer benchmark. |
+| All 300 majority answers (`completion`) | `majority/current/CURRENT_MAJORITY_300.json`, `CURRENT_REPLAY_RECEIPT.json` and nested raw replays | Full assignment and bound checks on the declared domain. |
+| All 44 minimum budgets (`all-minimum-budgets`) | `majority/current/CURRENT_MINIMUM_BUDGETS_44.json`; `NEW_FIVE_CERTIFICATE_CHECKS.json` | Globally minimum internal budget for D≤0, not minimum rank-reversal budgets. |
+| All 16 reconstruction candidates (`candidate-matrix`) | `majority/historical/fresh/candidates/candidate_factor_matrix.csv`, `variant_comparisons.csv`, `variant_groups.csv`, `CANDIDATE_REPLAY.json`; `three_factor/` | Post-hoc output compatibility; 19,200 rows/1,600 histograms replayed, not independent selection validation. |
+| Weakest top-three separation (`weakest`) and project decomposition (`weakest-decomposition`) | `majority/historical/fresh/baseline_TP/WEAKEST_DECOMPOSITION_VERIFICATION.json`; `tables/ranking_outsider_pairs.csv`; reference census plus full raw verification | Sum project-specific caps before pooling. Negative project contributions retained. |
+| Exact pooled COM-minus-REP maxima −18/−326/−295 | `exact_R_check/independent_verification_summary.json`, per-graph reports; `exact_TP_check/independent_verification_summary.json`, all branches and refined-capacity comparison | Matching/cover optimality on the proven bundle families; no generic flow claim. |
+| Controlled bundle-overlap validation | `package:revision_validation/bundle_overlap/check_overlap_stress.py`, `run/RESULTS.json`, `run/graphs/` | Fresh synthetic finite check: 646 graphs, 318,481 assignments, 955,443 R/T/P replays, 1,292 T/P compiler checks. Not empirical corpus evidence, a generic optimizer benchmark, or a formal proof. |
+| Figure 1 | `package:manuscript/toy_roles.tex` | Constructed illustration, no empirical data. |
+| Figure 2 and all 27 adjacent outcomes | `figures/output/FIGURE_DATA.json`, `published_rank_guarantees.pdf`; `ranking/CURRENT_{R,T,P}_ADJACENT_NINE.json` | Each reversal may use a different full assignment; anchor differences are not reversals. |
+| 808-object completion 1164/1165 | `canonical/runtime/CANONICAL_QUOTA_CONSTRUCTION.json`; canonical and pointwise-mask stages | Constructed anew without the old optimized808 witness; sufficient, not minimum. |
+| Separate 282-object completion 622/623 | `ranking/FRESH_1_50_COMPLETE.json`, `RANKING_EXTENSION_RECEIPT.json` | Starts from retained witness and extends it; original optimizer discovery not rerun. |
+| R last adjacent relation: −54≤maxF≤−45 | `remaining_rank/SUMMARY.json`, `CERTIFICATE.json`, `remaining_rank_check/VERIFICATION.json` | Nonsharp bracket; current counts 301/247 and budget226 distinct from historical279/225. |
+| T upper−93, P upper+10, 12,600 subset inequalities | `tp_remaining_order/`, independent `tp_remaining_order_check/`; `ranking/TP_RESOURCE_PROMOTION.json` | T certified only after verifier/promotion; P UNKNOWN, not an attained reversal. |
+| R dedicated noncoding sharp range 22,838–24,459 | `majority/historical/fresh/tables/NC_per_graph.csv` and `SUPPLEMENTARY_VERIFICATION.json` | Conditional on fixed domain and parent assumptions; T/P outer intervals are not sharp. |
+
+`verification/check_paper_results.py` checks explicit current numerical targets against the generated outputs. It is a result-binding checker rather than another independent graph evaluator. The separate graph-evaluation checkers in the pipeline retain their own independence scopes.
+
+Historical weighted-resource/joint-LP exploratory results are outside the current paper's claims and are not required by this reproduction contract. The package does not recover the historical extractor, unknown authors or the original optimizer search, and does not assert a deployed hosting endpoint.

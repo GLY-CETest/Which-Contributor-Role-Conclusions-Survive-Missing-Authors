@@ -1,0 +1,50 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "3482": -1,
+      "3685": -1,
+      "3730": -1,
+      "3797": -1,
+      "3800": -1,
+      "630": -1,
+      "631": -1,
+      "633": -1
+    },
+    "counts": {
+      "cross": 128,
+      "margin": 269,
+      "multi": 255,
+      "nonempty": 779,
+      "population": 786,
+      "single": 524,
+      "zero_profile": 7
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "3482": 5000,
+      "3685": 5001,
+      "3730": 5002,
+      "3797": -1,
+      "3800": -1,
+      "630": -1,
+      "631": -1,
+      "633": -1
+    },
+    "counts": {
+      "cross": 131,
+      "margin": 263,
+      "multi": 258,
+      "nonempty": 779,
+      "population": 786,
+      "single": 521,
+      "zero_profile": 7
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_03.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/np"
+}

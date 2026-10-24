@@ -1,0 +1,29 @@
+{
+  "decision": "PASS",
+  "scope": "toy semantics only; no corpus read",
+  "models": [
+    "T",
+    "P"
+  ],
+  "resource_classes": [
+    "DEV",
+    "REP",
+    "MER",
+    "REVIEW",
+    "ISSUE_COMMENT",
+    "PULL_COMMENT"
+  ],
+  "nonempty_unions": 63,
+  "checks": {
+    "toy_graphs": 1578,
+    "subset_world_checks": 1338624,
+    "complete_worlds": 21248,
+    "graph_model_cases": 3156,
+    "P_REV_loss_world_accounts": 101,
+    "partial_OR_counterexamples_to_wrong_intersection_rule": 1
+  },
+  "source_sha256": "796f4029962ddb413d14d96e0d42a236cab1c1d939af6a1cf3ac79e09e9cc650",
+  "no_producer_import": true,
+  "no_corpus_world_enumeration": true,
+  "exact_corpus_endpoint_claimed": false
+}

@@ -1,0 +1,33 @@
+{
+  "decision": "PASS",
+  "stripped_pinned_files": 103,
+  "additional_input_manifest_files": 1,
+  "runtime_code_files": [
+    "produce.py",
+    "verify.py"
+  ],
+  "old_reports_or_scientific_code_copied": false,
+  "renamed_package_before_run": true,
+  "paths_with_spaces_tested": true,
+  "unrelated_cwd": true,
+  "python_isolated_mode": true,
+  "byte_identical_scientific_outputs": {
+    "CERTIFICATE.json": true,
+    "SUMMARY.json": true
+  },
+  "model_graph_rows": 200,
+  "subset_bounds": 12600,
+  "input_hashes_before_after_equal": true,
+  "model_status": {
+    "P": "UNKNOWN_FIXED_FAMILY_STOP",
+    "T": "CERTIFIED_STRICT_NONREVERSAL"
+  },
+  "certificate_sha256": "768fb73b90708c9875272c8e09a7c9d19c4e91c40e44b24c644ec6348e204459",
+  "summary_sha256": "47392b6a138b300d593c67528cbf76c96e4b7a4ed49840b35b0d96063bae98c2",
+  "verification_sha256": "6bd3745c940438e6bf4a55ca5f9e21dc0dd1b4c46c9c37953bdc2eeed78e1eb7",
+  "runtime_code_sha256": {
+    "produce.py": "86c7e617555ebcce6b4c9c685aea4cec631a1f564d92a2f5b4c132aac631546e",
+    "verify.py": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3"
+  },
+  "hardlinked_inputs_read_only_by_test": true
+}

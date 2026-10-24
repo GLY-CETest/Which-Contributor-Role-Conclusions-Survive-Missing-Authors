@@ -1,0 +1,20 @@
+{
+  "project": "sindresorhus/conduct",
+  "source_sha256": "f42941973a5b28810f8dec65d46701f52a3aacf67c1a11bd45b4fc88000c98f9",
+  "minimum_candidate": {
+    "110": 172
+  },
+  "maximum_candidate": {
+    "110": -1
+  },
+  "minimum_stats": {
+    "Q": 6,
+    "N": 18,
+    "U": 20
+  },
+  "maximum_stats": {
+    "Q": 7,
+    "N": 18,
+    "U": 20
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "219": -1
+    },
+    "counts": {
+      "cross": 14,
+      "margin": 11,
+      "multi": 26,
+      "nonempty": 63,
+      "population": 63,
+      "single": 37,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "219": 306
+    },
+    "counts": {
+      "cross": 14,
+      "margin": 9,
+      "multi": 27,
+      "nonempty": 63,
+      "population": 63,
+      "single": 36,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_62.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/electron-better-ipc"
+}

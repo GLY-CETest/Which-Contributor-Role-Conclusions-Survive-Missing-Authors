@@ -1,0 +1,44 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "2030": -1,
+      "2040": -1,
+      "2064": -1,
+      "2142": -1,
+      "296": -1
+    },
+    "counts": {
+      "cross": 61,
+      "margin": 116,
+      "multi": 124,
+      "nonempty": 364,
+      "population": 376,
+      "single": 240,
+      "zero_profile": 12
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "2030": 2971,
+      "2040": 2973,
+      "2064": 2975,
+      "2142": 2976,
+      "296": -1
+    },
+    "counts": {
+      "cross": 65,
+      "margin": 108,
+      "multi": 128,
+      "nonempty": 364,
+      "population": 376,
+      "single": 236,
+      "zero_profile": 12
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_02.json/certificates/1"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/ky"
+}

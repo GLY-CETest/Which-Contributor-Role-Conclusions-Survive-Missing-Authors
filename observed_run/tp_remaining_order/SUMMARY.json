@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "analysis_id": "tp_remaining_order_5_63_six_resource_v1",
+  "target": {
+    "A": 5,
+    "B": 63,
+    "objective": "H_all6-H_DEV_MER"
+  },
+  "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "input_count": 103,
+  "model_graph_rows": 200,
+  "subset_bound_count": 12600,
+  "resource_classes": [
+    "DEV",
+    "REP",
+    "MER",
+    "REVIEW",
+    "ISSUE_COMMENT",
+    "PULL_COMMENT"
+  ],
+  "models": {
+    "T": {
+      "graphs": 100,
+      "counted_USER_accounts": 28324,
+      "excluded_BOT_accounts": 44,
+      "missing_author_objects": 3037,
+      "anchor_DEV_MER": 473,
+      "anchor_all6": 177,
+      "anchor_F": -296,
+      "departure_candidates": 320,
+      "departure_singleton_alternatives": 9255,
+      "all6_necessary_candidates": 3861,
+      "selected_free_allowance": 70,
+      "selected_effective_charged_allowance": 133,
+      "positive_gain_upper": 203,
+      "full_domain_F_upper": -93,
+      "bounds_evaluated": 6300,
+      "status": "STRICT_ORDER_BOUND_PENDING_AUDIT",
+      "sharpness_claimed": false,
+      "minimum_budget_claimed": false,
+      "family_expansion_permitted": false
+    },
+    "P": {
+      "graphs": 100,
+      "counted_USER_accounts": 28324,
+      "excluded_BOT_accounts": 44,
+      "missing_author_objects": 3037,
+      "anchor_DEV_MER": 458,
+      "anchor_all6": 202,
+      "anchor_F": -256,
+      "departure_candidates": 314,
+      "departure_singleton_alternatives": 9721,
+      "all6_necessary_candidates": 8471,
+      "selected_free_allowance": 116,
+      "selected_effective_charged_allowance": 150,
+      "positive_gain_upper": 266,
+      "full_domain_F_upper": 10,
+      "bounds_evaluated": 6300,
+      "status": "UNKNOWN",
+      "sharpness_claimed": false,
+      "minimum_budget_claimed": false,
+      "family_expansion_permitted": false
+    }
+  },
+  "certificate_sha256": "768fb73b90708c9875272c8e09a7c9d19c4e91c40e44b24c644ec6348e204459"
+}

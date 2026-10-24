@@ -1,0 +1,1015 @@
+{
+  "rows": [
+    {
+      "project": 0,
+      "accounts": 4661,
+      "missing": 446,
+      "distinguished": 124,
+      "generic_accounts": 4537,
+      "generic_classes": 45,
+      "quotient_assignments": "108480426488187559706169256146148750371322683454673389438544704611637979784692949336493097751542424736432286222086775754441859026500292179547724658505702729579089417588064377454906871800825362066610091873784199083211083152504492788321484653884543651100699241663110425645298870929631436005031130118051480501604796511688370393022698706245429283098238428635539511062524928237073779889789972905667219205114924172202490361150205934728541589624912286481665965630271570205100200982109004946761841646873765342547396218345115776448064770660505443566532860844842400704048372452629176821324264625749932988965185518684196511082916355274045491656283937627930433498900940379642127455860752124150800009015914981228908121284796067005992417407409655229754866621317390628074743440061586843481413109207456023827287852749178341078104505352529065079101085975162887280404972466025353842176617202383647263200854697892749291121688071432361931647067187559257452257671393172749664515897091362356410344998331913276367632870678164248551902979983163164685175327256110242838869124721099175251055045922755549593600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 1,
+      "accounts": 1400,
+      "missing": 16,
+      "distinguished": 8,
+      "generic_accounts": 1392,
+      "generic_classes": 39,
+      "quotient_assignments": "5320804936340921630747055829516860522496",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 2,
+      "accounts": 376,
+      "missing": 5,
+      "distinguished": 1,
+      "generic_accounts": 375,
+      "generic_classes": 38,
+      "quotient_assignments": "19254145824",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 3,
+      "accounts": 786,
+      "missing": 8,
+      "distinguished": 3,
+      "generic_accounts": 783,
+      "generic_classes": 39,
+      "quotient_assignments": "765997893392859136",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 4,
+      "accounts": 422,
+      "missing": 38,
+      "distinguished": 3,
+      "generic_accounts": 419,
+      "generic_classes": 20,
+      "quotient_assignments": "12201317505567631293402634186353170868675619674543327129635787768296561582051072287965184",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 5,
+      "accounts": 576,
+      "missing": 48,
+      "distinguished": 2,
+      "generic_accounts": 574,
+      "generic_classes": 23,
+      "quotient_assignments": "15671259391994553286269466628053939798819183268421277818043959164621761000000000000000000000000000000000000000000000000",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 6,
+      "accounts": 542,
+      "missing": 13,
+      "distinguished": 2,
+      "generic_accounts": 540,
+      "generic_classes": 33,
+      "quotient_assignments": "52929182836544907664852918272",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 7,
+      "accounts": 2120,
+      "missing": 182,
+      "distinguished": 20,
+      "generic_accounts": 2100,
+      "generic_classes": 22,
+      "quotient_assignments": "3559292182764252483661726388037901588491389352861799422457680673139576718744918280302323809894113336692992110886098163002145911686667535263516138719130442838299946063685259618888569662501567212949781268456148468450815238454005891629656945352540971951586187054821804167943927479293039466082594148166279386579001995788860538536018942174900666606832552452907247181762131872870118431029453138812035583922101718603511353849616809087636773719085891863832700344459214100127290031840911631168448849685022673728411912945774157231982877414163993072527166049",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 8,
+      "accounts": 555,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 555,
+      "generic_classes": 23,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 9,
+      "accounts": 5432,
+      "missing": 35,
+      "distinguished": 13,
+      "generic_accounts": 5419,
+      "generic_classes": 39,
+      "quotient_assignments": "3595271975472000924148666774015028925701143204186634854243123031918976405492252034221106986951",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 10,
+      "accounts": 112,
+      "missing": 3,
+      "distinguished": 1,
+      "generic_accounts": 111,
+      "generic_classes": 12,
+      "quotient_assignments": "21952",
+      "method": "exhaustive_author_equivalence_classes"
+    },
+    {
+      "project": 11,
+      "accounts": 3182,
+      "missing": 21,
+      "distinguished": 4,
+      "generic_accounts": 3178,
+      "generic_classes": 39,
+      "quotient_assignments": "19459338281704942034306492855106141427745312255905509",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 12,
+      "accounts": 191,
+      "missing": 53,
+      "distinguished": 3,
+      "generic_accounts": 188,
+      "generic_classes": 15,
+      "quotient_assignments": "812657889035462359487488583031754422957646481854412476856062518347257722591404903768663839399476594963777357835825402263",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 13,
+      "accounts": 119,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 119,
+      "generic_classes": 24,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 14,
+      "accounts": 295,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 295,
+      "generic_classes": 17,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 15,
+      "accounts": 139,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 139,
+      "generic_classes": 26,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 16,
+      "accounts": 586,
+      "missing": 52,
+      "distinguished": 9,
+      "generic_accounts": 577,
+      "generic_classes": 18,
+      "quotient_assignments": "838309132235945037098995684177917993038676716032011534678405516948972620670890751630286102751914055854965240391112604512157696",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 17,
+      "accounts": 397,
+      "missing": 8,
+      "distinguished": 4,
+      "generic_accounts": 393,
+      "generic_classes": 20,
+      "quotient_assignments": "2044140858654976",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 18,
+      "accounts": 111,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 111,
+      "generic_classes": 18,
+      "quotient_assignments": "19",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 19,
+      "accounts": 37,
+      "missing": 8,
+      "distinguished": 0,
+      "generic_accounts": 37,
+      "generic_classes": 9,
+      "quotient_assignments": "1099511627776",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 20,
+      "accounts": 75,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 75,
+      "generic_classes": 20,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 21,
+      "accounts": 80,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 80,
+      "generic_classes": 17,
+      "quotient_assignments": "18",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 22,
+      "accounts": 101,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 101,
+      "generic_classes": 16,
+      "quotient_assignments": "17",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 23,
+      "accounts": 202,
+      "missing": 14,
+      "distinguished": 4,
+      "generic_accounts": 198,
+      "generic_classes": 25,
+      "quotient_assignments": "487567823246881413521655988224",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 24,
+      "accounts": 16,
+      "missing": 7,
+      "distinguished": 0,
+      "generic_accounts": 16,
+      "generic_classes": 7,
+      "quotient_assignments": "410338673",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 25,
+      "accounts": 71,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 71,
+      "generic_classes": 14,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 26,
+      "accounts": 14,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 14,
+      "generic_classes": 9,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 27,
+      "accounts": 58,
+      "missing": 111,
+      "distinguished": 0,
+      "generic_accounts": 58,
+      "generic_classes": 14,
+      "quotient_assignments": "36692161153398981402514133138323667045056816940565010304151219871624083761796003539086854460104191590921298686011930380038755152265720536296465216652507683559194227610071131231325548999002356468659",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 28,
+      "accounts": 7,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 7,
+      "generic_classes": 3,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 29,
+      "accounts": 468,
+      "missing": 57,
+      "distinguished": 1,
+      "generic_accounts": 467,
+      "generic_classes": 27,
+      "quotient_assignments": "82163253299178590621698540803378972870225332923880720918794954564059673832445516580631310560975446761357525022408285151407328569607380630428676683",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 30,
+      "accounts": 17,
+      "missing": 3,
+      "distinguished": 0,
+      "generic_accounts": 17,
+      "generic_classes": 4,
+      "quotient_assignments": "512",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 31,
+      "accounts": 196,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 196,
+      "generic_classes": 25,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 32,
+      "accounts": 95,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 95,
+      "generic_classes": 19,
+      "quotient_assignments": "20",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 33,
+      "accounts": 65,
+      "missing": 178,
+      "distinguished": 0,
+      "generic_accounts": 65,
+      "generic_classes": 18,
+      "quotient_assignments": "756520196086097285678725605881929998310922143790317671609796654797616327494859453528027597332156523026939673877496502300005952600418409817639235692465994528189919075084552559391376821216366322910852088446950059257508387258881485400773412861029547521035811834755831862093077697057472094545635480390523534157350759312964714496",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 34,
+      "accounts": 518,
+      "missing": 13,
+      "distinguished": 1,
+      "generic_accounts": 517,
+      "generic_classes": 26,
+      "quotient_assignments": "3346006987161650573913911891",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 35,
+      "accounts": 112,
+      "missing": 3,
+      "distinguished": 0,
+      "generic_accounts": 112,
+      "generic_classes": 27,
+      "quotient_assignments": "117649",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 36,
+      "accounts": 56,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 56,
+      "generic_classes": 17,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 37,
+      "accounts": 70,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 70,
+      "generic_classes": 13,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 38,
+      "accounts": 55,
+      "missing": 120,
+      "distinguished": 0,
+      "generic_accounts": 55,
+      "generic_classes": 14,
+      "quotient_assignments": "606126456535238808993061356519515628245355062138071239953272516016750016308701993707867348880312290849716323953536020340147417359642027549585195091079496600818887511206115079405760004147134565692713035655806976",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 39,
+      "accounts": 10,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 10,
+      "generic_classes": 6,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 40,
+      "accounts": 27,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 27,
+      "generic_classes": 14,
+      "quotient_assignments": "15",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 41,
+      "accounts": 35,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 35,
+      "generic_classes": 14,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 42,
+      "accounts": 276,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 276,
+      "generic_classes": 22,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 43,
+      "accounts": 18,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 18,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 44,
+      "accounts": 23,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 23,
+      "generic_classes": 8,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 45,
+      "accounts": 26,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 26,
+      "generic_classes": 9,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 46,
+      "accounts": 148,
+      "missing": 47,
+      "distinguished": 3,
+      "generic_accounts": 145,
+      "generic_classes": 27,
+      "quotient_assignments": "1379604541600142110948271095058282582514208067679812081302969299074238342604606460148461900015857559549",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 47,
+      "accounts": 10,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 10,
+      "generic_classes": 5,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 48,
+      "accounts": 13,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 13,
+      "generic_classes": 8,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 49,
+      "accounts": 52,
+      "missing": 2,
+      "distinguished": 2,
+      "generic_accounts": 50,
+      "generic_classes": 7,
+      "quotient_assignments": "225",
+      "method": "exhaustive_author_equivalence_classes"
+    },
+    {
+      "project": 50,
+      "accounts": 51,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 51,
+      "generic_classes": 15,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 51,
+      "accounts": 73,
+      "missing": 59,
+      "distinguished": 5,
+      "generic_accounts": 68,
+      "generic_classes": 20,
+      "quotient_assignments": "192606732705880508138303165129171270891951231683030125996296974238495711578947569589234612013165893468683239424",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 52,
+      "accounts": 26,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 26,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 53,
+      "accounts": 97,
+      "missing": 1,
+      "distinguished": 1,
+      "generic_accounts": 96,
+      "generic_classes": 11,
+      "quotient_assignments": "13",
+      "method": "exhaustive_author_equivalence_classes"
+    },
+    {
+      "project": 54,
+      "accounts": 16,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 16,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 55,
+      "accounts": 41,
+      "missing": 5,
+      "distinguished": 0,
+      "generic_accounts": 41,
+      "generic_classes": 13,
+      "quotient_assignments": "24300000",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 56,
+      "accounts": 127,
+      "missing": 3,
+      "distinguished": 2,
+      "generic_accounts": 125,
+      "generic_classes": 27,
+      "quotient_assignments": "148877",
+      "method": "exhaustive_author_equivalence_classes"
+    },
+    {
+      "project": 57,
+      "accounts": 101,
+      "missing": 506,
+      "distinguished": 0,
+      "generic_accounts": 101,
+      "generic_classes": 26,
+      "quotient_assignments": "224743381777914255514355312079795105975619149452001851761835089530930832332146511276417927536259149732853333166179165536307852469337324975757418817629128877856858825624596818158388342158560256151143189175504143916914707363129196875726864520569373730256775371955860190246222373324810457823370862309999625860650915765100177613701562242703915121362112607929349673826218194899321507055549942426932998044798957642195102551016844503939906178731086746042084541555759774928539528664819048689035718568704773192340942921118708136017751655915588828052029783059514321847106239776779622024118520723830742480946278500497086312482505691804637402899028989015309097878500651738728373040249425337800188096648914580525208498738257463421758741871622594647985122147767088527073319333649447649284712688786339799424807925665007168883877126562018554838954072817721251931746196757028843422788973933194818436680642168709214791464091388691525881661012097022253141866657163887602422781035533795062260615310925963219232524882877841332450585739264",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 58,
+      "accounts": 46,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 46,
+      "generic_classes": 14,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 59,
+      "accounts": 37,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 37,
+      "generic_classes": 10,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 60,
+      "accounts": 107,
+      "missing": 370,
+      "distinguished": 3,
+      "generic_accounts": 104,
+      "generic_classes": 27,
+      "quotient_assignments": "232696328050611029488133178644646485312513232643541987628673198536294933251892194552214440931749980385719531481575183268542488173321657670548439940183815727570284891534424040947426426851203531886672069785033159992479861820516095954920094236636607387627774353132818547120595059994549314175298271040386389968274013082756954585171260199204268337651958691928955807879940037758793650944035047970780777060156385339124852058278421930237177431323871574068689735278960459966909203292453843550977071371364513382540067038314200868307032518278758765186096145794448895725201668131050394293829719392328141921991114348412682900869343939885168323759845958348557049126582713542983391020876996538060306011122255977639208131873481386382225185942121068482670578735748481024",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 61,
+      "accounts": 19,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 19,
+      "generic_classes": 9,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 62,
+      "accounts": 63,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 63,
+      "generic_classes": 17,
+      "quotient_assignments": "18",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 63,
+      "accounts": 30,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 30,
+      "generic_classes": 10,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 64,
+      "accounts": 16,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 16,
+      "generic_classes": 7,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 65,
+      "accounts": 27,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 27,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 66,
+      "accounts": 591,
+      "missing": 157,
+      "distinguished": 0,
+      "generic_accounts": 591,
+      "generic_classes": 28,
+      "quotient_assignments": "403610870688146714829970424060214320835915650024416437089001593106791382022282442165304851074812765666821204171779036994769112291977970513408159215031708570550403859461391283630296328741426365503894457153143329825254817171251844088945806465347978963166404929311552926960557855708306551039700727138182219238890247505696898080544712124532189234052308365007574787521371893007012427438221894089598364921492174659732943056380918914617",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 67,
+      "accounts": 195,
+      "missing": 82,
+      "distinguished": 0,
+      "generic_accounts": 195,
+      "generic_classes": 17,
+      "quotient_assignments": "92256686253783165832325579618303083936371158840271999581312052499224949593660436304968881479829452334228742756733183672425009554486375750478712612738353374743744534286765402640995913302016",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 68,
+      "accounts": 252,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 252,
+      "generic_classes": 15,
+      "quotient_assignments": "16",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 69,
+      "accounts": 31,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 31,
+      "generic_classes": 16,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 70,
+      "accounts": 12,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 12,
+      "generic_classes": 7,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 71,
+      "accounts": 31,
+      "missing": 2,
+      "distinguished": 1,
+      "generic_accounts": 30,
+      "generic_classes": 15,
+      "quotient_assignments": "484",
+      "method": "exhaustive_author_equivalence_classes"
+    },
+    {
+      "project": 72,
+      "accounts": 20,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 20,
+      "generic_classes": 13,
+      "quotient_assignments": "14",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 73,
+      "accounts": 145,
+      "missing": 32,
+      "distinguished": 12,
+      "generic_accounts": 133,
+      "generic_classes": 15,
+      "quotient_assignments": "595678060689456392852547636599458650890846741184249669804873747966081",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 74,
+      "accounts": 18,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 18,
+      "generic_classes": 7,
+      "quotient_assignments": "8",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 75,
+      "accounts": 28,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 28,
+      "generic_classes": 7,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 76,
+      "accounts": 15,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 15,
+      "generic_classes": 8,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 77,
+      "accounts": 15,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 15,
+      "generic_classes": 10,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 78,
+      "accounts": 131,
+      "missing": 12,
+      "distinguished": 2,
+      "generic_accounts": 129,
+      "generic_classes": 13,
+      "quotient_assignments": "43439888521963583647921",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 79,
+      "accounts": 151,
+      "missing": 236,
+      "distinguished": 2,
+      "generic_accounts": 149,
+      "generic_classes": 10,
+      "quotient_assignments": "82240691811459137157151501620529433816970698543460079120358440000292016585679980109345970895999178192143077096334519183982920633443408183474496026227343613450000832951622633462989169838743607924014586427088248116555556249115241131932061380658916332964187500225052588397050419834819958188852798544257418804706376789339238673324304229658481174545177718989243222129104235111914378174707901626340456879120406830350621247457668054620216021082765945374380595311274353795787425762359278417074093390417081649353787688615936",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 80,
+      "accounts": 34,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 34,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 81,
+      "accounts": 17,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 17,
+      "generic_classes": 9,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 82,
+      "accounts": 42,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 42,
+      "generic_classes": 12,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 83,
+      "accounts": 85,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 85,
+      "generic_classes": 14,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 84,
+      "accounts": 137,
+      "missing": 17,
+      "distinguished": 0,
+      "generic_accounts": 137,
+      "generic_classes": 16,
+      "quotient_assignments": "50544702849929377100000000000000000",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 85,
+      "accounts": 12,
+      "missing": 2,
+      "distinguished": 0,
+      "generic_accounts": 12,
+      "generic_classes": 7,
+      "quotient_assignments": "81",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 86,
+      "accounts": 31,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 31,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 87,
+      "accounts": 90,
+      "missing": 7,
+      "distinguished": 1,
+      "generic_accounts": 89,
+      "generic_classes": 11,
+      "quotient_assignments": "94931877133",
+      "method": "sound_changed_account_bounds_and_constructive_completion"
+    },
+    {
+      "project": 88,
+      "accounts": 88,
+      "missing": 1,
+      "distinguished": 0,
+      "generic_accounts": 88,
+      "generic_classes": 13,
+      "quotient_assignments": "14",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 89,
+      "accounts": 39,
+      "missing": 2,
+      "distinguished": 0,
+      "generic_accounts": 39,
+      "generic_classes": 17,
+      "quotient_assignments": "729",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 90,
+      "accounts": 4,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 4,
+      "generic_classes": 4,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 91,
+      "accounts": 21,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 21,
+      "generic_classes": 12,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 92,
+      "accounts": 28,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 28,
+      "generic_classes": 11,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 93,
+      "accounts": 15,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 15,
+      "generic_classes": 8,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 94,
+      "accounts": 43,
+      "missing": 3,
+      "distinguished": 1,
+      "generic_accounts": 42,
+      "generic_classes": 6,
+      "quotient_assignments": "8000",
+      "method": "exhaustive_author_equivalence_classes"
+    },
+    {
+      "project": 95,
+      "accounts": 9,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 9,
+      "generic_classes": 7,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 96,
+      "accounts": 115,
+      "missing": 0,
+      "distinguished": 0,
+      "generic_accounts": 115,
+      "generic_classes": 16,
+      "quotient_assignments": "1",
+      "method": "no_missing_author_objects_constant"
+    },
+    {
+      "project": 97,
+      "accounts": 4,
+      "missing": 7,
+      "distinguished": 0,
+      "generic_accounts": 4,
+      "generic_classes": 3,
+      "quotient_assignments": "78125",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 98,
+      "accounts": 22,
+      "missing": 29,
+      "distinguished": 0,
+      "generic_accounts": 22,
+      "generic_classes": 9,
+      "quotient_assignments": "3091058643093537522799545838540043339063",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    },
+    {
+      "project": 99,
+      "accounts": 67,
+      "missing": 4,
+      "distinguished": 0,
+      "generic_accounts": 67,
+      "generic_classes": 13,
+      "quotient_assignments": "1185921",
+      "method": "exact_grouped_direct_role_integer_allocation"
+    }
+  ],
+  "population": {
+    "COMMENT": 89484,
+    "COMMIT": 38502,
+    "ISSUE": 13941,
+    "PULL": 12312,
+    "REPO": 100,
+    "REVIEW": 15567,
+    "BOT": 44,
+    "USER": 28324
+  },
+  "missing_comments_with_missing_parents": 139
+}

@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/slugify",
+  "source_sha256": "8143b49a8ba044f78bfb0143fab2ab7b1dedafa42e15ddb1055eb885b1d6f045",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 49,
+    "N": 75,
+    "U": 75
+  },
+  "maximum_stats": {
+    "Q": 49,
+    "N": 75,
+    "U": 75
+  }
+}

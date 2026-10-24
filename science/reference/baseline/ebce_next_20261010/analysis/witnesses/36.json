@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/capture-website",
+  "source_sha256": "bc0a52bd045d0dff6cd712ca48b7f06b128868d002bf1f93443ee88603898289",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 36,
+    "N": 56,
+    "U": 56
+  },
+  "maximum_stats": {
+    "Q": 36,
+    "N": 56,
+    "U": 56
+  }
+}

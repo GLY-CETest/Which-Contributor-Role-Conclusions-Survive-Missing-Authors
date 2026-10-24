@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "110": 191
+    },
+    "counts": {
+      "cross": 7,
+      "margin": -4,
+      "multi": 11,
+      "nonempty": 18,
+      "population": 20,
+      "single": 7,
+      "zero_profile": 2
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_72.json/endpoints/nonempty/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "110": 178
+    },
+    "counts": {
+      "cross": 7,
+      "margin": -7,
+      "multi": 12,
+      "nonempty": 17,
+      "population": 20,
+      "single": 5,
+      "zero_profile": 3
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_72.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/conduct"
+}

@@ -1,0 +1,22 @@
+{
+  "project": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+  "source_sha256": "202a4fec3402860ea14d0c1431e1308ed2f8245da8e5e4dc57500ec5d66547ed",
+  "minimum_candidate": {
+    "101": 166,
+    "116": -1
+  },
+  "maximum_candidate": {
+    "101": -1,
+    "116": -1
+  },
+  "minimum_stats": {
+    "Q": 0,
+    "N": 12,
+    "U": 12
+  },
+  "maximum_stats": {
+    "Q": 1,
+    "N": 12,
+    "U": 12
+  }
+}

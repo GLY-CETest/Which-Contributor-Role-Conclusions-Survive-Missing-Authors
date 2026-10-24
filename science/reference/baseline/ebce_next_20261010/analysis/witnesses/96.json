@@ -1,0 +1,16 @@
+{
+  "project": "shelfio/jest-mongodb",
+  "source_sha256": "9e0a4fc54c800182be310a6bd7b564e55f6a45ff71654511c6002f60d12c9854",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 98,
+    "N": 113,
+    "U": 115
+  },
+  "maximum_stats": {
+    "Q": 98,
+    "N": 113,
+    "U": 115
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 23,
+      "margin": 362,
+      "multi": 91,
+      "nonempty": 544,
+      "population": 552,
+      "single": 453,
+      "zero_profile": 8
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 23,
+      "margin": 362,
+      "multi": 91,
+      "nonempty": 544,
+      "population": 552,
+      "single": 453,
+      "zero_profile": 8
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "mysticatea/npm-run-all"
+}

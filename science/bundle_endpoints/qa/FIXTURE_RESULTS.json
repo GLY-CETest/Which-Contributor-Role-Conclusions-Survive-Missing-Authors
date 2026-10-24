@@ -1,0 +1,85 @@
+{
+  "fixtures": [
+    {
+      "output_file": "compact_R_bundle_check_results.json",
+      "output_sha256": "75be646d969a5b9716cd9e15a27acb2d80b4056c3e0b1f745e23553c72cb85d3",
+      "program": "tests/check_r_bundles.py",
+      "program_sha256": "2bbcbe993b7f169e41d6d3b02fb61310a09b0f05612b298a2ba837e530438e3c",
+      "summary": {
+        "scope": "New deterministic fixtures only; no corpus optimization",
+        "status": "all assertions passed",
+        "totals": {
+          "fixtures": 20480,
+          "fixtures_with_multi_object_bundles": 116,
+          "local_evaluations": 124416,
+          "minimal_bundles": 288,
+          "positive_sets": 708
+        }
+      }
+    },
+    {
+      "output_file": "TP_bundle_fixture_results.json",
+      "output_sha256": "947ff1e76dc60497f3b63317ef9eeeed07578cec767f50621ddd0cb6c1acd15d",
+      "program": "tests/check_tp_bundles.py",
+      "program_sha256": "dc6bd162315e1d9a520314e6895f06b6dda94744eacd092e00759b78a64995a2",
+      "summary": {
+        "compiler_branch_counts": {
+          "P": {
+            "excluded_anchor": 30324,
+            "fixed_other_reaction": 1016,
+            "harmful_required": 102,
+            "mandatory_core_suffices": 294,
+            "noncomment_required": 32,
+            "reporter_singletons": 111,
+            "requires_productive_choice": 121
+          },
+          "T": {
+            "excluded_anchor": 30276,
+            "fixed_other_reaction": 1048,
+            "mandatory_core_suffices": 384,
+            "noncomment_required": 36,
+            "reporter_singletons": 117,
+            "requires_productive_choice": 139
+          }
+        },
+        "scope": "new synthetic local fixtures; no empirical data or optimization",
+        "script_sha256": "dc6bd162315e1d9a520314e6895f06b6dda94744eacd092e00759b78a64995a2",
+        "status": "all exact-family, minimality, downward-reduction and named-counterexample checks passed",
+        "totals": {
+          "P": {
+            "fixtures": 32000,
+            "fixtures_with_multi_bundle": 167,
+            "local_subset_evaluations": 174848,
+            "minimal_bundles": 400,
+            "positive_sets": 919
+          },
+          "T": {
+            "fixtures": 32000,
+            "fixtures_with_multi_bundle": 245,
+            "local_subset_evaluations": 174848,
+            "minimal_bundles": 495,
+            "positive_sets": 1248
+          }
+        }
+      }
+    },
+    {
+      "output_file": "R_3DM_reduction_check_results.json",
+      "output_sha256": "2a9f859413993dcd0ffa2d2a7c49ff5e3e7408a9c0d960acf4b0d195d7ebf2e6",
+      "program": "tests/check_3dm_reduction.py",
+      "program_sha256": "baa5f988ed0c829e4af264fb2c6103f95375b6a00e9659e880eb1d688cac6c9a",
+      "summary": {
+        "all_positive_singleton_edge_counts_zero": true,
+        "instances": 95,
+        "instances_with_typed_slack": 81,
+        "maximum_exact_endpoint": 2,
+        "minimum_exact_endpoint": 0,
+        "script_sha256": "baa5f988ed0c829e4af264fb2c6103f95375b6a00e9659e880eb1d688cac6c9a",
+        "status": "all role, completion, packing, singleton and budget checks passed",
+        "synthetic_scope": "new illustrative finite constructions, not corpus data or proof by enumeration",
+        "worlds": 1042321
+      }
+    }
+  ],
+  "scope": "Finite illustrative checks; no new empirical input data"
+}

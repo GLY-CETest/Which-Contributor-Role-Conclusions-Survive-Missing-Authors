@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "verifier_sha256": "65729e181750b60fc6c73033a16996403254199eca4fe62f316bbacf11f9ec7f",
+  "producer_imported": false,
+  "old_reports_used_as_oracle": false,
+  "solver_used": false,
+  "summary": {
+    "schema_version": 1,
+    "model": "R",
+    "status": "passed",
+    "target": {
+      "A": 5,
+      "B": 63
+    },
+    "graphs": 100,
+    "pinned_inputs_checked": 103,
+    "accounts": 28368,
+    "missing": 3037,
+    "anchor_DEV_MER": 464,
+    "anchor_all6": 184,
+    "anchor_F": -280,
+    "departure_candidates": 318,
+    "all6_necessary_candidates": 3862,
+    "singleton_edges": 12469,
+    "matching_gain": 226,
+    "selected_free_allowance": 78,
+    "selected_effective_charged_allowance": 157,
+    "positive_gain_upper": 235,
+    "attained_DEV_MER": 301,
+    "attained_all6": 247,
+    "attained_F": -54,
+    "full_domain_F_upper": -45,
+    "maximum_bracket": {
+      "lower_attained": -54,
+      "upper_safe": -45
+    },
+    "sharpness_claimed": false,
+    "exact_attainable_interval_claimed": false,
+    "minimum_budget_claimed": false,
+    "current_status": "strict_order_certified",
+    "certificate_sha256": "981bd79aaa9d79613de104dc2b81814738d7a270fb20c0d1a4ec169292ec359d",
+    "producer_sha256": "55416d8aff4753573c98bc3dfe6b55351aca48dd7bd56afc67d5451cdbac0ec2",
+    "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b"
+  },
+  "checks": {
+    "pinned_inputs_checked": 103,
+    "pinned_inputs_rechecked_after_replay": 103,
+    "graphs": 100,
+    "resource_subsets": 3100,
+    "singleton_object_account_pairs": 3167046,
+    "positive_singleton_edges": 12469,
+    "matching_cover_cardinality": 226,
+    "complete_author_assignments": 3037
+  }
+}

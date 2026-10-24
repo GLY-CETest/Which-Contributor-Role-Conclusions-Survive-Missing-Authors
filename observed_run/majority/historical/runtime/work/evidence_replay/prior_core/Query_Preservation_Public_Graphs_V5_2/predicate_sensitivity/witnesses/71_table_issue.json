@@ -1,0 +1,38 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "258": -1,
+      "81": -1
+    },
+    "counts": {
+      "cross": 11,
+      "margin": -6,
+      "multi": 18,
+      "nonempty": 30,
+      "population": 31,
+      "single": 12,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "258": 330,
+      "81": 329
+    },
+    "counts": {
+      "cross": 11,
+      "margin": -10,
+      "multi": 20,
+      "nonempty": 30,
+      "population": 31,
+      "single": 10,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_71.json/endpoints/single/minimum_certificate"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/eslint-formatter-pretty"
+}

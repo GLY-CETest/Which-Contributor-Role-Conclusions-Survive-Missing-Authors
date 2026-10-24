@@ -1,0 +1,36 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "368": 531
+    },
+    "counts": {
+      "cross": 10,
+      "margin": 60,
+      "multi": 14,
+      "nonempty": 88,
+      "population": 88,
+      "single": 74,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_88.json/endpoints/nonempty/maximum_certificate"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "368": 559
+    },
+    "counts": {
+      "cross": 11,
+      "margin": 57,
+      "multi": 15,
+      "nonempty": 87,
+      "population": 88,
+      "single": 72,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_88.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "wcoder/highlightjs-line-numbers.js"
+}

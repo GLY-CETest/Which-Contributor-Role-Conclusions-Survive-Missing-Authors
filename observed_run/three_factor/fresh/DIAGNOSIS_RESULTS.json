@@ -1,0 +1,176 @@
+{
+  "scope": "post-hoc finite explanatory hypotheses; missing original extractor; not a correction of original study",
+  "timestamp_utc": "2026-10-23T05:19:11.033677+00:00",
+  "variants": [
+    {
+      "variant": "user_only__literal_commit_overlap__other_issue_only",
+      "passing": 867,
+      "comparisons": 1200,
+      "exact_group_repositories": 25,
+      "total_group_l1": 1063,
+      "role_quantity_pass": {
+        "developer_actors": 71,
+        "developer_actions": 4,
+        "reporter_actors": 96,
+        "reporter_actions": 96,
+        "merger_actors": 93,
+        "merger_actions": 93,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 29,
+        "commenter_actions": 2,
+        "cheerleader_actors": 94,
+        "cheerleader_actions": 89
+      }
+    },
+    {
+      "variant": "user_only__literal_commit_overlap__other_all_parents",
+      "passing": 988,
+      "comparisons": 1200,
+      "exact_group_repositories": 62,
+      "total_group_l1": 109,
+      "role_quantity_pass": {
+        "developer_actors": 71,
+        "developer_actions": 4,
+        "reporter_actors": 96,
+        "reporter_actions": 96,
+        "merger_actors": 93,
+        "merger_actions": 93,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 84,
+        "commenter_actions": 68,
+        "cheerleader_actors": 94,
+        "cheerleader_actions": 89
+      }
+    },
+    {
+      "variant": "user_only__exclusive_merged_commit__other_issue_only",
+      "passing": 932,
+      "comparisons": 1200,
+      "exact_group_repositories": 25,
+      "total_group_l1": 1057,
+      "role_quantity_pass": {
+        "developer_actors": 70,
+        "developer_actions": 70,
+        "reporter_actors": 96,
+        "reporter_actions": 96,
+        "merger_actors": 93,
+        "merger_actions": 93,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 29,
+        "commenter_actions": 2,
+        "cheerleader_actors": 94,
+        "cheerleader_actions": 89
+      }
+    },
+    {
+      "variant": "user_only__exclusive_merged_commit__other_all_parents",
+      "passing": 1053,
+      "comparisons": 1200,
+      "exact_group_repositories": 63,
+      "total_group_l1": 105,
+      "role_quantity_pass": {
+        "developer_actors": 70,
+        "developer_actions": 70,
+        "reporter_actors": 96,
+        "reporter_actions": 96,
+        "merger_actors": 93,
+        "merger_actions": 93,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 84,
+        "commenter_actions": 68,
+        "cheerleader_actors": 94,
+        "cheerleader_actions": 89
+      }
+    },
+    {
+      "variant": "include_bot__literal_commit_overlap__other_issue_only",
+      "passing": 915,
+      "comparisons": 1200,
+      "exact_group_repositories": 29,
+      "total_group_l1": 1043,
+      "role_quantity_pass": {
+        "developer_actors": 97,
+        "developer_actions": 2,
+        "reporter_actors": 100,
+        "reporter_actions": 100,
+        "merger_actors": 100,
+        "merger_actions": 100,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 29,
+        "commenter_actions": 2,
+        "cheerleader_actors": 95,
+        "cheerleader_actions": 90
+      }
+    },
+    {
+      "variant": "include_bot__literal_commit_overlap__other_all_parents",
+      "passing": 1049,
+      "comparisons": 1200,
+      "exact_group_repositories": 86,
+      "total_group_l1": 65,
+      "role_quantity_pass": {
+        "developer_actors": 97,
+        "developer_actions": 2,
+        "reporter_actors": 100,
+        "reporter_actions": 100,
+        "merger_actors": 100,
+        "merger_actions": 100,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 89,
+        "commenter_actions": 76,
+        "cheerleader_actors": 95,
+        "cheerleader_actions": 90
+      }
+    },
+    {
+      "variant": "include_bot__exclusive_merged_commit__other_issue_only",
+      "passing": 1016,
+      "comparisons": 1200,
+      "exact_group_repositories": 29,
+      "total_group_l1": 1037,
+      "role_quantity_pass": {
+        "developer_actors": 100,
+        "developer_actions": 100,
+        "reporter_actors": 100,
+        "reporter_actions": 100,
+        "merger_actors": 100,
+        "merger_actions": 100,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 29,
+        "commenter_actions": 2,
+        "cheerleader_actors": 95,
+        "cheerleader_actions": 90
+      }
+    },
+    {
+      "variant": "include_bot__exclusive_merged_commit__other_all_parents",
+      "passing": 1150,
+      "comparisons": 1200,
+      "exact_group_repositories": 88,
+      "total_group_l1": 59,
+      "role_quantity_pass": {
+        "developer_actors": 100,
+        "developer_actions": 100,
+        "reporter_actors": 100,
+        "reporter_actions": 100,
+        "merger_actors": 100,
+        "merger_actions": 100,
+        "reviewer_actors": 100,
+        "reviewer_actions": 100,
+        "commenter_actors": 89,
+        "commenter_actions": 76,
+        "cheerleader_actors": 95,
+        "cheerleader_actions": 90
+      }
+    }
+  ],
+  "source_repo_commit": "987c7e9bc19b46144c4e31ee3c1070b39ce7e454",
+  "script_sha256": "ca87056cff70a059585e38e8adbbd5a129317e65b43a278936d21ded633d64f1"
+}

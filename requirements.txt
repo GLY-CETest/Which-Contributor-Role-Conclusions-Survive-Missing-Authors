@@ -1,2 +1,0 @@
-# Tested numerical regression environment: Python 3.12.14
-numpy==2.3.5

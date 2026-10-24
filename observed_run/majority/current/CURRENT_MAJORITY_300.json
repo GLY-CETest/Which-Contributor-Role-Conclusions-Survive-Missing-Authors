@@ -1,0 +1,2402 @@
+[
+  {
+    "current_status": "robust_majority",
+    "index": 0,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "netlify/netlify-cms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 0,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "netlify/netlify-cms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 0,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "netlify/netlify-cms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 1,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/got"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 1,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/got"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 1,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/got"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 2,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ky"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 2,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ky"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 2,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ky"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 3,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/np"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 3,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/np"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 3,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/np"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 4,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "filamentgroup/tablesaw"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 4,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "filamentgroup/tablesaw"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 4,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "filamentgroup/tablesaw"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 5,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "pastelsky/bundlephobia"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 5,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "pastelsky/bundlephobia"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 5,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "pastelsky/bundlephobia"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 6,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/query-string"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 6,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/query-string"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 6,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/query-string"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 7,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "angular-translate/angular-translate"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 7,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "angular-translate/angular-translate"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 7,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "angular-translate/angular-translate"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 8,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/npm-run-all"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 8,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/npm-run-all"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 8,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/npm-run-all"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 9,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ngx-translate/core"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 9,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ngx-translate/core"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 9,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ngx-translate/core"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 10,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/speed-test"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 10,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/speed-test"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 10,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/speed-test"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 11,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "vuejs/eslint-plugin-vue"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 11,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "vuejs/eslint-plugin-vue"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 11,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "vuejs/eslint-plugin-vue"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 12,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "niieani/hashids.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 12,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "niieani/hashids.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 12,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "niieani/hashids.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 13,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ow"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 13,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ow"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 13,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/ow"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 14,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/modern-normalize"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 14,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/modern-normalize"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 14,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/modern-normalize"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 15,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/type-fest"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 15,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/type-fest"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 15,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/type-fest"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 16,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ocombe/ocLazyLoad"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 16,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ocombe/ocLazyLoad"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 16,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ocombe/ocLazyLoad"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 17,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-store"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 17,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-store"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 17,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-store"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 18,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/trash"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 18,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/trash"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 18,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/trash"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 19,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "reactopt/reactopt"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 19,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "reactopt/reactopt"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 19,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "reactopt/reactopt"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 20,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/slugify"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 20,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/slugify"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 20,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/slugify"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 21,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sandoche/Darkmode.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 21,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sandoche/Darkmode.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 21,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sandoche/Darkmode.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 22,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/fast-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 22,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/fast-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 22,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/fast-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 23,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "yeoman/update-notifier"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 23,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "yeoman/update-notifier"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 23,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "yeoman/update-notifier"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 24,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "susam/texme"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 24,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "susam/texme"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 24,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "susam/texme"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 25,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/on-change"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 25,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/on-change"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 25,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/on-change"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 26,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "bokub/chalk-animation"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 26,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "bokub/chalk-animation"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 26,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "bokub/chalk-animation"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 27,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "airtap/airtap"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 27,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "airtap/airtap"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 27,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "airtap/airtap"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 28,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "teenyicons/teenyicons"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 28,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "teenyicons/teenyicons"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 28,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "teenyicons/teenyicons"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 29,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "tulios/kafkajs"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 29,
+    "model": "T",
+    "new_injective_certificate": true,
+    "original_status": "unknown",
+    "repo": "tulios/kafkajs"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 29,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "tulios/kafkajs"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 30,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pageres-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 30,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pageres-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 30,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pageres-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 31,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/p-queue"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 31,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/p-queue"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 31,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/p-queue"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 32,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/emittery"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 32,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/emittery"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 32,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/emittery"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 33,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "styfle/packagephobia"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 33,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "styfle/packagephobia"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 33,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "styfle/packagephobia"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 34,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ankeetmaini/react-infinite-scroll-component"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 34,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ankeetmaini/react-infinite-scroll-component"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 34,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ankeetmaini/react-infinite-scroll-component"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 35,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/is"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 35,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/is"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 35,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/is"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 36,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/capture-website"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 36,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/capture-website"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 36,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/capture-website"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 37,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "afc163/fanyi"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 37,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "afc163/fanyi"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 37,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "afc163/fanyi"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 38,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "sierra-library/sierra"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 38,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "sierra-library/sierra"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 38,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "sierra-library/sierra"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 39,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "Annihil/github-spray"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 39,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "Annihil/github-spray"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 39,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "Annihil/github-spray"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 40,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-util"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 40,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-util"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 40,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-util"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 41,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/terminal-image"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 41,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/terminal-image"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 41,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/terminal-image"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 42,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/eslint-plugin-node"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 42,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/eslint-plugin-node"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 42,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/eslint-plugin-node"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 43,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/node-module-boilerplate"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 43,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/node-module-boilerplate"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 43,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/node-module-boilerplate"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 44,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-extras"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 44,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-extras"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 44,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-extras"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 45,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "waud/waud"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 45,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "waud/waud"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 45,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "waud/waud"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 46,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "sindresorhus/conf"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 46,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "unknown",
+    "repo": "sindresorhus/conf"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 46,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "unknown",
+    "repo": "sindresorhus/conf"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 47,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ziyasal/scientist.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 47,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ziyasal/scientist.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 47,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ziyasal/scientist.js"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 48,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "nastyox/Rando.js"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 48,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "nastyox/Rando.js"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 48,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "nastyox/Rando.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 49,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "nikhilk/node-tensorflow"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 49,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "nikhilk/node-tensorflow"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 49,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "nikhilk/node-tensorflow"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 50,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pretty-ms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 50,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pretty-ms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 50,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/pretty-ms"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 51,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "madlabsinc/mevn-cli"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 51,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "madlabsinc/mevn-cli"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 51,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "madlabsinc/mevn-cli"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 52,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/capture-website-cli"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 52,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/capture-website-cli"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 52,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/capture-website-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 53,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "75lb/command-line-args"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 53,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "75lb/command-line-args"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 53,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "75lb/command-line-args"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 54,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/crypto-hash"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 54,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/crypto-hash"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 54,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/crypto-hash"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 55,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/strip-json-comments"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 55,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/strip-json-comments"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 55,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/strip-json-comments"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 56,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/normalize-url"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 56,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/normalize-url"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 56,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/normalize-url"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 57,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "IgniteUI/ignite-ui"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 57,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "IgniteUI/ignite-ui"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 57,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "IgniteUI/ignite-ui"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 58,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "imsnif/synp"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 58,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "imsnif/synp"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 58,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "imsnif/synp"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 59,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ModelDepot/tfjs-yolo-tiny"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 59,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ModelDepot/tfjs-yolo-tiny"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 59,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "ModelDepot/tfjs-yolo-tiny"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 60,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "canonical-web-and-design/vanilla-framework"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 60,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "canonical-web-and-design/vanilla-framework"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 60,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "canonical-web-and-design/vanilla-framework"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 61,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/sindresorhus-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 61,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/sindresorhus-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 61,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/sindresorhus-cli"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 62,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-better-ipc"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 62,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-better-ipc"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 62,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-better-ipc"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 63,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/figures"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 63,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/figures"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 63,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/figures"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 64,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/negative-array"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 64,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/negative-array"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 64,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/negative-array"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 65,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-reloader"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 65,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-reloader"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 65,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-reloader"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 66,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "cloudinary/cloudinary_npm"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 66,
+    "model": "T",
+    "new_injective_certificate": true,
+    "original_status": "unknown",
+    "repo": "cloudinary/cloudinary_npm"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 66,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "cloudinary/cloudinary_npm"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 67,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "Klemen1337/node-thermal-printer"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 67,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "Klemen1337/node-thermal-printer"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 67,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "Klemen1337/node-thermal-printer"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 68,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/cpx"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 68,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/cpx"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 68,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "mysticatea/cpx"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 69,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/ky-universal"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 69,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/ky-universal"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 69,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/ky-universal"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 70,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "flexdinesh/npm-module-boilerplate"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 70,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "flexdinesh/npm-module-boilerplate"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 70,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "flexdinesh/npm-module-boilerplate"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 71,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/eslint-formatter-pretty"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 71,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/eslint-formatter-pretty"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 71,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/eslint-formatter-pretty"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 72,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/conduct"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 72,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/conduct"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 72,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/conduct"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 73,
+    "model": "R",
+    "new_injective_certificate": true,
+    "original_status": "unknown",
+    "repo": "jkrup/meteor-now"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 73,
+    "model": "T",
+    "new_injective_certificate": true,
+    "original_status": "unknown",
+    "repo": "jkrup/meteor-now"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 73,
+    "model": "P",
+    "new_injective_certificate": true,
+    "original_status": "unknown",
+    "repo": "jkrup/meteor-now"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 74,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "kenshinji/yddict"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 74,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "kenshinji/yddict"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 74,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "kenshinji/yddict"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 75,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "nobrainr/typescript-webpack-starter"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 75,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "nobrainr/typescript-webpack-starter"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 75,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "nobrainr/typescript-webpack-starter"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 76,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-timber"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 76,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-timber"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 76,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/electron-timber"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 77,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/terminal-link"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 77,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/terminal-link"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 77,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/terminal-link"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 78,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "lucagrulla/node-tail"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 78,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "lucagrulla/node-tail"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 78,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "lucagrulla/node-tail"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 79,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "fulls1z3/ngx-meta"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 79,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "fulls1z3/ngx-meta"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 79,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "fulls1z3/ngx-meta"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 80,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "shuiRong/vue-drag-tree"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 80,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "shuiRong/vue-drag-tree"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 80,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "shuiRong/vue-drag-tree"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 81,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-router-util"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 81,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-router-util"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 81,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/react-router-util"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 82,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-emoj"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 82,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-emoj"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 82,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-emoj"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 83,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "Rob--/memoryjs"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 83,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "Rob--/memoryjs"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 83,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "Rob--/memoryjs"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 84,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "squirrellyjs/squirrelly"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 84,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "squirrellyjs/squirrelly"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 84,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "squirrellyjs/squirrelly"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 85,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 85,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "unknown",
+    "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 85,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "unknown",
+    "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 86,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-npms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 86,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-npms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 86,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/alfred-npms"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 87,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/grunt-php"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 87,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/grunt-php"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 87,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/grunt-php"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 88,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "wcoder/highlightjs-line-numbers.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 88,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "wcoder/highlightjs-line-numbers.js"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 88,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "wcoder/highlightjs-line-numbers.js"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 89,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "wasmerio/wasmer-js"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 89,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "wasmerio/wasmer-js"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 89,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "wasmerio/wasmer-js"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 90,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/class-names"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 90,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/class-names"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 90,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "sindresorhus/class-names"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 91,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/bitbar"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 91,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/bitbar"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 91,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/bitbar"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 92,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-serve"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 92,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-serve"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 92,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/electron-serve"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 93,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/term-img"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 93,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/term-img"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 93,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "sindresorhus/term-img"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 94,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "tinify/tinify-nodejs"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 94,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "tinify/tinify-nodejs"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 94,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "tinify/tinify-nodejs"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 95,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "crewdevio/Trex"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 95,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "crewdevio/Trex"
+  },
+  {
+    "current_status": "robust_nonmajority",
+    "index": 95,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_nonmajority",
+    "repo": "crewdevio/Trex"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 96,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "shelfio/jest-mongodb"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 96,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "shelfio/jest-mongodb"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 96,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "shelfio/jest-mongodb"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 97,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "kabirvirji/singlespotify"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 97,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "kabirvirji/singlespotify"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 97,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "kabirvirji/singlespotify"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 98,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "darlanrod/input-range-scss"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 98,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "darlanrod/input-range-scss"
+  },
+  {
+    "current_status": "both_attained",
+    "index": 98,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "both_attained",
+    "repo": "darlanrod/input-range-scss"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 99,
+    "model": "R",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "dalenguyen/firestore-backup-restore"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 99,
+    "model": "T",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "dalenguyen/firestore-backup-restore"
+  },
+  {
+    "current_status": "robust_majority",
+    "index": 99,
+    "model": "P",
+    "new_injective_certificate": false,
+    "original_status": "robust_majority",
+    "repo": "dalenguyen/firestore-backup-restore"
+  }
+]

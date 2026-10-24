@@ -1,0 +1,14 @@
+{
+  "dependencies": "Python standard library only",
+  "graph_count": 100,
+  "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "network_required": false,
+  "program": "build_tp.py",
+  "program_sha256": "1db16bd15cb3d874e2f962d0ebdf402a96b7f9dc49a180b183ae90696425544b",
+  "python_version": [
+    3,
+    12,
+    14
+  ],
+  "schema_version": "bundle-endpoints-v1"
+}

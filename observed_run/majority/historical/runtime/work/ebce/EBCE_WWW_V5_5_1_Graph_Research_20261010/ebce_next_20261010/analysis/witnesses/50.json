@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/pretty-ms",
+  "source_sha256": "a1e4110d886eebe0da7a56bf208a82234fd44716c65a386e9f9f178e57c210b0",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 30,
+    "N": 51,
+    "U": 51
+  },
+  "maximum_stats": {
+    "Q": 30,
+    "N": 51,
+    "U": 51
+  }
+}

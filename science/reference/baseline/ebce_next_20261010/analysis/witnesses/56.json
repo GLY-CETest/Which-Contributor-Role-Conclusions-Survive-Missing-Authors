@@ -1,0 +1,24 @@
+{
+  "project": "sindresorhus/normalize-url",
+  "source_sha256": "2140c63e4b47ac1d343e2d2dfc2604e9be90a1ce4063a5679680eb54efdea223",
+  "minimum_candidate": {
+    "175": -1,
+    "636": 881,
+    "696": -1
+  },
+  "maximum_candidate": {
+    "175": 885,
+    "636": -1,
+    "696": 903
+  },
+  "minimum_stats": {
+    "Q": 63,
+    "N": 115,
+    "U": 127
+  },
+  "maximum_stats": {
+    "Q": 66,
+    "N": 117,
+    "U": 127
+  }
+}

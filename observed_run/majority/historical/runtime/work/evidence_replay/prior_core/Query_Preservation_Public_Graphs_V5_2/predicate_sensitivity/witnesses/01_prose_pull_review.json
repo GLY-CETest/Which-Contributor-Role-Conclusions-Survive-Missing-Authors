@@ -1,0 +1,66 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "10035": -1,
+      "10243": -1,
+      "10885": -1,
+      "10896": -1,
+      "11079": -1,
+      "11082": -1,
+      "11135": -1,
+      "12441": -1,
+      "13373": -1,
+      "3689": -1,
+      "4081": -1,
+      "4083": -1,
+      "4085": -1,
+      "4493": -1,
+      "7016": -1,
+      "8586": -1
+    },
+    "counts": {
+      "cross": 150,
+      "margin": 509,
+      "multi": 420,
+      "nonempty": 1349,
+      "population": 1400,
+      "single": 929,
+      "zero_profile": 51
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "10035": 14609,
+      "10243": 14612,
+      "10885": 14610,
+      "10896": 14613,
+      "11079": 14614,
+      "11082": 14615,
+      "11135": 14616,
+      "12441": -1,
+      "13373": 14617,
+      "3689": -1,
+      "4081": -1,
+      "4083": -1,
+      "4085": -1,
+      "4493": -1,
+      "7016": -1,
+      "8586": -1
+    },
+    "counts": {
+      "cross": 157,
+      "margin": 493,
+      "multi": 428,
+      "nonempty": 1349,
+      "population": 1400,
+      "single": 921,
+      "zero_profile": 51
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_01.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/got"
+}

@@ -1,0 +1,103 @@
+[
+  "synthetic-overlap-v1",
+  {
+    "graphJSON": [
+      "synthetic-sourcecred-shape-v1",
+      {
+        "edges": [
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "AUTHORS",
+              "0"
+            ],
+            "dstIndex": 2,
+            "srcIndex": 0
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "AUTHORS",
+              "1"
+            ],
+            "dstIndex": 3,
+            "srcIndex": 0
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "HAS_PARENT",
+              "2"
+            ],
+            "dstIndex": 2,
+            "srcIndex": 4
+          },
+          {
+            "address": [
+              "sourcecred",
+              "github",
+              "REACTS",
+              "3"
+            ],
+            "dstIndex": 4,
+            "srcIndex": 1
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0
+          },
+          {
+            "index": 1
+          },
+          {
+            "index": 2
+          },
+          {
+            "index": 3
+          },
+          {
+            "index": 4
+          }
+        ],
+        "sortedNodeAddresses": [
+          [
+            "sourcecred",
+            "github",
+            "USERLIKE",
+            "USER",
+            "0"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "USERLIKE",
+            "USER",
+            "1"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "ISSUE",
+            "parent"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "COMMIT",
+            "known-unmerged"
+          ],
+          [
+            "sourcecred",
+            "github",
+            "COMMENT",
+            "0"
+          ]
+        ]
+      }
+    ]
+  }
+]

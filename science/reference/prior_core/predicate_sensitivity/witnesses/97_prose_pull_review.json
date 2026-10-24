@@ -1,0 +1,48 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "131": -1,
+      "137": -1,
+      "152": -1,
+      "154": -1,
+      "157": -1,
+      "160": -1,
+      "169": -1
+    },
+    "counts": {
+      "cross": 1,
+      "margin": 1,
+      "multi": 1,
+      "nonempty": 3,
+      "population": 3,
+      "single": 2,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "131": 183,
+      "137": -1,
+      "152": -1,
+      "154": -1,
+      "157": -1,
+      "160": -1,
+      "169": -1
+    },
+    "counts": {
+      "cross": 2,
+      "margin": -1,
+      "multi": 2,
+      "nonempty": 3,
+      "population": 3,
+      "single": 1,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_97.json/endpoints/single/minimum_certificate"
+  },
+  "model": "prose_pull_review",
+  "repo": "kabirvirji/singlespotify"
+}

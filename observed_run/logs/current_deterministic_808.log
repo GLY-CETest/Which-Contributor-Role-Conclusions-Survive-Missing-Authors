@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "started_utc": "2026-10-23T05:17:36.081470+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "steps": [
+    {
+      "script": "reconstruct.py",
+      "seconds": 3.3633348450021003,
+      "exit_code": 0
+    },
+    {
+      "script": "reconstruct_quotas.py",
+      "seconds": 3.229246812999918,
+      "exit_code": 0
+    },
+    {
+      "script": "degree_certificate.py",
+      "seconds": 1.374361633999797,
+      "exit_code": 0
+    },
+    {
+      "script": "audit.py",
+      "seconds": 4.184897512001044,
+      "exit_code": 0
+    },
+    {
+      "script": "check_quota.py",
+      "seconds": 1.4413102059988887,
+      "exit_code": 0
+    }
+  ],
+  "input_graphs": 100,
+  "counts": {
+    "base_role1": 632,
+    "base_role4": 90,
+    "base_role8": 14,
+    "base_issue": 18,
+    "extension_issue": 54
+  },
+  "graphs": 100,
+  "missing": 3037,
+  "account_stage_masks": 85104,
+  "errors": 0,
+  "seconds": 13.593630430998019,
+  "finished_utc": "2026-10-23T05:17:49.675120+00:00"
+}

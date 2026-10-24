@@ -1,0 +1,16 @@
+{
+  "project": "nobrainr/typescript-webpack-starter",
+  "source_sha256": "a0c159bb046e952aa4d23c546ffa243d8a57bde61969a79e9cb192f69355aa29",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 20,
+    "N": 28,
+    "U": 28
+  },
+  "maximum_stats": {
+    "Q": 20,
+    "N": 28,
+    "U": 28
+  }
+}

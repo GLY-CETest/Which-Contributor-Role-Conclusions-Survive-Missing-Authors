@@ -1,0 +1,50 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "3482": -1,
+      "3685": -1,
+      "3730": -1,
+      "3797": -1,
+      "3800": -1,
+      "630": -1,
+      "631": -1,
+      "633": -1
+    },
+    "counts": {
+      "cross": 98,
+      "margin": 293,
+      "multi": 239,
+      "nonempty": 771,
+      "population": 786,
+      "single": 532,
+      "zero_profile": 15
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "3482": 5000,
+      "3685": 5001,
+      "3730": 5002,
+      "3797": -1,
+      "3800": -1,
+      "630": -1,
+      "631": -1,
+      "633": -1
+    },
+    "counts": {
+      "cross": 101,
+      "margin": 287,
+      "multi": 242,
+      "nonempty": 771,
+      "population": 786,
+      "single": 529,
+      "zero_profile": 15
+    },
+    "mapped_bot_assignments": 0,
+    "source": "project_03.json/certificates/1"
+  },
+  "model": "table_issue",
+  "repo": "sindresorhus/np"
+}

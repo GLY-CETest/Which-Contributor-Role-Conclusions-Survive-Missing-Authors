@@ -1,0 +1,26 @@
+{
+  "normalization": "Recursively omit only input_path, input_bytes and input_sha256; sort JSON keys and use compact separators. Raw identities are checked separately.",
+  "schema_version": "endpoint-regression-v1",
+  "stages": {
+    "r_build": {
+      "complete_author_assignments.json": "5793c577c22741cc164bbc0fa2970d20e0c68ecd2134ed793d446e1dfa7ff929",
+      "matching_vertex_cover_certificates.json": "7bb50a60a3d911caffc042be57c85baefa1c74c60489ae6a61e0e6acef472f8e",
+      "per_graph_comparison.json": "47235ac047e68a63575580b11c0ac8b2632ac3888db49e74d41a33d1bb974a29"
+    },
+    "r_verify": {
+      "independent_per_graph_verification.json": "0eba8b11861e6a9b097fa0ffe0a7d60532247d961367c0d61a2c761efeb2c8b9",
+      "independently_replayed_account_profiles.json": "780b167330128107ea80e7464793f5762e7942a86e0a2136360f7efd146cb115"
+    },
+    "tp_build": {
+      "all_branch_author_assignments.json": "2359067fb5dabd95d86e3a7d133da77a54eac949e59b6b11f952de52ff1df473",
+      "all_matching_cover_certificates.json": "36636ec39f70a7658fd6fd4904517efc965d9dde1523c1f2f47de98966290423",
+      "per_graph_comparison.json": "bf36dd0dc0a31b64f8cfe6a9842ba0f0740ea65a8538b20e899374486e747064",
+      "selected_complete_author_assignments.json": "1183fe6ac5de09017fe210366fd31ff2a253fca7d372fd8696a7bc0bdbe656bf"
+    },
+    "tp_verify": {
+      "independent_all_branch_verification.json": "b6e85197997e129691fcea0f04675c1068e2e799fdaf86e068c645eebc01f022",
+      "independent_per_graph_verification.json": "c0b7e5724c550c2b71607351316a1bae66eaed3ef61275b3b97a5c3eab568ce1",
+      "independently_replayed_selected_profiles.json": "739af2c055120a01ab3763579a22f3df71688b7f0b8132a7f660430f79c9af78"
+    }
+  }
+}

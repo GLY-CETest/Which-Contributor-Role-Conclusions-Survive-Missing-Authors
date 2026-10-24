@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 4,
+      "margin": -3,
+      "multi": 8,
+      "nonempty": 13,
+      "population": 13,
+      "single": 5,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 4,
+      "margin": -3,
+      "multi": 8,
+      "nonempty": 13,
+      "population": 13,
+      "single": 5,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "nastyox/Rando.js"
+}

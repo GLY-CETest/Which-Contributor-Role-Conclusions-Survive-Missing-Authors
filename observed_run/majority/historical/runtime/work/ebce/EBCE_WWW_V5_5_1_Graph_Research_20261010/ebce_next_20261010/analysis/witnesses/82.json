@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/alfred-emoj",
+  "source_sha256": "7870ee449205a63ed82ac1ca7cc515c017eef49aa747b65720bf44279ca894db",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 34,
+    "N": 38,
+    "U": 42
+  },
+  "maximum_stats": {
+    "Q": 34,
+    "N": 38,
+    "U": 42
+  }
+}

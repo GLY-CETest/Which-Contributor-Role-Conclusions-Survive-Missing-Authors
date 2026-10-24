@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "raw_graph_evaluation_performed": false,
+  "only_changed_pair": [
+    5,
+    63
+  ],
+  "other_eight_unchanged": true,
+  "prior_summary_sha256": "e56bce2465f6817d6c6e3522e9d0db0a781d51d6a296a0f2246923c1f2c53888",
+  "current_summary_sha256": "ab1d68692c9a36b4b8128a97aee7bf6e7faf88913b08558caa5eed35ad48bfc3",
+  "verified_summary_sha256": "58f4baf75020415866929654ae9dd9322f496d991ba2a9a7b00d788bbfc9b12c",
+  "independent_verification_sha256": "914bf5ef11bbe398af18a41c4c433abc28f89a47adbbde217ffea7a0329bb871",
+  "status_counts": {
+    "strict_order_certified": 4,
+    "reversal_attained": 5,
+    "unresolved": 0
+  }
+}

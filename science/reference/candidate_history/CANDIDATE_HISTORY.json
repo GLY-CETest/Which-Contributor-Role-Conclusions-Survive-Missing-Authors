@@ -1,0 +1,79 @@
+{
+  "schema": "candidate-history-excerpt/1",
+  "prepared_utc": "2026-10-21T08:17:29.435833+00:00",
+  "kind": "new documentary addendum; not a contemporaneous experiment record",
+  "source_record_name": "POSTHOC_RECONSTRUCTION_RECORD.json",
+  "source_record_sha256": "54b7af75e63d4d8710f0aa86b1dde1e1328b0ef75bcacd16d7b4f58682d6f636",
+  "source_record_created_utc_as_recorded": "2026-10-09T14:58:40.794814+00:00",
+  "sequence_verbatim_excerpt": [
+    {
+      "stage": "three-factor explanatory probe",
+      "factors": [
+        "USER or USERLIKE domain",
+        "literal overlapping commit or exclusive merge-associated commit",
+        "commenter only ISSUE or all supported parent types"
+      ],
+      "known_endpoints_before_probe": true,
+      "outcome": "best 1150/1200 comparisons, 88/100 group histograms"
+    },
+    {
+      "stage": "fourth-factor probe",
+      "new_factor": "absence of self-authorship versus positive other-authorship witness",
+      "motivation": "Remaining commenter/reactor deficits concentrated where target author edges missing",
+      "known_endpoints_before_probe": true,
+      "outcome": "output-compatible reconstruction 1200/1200 and 100/100 histograms"
+    }
+  ],
+  "source_commit": "987c7e9bc19b46144c4e31ee3c1070b39ce7e454",
+  "historical_files": {
+    "diagnose_external_graph_3factors.py": {
+      "sha256": "aeb3befd623a8f83717e104fd6dfcce8aa89301f9d6189be10b26918f4ebab5b",
+      "bytes": 5820,
+      "package_path": "reference/candidate_history/diagnose_external_graph_3factors.py",
+      "original_bytes_bundled": true
+    },
+    "diagnose_external_graph.py": {
+      "sha256": "ae347385f51c04d861ded720cd5ed3477aca8d7844a923a78d5c385869795893",
+      "bytes": 5984,
+      "package_path": "reference/candidate_history/diagnose_external_graph.py",
+      "original_bytes_bundled": true
+    },
+    "DIAGNOSIS_3FACTORS_RESULTS.json": {
+      "sha256": "89a80aaa84370d5d838dc6574f0dc4e414ebc88508a4095b05778383527bd589",
+      "bytes": 5376,
+      "package_path": "reference/candidate_history/DIAGNOSIS_3FACTORS_RESULTS.json",
+      "original_bytes_bundled": true
+    },
+    "DIAGNOSIS_RESULTS.json": {
+      "sha256": "d1da9a407d1b359e3577f13f6f39b392eb7624e1bd3bc0b5c8e1b8d45b17fc4f",
+      "bytes": 10756,
+      "package_path": "reference/candidate_history/DIAGNOSIS_RESULTS.json",
+      "original_bytes_bundled": true
+    },
+    "variant_comparisons.csv": {
+      "sha256": "c459b3128ff3aab3174667baaa505fe70c3cab153f010339826e973074d47fc8",
+      "bytes": 2500330,
+      "package_path": "reference/candidates/variant_comparisons.csv",
+      "original_bytes_bundled": true
+    },
+    "variant_groups.csv": {
+      "sha256": "273ed332487d5966d3c102d43ce97ad9e04b8f62497ca0bc7d5f76a0fed0c976",
+      "bytes": 186466,
+      "package_path": "reference/candidates/variant_groups.csv",
+      "original_bytes_bundled": true
+    },
+    "POSTHOC_RECONSTRUCTION_RECORD.json": {
+      "sha256": "54b7af75e63d4d8710f0aa86b1dde1e1328b0ef75bcacd16d7b4f58682d6f636",
+      "bytes": 1880,
+      "package_path": null,
+      "original_bytes_bundled": false
+    }
+  },
+  "limits": [
+    "Record timestamps and the stated order are claims in the retained historical documents, not independently authenticated development times.",
+    "The released endpoints were known before both probes. The fourth factor was added after residual inspection.",
+    "The documentary addendum does not establish preregistration, holdout validation, recovery of the original extractor, or per-account truth.",
+    "The two original generators and numerical summaries are included byte for byte; the complete original record remains in the private full checkpoint. This scientific companion includes only its selected documentary excerpt, not internal review or controlled traces. Original generators retain historical paths and trace-export code; they are preservation sources, not the portable replay entry.",
+    "The existing four-factor offline replay remains unchanged; adding historical evidence is not a new scientific run."
+  ]
+}

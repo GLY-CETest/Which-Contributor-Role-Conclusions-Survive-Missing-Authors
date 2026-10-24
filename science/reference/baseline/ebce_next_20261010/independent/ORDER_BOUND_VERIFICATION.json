@@ -1,0 +1,116 @@
+{
+  "CHE_closest_competitor_bound": [
+    -5376,
+    2
+  ],
+  "CHE_strictly_first_certified": true,
+  "adjacent_results": [
+    {
+      "A": 32,
+      "B": 2,
+      "attained_A": 10672,
+      "attained_B": 4999,
+      "budget": 1098,
+      "strict_reversal": false
+    },
+    {
+      "A": 2,
+      "B": 16,
+      "attained_A": 3800,
+      "attained_B": 3565,
+      "budget": 1188,
+      "strict_reversal": false
+    },
+    {
+      "A": 16,
+      "B": 48,
+      "attained_A": 2538,
+      "attained_B": 1900,
+      "budget": 1027,
+      "strict_reversal": false
+    },
+    {
+      "A": 48,
+      "B": 34,
+      "attained_A": 1164,
+      "attained_B": 1111,
+      "budget": 754,
+      "strict_reversal": false
+    },
+    {
+      "A": 34,
+      "B": 1,
+      "attained_A": 624,
+      "attained_B": 943,
+      "budget": 612,
+      "strict_reversal": true
+    },
+    {
+      "A": 1,
+      "B": 50,
+      "attained_A": 654,
+      "attained_B": 523,
+      "budget": 150,
+      "strict_reversal": false
+    },
+    {
+      "A": 50,
+      "B": 18,
+      "attained_A": 225,
+      "attained_B": 530,
+      "budget": 314,
+      "strict_reversal": true
+    },
+    {
+      "A": 18,
+      "B": 5,
+      "attained_A": 177,
+      "attained_B": 592,
+      "budget": 461,
+      "strict_reversal": true
+    },
+    {
+      "A": 5,
+      "B": 63,
+      "attained_A": 434,
+      "attained_B": 206,
+      "budget": 52,
+      "strict_reversal": false
+    }
+  ],
+  "adjacent_witnesses_replayed": 900,
+  "all_620_pair_bounds_match": true,
+  "all_63_configuration_bounds_match": true,
+  "all_parent_envelopes_match": true,
+  "independent_population_envelopes_compared": 28368,
+  "largest_outsider_bound_by_top3": {
+    "16": [
+      -168,
+      48
+    ],
+    "2": [
+      -1493,
+      48
+    ],
+    "32": [
+      -7193,
+      48
+    ]
+  },
+  "minimum_budget_parent_witnesses": [
+    {
+      "DEV": 837,
+      "REP_CHE": 837,
+      "budget": 293,
+      "margin": 0
+    },
+    {
+      "DEV": 837,
+      "REP_CHE": 836,
+      "budget": 294,
+      "margin": 1
+    }
+  ],
+  "tiny_envelope_assignments": 64000,
+  "top3_membership_certified": true
+}

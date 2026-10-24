@@ -1,0 +1,259 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        497,
+        511
+      ],
+      "exact": false,
+      "attained_min": 498,
+      "attained_max": 498
+    },
+    "single": {
+      "range": [
+        377,
+        403
+      ],
+      "exact": false,
+      "attained_min": 385,
+      "attained_max": 390
+    },
+    "multi": {
+      "range": [
+        108,
+        121
+      ],
+      "exact": false,
+      "attained_min": 108,
+      "attained_max": 113
+    },
+    "coding_and_noncoding": {
+      "range": [
+        41,
+        54
+      ],
+      "exact": false,
+      "attained_min": 41,
+      "attained_max": 46
+    },
+    "single_minus_multi": {
+      "range": [
+        256,
+        295
+      ],
+      "exact": false,
+      "attained_min": 272,
+      "attained_max": 282
+    },
+    "retained_multi": {
+      "range": [
+        108,
+        108
+      ],
+      "exact": false,
+      "attained_min": 108,
+      "attained_max": 108
+    },
+    "new_multi": {
+      "range": [
+        0,
+        13
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 5
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        41,
+        41
+      ],
+      "exact": false,
+      "attained_min": 41,
+      "attained_max": 41
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        13
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 5
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "512": -1,
+        "514": -1,
+        "907": -1,
+        "908": -1,
+        "910": -1,
+        "912": -1,
+        "1194": -1,
+        "1260": -1,
+        "1299": -1,
+        "1316": -1,
+        "1329": -1,
+        "1461": -1,
+        "1597": -1
+      },
+      "endpoint_values": {
+        "nonempty": 498,
+        "single": 390,
+        "multi": 108,
+        "coding_and_noncoding": 41,
+        "single_minus_multi": 282,
+        "retained_multi": 108,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 41,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "512": -1,
+        "514": -1,
+        "907": -1,
+        "908": -1,
+        "910": -1,
+        "912": -1,
+        "1194": 1736,
+        "1260": 1737,
+        "1299": 1738,
+        "1316": 1740,
+        "1329": 1741,
+        "1461": -1,
+        "1597": -1
+      },
+      "endpoint_values": {
+        "nonempty": 498,
+        "single": 385,
+        "multi": 113,
+        "coding_and_noncoding": 46,
+        "single_minus_multi": 272,
+        "retained_multi": 108,
+        "new_multi": 5,
+        "retained_coding_and_noncoding": 41,
+        "new_coding_and_noncoding": 5
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 1736,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1737,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1738,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1740,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1741,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "merger",
+            "commenter"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "sindresorhus/query-string",
+  "source_inventory": {
+    "source_path": "inputs/graphs/06__sindresorhus__query-string__graph.json",
+    "source_sha256": "c2a8a444f608b145638aed6c279a8094e5fc2bfe4236a4818dcfd7b1559d7a2f",
+    "users": 542,
+    "baseline_counts": {
+      "nonempty": 498,
+      "single": 390,
+      "multi": 108,
+      "coding_and_noncoding": 41
+    },
+    "missing_author_nodes": 13,
+    "missing_types": {
+      "COMMENT": 6,
+      "COMMIT": 5,
+      "ISSUE": 1,
+      "PULL": 1
+    },
+    "missing_comparison_objects": 2,
+    "comparison_types": {
+      "PULL": 1,
+      "ISSUE": 1
+    },
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 6
+  },
+  "baseline": {
+    "nonempty": 498,
+    "single": 390,
+    "multi": 108,
+    "coding_and_noncoding": 41,
+    "single_minus_multi": 282,
+    "retained_multi": 108,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 41,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 2,
+    "generic_role_mask_classes": 33,
+    "retained_representative_accounts": 161,
+    "original_accounts": 542,
+    "missing_objects": 13
+  },
+  "quotient_assignments": "52929182836544907664852918272",
+  "elapsed_seconds": 0.0089,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      256,
+      295
+    ],
+    "range_exact": false,
+    "attained_margin_min": 272,
+    "attained_margin_max": 282
+  }
+}

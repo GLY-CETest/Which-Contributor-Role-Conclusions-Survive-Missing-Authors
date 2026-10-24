@@ -1,0 +1,324 @@
+{
+  "method": "sound_changed_account_bounds_and_constructive_completion",
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        498,
+        511
+      ],
+      "exact": false,
+      "attained_min": 498,
+      "attained_max": 498
+    },
+    "single": {
+      "range": [
+        386,
+        412
+      ],
+      "exact": false,
+      "attained_min": 387,
+      "attained_max": 399
+    },
+    "multi": {
+      "range": [
+        99,
+        112
+      ],
+      "exact": false,
+      "attained_min": 99,
+      "attained_max": 111
+    },
+    "coding_and_noncoding": {
+      "range": [
+        25,
+        38
+      ],
+      "exact": false,
+      "attained_min": 25,
+      "attained_max": 37
+    },
+    "single_minus_multi": {
+      "range": [
+        274,
+        313
+      ],
+      "exact": false,
+      "attained_min": 276,
+      "attained_max": 300
+    },
+    "retained_multi": {
+      "range": [
+        99,
+        99
+      ],
+      "exact": false,
+      "attained_min": 99,
+      "attained_max": 99
+    },
+    "new_multi": {
+      "range": [
+        0,
+        13
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 12
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        25,
+        25
+      ],
+      "exact": false,
+      "attained_min": 25,
+      "attained_max": 25
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        13
+      ],
+      "exact": false,
+      "attained_min": 0,
+      "attained_max": 12
+    }
+  },
+  "certificates": [
+    {
+      "assignments": {
+        "410": -1,
+        "723": -1,
+        "741": -1,
+        "753": -1,
+        "764": -1,
+        "768": -1,
+        "780": -1,
+        "784": -1,
+        "796": -1,
+        "803": -1,
+        "820": -1,
+        "822": -1,
+        "848": -1
+      },
+      "endpoint_values": {
+        "nonempty": 498,
+        "single": 399,
+        "multi": 99,
+        "coding_and_noncoding": 25,
+        "single_minus_multi": 300,
+        "retained_multi": 99,
+        "new_multi": 0,
+        "retained_coding_and_noncoding": 25,
+        "new_coding_and_noncoding": 0
+      },
+      "changed_accounts": [],
+      "full_graph_replay_matches_actor_evaluator": true
+    },
+    {
+      "assignments": {
+        "410": -1,
+        "723": 1141,
+        "741": 1143,
+        "753": 1144,
+        "764": 1145,
+        "768": 1146,
+        "780": 1150,
+        "784": 1151,
+        "796": 1152,
+        "803": 1153,
+        "820": 1154,
+        "822": 1155,
+        "848": 1157
+      },
+      "endpoint_values": {
+        "nonempty": 498,
+        "single": 387,
+        "multi": 111,
+        "coding_and_noncoding": 37,
+        "single_minus_multi": 276,
+        "retained_multi": 99,
+        "new_multi": 12,
+        "retained_coding_and_noncoding": 25,
+        "new_coding_and_noncoding": 12
+      },
+      "changed_accounts": [
+        {
+          "actor_index": 1141,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1143,
+          "before": [
+            "reporter"
+          ],
+          "after": [
+            "developer",
+            "reporter"
+          ]
+        },
+        {
+          "actor_index": 1144,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1145,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1146,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1150,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1151,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1152,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1153,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1154,
+          "before": [
+            "commenter"
+          ],
+          "after": [
+            "developer",
+            "commenter"
+          ]
+        },
+        {
+          "actor_index": 1155,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        },
+        {
+          "actor_index": 1157,
+          "before": [
+            "cheerleader"
+          ],
+          "after": [
+            "developer",
+            "cheerleader"
+          ]
+        }
+      ],
+      "full_graph_replay_matches_actor_evaluator": true
+    }
+  ],
+  "unresolved_reason": "Mixed completion space exceeds frozen exhaustive budget; no sharp bound claimed.",
+  "repo": "ankeetmaini/react-infinite-scroll-component",
+  "source_inventory": {
+    "source_path": "inputs/graphs/34__ankeetmaini__react-infinite-scroll-component__graph.json",
+    "source_sha256": "1719811fb99201dbf37c5c59fe006068e6fc2617c50e24f0a774e7bd607c5b01",
+    "users": 518,
+    "baseline_counts": {
+      "nonempty": 498,
+      "single": 399,
+      "multi": 99,
+      "coding_and_noncoding": 25
+    },
+    "missing_author_nodes": 13,
+    "missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 12
+    },
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 498,
+    "single": 399,
+    "multi": 99,
+    "coding_and_noncoding": 25,
+    "single_minus_multi": 300,
+    "retained_multi": 99,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 25,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 1,
+    "generic_role_mask_classes": 26,
+    "retained_representative_accounts": 130,
+    "original_accounts": 518,
+    "missing_objects": 13
+  },
+  "quotient_assignments": "3346006987161650573913911891",
+  "elapsed_seconds": 0.0065,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      274,
+      313
+    ],
+    "range_exact": false,
+    "attained_margin_min": 276,
+    "attained_margin_max": 300
+  }
+}

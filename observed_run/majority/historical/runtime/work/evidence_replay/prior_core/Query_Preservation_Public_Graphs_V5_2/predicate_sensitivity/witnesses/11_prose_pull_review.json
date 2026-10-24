@@ -1,0 +1,76 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {
+      "2497": -1,
+      "2498": -1,
+      "2499": -1,
+      "2501": -1,
+      "5106": -1,
+      "5117": -1,
+      "5154": -1,
+      "5221": -1,
+      "5417": -1,
+      "5426": -1,
+      "5460": -1,
+      "5472": -1,
+      "5473": -1,
+      "5495": -1,
+      "5631": -1,
+      "5652": -1,
+      "5654": -1,
+      "5933": -1,
+      "6125": -1,
+      "6153": -1,
+      "6202": -1
+    },
+    "counts": {
+      "cross": 125,
+      "margin": 2050,
+      "multi": 486,
+      "nonempty": 3022,
+      "population": 3181,
+      "single": 2536,
+      "zero_profile": 159
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {
+      "2497": -1,
+      "2498": -1,
+      "2499": -1,
+      "2501": -1,
+      "5106": -1,
+      "5117": 8030,
+      "5154": 8033,
+      "5221": 8035,
+      "5417": 8036,
+      "5426": 8037,
+      "5460": 8038,
+      "5472": 8039,
+      "5473": 8041,
+      "5495": 8042,
+      "5631": 8043,
+      "5652": 8044,
+      "5654": 8045,
+      "5933": -1,
+      "6125": 8046,
+      "6153": -1,
+      "6202": -1
+    },
+    "counts": {
+      "cross": 137,
+      "margin": 2024,
+      "multi": 499,
+      "nonempty": 3022,
+      "population": 3181,
+      "single": 2523,
+      "zero_profile": 159
+    },
+    "mapped_bot_assignments": 1,
+    "source": "project_11.json/certificates/1"
+  },
+  "model": "prose_pull_review",
+  "repo": "vuejs/eslint-plugin-vue"
+}

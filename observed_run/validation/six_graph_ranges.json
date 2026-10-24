@@ -1,0 +1,272 @@
+[
+  {
+    "project": 10,
+    "full_assignments": 1442897,
+    "quotient_assignments": 21952,
+    "ranges": {
+      "nonempty": [
+        112,
+        112
+      ],
+      "single": [
+        94,
+        97
+      ],
+      "multi": [
+        15,
+        18
+      ],
+      "coding_and_noncoding": [
+        5,
+        8
+      ],
+      "single_minus_multi": [
+        76,
+        82
+      ],
+      "retained_multi": [
+        15,
+        15
+      ],
+      "new_multi": [
+        0,
+        3
+      ],
+      "retained_coding_and_noncoding": [
+        5,
+        5
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        3
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 4.579417943954468
+  },
+  {
+    "project": 49,
+    "full_assignments": 2809,
+    "quotient_assignments": 225,
+    "ranges": {
+      "nonempty": [
+        52,
+        52
+      ],
+      "single": [
+        45,
+        47
+      ],
+      "multi": [
+        5,
+        7
+      ],
+      "coding_and_noncoding": [
+        2,
+        4
+      ],
+      "single_minus_multi": [
+        38,
+        42
+      ],
+      "retained_multi": [
+        5,
+        5
+      ],
+      "new_multi": [
+        0,
+        2
+      ],
+      "retained_coding_and_noncoding": [
+        2,
+        2
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        2
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.008810997009277344
+  },
+  {
+    "project": 53,
+    "full_assignments": 98,
+    "quotient_assignments": 13,
+    "ranges": {
+      "nonempty": [
+        97,
+        97
+      ],
+      "single": [
+        76,
+        77
+      ],
+      "multi": [
+        20,
+        21
+      ],
+      "coding_and_noncoding": [
+        8,
+        9
+      ],
+      "single_minus_multi": [
+        55,
+        57
+      ],
+      "retained_multi": [
+        20,
+        20
+      ],
+      "new_multi": [
+        0,
+        1
+      ],
+      "retained_coding_and_noncoding": [
+        8,
+        8
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        1
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.0016293525695800781
+  },
+  {
+    "project": 56,
+    "full_assignments": 2097152,
+    "quotient_assignments": 148877,
+    "ranges": {
+      "nonempty": [
+        115,
+        118
+      ],
+      "single": [
+        67,
+        73
+      ],
+      "multi": [
+        44,
+        48
+      ],
+      "coding_and_noncoding": [
+        26,
+        29
+      ],
+      "single_minus_multi": [
+        19,
+        29
+      ],
+      "retained_multi": [
+        44,
+        45
+      ],
+      "new_multi": [
+        0,
+        3
+      ],
+      "retained_coding_and_noncoding": [
+        26,
+        26
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        3
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 6.835458755493164
+  },
+  {
+    "project": 71,
+    "full_assignments": 1024,
+    "quotient_assignments": 484,
+    "ranges": {
+      "nonempty": [
+        31,
+        31
+      ],
+      "single": [
+        11,
+        13
+      ],
+      "multi": [
+        18,
+        20
+      ],
+      "coding_and_noncoding": [
+        11,
+        13
+      ],
+      "single_minus_multi": [
+        -9,
+        -5
+      ],
+      "retained_multi": [
+        18,
+        18
+      ],
+      "new_multi": [
+        0,
+        2
+      ],
+      "retained_coding_and_noncoding": [
+        11,
+        11
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        2
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.005272626876831055
+  },
+  {
+    "project": 94,
+    "full_assignments": 85184,
+    "quotient_assignments": 8000,
+    "ranges": {
+      "nonempty": [
+        43,
+        43
+      ],
+      "single": [
+        30,
+        33
+      ],
+      "multi": [
+        10,
+        13
+      ],
+      "coding_and_noncoding": [
+        3,
+        5
+      ],
+      "single_minus_multi": [
+        17,
+        23
+      ],
+      "retained_multi": [
+        10,
+        10
+      ],
+      "new_multi": [
+        0,
+        3
+      ],
+      "retained_coding_and_noncoding": [
+        3,
+        3
+      ],
+      "new_coding_and_noncoding": [
+        0,
+        2
+      ]
+    },
+    "all_nine_ranges_match": true,
+    "seconds": 0.2844071388244629
+  }
+]

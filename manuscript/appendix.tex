@@ -1,0 +1,65 @@
+\input{external_role_replay.tex}
+\subsection{Constructing the role envelopes}\label{app:envelopes}
+For each counted account $u$, initialize $L_u=U_u=\varnothing$ and union the following contributions. A known direct author receives the Table~\ref{tab:complete-role-rules} role in $L_u$; a missing direct object permits that role in every recipient's $U_u$. Commit routing uses the fixed merge edge. For a known comment author and fixed parent author, apply the own/other table route into $L_u$. If only the parent author is missing, place the own route and every model-admitted other route into $U_u$. For a missing comment and fixed parent, place its own route in $U_u$ exactly when $u$ is a parent author, otherwise its admitted other route. If comment and parent both lack authors, admit both routes in $U_u$. Nonqualifying parents contribute nothing. A fixed reaction with a fixed different-author target gives CHE in $L_u$; a missing target author permits CHE in $U_u$. Finally union $L_u$ into $U_u$. Known BOT authors remain other-author witnesses in T/P. No other edge supplies a role.
+
+Existential-witness bounds remain sound under union, including shared objects. For a missing Issue $I$ and Comment $C$, write $x_I,x_C$ for assignment to $u$. These objects supply REP when $x_I$ (also through $x_I\land x_C$), and COM when $x_C\land\neg x_I$. Both roles enter the ceiling, yet cannot be jointly supplied by these two objects. Envelopes intentionally relax such coupling; countermodels always replay a common assignment.
+
+\subsection{Proof details for Theorem~\ref{thm:bundles}}\label{app:exact-bundles}
+Write $D=\{\mathrm{DEV,REP,MER,REV}\}$. Under Theorem~\ref{thm:bundles}'s assumptions, having some role in $D$ cannot disappear: receiving a non-Comment supplies $D$, while receiving only Comments leaves existing parent tests unchanged. Individual roles need not persist under P: receiving a missing Pull can replace REV by DEV. With REP persistence and no new CHE, this restricts positive changes to the theorem's anchors and unit gains.
+
+\textbf{Completeness of the minimal bundles.} A positive REP-only departure containing a Commit/Pull/Review has a positive singleton. Otherwise it contains only Issues and Comments. Issues add only REP; CHE cannot be new; a known own Pull/Review parent contradicts the anchor. Any extra role therefore comes from a Comment that still supplies a non-REP role with missing parents external. Thus every positive set contains a positive singleton, without assuming upward closure.
+
+A new COM-only account can receive only nonharmful Comments. Existing Comment routes then stay fixed. For a CHE/COM--CHE anchor, every qualifying reaction target must become own-authored: a fixed other-author target, or a non-Comment/harmful target, prevents this. Otherwise receiving exactly $Q_u$ eliminates CHE. If COM is still absent, one productive Comment is necessary and sufficient; extra neutral Comments never help. Empty anchors likewise need exactly one productive Comment. This proves completeness, including neutral targets. Under T/P, only others' Issue Comments are productive; P's others' Pull Comments are harmful. The corpus's parent condition makes every missing Comment productive for eligible R accounts.
+
+\textbf{Observed certificates.} The family has polynomial size; packing need not be easy. R/P have 423,520/418,863 singleton columns. T has 418,759 singleton columns and 37 size-two alternatives for one account. Forcing each alternative removes that account and its two objects before matching; a final branch leaves it unselected. These branches cover every positive selection. Equal-size matching/cover certificates bound each branch; complete assignments attain the maxima. Separate role evaluators regenerate singleton edges and check assignments. R's project maxima are negative/zero/positive in 64/8/28 graphs: pooled superiority need not hold projectwise.
+
+\textbf{Hardness and scope.} Given a three-dimensional-matching instance $(X,Y,Z,T,K)$~\cite{cygan2013packing}, create USER account $u_t$ for every triple, missing Comment $C_e$ for every element, and one known Issue owned by a further USER $w$. All Comments have that Issue as parent. A fixed unmerged Commit makes $w$ permanently DEV--REP. Account $u_t$ reacts exactly to its three element Comments. Under R/T/P it becomes COM-only precisely when it owns all three; partial receipt leaves CHE. Thus $\max F$ equals the largest disjoint triple family. The construction is polynomial and a complete author assignment is polynomially checkable, proving NP-completeness for input threshold $K$. It does not prove fixed-zero-threshold hardness in one project. For the pooled query, add a disjoint complete project with $K$ fixed REP-only accounts and no missing objects. Project-local domains give constant offset $-K$, so some pooled $F\ge0$ exists exactly when the triple instance has a size-$K$ solution; universal strict REP superiority is its coNP-complete complement. Normalizing $K\le|T|$ makes the padding polynomial. These results delimit the query, not the practical difficulty of the observed instances.
+
+\subsection{Controlled bundle-overlap validation}\label{app:overlap-check}
+For $m=1,\ldots,4$ missing Comments, enumerate every family of one to three distinct nonempty subsets, with one reacting USER per subset. The shared known Issue owner also owns an unmerged Commit and remains DEV--REP. Candidates start CHE-only and become COM-only exactly when receiving their full subset. R/T/P coincide; authors range over all counted accounts and external.
+
+Across 646 raw graphs and 318,481 complete assignments (955,443 R/T/P replays), exhaustive bundle selection agrees with raw role evaluation; all lifted optima attain their endpoints. T/P compilation passes 1,292 checks. Reusing the evaluator and compiler makes this finite validation, not independent proof or empirical sampling.
+
+With $n$ candidates, account and typed bounds are $n$ and $\min(n,m)$; size-only capacity counts the smallest bundles fitting within $m$ objects, ignoring incidence. These exceed the exact endpoint in 577/576/233 fixtures; maximum typed/size-only slack is 2/1. For four Comments with bundles $\{0,1\}$, $\{0,2\}$, $\{0,3\}$, typed/size-only bounds are 3/2 but the exact gain is 1. Raw graphs and attaining assignments accompany the results. Size-only capacity is not the empirical parent-type refinement: the corpus's zero refined-capacity gap is unchanged.
+
+\subsection{Dedicated noncoding counts}\label{app:noncoding}
+Count $Q(a)$ for accounts having REP, COM, or CHE and no DEV, MER, or REV. For one graph, with $q$ missing Commit/Pull/Review objects, $s$ missing Issue/Comment objects, and $e$ anchor-roleless accounts, the sharp R range is
+\begin{equation}\label{eq:nc}
+\max(0,Q_0-q)\le Q(a)\le Q_0+\min(e,s).
+\end{equation}
+All missing Comments have qualifying parents. Existing coding membership persists; dedicated accounts become coding only by receiving coding objects. Assign such objects to distinct dedicated accounts for the lower endpoint, or noncoding objects to distinct empty accounts for the upper; leave others external. Summing graphwise endpoints gives R's sharp pooled range 22,838--24,459 (anchor 24,334). Locality intersected with fixed/possible membership gives conservative T/P intervals 22,331--24,411 and 21,938--23,921 (anchors 24,108/23,700), not sharpness claims. Only 2,876 account--project identities remain dedicated in every R completion. Both the sharp analysis and coarse $Q_0-m$ bound certify positive counts in the same 89 projects; ten other positive anchors can reach zero and one is already zero.
+
+\subsection{A resource certificate for DEV--MER versus all6}\label{app:remaining-order}
+Under R, direct roles persist and CHE cannot be acquired. DEV--MER departures and all6 entrants are therefore disjoint unit-gain events. Every departure contains a positive singleton: an Issue, Review, or Comment routed outside DEV--MER. Commits/Pulls reinforce existing roles; a new own-parent Comment role requires its direct parent witness. There are 318 candidates among 464 DEV--MER anchors.
+
+Each missing direct role of an all6 entrant requires its object type: Pull/unmerged Commit for DEV, Issue for REP, merged Commit for MER, Review for REV. Own-parent Comments cannot bypass this: a known parent already supplies the role; a missing parent must be received. Missing COM requires a missing Comment, since a known-owned Comment on a missing parent already supplies COM at $a_0$. Requiring anchor CHE, nonempty necessary pools and, when COM is absent, a possible other-parent Comment retains 3,862 conservative candidates. Infeasible COM/CHE combinations only enlarge the bound.
+
+The disjoint pools contain 2,511 DEV objects, 106 Issues, 175 merged Commits, 19 Reviews and 226 Comments. For a nonempty pool union $T$, charge departures whose singleton alternatives all lie in $T$ and entrants with a necessary pool wholly in $T$. Each charged account consumes a distinct object in $T$, giving bound $f_T+\min(c_T,m_T)$ for $f_T$ free candidates, $c_T$ charged candidates and $m_T$ objects. Minimize over all 31 unions per graph. Selected bounds sum to 78 free plus 157 charged events; netlify-cms contributes at most $7+80=87$. Separate raw-graph evaluation checks all sets and 3,100 inequalities. The pooled bound is $F\le-45$; deterministic 226-edge matching/replay attains $247-301=-54$. Neither sharpness nor minimum reversal cost is asserted.
+
+T/P split Issue and Pull Comments into separate classes. Missing COM requires an Issue Comment not on a known-own parent; missing REV requires a Review under T, or a Review/eligible Pull Comment under P. Charge an entrant only when a whole necessary pool lies in the chosen union; intersection is insufficient. Departure singletons and unit gains remain valid without individual REV persistence. Checking all 63 unions per graph gives $-296+70+133=-93$ for T and $-256+116+150=10$ for P, certifying only T's order. All objects remain in the domain, including Review Comments outside the positive-resource classes.
+
+\begin{table*}[t]\centering\small
+\caption{R's weakest top-three comparison. COM minus COM--CHE is at least 168. Negative project bounds are retained; a pooled guarantee does not require every project to have that order. The complete per-project census is in the companion.}
+\label{tab:weakest-decomposition}
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Project group & Missing & COM & COM--CHE & Sum of loss caps & Lower gap\\\midrule
+44 complete graphs & 0 & 290 & 146 & 0 & 144\\
+0 netlify-cms & 446 & 351 & 433 & 446 & -528\\
+7 angular-translate & 182 & 461 & 46 & 182 & 233\\
+66 cloudinary\_npm & 157 & 86 & 36 & 157 & -107\\
+79 ngx-meta & 236 & 27 & 21 & 71 & -65\\
+52 other missing graphs & 2016 & 2350 & 1218 & 641 & 491\\
+\midrule
+All 100 graphs & 3,037 & 3,565 & 1,900 & 1,497 & 168\\\bottomrule
+\end{tabular}\end{table*}
+
+\input{candidate_reconstruction.tex}
+\input{rank_certificate_appendix.tex}
+
+\section{Access and Reproduction Boundaries}\label{app:contract}
+Sources, input pins/URLs, interpreters, assignments, certificates, checkers and synthetic fixtures are bundled. Anonymous access details remain pending.
+% TODO(author): add the verified anonymous URL or supplementary-material locator before submission.
+
+From \path{role-reproduction/}, run \texttt{python} \path{download_inputs.py}, then \texttt{python reproduce.py -{}-out ../out -{}-figures}, with a new output directory. Omit \texttt{-{}-figures} without Matplotlib: 19 numerical stages, plus one plotting stage. Run \texttt{python} \path{verification/check_paper_results.py} \texttt{-{}-run ../out}: the recorded mode determines the required stage sequence and 128 numerical plus five optional figure checks. TeX compilation is separate; local font maps are optional.
+
+Synthetic validation uses \texttt{python} \path{revision_validation/bundle_overlap/check_overlap_stress.py} \texttt{-{}-package-root . -{}-out ../overlap}. Rechecking retained results is not fresh corpus execution; hashes establish file identity, not historical authorship, upstream extraction, social validity or formal proof.

@@ -1,0 +1,592 @@
+{
+  "all_checks_passed": true,
+  "count": 39,
+  "exceptions": [],
+  "rows": [
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 24,
+      "model": "P",
+      "repo": "susam/texme"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 24,
+      "model": "R",
+      "repo": "susam/texme"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 24,
+      "model": "T",
+      "repo": "susam/texme"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 29,
+      "model": "P",
+      "repo": "tulios/kafkajs"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 29,
+      "model": "R",
+      "repo": "tulios/kafkajs"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 33,
+      "model": "P",
+      "repo": "styfle/packagephobia"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 33,
+      "model": "R",
+      "repo": "styfle/packagephobia"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 33,
+      "model": "T",
+      "repo": "styfle/packagephobia"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 38,
+      "model": "P",
+      "repo": "sierra-library/sierra"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 38,
+      "model": "R",
+      "repo": "sierra-library/sierra"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 38,
+      "model": "T",
+      "repo": "sierra-library/sierra"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 46,
+      "model": "P",
+      "repo": "sindresorhus/conf"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 46,
+      "model": "R",
+      "repo": "sindresorhus/conf"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 46,
+      "model": "T",
+      "repo": "sindresorhus/conf"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 51,
+      "model": "P",
+      "repo": "madlabsinc/mevn-cli"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 51,
+      "model": "R",
+      "repo": "madlabsinc/mevn-cli"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 51,
+      "model": "T",
+      "repo": "madlabsinc/mevn-cli"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 66,
+      "model": "P",
+      "repo": "cloudinary/cloudinary_npm"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 66,
+      "model": "R",
+      "repo": "cloudinary/cloudinary_npm"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 67,
+      "model": "P",
+      "repo": "Klemen1337/node-thermal-printer"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 67,
+      "model": "R",
+      "repo": "Klemen1337/node-thermal-printer"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 67,
+      "model": "T",
+      "repo": "Klemen1337/node-thermal-printer"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 79,
+      "model": "P",
+      "repo": "fulls1z3/ngx-meta"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 79,
+      "model": "R",
+      "repo": "fulls1z3/ngx-meta"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 79,
+      "model": "T",
+      "repo": "fulls1z3/ngx-meta"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 84,
+      "model": "P",
+      "repo": "squirrellyjs/squirrelly"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 84,
+      "model": "R",
+      "repo": "squirrellyjs/squirrelly"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 84,
+      "model": "T",
+      "repo": "squirrellyjs/squirrelly"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 85,
+      "model": "P",
+      "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 85,
+      "model": "T",
+      "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 89,
+      "model": "P",
+      "repo": "wasmerio/wasmer-js"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 89,
+      "model": "R",
+      "repo": "wasmerio/wasmer-js"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 89,
+      "model": "T",
+      "repo": "wasmerio/wasmer-js"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 97,
+      "model": "P",
+      "repo": "kabirvirji/singlespotify"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 97,
+      "model": "R",
+      "repo": "kabirvirji/singlespotify"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 97,
+      "model": "T",
+      "repo": "kabirvirji/singlespotify"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 98,
+      "model": "P",
+      "repo": "darlanrod/input-range-scss"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 98,
+      "model": "R",
+      "repo": "darlanrod/input-range-scss"
+    },
+    {
+      "checks": {
+        "denominator_unchanged": true,
+        "distinct_recipient_per_object": true,
+        "every_recipient_changes": true,
+        "margin_drop_equals_twice_budget": true,
+        "meets_general_lower_bound": true,
+        "one_added_role_per_singleton": true,
+        "safe_direct_objects_only": true
+      },
+      "exceptions": [],
+      "index": 98,
+      "model": "T",
+      "repo": "darlanrod/input-range-scss"
+    }
+  ]
+}

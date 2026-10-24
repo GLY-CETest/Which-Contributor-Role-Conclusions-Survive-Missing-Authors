@@ -1,0 +1,20 @@
+{
+  "project": "sandoche/Darkmode.js",
+  "source_sha256": "0ad269822c4355897e2d82476e5f9687e0312475c4c7aea3a2aed16131dc23ee",
+  "minimum_candidate": {
+    "229": 380
+  },
+  "maximum_candidate": {
+    "229": -1
+  },
+  "minimum_stats": {
+    "Q": 62,
+    "N": 79,
+    "U": 80
+  },
+  "maximum_stats": {
+    "Q": 63,
+    "N": 79,
+    "U": 80
+  }
+}

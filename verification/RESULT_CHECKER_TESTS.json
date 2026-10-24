@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "case": "missing_output",
+      "rejected": true,
+      "returncode": 1
+    },
+    {
+      "case": "wrong_population",
+      "rejected": true,
+      "returncode": 1
+    },
+    {
+      "case": "wrong_last_bound",
+      "rejected": true,
+      "returncode": 1
+    },
+    {
+      "case": "failed_pipeline",
+      "rejected": true,
+      "returncode": 1
+    },
+    {
+      "case": "optimized_python",
+      "rejected": true,
+      "returncode": 2
+    },
+    {
+      "case": "unmodified_bound_outputs",
+      "passed": true
+    }
+  ],
+  "scope": "Synthetic mutations to copied reports; not graph simulation or new empirical results."
+}

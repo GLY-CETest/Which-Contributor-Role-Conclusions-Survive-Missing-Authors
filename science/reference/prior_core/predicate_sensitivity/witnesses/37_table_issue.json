@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 5,
+      "margin": 36,
+      "multi": 17,
+      "nonempty": 70,
+      "population": 70,
+      "single": 53,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 5,
+      "margin": 36,
+      "multi": 17,
+      "nonempty": 70,
+      "population": 70,
+      "single": 53,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "table_issue",
+  "repo": "afc163/fanyi"
+}

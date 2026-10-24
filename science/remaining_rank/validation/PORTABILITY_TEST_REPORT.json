@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "pinned_inputs": 103,
+  "input_inventory_before_sha256": "a9a57d67ee3169f412b9a3025ef49b50bcf523dc79b80035f27be78231ed1595",
+  "input_inventory_after_sha256": "a9a57d67ee3169f412b9a3025ef49b50bcf523dc79b80035f27be78231ed1595",
+  "all_input_bytes_unchanged": true,
+  "minimal_relocation_has_no_old_reports": true,
+  "relocated_outputs_byte_identical": true,
+  "production_summary": {
+    "schema_version": 1,
+    "model": "R",
+    "status": "passed",
+    "target": {
+      "A": 5,
+      "B": 63
+    },
+    "graphs": 100,
+    "pinned_inputs_checked": 103,
+    "accounts": 28368,
+    "missing": 3037,
+    "anchor_DEV_MER": 464,
+    "anchor_all6": 184,
+    "anchor_F": -280,
+    "departure_candidates": 318,
+    "all6_necessary_candidates": 3862,
+    "singleton_edges": 12469,
+    "matching_gain": 226,
+    "selected_free_allowance": 78,
+    "selected_effective_charged_allowance": 157,
+    "positive_gain_upper": 235,
+    "attained_DEV_MER": 301,
+    "attained_all6": 247,
+    "attained_F": -54,
+    "full_domain_F_upper": -45,
+    "maximum_bracket": {
+      "lower_attained": -54,
+      "upper_safe": -45
+    },
+    "sharpness_claimed": false,
+    "exact_attainable_interval_claimed": false,
+    "minimum_budget_claimed": false,
+    "current_status": "strict_order_certified",
+    "certificate_sha256": "981bd79aaa9d79613de104dc2b81814738d7a270fb20c0d1a4ec169292ec359d",
+    "producer_sha256": "55416d8aff4753573c98bc3dfe6b55351aca48dd7bd56afc67d5451cdbac0ec2",
+    "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b"
+  },
+  "singleton_edge_breakdown": {
+    "DEV_MER_departure": 10705,
+    "new_all6": 1764,
+    "total": 12469
+  },
+  "input_tamper": {
+    "input_path": "science/inputs/graphs/00__netlify__netlify-cms__graph.json",
+    "method": "unlink copied hard link then append newline to separate copy",
+    "original_unchanged": true,
+    "both_programs_rejected": true
+  },
+  "code_sha256": {
+    "produce.py": "55416d8aff4753573c98bc3dfe6b55351aca48dd7bd56afc67d5451cdbac0ec2",
+    "verify.py": "65729e181750b60fc6c73033a16996403254199eca4fe62f316bbacf11f9ec7f"
+  },
+  "stages": [
+    {
+      "name": "original_producer",
+      "exit_code": 0,
+      "expected_success": true,
+      "elapsed_seconds": 4.351
+    },
+    {
+      "name": "original_checker",
+      "exit_code": 0,
+      "expected_success": true,
+      "elapsed_seconds": 13.568
+    },
+    {
+      "name": "relocated_producer",
+      "exit_code": 0,
+      "expected_success": true,
+      "elapsed_seconds": 3.9
+    },
+    {
+      "name": "relocated_checker",
+      "exit_code": 0,
+      "expected_success": true,
+      "elapsed_seconds": 11.972
+    },
+    {
+      "name": "reject_optimized_producer",
+      "exit_code": 2,
+      "expected_success": false,
+      "elapsed_seconds": 0.15
+    },
+    {
+      "name": "reject_existing_output",
+      "exit_code": 1,
+      "expected_success": false,
+      "elapsed_seconds": 0.032
+    },
+    {
+      "name": "reject_package_output",
+      "exit_code": 1,
+      "expected_success": false,
+      "elapsed_seconds": 0.036
+    },
+    {
+      "name": "reject_corrupt_input_producer",
+      "exit_code": 1,
+      "expected_success": false,
+      "elapsed_seconds": 0.034
+    },
+    {
+      "name": "reject_corrupt_input_checker",
+      "exit_code": 2,
+      "expected_success": false,
+      "elapsed_seconds": 0.05
+    }
+  ]
+}

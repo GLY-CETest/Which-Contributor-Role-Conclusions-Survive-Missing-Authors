@@ -1,0 +1,7173 @@
+{
+  "method": "exact_grouped_direct_role_integer_allocation",
+  "pooled_objects_by_role": {
+    "developer": 82
+  },
+  "integer_variables": 27,
+  "integer_constraints": 18,
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        193,
+        195
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 923,
+          "562": 961,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 195,
+          "single": 147,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 99,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 923,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          },
+          {
+            "actor_index": 961,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 193.0,
+          "objective": 193.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -195.0,
+          "objective": -195.0,
+          "mip_node_count": 1
+        }
+      ]
+    },
+    "single": {
+      "range": [
+        63,
+        147
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": 987,
+          "562": 988,
+          "565": 992,
+          "566": 993,
+          "567": 994,
+          "569": 998,
+          "571": 1000,
+          "572": 1003,
+          "576": 1004,
+          "577": 1005,
+          "580": 1009,
+          "581": 1010,
+          "583": 1016,
+          "585": 1018,
+          "586": 1019,
+          "587": 1021,
+          "590": 1022,
+          "593": 1023,
+          "594": 1025,
+          "595": 1029,
+          "596": 1030,
+          "598": 1034,
+          "600": 1035,
+          "601": 1037,
+          "603": 1039,
+          "605": 1042,
+          "607": 1048,
+          "609": 1050,
+          "610": 1051,
+          "611": 1054,
+          "612": 950,
+          "614": 863,
+          "615": 870,
+          "617": 877,
+          "618": 879,
+          "619": 882,
+          "620": 891,
+          "621": 896,
+          "622": 899,
+          "625": 906,
+          "626": 916,
+          "627": 922,
+          "632": 928,
+          "633": 930,
+          "634": 931,
+          "636": 933,
+          "638": 938,
+          "640": 942,
+          "641": 948,
+          "643": 951,
+          "644": 966,
+          "645": 974,
+          "647": 976,
+          "648": 977,
+          "650": 982,
+          "651": 986,
+          "653": 989,
+          "656": 990,
+          "659": 996,
+          "660": 997,
+          "661": 1006,
+          "664": 1008,
+          "665": 1015,
+          "667": 1026,
+          "668": 1027,
+          "669": 1028,
+          "671": 1043,
+          "673": 1044,
+          "674": 1045,
+          "676": 1049,
+          "677": 1053,
+          "678": 904,
+          "679": 941,
+          "681": 952,
+          "683": 954,
+          "684": 969,
+          "685": 970,
+          "688": 980,
+          "691": 1007,
+          "693": 1040,
+          "697": 1046,
+          "699": 1052
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 63,
+          "multi": 130,
+          "coding_and_noncoding": 97,
+          "single_minus_multi": -67,
+          "retained_multi": 48,
+          "new_multi": 82,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 81
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 863,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 870,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 877,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 879,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 882,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 896,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 899,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 904,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 906,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 916,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 922,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 928,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 930,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 931,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 933,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 938,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 941,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 942,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 948,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 950,
+            "before": [
+              "reviewer"
+            ],
+            "after": [
+              "developer",
+              "reviewer"
+            ]
+          },
+          {
+            "actor_index": 951,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 952,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 954,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 966,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 969,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 970,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 974,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 976,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 977,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 980,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 982,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 986,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 987,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 988,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 989,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 990,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 992,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 993,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 994,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 996,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 997,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 998,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1000,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1003,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1004,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1005,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1006,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1007,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1008,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1009,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1010,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1015,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1016,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1018,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1019,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1021,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1022,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1023,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1025,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1026,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1027,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1028,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1029,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1030,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1034,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1035,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1037,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1039,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1040,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1042,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1043,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1044,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1045,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1046,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1048,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1049,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1050,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1051,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1052,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1053,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1054,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 923,
+          "562": 961,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 195,
+          "single": 147,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 99,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 923,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          },
+          {
+            "actor_index": 961,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 63.0,
+          "objective": 63.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -147.0,
+          "objective": -147.0,
+          "mip_node_count": 1
+        }
+      ]
+    },
+    "multi": {
+      "range": [
+        48,
+        130
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 987,
+          "562": 988,
+          "565": 992,
+          "566": 993,
+          "567": 994,
+          "569": 998,
+          "571": 1000,
+          "572": 1003,
+          "576": 1004,
+          "577": 1005,
+          "580": 1009,
+          "581": 1010,
+          "583": 1016,
+          "585": 1018,
+          "586": 1019,
+          "587": 1021,
+          "590": 1022,
+          "593": 1023,
+          "594": 1025,
+          "595": 1029,
+          "596": 1030,
+          "598": 1034,
+          "600": 1035,
+          "601": 1037,
+          "603": 1039,
+          "605": 1042,
+          "607": 1048,
+          "609": 1050,
+          "610": 1051,
+          "611": 1054,
+          "612": 950,
+          "614": 863,
+          "615": 870,
+          "617": 877,
+          "618": 879,
+          "619": 882,
+          "620": 891,
+          "621": 896,
+          "622": 899,
+          "625": 906,
+          "626": 916,
+          "627": 922,
+          "632": 928,
+          "633": 930,
+          "634": 931,
+          "636": 933,
+          "638": 938,
+          "640": 942,
+          "641": 948,
+          "643": 951,
+          "644": 966,
+          "645": 974,
+          "647": 976,
+          "648": 977,
+          "650": 982,
+          "651": 986,
+          "653": 989,
+          "656": 990,
+          "659": 996,
+          "660": 997,
+          "661": 1006,
+          "664": 1008,
+          "665": 1015,
+          "667": 1026,
+          "668": 1027,
+          "669": 1028,
+          "671": 1043,
+          "673": 1044,
+          "674": 1045,
+          "676": 1049,
+          "677": 1053,
+          "678": 904,
+          "679": 941,
+          "681": 952,
+          "683": 954,
+          "684": 969,
+          "685": 970,
+          "688": 980,
+          "691": 1007,
+          "693": 1040,
+          "697": 1046,
+          "699": 1052
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 63,
+          "multi": 130,
+          "coding_and_noncoding": 97,
+          "single_minus_multi": -67,
+          "retained_multi": 48,
+          "new_multi": 82,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 81
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 863,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 870,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 877,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 879,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 882,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 896,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 899,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 904,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 906,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 916,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 922,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 928,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 930,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 931,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 933,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 938,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 941,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 942,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 948,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 950,
+            "before": [
+              "reviewer"
+            ],
+            "after": [
+              "developer",
+              "reviewer"
+            ]
+          },
+          {
+            "actor_index": 951,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 952,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 954,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 966,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 969,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 970,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 974,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 976,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 977,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 980,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 982,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 986,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 987,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 988,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 989,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 990,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 992,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 993,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 994,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 996,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 997,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 998,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1000,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1003,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1004,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1005,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1006,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1007,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1008,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1009,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1010,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1015,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1016,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1018,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1019,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1021,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1022,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1023,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1025,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1026,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1027,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1028,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1029,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1030,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1034,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1035,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1037,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1039,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1040,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1042,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1043,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1044,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1045,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1046,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1048,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1049,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1050,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1051,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1052,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1053,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1054,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 48.0,
+          "objective": 48.0,
+          "mip_node_count": 1
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -130.0,
+          "objective": -130.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "coding_and_noncoding": {
+      "range": [
+        16,
+        98
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 863,
+          "562": 870,
+          "565": 877,
+          "566": 879,
+          "567": 882,
+          "569": 891,
+          "571": 896,
+          "572": 899,
+          "576": 906,
+          "577": 916,
+          "580": 922,
+          "581": 928,
+          "583": 930,
+          "585": 931,
+          "586": 933,
+          "587": 938,
+          "590": 942,
+          "593": 948,
+          "594": 951,
+          "595": 966,
+          "596": 974,
+          "598": 976,
+          "600": 977,
+          "601": 982,
+          "603": 986,
+          "605": 989,
+          "607": 990,
+          "609": 996,
+          "610": 997,
+          "611": 1006,
+          "612": 1008,
+          "614": 1015,
+          "615": 1026,
+          "617": 1027,
+          "618": 1028,
+          "619": 1043,
+          "620": 1044,
+          "621": 1045,
+          "622": 1049,
+          "625": 1053,
+          "626": 868,
+          "627": 883,
+          "632": 887,
+          "633": 912,
+          "634": 918,
+          "636": 962,
+          "638": 963,
+          "640": 965,
+          "641": 972,
+          "643": 973,
+          "644": 1014,
+          "645": 1031,
+          "647": 1036,
+          "648": 1047,
+          "650": 1055,
+          "651": 904,
+          "653": 941,
+          "656": 952,
+          "659": 954,
+          "660": 969,
+          "661": 970,
+          "664": 980,
+          "665": 1007,
+          "667": 1040,
+          "668": 1046,
+          "669": 1052,
+          "671": 890,
+          "673": 919,
+          "674": 939,
+          "676": 946,
+          "677": 947,
+          "678": 1041,
+          "679": 869,
+          "681": 884,
+          "683": 886,
+          "684": 892,
+          "685": 895,
+          "688": 967,
+          "691": 995,
+          "693": 1013,
+          "697": 908,
+          "699": 1020
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 94,
+          "multi": 99,
+          "coding_and_noncoding": 98,
+          "single_minus_multi": -5,
+          "retained_multi": 48,
+          "new_multi": 51,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 82
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 863,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 868,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 869,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 870,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 877,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 879,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 882,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 883,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 884,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 886,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 887,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 890,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 892,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 895,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 896,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 899,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 904,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 906,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 908,
+            "before": [
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 912,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 916,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 918,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 919,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 922,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 928,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 930,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 931,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 933,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 938,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 939,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 941,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 942,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 946,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 947,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 948,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 951,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 952,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 954,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 962,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 963,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 965,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 966,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 967,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 969,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 970,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 972,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 973,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 974,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 976,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 977,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 980,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 982,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 986,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 989,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 990,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 995,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 996,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 997,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1006,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1007,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1008,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1013,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1014,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1015,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1020,
+            "before": [
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1026,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1027,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1028,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1031,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1036,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1040,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1041,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1043,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1044,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1045,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1046,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1047,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1049,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1052,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1053,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1055,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 16.0,
+          "objective": 16.0,
+          "mip_node_count": 1
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -98.0,
+          "objective": -98.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "single_minus_multi": {
+      "range": [
+        -67,
+        99
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": 987,
+          "562": 988,
+          "565": 992,
+          "566": 993,
+          "567": 994,
+          "569": 998,
+          "571": 1000,
+          "572": 1003,
+          "576": 1004,
+          "577": 1005,
+          "580": 1009,
+          "581": 1010,
+          "583": 1016,
+          "585": 1018,
+          "586": 1019,
+          "587": 1021,
+          "590": 1022,
+          "593": 1023,
+          "594": 1025,
+          "595": 1029,
+          "596": 1030,
+          "598": 1034,
+          "600": 1035,
+          "601": 1037,
+          "603": 1039,
+          "605": 1042,
+          "607": 1048,
+          "609": 1050,
+          "610": 1051,
+          "611": 1054,
+          "612": 950,
+          "614": 863,
+          "615": 870,
+          "617": 877,
+          "618": 879,
+          "619": 882,
+          "620": 891,
+          "621": 896,
+          "622": 899,
+          "625": 906,
+          "626": 916,
+          "627": 922,
+          "632": 928,
+          "633": 930,
+          "634": 931,
+          "636": 933,
+          "638": 938,
+          "640": 942,
+          "641": 948,
+          "643": 951,
+          "644": 966,
+          "645": 974,
+          "647": 976,
+          "648": 977,
+          "650": 982,
+          "651": 986,
+          "653": 989,
+          "656": 990,
+          "659": 996,
+          "660": 997,
+          "661": 1006,
+          "664": 1008,
+          "665": 1015,
+          "667": 1026,
+          "668": 1027,
+          "669": 1028,
+          "671": 1043,
+          "673": 1044,
+          "674": 1045,
+          "676": 1049,
+          "677": 1053,
+          "678": 904,
+          "679": 941,
+          "681": 952,
+          "683": 954,
+          "684": 969,
+          "685": 970,
+          "688": 980,
+          "691": 1007,
+          "693": 1040,
+          "697": 1046,
+          "699": 1052
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 63,
+          "multi": 130,
+          "coding_and_noncoding": 97,
+          "single_minus_multi": -67,
+          "retained_multi": 48,
+          "new_multi": 82,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 81
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 863,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 870,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 877,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 879,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 882,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 896,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 899,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 904,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 906,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 916,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 922,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 928,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 930,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 931,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 933,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 938,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 941,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 942,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 948,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 950,
+            "before": [
+              "reviewer"
+            ],
+            "after": [
+              "developer",
+              "reviewer"
+            ]
+          },
+          {
+            "actor_index": 951,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 952,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 954,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 966,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 969,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 970,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 974,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 976,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 977,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 980,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 982,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 986,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 987,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 988,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 989,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 990,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 992,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 993,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 994,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 996,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 997,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 998,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1000,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1003,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1004,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1005,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1006,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1007,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1008,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1009,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1010,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1015,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1016,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1018,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1019,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1021,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1022,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1023,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1025,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1026,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1027,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1028,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1029,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1030,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1034,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1035,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1037,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1039,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1040,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1042,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1043,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1044,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1045,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1046,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1048,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1049,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1050,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1051,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1052,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1053,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1054,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 923,
+          "562": 961,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 195,
+          "single": 147,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 99,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 923,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          },
+          {
+            "actor_index": 961,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -67.0,
+          "objective": -67.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -99.0,
+          "objective": -99.0,
+          "mip_node_count": 1
+        }
+      ]
+    },
+    "retained_multi": {
+      "range": [
+        48,
+        48
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 48.0,
+          "objective": 48.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -48.0,
+          "objective": -48.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "new_multi": {
+      "range": [
+        0,
+        82
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 987,
+          "562": 988,
+          "565": 992,
+          "566": 993,
+          "567": 994,
+          "569": 998,
+          "571": 1000,
+          "572": 1003,
+          "576": 1004,
+          "577": 1005,
+          "580": 1009,
+          "581": 1010,
+          "583": 1016,
+          "585": 1018,
+          "586": 1019,
+          "587": 1021,
+          "590": 1022,
+          "593": 1023,
+          "594": 1025,
+          "595": 1029,
+          "596": 1030,
+          "598": 1034,
+          "600": 1035,
+          "601": 1037,
+          "603": 1039,
+          "605": 1042,
+          "607": 1048,
+          "609": 1050,
+          "610": 1051,
+          "611": 1054,
+          "612": 950,
+          "614": 863,
+          "615": 870,
+          "617": 877,
+          "618": 879,
+          "619": 882,
+          "620": 891,
+          "621": 896,
+          "622": 899,
+          "625": 906,
+          "626": 916,
+          "627": 922,
+          "632": 928,
+          "633": 930,
+          "634": 931,
+          "636": 933,
+          "638": 938,
+          "640": 942,
+          "641": 948,
+          "643": 951,
+          "644": 966,
+          "645": 974,
+          "647": 976,
+          "648": 977,
+          "650": 982,
+          "651": 986,
+          "653": 989,
+          "656": 990,
+          "659": 996,
+          "660": 997,
+          "661": 1006,
+          "664": 1008,
+          "665": 1015,
+          "667": 1026,
+          "668": 1027,
+          "669": 1028,
+          "671": 1043,
+          "673": 1044,
+          "674": 1045,
+          "676": 1049,
+          "677": 1053,
+          "678": 904,
+          "679": 941,
+          "681": 952,
+          "683": 954,
+          "684": 969,
+          "685": 970,
+          "688": 980,
+          "691": 1007,
+          "693": 1040,
+          "697": 1046,
+          "699": 1052
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 63,
+          "multi": 130,
+          "coding_and_noncoding": 97,
+          "single_minus_multi": -67,
+          "retained_multi": 48,
+          "new_multi": 82,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 81
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 863,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 870,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 877,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 879,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 882,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 896,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 899,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 904,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 906,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 916,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 922,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 928,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 930,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 931,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 933,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 938,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 941,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 942,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 948,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 950,
+            "before": [
+              "reviewer"
+            ],
+            "after": [
+              "developer",
+              "reviewer"
+            ]
+          },
+          {
+            "actor_index": 951,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 952,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 954,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 966,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 969,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 970,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 974,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 976,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 977,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 980,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 982,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 986,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 987,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 988,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 989,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 990,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 992,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 993,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 994,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 996,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 997,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 998,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1000,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1003,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1004,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1005,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1006,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1007,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1008,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1009,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1010,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1015,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1016,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1018,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1019,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1021,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1022,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1023,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1025,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1026,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1027,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1028,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1029,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1030,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1034,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1035,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1037,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1039,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1040,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1042,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1043,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1044,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1045,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1046,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1048,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1049,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1050,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1051,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          },
+          {
+            "actor_index": 1052,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1053,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1054,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 0.0,
+          "objective": 0.0,
+          "mip_node_count": 1
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -82.0,
+          "objective": -82.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        16,
+        16
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 16.0,
+          "objective": 16.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -16.0,
+          "objective": -16.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        82
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "559": -1,
+          "562": -1,
+          "565": -1,
+          "566": -1,
+          "567": -1,
+          "569": -1,
+          "571": -1,
+          "572": -1,
+          "576": -1,
+          "577": -1,
+          "580": -1,
+          "581": -1,
+          "583": -1,
+          "585": -1,
+          "586": -1,
+          "587": -1,
+          "590": -1,
+          "593": -1,
+          "594": -1,
+          "595": -1,
+          "596": -1,
+          "598": -1,
+          "600": -1,
+          "601": -1,
+          "603": -1,
+          "605": -1,
+          "607": -1,
+          "609": -1,
+          "610": -1,
+          "611": -1,
+          "612": -1,
+          "614": -1,
+          "615": -1,
+          "617": -1,
+          "618": -1,
+          "619": -1,
+          "620": -1,
+          "621": -1,
+          "622": -1,
+          "625": -1,
+          "626": -1,
+          "627": -1,
+          "632": -1,
+          "633": -1,
+          "634": -1,
+          "636": -1,
+          "638": -1,
+          "640": -1,
+          "641": -1,
+          "643": -1,
+          "644": -1,
+          "645": -1,
+          "647": -1,
+          "648": -1,
+          "650": -1,
+          "651": -1,
+          "653": -1,
+          "656": -1,
+          "659": -1,
+          "660": -1,
+          "661": -1,
+          "664": -1,
+          "665": -1,
+          "667": -1,
+          "668": -1,
+          "669": -1,
+          "671": -1,
+          "673": -1,
+          "674": -1,
+          "676": -1,
+          "677": -1,
+          "678": -1,
+          "679": -1,
+          "681": -1,
+          "683": -1,
+          "684": -1,
+          "685": -1,
+          "688": -1,
+          "691": -1,
+          "693": -1,
+          "697": -1,
+          "699": -1
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 145,
+          "multi": 48,
+          "coding_and_noncoding": 16,
+          "single_minus_multi": 97,
+          "retained_multi": 48,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "559": 863,
+          "562": 870,
+          "565": 877,
+          "566": 879,
+          "567": 882,
+          "569": 891,
+          "571": 896,
+          "572": 899,
+          "576": 906,
+          "577": 916,
+          "580": 922,
+          "581": 928,
+          "583": 930,
+          "585": 931,
+          "586": 933,
+          "587": 938,
+          "590": 942,
+          "593": 948,
+          "594": 951,
+          "595": 966,
+          "596": 974,
+          "598": 976,
+          "600": 977,
+          "601": 982,
+          "603": 986,
+          "605": 989,
+          "607": 990,
+          "609": 996,
+          "610": 997,
+          "611": 1006,
+          "612": 1008,
+          "614": 1015,
+          "615": 1026,
+          "617": 1027,
+          "618": 1028,
+          "619": 1043,
+          "620": 1044,
+          "621": 1045,
+          "622": 1049,
+          "625": 1053,
+          "626": 868,
+          "627": 883,
+          "632": 887,
+          "633": 912,
+          "634": 918,
+          "636": 962,
+          "638": 963,
+          "640": 965,
+          "641": 972,
+          "643": 973,
+          "644": 1014,
+          "645": 1031,
+          "647": 1036,
+          "648": 1047,
+          "650": 1055,
+          "651": 904,
+          "653": 941,
+          "656": 952,
+          "659": 954,
+          "660": 969,
+          "661": 970,
+          "664": 980,
+          "665": 1007,
+          "667": 1040,
+          "668": 1046,
+          "669": 1052,
+          "671": 890,
+          "673": 919,
+          "674": 939,
+          "676": 946,
+          "677": 947,
+          "678": 1041,
+          "679": 869,
+          "681": 884,
+          "683": 886,
+          "684": 892,
+          "685": 895,
+          "688": 967,
+          "691": 995,
+          "693": 1013,
+          "697": 908,
+          "699": 1020
+        },
+        "endpoint_values": {
+          "nonempty": 193,
+          "single": 94,
+          "multi": 99,
+          "coding_and_noncoding": 98,
+          "single_minus_multi": -5,
+          "retained_multi": 48,
+          "new_multi": 51,
+          "retained_coding_and_noncoding": 16,
+          "new_coding_and_noncoding": 82
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 863,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 868,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 869,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 870,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 877,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 879,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 882,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 883,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 884,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 886,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 887,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 890,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 891,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 892,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 895,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 896,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 899,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 904,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 906,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 908,
+            "before": [
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 912,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 916,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 918,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 919,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 922,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 928,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 930,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 931,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 933,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 938,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 939,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 941,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 942,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 946,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 947,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 948,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 951,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 952,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 954,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 962,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 963,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 965,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 966,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 967,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 969,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 970,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 972,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 973,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 974,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 976,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 977,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 980,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 982,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 986,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 989,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 990,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 995,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 996,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 997,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1006,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1007,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1008,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1013,
+            "before": [
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1014,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1015,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1020,
+            "before": [
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1026,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1027,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1028,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1031,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1036,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1040,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1041,
+            "before": [
+              "reporter",
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1043,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1044,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1045,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1046,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1047,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1049,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1052,
+            "before": [
+              "cheerleader"
+            ],
+            "after": [
+              "developer",
+              "cheerleader"
+            ]
+          },
+          {
+            "actor_index": 1053,
+            "before": [
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "commenter"
+            ]
+          },
+          {
+            "actor_index": 1055,
+            "before": [
+              "reporter",
+              "commenter"
+            ],
+            "after": [
+              "developer",
+              "reporter",
+              "commenter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 0.0,
+          "objective": 0.0,
+          "mip_node_count": 1
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -82.0,
+          "objective": -82.0,
+          "mip_node_count": 0
+        }
+      ]
+    }
+  },
+  "repo": "Klemen1337/node-thermal-printer",
+  "source_inventory": {
+    "source_path": "inputs/graphs/67__Klemen1337__node-thermal-printer__graph.json",
+    "source_sha256": "58c804cf0f162967f25cd364f34bf52fc179696ea0c9d70d09975a836c600800",
+    "users": 195,
+    "baseline_counts": {
+      "nonempty": 193,
+      "single": 145,
+      "multi": 48,
+      "coding_and_noncoding": 16
+    },
+    "missing_author_nodes": 82,
+    "missing_types": {
+      "COMMIT": 82
+    },
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 193,
+    "single": 145,
+    "multi": 48,
+    "coding_and_noncoding": 16,
+    "single_minus_multi": 97,
+    "retained_multi": 48,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 16,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 0,
+    "generic_role_mask_classes": 17,
+    "retained_representative_accounts": 195,
+    "original_accounts": 195,
+    "missing_objects": 82
+  },
+  "quotient_assignments": "92256686253783165832325579618303083936371158840271999581312052499224949593660436304968881479829452334228742756733183672425009554486375750478712612738353374743744534286765402640995913302016",
+  "elapsed_seconds": 0.1187,
+  "majority_classification": {
+    "status": "both_majority_answers_attained",
+    "sound_margin_range": [
+      -67,
+      99
+    ],
+    "range_exact": true,
+    "attained_margin_min": -67,
+    "attained_margin_max": 99
+  }
+}

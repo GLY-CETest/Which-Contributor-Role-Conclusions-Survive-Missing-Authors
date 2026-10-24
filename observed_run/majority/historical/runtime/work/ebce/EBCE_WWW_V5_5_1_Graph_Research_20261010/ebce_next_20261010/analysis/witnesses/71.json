@@ -1,0 +1,22 @@
+{
+  "project": "sindresorhus/eslint-formatter-pretty",
+  "source_sha256": "59bf1e2f20941263a84f6842f1c5ccdf4ebf220890a67fa3ae2de74f0eb2fdd4",
+  "minimum_candidate": {
+    "81": -1,
+    "258": -1
+  },
+  "maximum_candidate": {
+    "81": -1,
+    "258": -1
+  },
+  "minimum_stats": {
+    "Q": 12,
+    "N": 31,
+    "U": 31
+  },
+  "maximum_stats": {
+    "Q": 12,
+    "N": 31,
+    "U": 31
+  }
+}

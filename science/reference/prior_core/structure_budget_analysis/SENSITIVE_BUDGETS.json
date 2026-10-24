@@ -1,0 +1,2529 @@
+[
+  {
+    "D0": 6,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 5,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 3,
+      "margin": 6,
+      "multi": 5,
+      "nonempty": 16,
+      "population": 16,
+      "single": 11,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 16,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 6,
+      "margin": 0,
+      "multi": 8,
+      "nonempty": 16,
+      "population": 16,
+      "single": 8,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 16,
+    "budget": 3,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/24_R.json",
+    "changed_accounts": 3,
+    "changed_role_transitions": {
+      "commenter -> merger+commenter": 1,
+      "reporter -> developer+reporter": 1,
+      "reporter -> reporter+merger": 1
+    },
+    "distinct_receiving_accounts": 3,
+    "existing_attained_D": -6,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 6,
+    "existing_object_types": {
+      "COMMIT": 5,
+      "ISSUE": 1
+    },
+    "existing_role_transitions": {
+      "commenter -> developer+commenter": 1,
+      "commenter -> merger+commenter": 1,
+      "commenter -> reporter+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 1,
+      "reporter -> reporter+merger": 1
+    },
+    "existing_smallest_budget": 6,
+    "index": 24,
+    "internal_object_types": {
+      "COMMIT": 3
+    },
+    "lower_bound_ceil_D0_over_2": 3,
+    "missing_objects": 7,
+    "model": "R",
+    "multi_change": 3,
+    "new_direct_role_types": {
+      "developer": 1,
+      "merger": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 16,
+    "removed_by_pruning": 3,
+    "repo": "susam/texme",
+    "roles_removed_instances": 0,
+    "single_change": -3,
+    "single_to_multi_accounts": 3,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 7,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 5,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 2,
+      "margin": 7,
+      "multi": 4,
+      "nonempty": 15,
+      "population": 16,
+      "single": 11,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 15,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 5,
+      "margin": -1,
+      "multi": 8,
+      "nonempty": 15,
+      "population": 16,
+      "single": 7,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 15,
+    "budget": 4,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/24_T.json",
+    "changed_accounts": 4,
+    "changed_role_transitions": {
+      "commenter -> merger+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 1,
+      "reporter -> reporter+merger": 1
+    },
+    "distinct_receiving_accounts": 4,
+    "existing_attained_D": -2,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 1,
+    "existing_distinct_receiving_accounts": 6,
+    "existing_object_types": {
+      "COMMIT": 5,
+      "ISSUE": 1
+    },
+    "existing_role_transitions": {
+      "ZERO -> reporter": 1,
+      "commenter -> developer+commenter": 1,
+      "commenter -> merger+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 1,
+      "reporter -> reporter+merger": 1
+    },
+    "existing_smallest_budget": 6,
+    "index": 24,
+    "internal_object_types": {
+      "COMMIT": 4
+    },
+    "lower_bound_ceil_D0_over_2": 4,
+    "missing_objects": 7,
+    "model": "T",
+    "multi_change": 4,
+    "new_direct_role_types": {
+      "developer": 1,
+      "merger": 3
+    },
+    "nonempty_denominator_change": 0,
+    "population": 16,
+    "removed_by_pruning": 2,
+    "repo": "susam/texme",
+    "roles_removed_instances": 0,
+    "single_change": -4,
+    "single_to_multi_accounts": 4,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 6,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 5,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 2,
+      "margin": 6,
+      "multi": 5,
+      "nonempty": 16,
+      "population": 16,
+      "single": 11,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 16,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 5,
+      "margin": 0,
+      "multi": 8,
+      "nonempty": 16,
+      "population": 16,
+      "single": 8,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 16,
+    "budget": 3,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/24_P.json",
+    "changed_accounts": 3,
+    "changed_role_transitions": {
+      "commenter -> merger+commenter": 1,
+      "reporter -> developer+reporter": 1,
+      "reporter -> reporter+merger": 1
+    },
+    "distinct_receiving_accounts": 3,
+    "existing_attained_D": -6,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 6,
+    "existing_object_types": {
+      "COMMIT": 5,
+      "ISSUE": 1
+    },
+    "existing_role_transitions": {
+      "commenter -> developer+commenter": 1,
+      "commenter -> merger+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 1,
+      "reporter -> reporter+merger": 1,
+      "reviewer -> reporter+reviewer": 1
+    },
+    "existing_smallest_budget": 6,
+    "index": 24,
+    "internal_object_types": {
+      "COMMIT": 3
+    },
+    "lower_bound_ceil_D0_over_2": 3,
+    "missing_objects": 7,
+    "model": "P",
+    "multi_change": 3,
+    "new_direct_role_types": {
+      "developer": 1,
+      "merger": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 16,
+    "removed_by_pruning": 3,
+    "repo": "susam/texme",
+    "roles_removed_instances": 0,
+    "single_change": -3,
+    "single_to_multi_accounts": 3,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 110,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 56
+    },
+    "anchor_counts": {
+      "cross": 76,
+      "margin": 110,
+      "multi": 178,
+      "nonempty": 466,
+      "population": 468,
+      "single": 288,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 466,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 131,
+      "margin": 0,
+      "multi": 233,
+      "nonempty": 466,
+      "population": 468,
+      "single": 233,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 466,
+    "budget": 55,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/29_R.json",
+    "changed_accounts": 55,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 24,
+      "commenter -> developer+commenter": 10,
+      "reporter -> developer+reporter": 21
+    },
+    "distinct_receiving_accounts": 55,
+    "existing_attained_D": -2,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 56,
+    "existing_object_types": {
+      "COMMIT": 56
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 25,
+      "commenter -> developer+commenter": 10,
+      "reporter -> developer+reporter": 21
+    },
+    "existing_smallest_budget": 56,
+    "index": 29,
+    "internal_object_types": {
+      "COMMIT": 55
+    },
+    "lower_bound_ceil_D0_over_2": 55,
+    "missing_objects": 57,
+    "model": "R",
+    "multi_change": 55,
+    "new_direct_role_types": {
+      "developer": 55
+    },
+    "nonempty_denominator_change": 0,
+    "population": 468,
+    "removed_by_pruning": 1,
+    "repo": "tulios/kafkajs",
+    "roles_removed_instances": 0,
+    "single_change": -55,
+    "single_to_multi_accounts": 55,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 109,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 56
+    },
+    "anchor_counts": {
+      "cross": 86,
+      "margin": 109,
+      "multi": 178,
+      "nonempty": 465,
+      "population": 467,
+      "single": 287,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 465,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 141,
+      "margin": -1,
+      "multi": 233,
+      "nonempty": 465,
+      "population": 467,
+      "single": 232,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 465,
+    "budget": 55,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/29_P.json",
+    "changed_accounts": 55,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 24,
+      "commenter -> developer+commenter": 10,
+      "reporter -> developer+reporter": 21
+    },
+    "distinct_receiving_accounts": 55,
+    "existing_attained_D": -3,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 56,
+    "existing_object_types": {
+      "COMMIT": 56
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 25,
+      "commenter -> developer+commenter": 10,
+      "reporter -> developer+reporter": 21
+    },
+    "existing_smallest_budget": 56,
+    "index": 29,
+    "internal_object_types": {
+      "COMMIT": 55
+    },
+    "lower_bound_ceil_D0_over_2": 55,
+    "missing_objects": 57,
+    "model": "P",
+    "multi_change": 55,
+    "new_direct_role_types": {
+      "developer": 55
+    },
+    "nonempty_denominator_change": 0,
+    "population": 467,
+    "removed_by_pruning": 1,
+    "repo": "tulios/kafkajs",
+    "roles_removed_instances": 0,
+    "single_change": -55,
+    "single_to_multi_accounts": 55,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 11,
+    "all_missing_types": {
+      "COMMIT": 178
+    },
+    "anchor_counts": {
+      "cross": 8,
+      "margin": 11,
+      "multi": 26,
+      "nonempty": 63,
+      "population": 65,
+      "single": 37,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 63,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 14,
+      "margin": -1,
+      "multi": 32,
+      "nonempty": 63,
+      "population": 65,
+      "single": 31,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 63,
+    "budget": 6,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/33_R.json",
+    "changed_accounts": 6,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 2,
+      "commenter -> developer+commenter": 1,
+      "reporter -> developer+reporter": 3
+    },
+    "distinct_receiving_accounts": 6,
+    "existing_attained_D": -1,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 6,
+    "existing_object_types": {
+      "COMMIT": 6
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 2,
+      "commenter -> developer+commenter": 1,
+      "reporter -> developer+reporter": 3
+    },
+    "existing_smallest_budget": 6,
+    "index": 33,
+    "internal_object_types": {
+      "COMMIT": 6
+    },
+    "lower_bound_ceil_D0_over_2": 6,
+    "missing_objects": 178,
+    "model": "R",
+    "multi_change": 6,
+    "new_direct_role_types": {
+      "developer": 6
+    },
+    "nonempty_denominator_change": 0,
+    "population": 65,
+    "removed_by_pruning": 0,
+    "repo": "styfle/packagephobia",
+    "roles_removed_instances": 0,
+    "single_change": -6,
+    "single_to_multi_accounts": 6,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 10,
+    "all_missing_types": {
+      "COMMIT": 178
+    },
+    "anchor_counts": {
+      "cross": 7,
+      "margin": 10,
+      "multi": 24,
+      "nonempty": 58,
+      "population": 64,
+      "single": 34,
+      "zero_profile": 6
+    },
+    "anchor_nonempty_denominator": 58,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 12,
+      "margin": 0,
+      "multi": 29,
+      "nonempty": 58,
+      "population": 64,
+      "single": 29,
+      "zero_profile": 6
+    },
+    "attained_nonempty_denominator": 58,
+    "budget": 5,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/33_T.json",
+    "changed_accounts": 5,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 5
+    },
+    "distinct_receiving_accounts": 5,
+    "existing_attained_D": -44,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 4,
+    "existing_distinct_receiving_accounts": 33,
+    "existing_object_types": {
+      "COMMIT": 33
+    },
+    "existing_role_transitions": {
+      "ZERO -> developer": 4,
+      "cheerleader -> developer+cheerleader": 9,
+      "commenter -> developer+commenter": 8,
+      "reporter -> developer+reporter": 12
+    },
+    "existing_smallest_budget": 33,
+    "index": 33,
+    "internal_object_types": {
+      "COMMIT": 5
+    },
+    "lower_bound_ceil_D0_over_2": 5,
+    "missing_objects": 178,
+    "model": "T",
+    "multi_change": 5,
+    "new_direct_role_types": {
+      "developer": 5
+    },
+    "nonempty_denominator_change": 0,
+    "population": 64,
+    "removed_by_pruning": 28,
+    "repo": "styfle/packagephobia",
+    "roles_removed_instances": 0,
+    "single_change": -5,
+    "single_to_multi_accounts": 5,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 10,
+    "all_missing_types": {
+      "COMMIT": 178
+    },
+    "anchor_counts": {
+      "cross": 9,
+      "margin": 10,
+      "multi": 26,
+      "nonempty": 62,
+      "population": 64,
+      "single": 36,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 62,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 14,
+      "margin": 0,
+      "multi": 31,
+      "nonempty": 62,
+      "population": 64,
+      "single": 31,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 62,
+    "budget": 5,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/33_P.json",
+    "changed_accounts": 5,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 5
+    },
+    "distinct_receiving_accounts": 5,
+    "existing_attained_D": -56,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 33,
+    "existing_object_types": {
+      "COMMIT": 33
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 9,
+      "commenter -> developer+commenter": 8,
+      "reporter -> developer+reporter": 12,
+      "reviewer -> developer+reviewer": 4
+    },
+    "existing_smallest_budget": 33,
+    "index": 33,
+    "internal_object_types": {
+      "COMMIT": 5
+    },
+    "lower_bound_ceil_D0_over_2": 5,
+    "missing_objects": 178,
+    "model": "P",
+    "multi_change": 5,
+    "new_direct_role_types": {
+      "developer": 5
+    },
+    "nonempty_denominator_change": 0,
+    "population": 64,
+    "removed_by_pruning": 28,
+    "repo": "styfle/packagephobia",
+    "roles_removed_instances": 0,
+    "single_change": -5,
+    "single_to_multi_accounts": 5,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 23,
+    "all_missing_types": {
+      "COMMIT": 120
+    },
+    "anchor_counts": {
+      "cross": 10,
+      "margin": 23,
+      "multi": 16,
+      "nonempty": 55,
+      "population": 55,
+      "single": 39,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 55,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 21,
+      "margin": -1,
+      "multi": 28,
+      "nonempty": 55,
+      "population": 55,
+      "single": 27,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 55,
+    "budget": 12,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/38_R.json",
+    "changed_accounts": 12,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 1,
+      "cheerleader -> merger+cheerleader": 1,
+      "commenter -> developer+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 6,
+      "reporter -> reporter+merger": 2
+    },
+    "distinct_receiving_accounts": 12,
+    "existing_attained_D": -1,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 12,
+    "existing_object_types": {
+      "COMMIT": 12
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 1,
+      "cheerleader -> merger+cheerleader": 1,
+      "commenter -> developer+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 6,
+      "reporter -> reporter+merger": 2
+    },
+    "existing_smallest_budget": 12,
+    "index": 38,
+    "internal_object_types": {
+      "COMMIT": 12
+    },
+    "lower_bound_ceil_D0_over_2": 12,
+    "missing_objects": 120,
+    "model": "R",
+    "multi_change": 12,
+    "new_direct_role_types": {
+      "developer": 8,
+      "merger": 4
+    },
+    "nonempty_denominator_change": 0,
+    "population": 55,
+    "removed_by_pruning": 0,
+    "repo": "sierra-library/sierra",
+    "roles_removed_instances": 0,
+    "single_change": -12,
+    "single_to_multi_accounts": 12,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 23,
+    "all_missing_types": {
+      "COMMIT": 120
+    },
+    "anchor_counts": {
+      "cross": 10,
+      "margin": 23,
+      "multi": 15,
+      "nonempty": 53,
+      "population": 54,
+      "single": 38,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 53,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 21,
+      "margin": -1,
+      "multi": 27,
+      "nonempty": 53,
+      "population": 54,
+      "single": 26,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 53,
+    "budget": 12,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/38_T.json",
+    "changed_accounts": 12,
+    "changed_role_transitions": {
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 11
+    },
+    "distinct_receiving_accounts": 12,
+    "existing_attained_D": -50,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 1,
+    "existing_distinct_receiving_accounts": 38,
+    "existing_object_types": {
+      "COMMIT": 38
+    },
+    "existing_role_transitions": {
+      "ZERO -> developer": 1,
+      "cheerleader -> developer+cheerleader": 10,
+      "commenter -> developer+commenter": 5,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 21
+    },
+    "existing_smallest_budget": 38,
+    "index": 38,
+    "internal_object_types": {
+      "COMMIT": 12
+    },
+    "lower_bound_ceil_D0_over_2": 12,
+    "missing_objects": 120,
+    "model": "T",
+    "multi_change": 12,
+    "new_direct_role_types": {
+      "developer": 11,
+      "merger": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 54,
+    "removed_by_pruning": 26,
+    "repo": "sierra-library/sierra",
+    "roles_removed_instances": 0,
+    "single_change": -12,
+    "single_to_multi_accounts": 12,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 22,
+    "all_missing_types": {
+      "COMMIT": 120
+    },
+    "anchor_counts": {
+      "cross": 11,
+      "margin": 22,
+      "multi": 16,
+      "nonempty": 54,
+      "population": 54,
+      "single": 38,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 54,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 21,
+      "margin": 0,
+      "multi": 27,
+      "nonempty": 54,
+      "population": 54,
+      "single": 27,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 54,
+    "budget": 11,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/38_P.json",
+    "changed_accounts": 11,
+    "changed_role_transitions": {
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 10
+    },
+    "distinct_receiving_accounts": 11,
+    "existing_attained_D": -54,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 38,
+    "existing_object_types": {
+      "COMMIT": 38
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 10,
+      "commenter -> developer+commenter": 5,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 21,
+      "reviewer -> developer+reviewer": 1
+    },
+    "existing_smallest_budget": 38,
+    "index": 38,
+    "internal_object_types": {
+      "COMMIT": 11
+    },
+    "lower_bound_ceil_D0_over_2": 11,
+    "missing_objects": 120,
+    "model": "P",
+    "multi_change": 11,
+    "new_direct_role_types": {
+      "developer": 10,
+      "merger": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 54,
+    "removed_by_pruning": 27,
+    "repo": "sierra-library/sierra",
+    "roles_removed_instances": 0,
+    "single_change": -11,
+    "single_to_multi_accounts": 11,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 23,
+    "all_missing_types": {
+      "COMMENT": 30,
+      "COMMIT": 3,
+      "PULL": 4,
+      "REVIEW": 10
+    },
+    "anchor_counts": {
+      "cross": 32,
+      "margin": 23,
+      "multi": 62,
+      "nonempty": 147,
+      "population": 148,
+      "single": 85,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 147,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 42,
+      "margin": -1,
+      "multi": 74,
+      "nonempty": 147,
+      "population": 148,
+      "single": 73,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 147,
+    "budget": 12,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/46_R.json",
+    "changed_accounts": 12,
+    "changed_role_transitions": {
+      "cheerleader -> merger+cheerleader": 1,
+      "commenter -> merger+commenter": 1,
+      "commenter -> reviewer+commenter": 4,
+      "developer -> developer+reviewer": 2,
+      "reporter -> reporter+merger": 1,
+      "reporter -> reporter+reviewer": 3
+    },
+    "distinct_receiving_accounts": 12,
+    "existing_attained_D": -3,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 13,
+    "existing_object_types": {
+      "COMMIT": 3,
+      "REVIEW": 10
+    },
+    "existing_role_transitions": {
+      "cheerleader -> merger+cheerleader": 1,
+      "commenter -> merger+commenter": 1,
+      "commenter -> reviewer+commenter": 4,
+      "developer -> developer+reviewer": 2,
+      "reporter -> reporter+merger": 1,
+      "reporter -> reporter+reviewer": 4
+    },
+    "existing_smallest_budget": 13,
+    "index": 46,
+    "internal_object_types": {
+      "COMMIT": 3,
+      "REVIEW": 9
+    },
+    "lower_bound_ceil_D0_over_2": 12,
+    "missing_objects": 47,
+    "model": "R",
+    "multi_change": 12,
+    "new_direct_role_types": {
+      "merger": 3,
+      "reviewer": 9
+    },
+    "nonempty_denominator_change": 0,
+    "population": 148,
+    "removed_by_pruning": 1,
+    "repo": "sindresorhus/conf",
+    "roles_removed_instances": 0,
+    "single_change": -12,
+    "single_to_multi_accounts": 12,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 4,
+    "all_missing_types": {
+      "COMMENT": 7,
+      "COMMIT": 52
+    },
+    "anchor_counts": {
+      "cross": 26,
+      "margin": 4,
+      "multi": 34,
+      "nonempty": 72,
+      "population": 73,
+      "single": 38,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 72,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 28,
+      "margin": 0,
+      "multi": 36,
+      "nonempty": 72,
+      "population": 73,
+      "single": 36,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 72,
+    "budget": 2,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/51_R.json",
+    "changed_accounts": 2,
+    "changed_role_transitions": {
+      "commenter -> developer+commenter": 2
+    },
+    "distinct_receiving_accounts": 2,
+    "existing_attained_D": -52,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 28,
+    "existing_object_types": {
+      "COMMIT": 28
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 1,
+      "commenter -> developer+commenter": 20,
+      "developer -> developer+merger": 2,
+      "reporter -> developer+reporter": 4,
+      "reviewer -> developer+reviewer": 1
+    },
+    "existing_smallest_budget": 28,
+    "index": 51,
+    "internal_object_types": {
+      "COMMIT": 2
+    },
+    "lower_bound_ceil_D0_over_2": 2,
+    "missing_objects": 59,
+    "model": "R",
+    "multi_change": 2,
+    "new_direct_role_types": {
+      "developer": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 73,
+    "removed_by_pruning": 26,
+    "repo": "madlabsinc/mevn-cli",
+    "roles_removed_instances": 0,
+    "single_change": -2,
+    "single_to_multi_accounts": 2,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 4,
+    "all_missing_types": {
+      "COMMENT": 7,
+      "COMMIT": 52
+    },
+    "anchor_counts": {
+      "cross": 26,
+      "margin": 4,
+      "multi": 33,
+      "nonempty": 70,
+      "population": 72,
+      "single": 37,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 70,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 28,
+      "margin": 0,
+      "multi": 35,
+      "nonempty": 70,
+      "population": 72,
+      "single": 35,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 70,
+    "budget": 2,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/51_T.json",
+    "changed_accounts": 2,
+    "changed_role_transitions": {
+      "commenter -> developer+commenter": 2
+    },
+    "distinct_receiving_accounts": 2,
+    "existing_attained_D": -49,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 1,
+    "existing_distinct_receiving_accounts": 28,
+    "existing_object_types": {
+      "COMMIT": 28
+    },
+    "existing_role_transitions": {
+      "ZERO -> developer": 1,
+      "cheerleader -> developer+cheerleader": 1,
+      "commenter -> developer+commenter": 19,
+      "developer -> developer+merger": 2,
+      "reporter -> developer+reporter": 4,
+      "reviewer -> developer+reviewer": 1
+    },
+    "existing_smallest_budget": 28,
+    "index": 51,
+    "internal_object_types": {
+      "COMMIT": 2
+    },
+    "lower_bound_ceil_D0_over_2": 2,
+    "missing_objects": 59,
+    "model": "T",
+    "multi_change": 2,
+    "new_direct_role_types": {
+      "developer": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 72,
+    "removed_by_pruning": 26,
+    "repo": "madlabsinc/mevn-cli",
+    "roles_removed_instances": 0,
+    "single_change": -2,
+    "single_to_multi_accounts": 2,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 3,
+    "all_missing_types": {
+      "COMMENT": 7,
+      "COMMIT": 52
+    },
+    "anchor_counts": {
+      "cross": 27,
+      "margin": 3,
+      "multi": 34,
+      "nonempty": 71,
+      "population": 72,
+      "single": 37,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 71,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 29,
+      "margin": -1,
+      "multi": 36,
+      "nonempty": 71,
+      "population": 72,
+      "single": 35,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 71,
+    "budget": 2,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/51_P.json",
+    "changed_accounts": 2,
+    "changed_role_transitions": {
+      "commenter -> developer+commenter": 2
+    },
+    "distinct_receiving_accounts": 2,
+    "existing_attained_D": -51,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 28,
+    "existing_object_types": {
+      "COMMIT": 28
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 1,
+      "commenter -> developer+commenter": 18,
+      "developer -> developer+merger": 2,
+      "reporter -> developer+reporter": 4,
+      "reviewer -> developer+reviewer": 2,
+      "reviewer+commenter -> developer+reviewer+commenter": 1
+    },
+    "existing_smallest_budget": 28,
+    "index": 51,
+    "internal_object_types": {
+      "COMMIT": 2
+    },
+    "lower_bound_ceil_D0_over_2": 2,
+    "missing_objects": 59,
+    "model": "P",
+    "multi_change": 2,
+    "new_direct_role_types": {
+      "developer": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 72,
+    "removed_by_pruning": 26,
+    "repo": "madlabsinc/mevn-cli",
+    "roles_removed_instances": 0,
+    "single_change": -2,
+    "single_to_multi_accounts": 2,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 312,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 36,
+      "margin": 312,
+      "multi": 124,
+      "nonempty": 560,
+      "population": 591,
+      "single": 436,
+      "zero_profile": 31
+    },
+    "anchor_nonempty_denominator": 560,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 185,
+      "margin": 0,
+      "multi": 280,
+      "nonempty": 560,
+      "population": 591,
+      "single": 280,
+      "zero_profile": 31
+    },
+    "attained_nonempty_denominator": 560,
+    "budget": 156,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/66_R.json",
+    "changed_accounts": 156,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 76,
+      "commenter -> developer+commenter": 29,
+      "developer -> developer+merger": 5,
+      "developer -> developer+reporter": 1,
+      "reporter -> developer+reporter": 43,
+      "reviewer -> developer+reviewer": 2
+    },
+    "distinct_receiving_accounts": 156,
+    "existing_attained_D": 0,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 156,
+    "existing_object_types": {
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 76,
+      "commenter -> developer+commenter": 29,
+      "developer -> developer+merger": 5,
+      "developer -> developer+reporter": 1,
+      "reporter -> developer+reporter": 43,
+      "reviewer -> developer+reviewer": 2
+    },
+    "existing_smallest_budget": 156,
+    "index": 66,
+    "internal_object_types": {
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "lower_bound_ceil_D0_over_2": 156,
+    "missing_objects": 157,
+    "model": "R",
+    "multi_change": 156,
+    "new_direct_role_types": {
+      "developer": 150,
+      "merger": 5,
+      "reporter": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 591,
+    "removed_by_pruning": 0,
+    "repo": "cloudinary/cloudinary_npm",
+    "roles_removed_instances": 0,
+    "single_change": -156,
+    "single_to_multi_accounts": 156,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 312,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 37,
+      "margin": 312,
+      "multi": 124,
+      "nonempty": 560,
+      "population": 591,
+      "single": 436,
+      "zero_profile": 31
+    },
+    "anchor_nonempty_denominator": 560,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 185,
+      "margin": 0,
+      "multi": 280,
+      "nonempty": 560,
+      "population": 591,
+      "single": 280,
+      "zero_profile": 31
+    },
+    "attained_nonempty_denominator": 560,
+    "budget": 156,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/66_P.json",
+    "changed_accounts": 156,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 76,
+      "commenter -> developer+commenter": 28,
+      "developer -> developer+merger": 5,
+      "developer -> developer+reporter": 1,
+      "reporter -> developer+reporter": 43,
+      "reviewer -> developer+reviewer": 3
+    },
+    "distinct_receiving_accounts": 156,
+    "existing_attained_D": 0,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 156,
+    "existing_object_types": {
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 76,
+      "commenter -> developer+commenter": 28,
+      "developer -> developer+merger": 5,
+      "developer -> developer+reporter": 1,
+      "reporter -> developer+reporter": 43,
+      "reviewer -> developer+reviewer": 3
+    },
+    "existing_smallest_budget": 156,
+    "index": 66,
+    "internal_object_types": {
+      "COMMIT": 155,
+      "ISSUE": 1
+    },
+    "lower_bound_ceil_D0_over_2": 156,
+    "missing_objects": 157,
+    "model": "P",
+    "multi_change": 156,
+    "new_direct_role_types": {
+      "developer": 150,
+      "merger": 5,
+      "reporter": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 591,
+    "removed_by_pruning": 0,
+    "repo": "cloudinary/cloudinary_npm",
+    "roles_removed_instances": 0,
+    "single_change": -156,
+    "single_to_multi_accounts": 156,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 97,
+    "all_missing_types": {
+      "COMMIT": 82
+    },
+    "anchor_counts": {
+      "cross": 16,
+      "margin": 97,
+      "multi": 48,
+      "nonempty": 193,
+      "population": 195,
+      "single": 145,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 193,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 65,
+      "margin": -1,
+      "multi": 97,
+      "nonempty": 193,
+      "population": 195,
+      "single": 96,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 193,
+    "budget": 49,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/67_R.json",
+    "changed_accounts": 49,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 9,
+      "commenter -> developer+commenter": 40
+    },
+    "distinct_receiving_accounts": 49,
+    "existing_attained_D": -5,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 82,
+    "existing_object_types": {
+      "COMMIT": 82
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 11,
+      "commenter -> developer+commenter": 40,
+      "commenter+cheerleader -> developer+commenter+cheerleader": 8,
+      "reporter+cheerleader -> developer+reporter+cheerleader": 6,
+      "reporter+commenter -> developer+reporter+commenter": 15,
+      "reporter+commenter+cheerleader -> developer+reporter+commenter+cheerleader": 2
+    },
+    "existing_smallest_budget": 82,
+    "index": 67,
+    "internal_object_types": {
+      "COMMIT": 49
+    },
+    "lower_bound_ceil_D0_over_2": 49,
+    "missing_objects": 82,
+    "model": "R",
+    "multi_change": 49,
+    "new_direct_role_types": {
+      "developer": 49
+    },
+    "nonempty_denominator_change": 0,
+    "population": 195,
+    "removed_by_pruning": 33,
+    "repo": "Klemen1337/node-thermal-printer",
+    "roles_removed_instances": 0,
+    "single_change": -49,
+    "single_to_multi_accounts": 49,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 97,
+    "all_missing_types": {
+      "COMMIT": 82
+    },
+    "anchor_counts": {
+      "cross": 16,
+      "margin": 97,
+      "multi": 47,
+      "nonempty": 191,
+      "population": 194,
+      "single": 144,
+      "zero_profile": 3
+    },
+    "anchor_nonempty_denominator": 191,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 65,
+      "margin": -1,
+      "multi": 96,
+      "nonempty": 191,
+      "population": 194,
+      "single": 95,
+      "zero_profile": 3
+    },
+    "attained_nonempty_denominator": 191,
+    "budget": 49,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/67_T.json",
+    "changed_accounts": 49,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 10,
+      "commenter -> developer+commenter": 39
+    },
+    "distinct_receiving_accounts": 49,
+    "existing_attained_D": -2,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 1,
+    "existing_distinct_receiving_accounts": 82,
+    "existing_object_types": {
+      "COMMIT": 82
+    },
+    "existing_role_transitions": {
+      "ZERO -> developer": 1,
+      "cheerleader -> developer+cheerleader": 11,
+      "commenter -> developer+commenter": 39,
+      "commenter+cheerleader -> developer+commenter+cheerleader": 8,
+      "reporter+cheerleader -> developer+reporter+cheerleader": 7,
+      "reporter+commenter -> developer+reporter+commenter": 15,
+      "reporter+commenter+cheerleader -> developer+reporter+commenter+cheerleader": 1
+    },
+    "existing_smallest_budget": 82,
+    "index": 67,
+    "internal_object_types": {
+      "COMMIT": 49
+    },
+    "lower_bound_ceil_D0_over_2": 49,
+    "missing_objects": 82,
+    "model": "T",
+    "multi_change": 49,
+    "new_direct_role_types": {
+      "developer": 49
+    },
+    "nonempty_denominator_change": 0,
+    "population": 194,
+    "removed_by_pruning": 33,
+    "repo": "Klemen1337/node-thermal-printer",
+    "roles_removed_instances": 0,
+    "single_change": -49,
+    "single_to_multi_accounts": 49,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 94,
+    "all_missing_types": {
+      "COMMIT": 82
+    },
+    "anchor_counts": {
+      "cross": 21,
+      "margin": 94,
+      "multi": 49,
+      "nonempty": 192,
+      "population": 194,
+      "single": 143,
+      "zero_profile": 2
+    },
+    "anchor_nonempty_denominator": 192,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 67,
+      "margin": 0,
+      "multi": 96,
+      "nonempty": 192,
+      "population": 194,
+      "single": 96,
+      "zero_profile": 2
+    },
+    "attained_nonempty_denominator": 192,
+    "budget": 47,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/67_P.json",
+    "changed_accounts": 47,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 9,
+      "commenter -> developer+commenter": 37,
+      "reviewer -> developer+reviewer": 1
+    },
+    "distinct_receiving_accounts": 47,
+    "existing_attained_D": -4,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 82,
+    "existing_object_types": {
+      "COMMIT": 82
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 11,
+      "commenter -> developer+commenter": 37,
+      "commenter+cheerleader -> developer+commenter+cheerleader": 6,
+      "reporter+cheerleader -> developer+reporter+cheerleader": 6,
+      "reporter+commenter -> developer+reporter+commenter": 15,
+      "reporter+commenter+cheerleader -> developer+reporter+commenter+cheerleader": 1,
+      "reporter+reviewer+cheerleader -> developer+reporter+reviewer+cheerleader": 1,
+      "reviewer -> developer+reviewer": 1,
+      "reviewer+commenter -> developer+reviewer+commenter": 2,
+      "reviewer+commenter+cheerleader -> developer+reviewer+commenter+cheerleader": 2
+    },
+    "existing_smallest_budget": 82,
+    "index": 67,
+    "internal_object_types": {
+      "COMMIT": 47
+    },
+    "lower_bound_ceil_D0_over_2": 47,
+    "missing_objects": 82,
+    "model": "P",
+    "multi_change": 47,
+    "new_direct_role_types": {
+      "developer": 47
+    },
+    "nonempty_denominator_change": 0,
+    "population": 194,
+    "removed_by_pruning": 35,
+    "repo": "Klemen1337/node-thermal-printer",
+    "roles_removed_instances": 0,
+    "single_change": -47,
+    "single_to_multi_accounts": 47,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 67,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 234,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 1,
+      "margin": 67,
+      "multi": 42,
+      "nonempty": 151,
+      "population": 151,
+      "single": 109,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 151,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 34,
+      "margin": -1,
+      "multi": 76,
+      "nonempty": 151,
+      "population": 151,
+      "single": 75,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 151,
+    "budget": 34,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/79_R.json",
+    "changed_accounts": 34,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 12,
+      "cheerleader -> merger+cheerleader": 2,
+      "commenter -> developer+commenter": 6,
+      "commenter -> merger+commenter": 1,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 10,
+      "reporter -> reporter+merger": 2
+    },
+    "distinct_receiving_accounts": 34,
+    "existing_attained_D": -151,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 109,
+    "existing_object_types": {
+      "COMMIT": 109
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 37,
+      "cheerleader -> merger+cheerleader": 7,
+      "commenter -> developer+commenter": 24,
+      "commenter -> merger+commenter": 3,
+      "developer -> developer+merger": 2,
+      "reporter -> developer+reporter": 32,
+      "reporter -> reporter+merger": 4
+    },
+    "existing_smallest_budget": 109,
+    "index": 79,
+    "internal_object_types": {
+      "COMMIT": 34
+    },
+    "lower_bound_ceil_D0_over_2": 34,
+    "missing_objects": 236,
+    "model": "R",
+    "multi_change": 34,
+    "new_direct_role_types": {
+      "developer": 28,
+      "merger": 6
+    },
+    "nonempty_denominator_change": 0,
+    "population": 151,
+    "removed_by_pruning": 75,
+    "repo": "fulls1z3/ngx-meta",
+    "roles_removed_instances": 0,
+    "single_change": -34,
+    "single_to_multi_accounts": 34,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 65,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 234,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 1,
+      "margin": 65,
+      "multi": 41,
+      "nonempty": 147,
+      "population": 148,
+      "single": 106,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 147,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 34,
+      "margin": -1,
+      "multi": 74,
+      "nonempty": 147,
+      "population": 148,
+      "single": 73,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 147,
+    "budget": 33,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/79_T.json",
+    "changed_accounts": 33,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 13,
+      "cheerleader -> merger+cheerleader": 2,
+      "commenter -> developer+commenter": 5,
+      "commenter -> merger+commenter": 1,
+      "reporter -> developer+reporter": 10,
+      "reporter -> reporter+merger": 2
+    },
+    "distinct_receiving_accounts": 33,
+    "existing_attained_D": -146,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 1,
+    "existing_distinct_receiving_accounts": 107,
+    "existing_object_types": {
+      "COMMIT": 107
+    },
+    "existing_role_transitions": {
+      "ZERO -> developer": 1,
+      "cheerleader -> developer+cheerleader": 37,
+      "cheerleader -> merger+cheerleader": 7,
+      "commenter -> developer+commenter": 22,
+      "commenter -> merger+commenter": 3,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 32,
+      "reporter -> reporter+merger": 4
+    },
+    "existing_smallest_budget": 107,
+    "index": 79,
+    "internal_object_types": {
+      "COMMIT": 33
+    },
+    "lower_bound_ceil_D0_over_2": 33,
+    "missing_objects": 236,
+    "model": "T",
+    "multi_change": 33,
+    "new_direct_role_types": {
+      "developer": 28,
+      "merger": 5
+    },
+    "nonempty_denominator_change": 0,
+    "population": 148,
+    "removed_by_pruning": 74,
+    "repo": "fulls1z3/ngx-meta",
+    "roles_removed_instances": 0,
+    "single_change": -33,
+    "single_to_multi_accounts": 33,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 66,
+    "all_missing_types": {
+      "COMMENT": 1,
+      "COMMIT": 234,
+      "ISSUE": 1
+    },
+    "anchor_counts": {
+      "cross": 1,
+      "margin": 66,
+      "multi": 41,
+      "nonempty": 148,
+      "population": 148,
+      "single": 107,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 148,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 34,
+      "margin": 0,
+      "multi": 74,
+      "nonempty": 148,
+      "population": 148,
+      "single": 74,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 148,
+    "budget": 33,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/79_P.json",
+    "changed_accounts": 33,
+    "changed_role_transitions": {
+      "cheerleader -> developer+cheerleader": 13,
+      "cheerleader -> merger+cheerleader": 2,
+      "commenter -> developer+commenter": 5,
+      "commenter -> merger+commenter": 1,
+      "reporter -> developer+reporter": 10,
+      "reporter -> reporter+merger": 2
+    },
+    "distinct_receiving_accounts": 33,
+    "existing_attained_D": -148,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 107,
+    "existing_object_types": {
+      "COMMIT": 107
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 37,
+      "cheerleader -> merger+cheerleader": 7,
+      "commenter -> developer+commenter": 22,
+      "commenter -> merger+commenter": 3,
+      "developer -> developer+merger": 1,
+      "reporter -> developer+reporter": 32,
+      "reporter -> reporter+merger": 4,
+      "reviewer -> developer+reviewer": 1
+    },
+    "existing_smallest_budget": 107,
+    "index": 79,
+    "internal_object_types": {
+      "COMMIT": 33
+    },
+    "lower_bound_ceil_D0_over_2": 33,
+    "missing_objects": 236,
+    "model": "P",
+    "multi_change": 33,
+    "new_direct_role_types": {
+      "developer": 28,
+      "merger": 5
+    },
+    "nonempty_denominator_change": 0,
+    "population": 148,
+    "removed_by_pruning": 74,
+    "repo": "fulls1z3/ngx-meta",
+    "roles_removed_instances": 0,
+    "single_change": -33,
+    "single_to_multi_accounts": 33,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 25,
+    "all_missing_types": {
+      "COMMIT": 17
+    },
+    "anchor_counts": {
+      "cross": 40,
+      "margin": 25,
+      "multi": 56,
+      "nonempty": 137,
+      "population": 137,
+      "single": 81,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 137,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 53,
+      "margin": -1,
+      "multi": 69,
+      "nonempty": 137,
+      "population": 137,
+      "single": 68,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 137,
+    "budget": 13,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/84_R.json",
+    "changed_accounts": 13,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 13
+    },
+    "distinct_receiving_accounts": 13,
+    "existing_attained_D": -9,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 17,
+    "existing_object_types": {
+      "COMMIT": 17
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 17
+    },
+    "existing_smallest_budget": 17,
+    "index": 84,
+    "internal_object_types": {
+      "COMMIT": 13
+    },
+    "lower_bound_ceil_D0_over_2": 13,
+    "missing_objects": 17,
+    "model": "R",
+    "multi_change": 13,
+    "new_direct_role_types": {
+      "developer": 13
+    },
+    "nonempty_denominator_change": 0,
+    "population": 137,
+    "removed_by_pruning": 4,
+    "repo": "squirrellyjs/squirrelly",
+    "roles_removed_instances": 0,
+    "single_change": -13,
+    "single_to_multi_accounts": 13,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 24,
+    "all_missing_types": {
+      "COMMIT": 17
+    },
+    "anchor_counts": {
+      "cross": 39,
+      "margin": 24,
+      "multi": 55,
+      "nonempty": 134,
+      "population": 134,
+      "single": 79,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 134,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 51,
+      "margin": 0,
+      "multi": 67,
+      "nonempty": 134,
+      "population": 134,
+      "single": 67,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 134,
+    "budget": 12,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/84_T.json",
+    "changed_accounts": 12,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 12
+    },
+    "distinct_receiving_accounts": 12,
+    "existing_attained_D": -10,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 17,
+    "existing_object_types": {
+      "COMMIT": 17
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 17
+    },
+    "existing_smallest_budget": 17,
+    "index": 84,
+    "internal_object_types": {
+      "COMMIT": 12
+    },
+    "lower_bound_ceil_D0_over_2": 12,
+    "missing_objects": 17,
+    "model": "T",
+    "multi_change": 12,
+    "new_direct_role_types": {
+      "developer": 12
+    },
+    "nonempty_denominator_change": 0,
+    "population": 134,
+    "removed_by_pruning": 5,
+    "repo": "squirrellyjs/squirrelly",
+    "roles_removed_instances": 0,
+    "single_change": -12,
+    "single_to_multi_accounts": 12,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 24,
+    "all_missing_types": {
+      "COMMIT": 17
+    },
+    "anchor_counts": {
+      "cross": 39,
+      "margin": 24,
+      "multi": 55,
+      "nonempty": 134,
+      "population": 134,
+      "single": 79,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 134,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 51,
+      "margin": 0,
+      "multi": 67,
+      "nonempty": 134,
+      "population": 134,
+      "single": 67,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 134,
+    "budget": 12,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/84_P.json",
+    "changed_accounts": 12,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 12
+    },
+    "distinct_receiving_accounts": 12,
+    "existing_attained_D": -10,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 17,
+    "existing_object_types": {
+      "COMMIT": 17
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 17
+    },
+    "existing_smallest_budget": 17,
+    "index": 84,
+    "internal_object_types": {
+      "COMMIT": 12
+    },
+    "lower_bound_ceil_D0_over_2": 12,
+    "missing_objects": 17,
+    "model": "P",
+    "multi_change": 12,
+    "new_direct_role_types": {
+      "developer": 12
+    },
+    "nonempty_denominator_change": 0,
+    "population": 134,
+    "removed_by_pruning": 5,
+    "repo": "squirrellyjs/squirrelly",
+    "roles_removed_instances": 0,
+    "single_change": -12,
+    "single_to_multi_accounts": 12,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 3,
+    "all_missing_types": {
+      "COMMIT": 2
+    },
+    "anchor_counts": {
+      "cross": 12,
+      "margin": 3,
+      "multi": 18,
+      "nonempty": 39,
+      "population": 39,
+      "single": 21,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 39,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 14,
+      "margin": -1,
+      "multi": 20,
+      "nonempty": 39,
+      "population": 39,
+      "single": 19,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 39,
+    "budget": 2,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/89_R.json",
+    "changed_accounts": 2,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 2
+    },
+    "distinct_receiving_accounts": 2,
+    "existing_attained_D": -1,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 2,
+    "existing_object_types": {
+      "COMMIT": 2
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 2
+    },
+    "existing_smallest_budget": 2,
+    "index": 89,
+    "internal_object_types": {
+      "COMMIT": 2
+    },
+    "lower_bound_ceil_D0_over_2": 2,
+    "missing_objects": 2,
+    "model": "R",
+    "multi_change": 2,
+    "new_direct_role_types": {
+      "developer": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 39,
+    "removed_by_pruning": 0,
+    "repo": "wasmerio/wasmer-js",
+    "roles_removed_instances": 0,
+    "single_change": -2,
+    "single_to_multi_accounts": 2,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 4,
+    "all_missing_types": {
+      "COMMIT": 2
+    },
+    "anchor_counts": {
+      "cross": 12,
+      "margin": 4,
+      "multi": 17,
+      "nonempty": 38,
+      "population": 38,
+      "single": 21,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 38,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 14,
+      "margin": 0,
+      "multi": 19,
+      "nonempty": 38,
+      "population": 38,
+      "single": 19,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 38,
+    "budget": 2,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/89_T.json",
+    "changed_accounts": 2,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 2
+    },
+    "distinct_receiving_accounts": 2,
+    "existing_attained_D": 0,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 2,
+    "existing_object_types": {
+      "COMMIT": 2
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 2
+    },
+    "existing_smallest_budget": 2,
+    "index": 89,
+    "internal_object_types": {
+      "COMMIT": 2
+    },
+    "lower_bound_ceil_D0_over_2": 2,
+    "missing_objects": 2,
+    "model": "T",
+    "multi_change": 2,
+    "new_direct_role_types": {
+      "developer": 2
+    },
+    "nonempty_denominator_change": 0,
+    "population": 38,
+    "removed_by_pruning": 0,
+    "repo": "wasmerio/wasmer-js",
+    "roles_removed_instances": 0,
+    "single_change": -2,
+    "single_to_multi_accounts": 2,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 2,
+    "all_missing_types": {
+      "COMMIT": 2
+    },
+    "anchor_counts": {
+      "cross": 13,
+      "margin": 2,
+      "multi": 18,
+      "nonempty": 38,
+      "population": 38,
+      "single": 20,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 38,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 14,
+      "margin": 0,
+      "multi": 19,
+      "nonempty": 38,
+      "population": 38,
+      "single": 19,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 38,
+    "budget": 1,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/89_P.json",
+    "changed_accounts": 1,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "distinct_receiving_accounts": 1,
+    "existing_attained_D": -2,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 2,
+    "existing_object_types": {
+      "COMMIT": 2
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 2
+    },
+    "existing_smallest_budget": 2,
+    "index": 89,
+    "internal_object_types": {
+      "COMMIT": 1
+    },
+    "lower_bound_ceil_D0_over_2": 1,
+    "missing_objects": 2,
+    "model": "P",
+    "multi_change": 1,
+    "new_direct_role_types": {
+      "developer": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 38,
+    "removed_by_pruning": 1,
+    "repo": "wasmerio/wasmer-js",
+    "roles_removed_instances": 0,
+    "single_change": -1,
+    "single_to_multi_accounts": 1,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 2,
+    "all_missing_types": {
+      "COMMIT": 7
+    },
+    "anchor_counts": {
+      "cross": 1,
+      "margin": 2,
+      "multi": 1,
+      "nonempty": 4,
+      "population": 4,
+      "single": 3,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 4,
+    "attained_D": 0,
+    "attained_counts": {
+      "cross": 2,
+      "margin": 0,
+      "multi": 2,
+      "nonempty": 4,
+      "population": 4,
+      "single": 2,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 4,
+    "budget": 1,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/97_R.json",
+    "changed_accounts": 1,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "distinct_receiving_accounts": 1,
+    "existing_attained_D": 0,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 1,
+    "existing_object_types": {
+      "COMMIT": 1
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "existing_smallest_budget": 1,
+    "index": 97,
+    "internal_object_types": {
+      "COMMIT": 1
+    },
+    "lower_bound_ceil_D0_over_2": 1,
+    "missing_objects": 7,
+    "model": "R",
+    "multi_change": 1,
+    "new_direct_role_types": {
+      "developer": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 4,
+    "removed_by_pruning": 0,
+    "repo": "kabirvirji/singlespotify",
+    "roles_removed_instances": 0,
+    "single_change": -1,
+    "single_to_multi_accounts": 1,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 1,
+    "all_missing_types": {
+      "COMMIT": 7
+    },
+    "anchor_counts": {
+      "cross": 1,
+      "margin": 1,
+      "multi": 1,
+      "nonempty": 3,
+      "population": 3,
+      "single": 2,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 3,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 2,
+      "margin": -1,
+      "multi": 2,
+      "nonempty": 3,
+      "population": 3,
+      "single": 1,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 3,
+    "budget": 1,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/97_T.json",
+    "changed_accounts": 1,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "distinct_receiving_accounts": 1,
+    "existing_attained_D": -1,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 1,
+    "existing_object_types": {
+      "COMMIT": 1
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "existing_smallest_budget": 1,
+    "index": 97,
+    "internal_object_types": {
+      "COMMIT": 1
+    },
+    "lower_bound_ceil_D0_over_2": 1,
+    "missing_objects": 7,
+    "model": "T",
+    "multi_change": 1,
+    "new_direct_role_types": {
+      "developer": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 3,
+    "removed_by_pruning": 0,
+    "repo": "kabirvirji/singlespotify",
+    "roles_removed_instances": 0,
+    "single_change": -1,
+    "single_to_multi_accounts": 1,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 1,
+    "all_missing_types": {
+      "COMMIT": 7
+    },
+    "anchor_counts": {
+      "cross": 1,
+      "margin": 1,
+      "multi": 1,
+      "nonempty": 3,
+      "population": 3,
+      "single": 2,
+      "zero_profile": 0
+    },
+    "anchor_nonempty_denominator": 3,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 2,
+      "margin": -1,
+      "multi": 2,
+      "nonempty": 3,
+      "population": 3,
+      "single": 1,
+      "zero_profile": 0
+    },
+    "attained_nonempty_denominator": 3,
+    "budget": 1,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/97_P.json",
+    "changed_accounts": 1,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "distinct_receiving_accounts": 1,
+    "existing_attained_D": -1,
+    "existing_budget_status": "certified_global_minimum",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 1,
+    "existing_object_types": {
+      "COMMIT": 1
+    },
+    "existing_role_transitions": {
+      "reporter -> developer+reporter": 1
+    },
+    "existing_smallest_budget": 1,
+    "index": 97,
+    "internal_object_types": {
+      "COMMIT": 1
+    },
+    "lower_bound_ceil_D0_over_2": 1,
+    "missing_objects": 7,
+    "model": "P",
+    "multi_change": 1,
+    "new_direct_role_types": {
+      "developer": 1
+    },
+    "nonempty_denominator_change": 0,
+    "population": 3,
+    "removed_by_pruning": 0,
+    "repo": "kabirvirji/singlespotify",
+    "roles_removed_instances": 0,
+    "single_change": -1,
+    "single_to_multi_accounts": 1,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 11,
+    "all_missing_types": {
+      "COMMIT": 29
+    },
+    "anchor_counts": {
+      "cross": 4,
+      "margin": 11,
+      "multi": 5,
+      "nonempty": 21,
+      "population": 22,
+      "single": 16,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 21,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 10,
+      "margin": -1,
+      "multi": 11,
+      "nonempty": 21,
+      "population": 22,
+      "single": 10,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 21,
+    "budget": 6,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/98_R.json",
+    "changed_accounts": 6,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 6
+    },
+    "distinct_receiving_accounts": 6,
+    "existing_attained_D": -7,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 10,
+    "existing_object_types": {
+      "COMMIT": 10
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 2,
+      "reporter -> developer+reporter": 7,
+      "reporter+cheerleader -> developer+reporter+cheerleader": 1
+    },
+    "existing_smallest_budget": 10,
+    "index": 98,
+    "internal_object_types": {
+      "COMMIT": 6
+    },
+    "lower_bound_ceil_D0_over_2": 6,
+    "missing_objects": 29,
+    "model": "R",
+    "multi_change": 6,
+    "new_direct_role_types": {
+      "developer": 6
+    },
+    "nonempty_denominator_change": 0,
+    "population": 22,
+    "removed_by_pruning": 4,
+    "repo": "darlanrod/input-range-scss",
+    "roles_removed_instances": 0,
+    "single_change": -6,
+    "single_to_multi_accounts": 6,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 11,
+    "all_missing_types": {
+      "COMMIT": 29
+    },
+    "anchor_counts": {
+      "cross": 4,
+      "margin": 11,
+      "multi": 5,
+      "nonempty": 21,
+      "population": 22,
+      "single": 16,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 21,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 10,
+      "margin": -1,
+      "multi": 11,
+      "nonempty": 21,
+      "population": 22,
+      "single": 10,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 21,
+    "budget": 6,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/98_T.json",
+    "changed_accounts": 6,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 6
+    },
+    "distinct_receiving_accounts": 6,
+    "existing_attained_D": -7,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 10,
+    "existing_object_types": {
+      "COMMIT": 10
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 2,
+      "reporter -> developer+reporter": 7,
+      "reporter+cheerleader -> developer+reporter+cheerleader": 1
+    },
+    "existing_smallest_budget": 10,
+    "index": 98,
+    "internal_object_types": {
+      "COMMIT": 6
+    },
+    "lower_bound_ceil_D0_over_2": 6,
+    "missing_objects": 29,
+    "model": "T",
+    "multi_change": 6,
+    "new_direct_role_types": {
+      "developer": 6
+    },
+    "nonempty_denominator_change": 0,
+    "population": 22,
+    "removed_by_pruning": 4,
+    "repo": "darlanrod/input-range-scss",
+    "roles_removed_instances": 0,
+    "single_change": -6,
+    "single_to_multi_accounts": 6,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  },
+  {
+    "D0": 11,
+    "all_missing_types": {
+      "COMMIT": 29
+    },
+    "anchor_counts": {
+      "cross": 4,
+      "margin": 11,
+      "multi": 5,
+      "nonempty": 21,
+      "population": 22,
+      "single": 16,
+      "zero_profile": 1
+    },
+    "anchor_nonempty_denominator": 21,
+    "attained_D": -1,
+    "attained_counts": {
+      "cross": 10,
+      "margin": -1,
+      "multi": 11,
+      "nonempty": 21,
+      "population": 22,
+      "single": 10,
+      "zero_profile": 1
+    },
+    "attained_nonempty_denominator": 21,
+    "budget": 6,
+    "budget_status": "certified_global_minimum",
+    "certificate_file": "witnesses/98_P.json",
+    "changed_accounts": 6,
+    "changed_role_transitions": {
+      "reporter -> developer+reporter": 6
+    },
+    "distinct_receiving_accounts": 6,
+    "existing_attained_D": -7,
+    "existing_budget_status": "attained_upper_bound_only",
+    "existing_denominator_change": 0,
+    "existing_distinct_receiving_accounts": 10,
+    "existing_object_types": {
+      "COMMIT": 10
+    },
+    "existing_role_transitions": {
+      "cheerleader -> developer+cheerleader": 2,
+      "reporter -> developer+reporter": 7,
+      "reporter+cheerleader -> developer+reporter+cheerleader": 1
+    },
+    "existing_smallest_budget": 10,
+    "index": 98,
+    "internal_object_types": {
+      "COMMIT": 6
+    },
+    "lower_bound_ceil_D0_over_2": 6,
+    "missing_objects": 29,
+    "model": "P",
+    "multi_change": 6,
+    "new_direct_role_types": {
+      "developer": 6
+    },
+    "nonempty_denominator_change": 0,
+    "population": 22,
+    "removed_by_pruning": 4,
+    "repo": "darlanrod/input-range-scss",
+    "roles_removed_instances": 0,
+    "single_change": -6,
+    "single_to_multi_accounts": 6,
+    "zero_to_multi_accounts": 0,
+    "zero_to_single_accounts": 0
+  }
+]

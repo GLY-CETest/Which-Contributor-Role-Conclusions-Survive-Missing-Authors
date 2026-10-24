@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "graphs": 100,
+  "missing_native_objects": 3037,
+  "missing_occurrences": 3037,
+  "repeated_missing_native_objects": {},
+  "missing_also_known_other_graph": {},
+  "missing_with_any_crossgraph_occurrence": {},
+  "source_sha256": "eab02fc3e72b766fe315ef0ea0a19fa08a341f2947bbe1a5c4eb130e53f78ff7",
+  "scope": "Fixed completion domain: known authors fixed, per-object author chosen from its graph population or external. No cross-object real-person/history constraint. Distinct missing native addresses permit product of per-project completions; account overlap does not equate object authors."
+}

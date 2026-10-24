@@ -1,0 +1,51 @@
+{
+  "status": "all raw hash, edge regeneration, bundle family, branch coverage, matching-cover, domain and full-role replay checks passed",
+  "graph_model_rows": 200,
+  "verified_branches": 237,
+  "models": {
+    "T": {
+      "all_branch_account_profiles_replayed": 200707,
+      "all_branch_missing_assignments_checked": 19539,
+      "anchor_difference": -1693,
+      "envelope_upper": -171,
+      "no_issue_upper": -250,
+      "typed_upper": -286,
+      "best_gain": 1367,
+      "exact_endpoint_claim": -326,
+      "typed_slack": 40,
+      "singleton_candidate_edges": 418759,
+      "multi_object_columns": 37,
+      "m": 3037,
+      "branch_count": 137,
+      "singleton_witness_evaluations": 3163234,
+      "selected_account_profiles": 28324,
+      "attained_REP_only": 3690,
+      "attained_COM_only": 3364,
+      "selected_internal_assignments": 1367,
+      "selected_external_assignments": 1670
+    },
+    "P": {
+      "all_branch_account_profiles_replayed": 28324,
+      "all_branch_missing_assignments_checked": 3037,
+      "anchor_difference": -1689,
+      "envelope_upper": -179,
+      "no_issue_upper": -253,
+      "typed_upper": -286,
+      "best_gain": 1394,
+      "exact_endpoint_claim": -295,
+      "typed_slack": 9,
+      "singleton_candidate_edges": 418863,
+      "multi_object_columns": 0,
+      "m": 3037,
+      "branch_count": 100,
+      "singleton_witness_evaluations": 3163234,
+      "selected_account_profiles": 28324,
+      "attained_REP_only": 3625,
+      "attained_COM_only": 3330,
+      "selected_internal_assignments": 1394,
+      "selected_external_assignments": 1643
+    }
+  },
+  "checker_sha256": "8eb8bdd10bcb0510e9feeac32e0e1bdd6e8bc53d2d2d2553a4fec1c6a350b126",
+  "independence_scope": "Separate raw parser and role evaluator; no import of construction or census code."
+}

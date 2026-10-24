@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 9,
+      "margin": 6,
+      "multi": 14,
+      "nonempty": 34,
+      "population": 35,
+      "single": 20,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 9,
+      "margin": 6,
+      "multi": 14,
+      "nonempty": 34,
+      "population": 35,
+      "single": 20,
+      "zero_profile": 1
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "prose_pull_review",
+  "repo": "sindresorhus/terminal-image"
+}

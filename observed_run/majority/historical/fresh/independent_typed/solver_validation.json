@@ -1,0 +1,7 @@
+{
+  "test": "2-SAT versus exhaustive truth tables",
+  "seed": 1234,
+  "trials": 10000,
+  "max_variables": 6,
+  "failures": 0
+}

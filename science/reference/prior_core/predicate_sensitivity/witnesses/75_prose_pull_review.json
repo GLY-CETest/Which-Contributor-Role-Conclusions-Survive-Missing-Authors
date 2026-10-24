@@ -1,0 +1,32 @@
+{
+  "maximum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 2,
+      "margin": 15,
+      "multi": 6,
+      "nonempty": 27,
+      "population": 27,
+      "single": 21,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "minimum_margin_existing_witness": {
+    "assignments": {},
+    "counts": {
+      "cross": 2,
+      "margin": 15,
+      "multi": 6,
+      "nonempty": 27,
+      "population": 27,
+      "single": 21,
+      "zero_profile": 0
+    },
+    "mapped_bot_assignments": 0,
+    "source": "all_external"
+  },
+  "model": "prose_pull_review",
+  "repo": "nobrainr/typescript-webpack-starter"
+}

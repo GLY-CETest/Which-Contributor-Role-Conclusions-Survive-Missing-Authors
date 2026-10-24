@@ -1,0 +1,23 @@
+{
+  "graphs": 100,
+  "missing_graphs": 56,
+  "pooled": {
+    "U": 28368,
+    "N0": 27781,
+    "Q0": 24334,
+    "m": 3037,
+    "coarse_lower": 22535,
+    "coarse_upper": 25839,
+    "role_lower": 22838,
+    "attained_lower": 22838,
+    "attained_upper": 24459,
+    "role_upper": 24459
+  },
+  "sharp_lower": 100,
+  "sharp_upper": 100,
+  "coarse_positive": 89,
+  "role_positive": 89,
+  "zero_attained": 11,
+  "anchor_zero": 1,
+  "unresolved_lower": []
+}

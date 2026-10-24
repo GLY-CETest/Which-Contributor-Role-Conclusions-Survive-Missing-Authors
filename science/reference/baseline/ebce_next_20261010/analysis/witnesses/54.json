@@ -1,0 +1,16 @@
+{
+  "project": "sindresorhus/crypto-hash",
+  "source_sha256": "ef218027f209be339245f4fde8c79f6333deff23a6d722cba4d899da56f8c592",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 8,
+    "N": 16,
+    "U": 16
+  },
+  "maximum_stats": {
+    "Q": 8,
+    "N": 16,
+    "U": 16
+  }
+}

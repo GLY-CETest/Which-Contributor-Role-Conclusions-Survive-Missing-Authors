@@ -1,0 +1,702 @@
+{
+  "method": "exact_grouped_direct_role_integer_allocation",
+  "pooled_objects_by_role": {
+    "developer": 1
+  },
+  "integer_variables": 20,
+  "integer_constraints": 14,
+  "endpoints": {
+    "nonempty": {
+      "range": [
+        87,
+        88
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 531
+        },
+        "endpoint_values": {
+          "nonempty": 88,
+          "single": 74,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 60,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 531,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 87.0,
+          "objective": 87.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -88.0,
+          "objective": -88.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "single": {
+      "range": [
+        72,
+        74
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": 559
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 72,
+          "multi": 15,
+          "coding_and_noncoding": 9,
+          "single_minus_multi": 57,
+          "retained_multi": 14,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 559,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 531
+        },
+        "endpoint_values": {
+          "nonempty": 88,
+          "single": 74,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 60,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 531,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 72.0,
+          "objective": 72.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -74.0,
+          "objective": -74.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "multi": {
+      "range": [
+        14,
+        15
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 559
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 72,
+          "multi": 15,
+          "coding_and_noncoding": 9,
+          "single_minus_multi": 57,
+          "retained_multi": 14,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 559,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 14.0,
+          "objective": 14.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -15.0,
+          "objective": -15.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "coding_and_noncoding": {
+      "range": [
+        8,
+        9
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 559
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 72,
+          "multi": 15,
+          "coding_and_noncoding": 9,
+          "single_minus_multi": 57,
+          "retained_multi": 14,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 559,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 8.0,
+          "objective": 8.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -9.0,
+          "objective": -9.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "single_minus_multi": {
+      "range": [
+        57,
+        60
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": 559
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 72,
+          "multi": 15,
+          "coding_and_noncoding": 9,
+          "single_minus_multi": 57,
+          "retained_multi": 14,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 559,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 531
+        },
+        "endpoint_values": {
+          "nonempty": 88,
+          "single": 74,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 60,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 531,
+            "before": [],
+            "after": [
+              "developer"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 57.0,
+          "objective": 57.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -60.0,
+          "objective": -60.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "retained_multi": {
+      "range": [
+        14,
+        14
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 14.0,
+          "objective": 14.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -14.0,
+          "objective": -14.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "new_multi": {
+      "range": [
+        0,
+        1
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 559
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 72,
+          "multi": 15,
+          "coding_and_noncoding": 9,
+          "single_minus_multi": 57,
+          "retained_multi": 14,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 559,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 0.0,
+          "objective": 0.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -1.0,
+          "objective": -1.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "retained_coding_and_noncoding": {
+      "range": [
+        8,
+        8
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 8.0,
+          "objective": 8.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -8.0,
+          "objective": -8.0,
+          "mip_node_count": 0
+        }
+      ]
+    },
+    "new_coding_and_noncoding": {
+      "range": [
+        0,
+        1
+      ],
+      "exact": true,
+      "minimum_certificate": {
+        "assignments": {
+          "368": -1
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 73,
+          "multi": 14,
+          "coding_and_noncoding": 8,
+          "single_minus_multi": 59,
+          "retained_multi": 14,
+          "new_multi": 0,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 0
+        },
+        "changed_accounts": [],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "maximum_certificate": {
+        "assignments": {
+          "368": 559
+        },
+        "endpoint_values": {
+          "nonempty": 87,
+          "single": 72,
+          "multi": 15,
+          "coding_and_noncoding": 9,
+          "single_minus_multi": 57,
+          "retained_multi": 14,
+          "new_multi": 1,
+          "retained_coding_and_noncoding": 8,
+          "new_coding_and_noncoding": 1
+        },
+        "changed_accounts": [
+          {
+            "actor_index": 559,
+            "before": [
+              "reporter"
+            ],
+            "after": [
+              "developer",
+              "reporter"
+            ]
+          }
+        ],
+        "full_graph_replay_matches_actor_evaluator": true
+      },
+      "solver_runs": [
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": 0.0,
+          "objective": 0.0,
+          "mip_node_count": 0
+        },
+        {
+          "status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "mip_gap": 0.0,
+          "mip_dual_bound": -1.0,
+          "objective": -1.0,
+          "mip_node_count": 0
+        }
+      ]
+    }
+  },
+  "repo": "wcoder/highlightjs-line-numbers.js",
+  "source_inventory": {
+    "source_path": "inputs/graphs/88__wcoder__highlightjs-line-numbers.js__graph.json",
+    "source_sha256": "2abc99e944df5740cd5618587d398f8a3ce84fc8d6ba394ef14ab64e79669aa4",
+    "users": 88,
+    "baseline_counts": {
+      "nonempty": 87,
+      "single": 73,
+      "multi": 14,
+      "coding_and_noncoding": 8
+    },
+    "missing_author_nodes": 1,
+    "missing_types": {
+      "COMMIT": 1
+    },
+    "missing_comparison_objects": 0,
+    "comparison_types": {},
+    "dangling_only_authorship_nodes": 0,
+    "missing_comments_without_qualifying_parent": 0,
+    "missing_comment_unknown_parent_links": 0
+  },
+  "baseline": {
+    "nonempty": 87,
+    "single": 73,
+    "multi": 14,
+    "coding_and_noncoding": 8,
+    "single_minus_multi": 59,
+    "retained_multi": 14,
+    "new_multi": 0,
+    "retained_coding_and_noncoding": 8,
+    "new_coding_and_noncoding": 0
+  },
+  "baseline_role_quantity_checks": 12,
+  "baseline_group_histogram_exact": true,
+  "quotient": {
+    "distinguished_accounts": 0,
+    "generic_role_mask_classes": 13,
+    "retained_representative_accounts": 13,
+    "original_accounts": 88,
+    "missing_objects": 1
+  },
+  "quotient_assignments": "14",
+  "elapsed_seconds": 0.0379,
+  "majority_classification": {
+    "status": "single_majority_in_every_completion",
+    "sound_margin_range": [
+      57,
+      60
+    ],
+    "range_exact": true,
+    "attained_margin_min": 57,
+    "attained_margin_max": 60
+  }
+}

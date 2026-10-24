@@ -1,0 +1,219 @@
+{
+  "deterministically_pruned": {
+    "assignments": {
+      "131": 183,
+      "137": -1,
+      "152": -1,
+      "154": -1,
+      "157": -1,
+      "160": -1,
+      "169": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 183,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          131
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0ODQxNDg0MzU6NzAyZTA4Yzg3OTM3NThkYjhhZGFiZDdjYWZmZTUyMzJkYjMyZTgxZQ=="
+        ],
+        "object_index": 131,
+        "object_type": "COMMIT",
+        "recipient_index": 183
+      }
+    ],
+    "receiving_accounts": [
+      183
+    ],
+    "summary": {
+      "D0": 1,
+      "anchor_counts": {
+        "cross": 1,
+        "margin": 1,
+        "multi": 1,
+        "nonempty": 3,
+        "population": 3,
+        "single": 2,
+        "zero_profile": 0
+      },
+      "anchor_nonempty_denominator": 3,
+      "attained_D": -1,
+      "attained_counts": {
+        "cross": 2,
+        "margin": -1,
+        "multi": 2,
+        "nonempty": 3,
+        "population": 3,
+        "single": 1,
+        "zero_profile": 0
+      },
+      "attained_nonempty_denominator": 3,
+      "budget": 1,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 1,
+      "changed_role_transitions": {
+        "reporter -> developer+reporter": 1
+      },
+      "distinct_receiving_accounts": 1,
+      "internal_object_types": {
+        "COMMIT": 1
+      },
+      "lower_bound_ceil_D0_over_2": 1,
+      "multi_change": 1,
+      "new_direct_role_types": {
+        "developer": 1
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -1,
+      "single_to_multi_accounts": 1,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "existing_certificate_pool_sources": 20,
+  "existing_certificate_unique_assignments": 2,
+  "existing_smallest_budget": {
+    "assignments": {
+      "131": 183,
+      "137": -1,
+      "152": -1,
+      "154": -1,
+      "157": -1,
+      "160": -1,
+      "169": -1
+    },
+    "changed_account_details": [
+      {
+        "actor_index": 183,
+        "actor_type": "USER",
+        "added": [
+          "developer"
+        ],
+        "after": [
+          "developer",
+          "reporter"
+        ],
+        "before": [
+          "reporter"
+        ],
+        "received_objects": [
+          131
+        ],
+        "removed": []
+      }
+    ],
+    "full_graph_replay_verified": true,
+    "internal_object_details": [
+      {
+        "comparison_object": false,
+        "direct_role": "developer",
+        "object_address": [
+          "sourcecred",
+          "github",
+          "COMMIT",
+          "MDY6Q29tbWl0ODQxNDg0MzU6NzAyZTA4Yzg3OTM3NThkYjhhZGFiZDdjYWZmZTUyMzJkYjMyZTgxZQ=="
+        ],
+        "object_index": 131,
+        "object_type": "COMMIT",
+        "recipient_index": 183
+      }
+    ],
+    "receiving_accounts": [
+      183
+    ],
+    "source_paths": [
+      "coherent_completions/results/project_97.json/endpoints/coding_and_noncoding/maximum_certificate",
+      "coherent_completions/results/project_97.json/endpoints/multi/maximum_certificate",
+      "coherent_completions/results/project_97.json/endpoints/new_coding_and_noncoding/maximum_certificate",
+      "coherent_completions/results/project_97.json/endpoints/new_multi/maximum_certificate",
+      "coherent_completions/results/project_97.json/endpoints/single/minimum_certificate",
+      "coherent_completions/results/project_97.json/endpoints/single_minus_multi/minimum_certificate",
+      "predicate_sensitivity/witnesses/97_prose_pull_review.json/minimum_margin_existing_witness"
+    ],
+    "summary": {
+      "D0": 1,
+      "anchor_counts": {
+        "cross": 1,
+        "margin": 1,
+        "multi": 1,
+        "nonempty": 3,
+        "population": 3,
+        "single": 2,
+        "zero_profile": 0
+      },
+      "anchor_nonempty_denominator": 3,
+      "attained_D": -1,
+      "attained_counts": {
+        "cross": 2,
+        "margin": -1,
+        "multi": 2,
+        "nonempty": 3,
+        "population": 3,
+        "single": 1,
+        "zero_profile": 0
+      },
+      "attained_nonempty_denominator": 3,
+      "budget": 1,
+      "budget_status": "certified_global_minimum",
+      "changed_accounts": 1,
+      "changed_role_transitions": {
+        "reporter -> developer+reporter": 1
+      },
+      "distinct_receiving_accounts": 1,
+      "internal_object_types": {
+        "COMMIT": 1
+      },
+      "lower_bound_ceil_D0_over_2": 1,
+      "multi_change": 1,
+      "new_direct_role_types": {
+        "developer": 1
+      },
+      "nonempty_denominator_change": 0,
+      "roles_removed_instances": 0,
+      "single_change": -1,
+      "single_to_multi_accounts": 1,
+      "zero_to_multi_accounts": 0,
+      "zero_to_single_accounts": 0
+    }
+  },
+  "index": 97,
+  "interpretation": "Conditional admissible assignments, not recovered authors or observed errors.",
+  "model": "P",
+  "pruning_log": [
+    {
+      "accepted_removal": false,
+      "object_index": 131,
+      "pass": 1,
+      "previous_recipient": 183,
+      "trial_margin": 1
+    }
+  ],
+  "pruning_passes": 1,
+  "repo": "kabirvirji/singlespotify",
+  "source_graph": "public_graphs_pinned/graphs/97__kabirvirji__singlespotify__graph.json",
+  "source_graph_sha256": "2cda3a7e51c055c123a119db82ea8b93f3d134f5b84c655799940a85994f5167"
+}

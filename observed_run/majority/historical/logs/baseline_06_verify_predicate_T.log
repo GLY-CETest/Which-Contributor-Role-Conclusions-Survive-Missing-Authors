@@ -1,0 +1,35 @@
+{
+  "model": "T",
+  "graphs": 100,
+  "population": 28324,
+  "independent_set_valued_anchors_and_envelopes_match": true,
+  "pair_bounds_verified": 620,
+  "configuration_count_bounds_verified": 63,
+  "count_only_bounds_verified": 186,
+  "top3_membership_certified": true,
+  "CHE_first_certified": true,
+  "REP_above_COM_certified": true,
+  "REP_above_COM_lower_margin": 171,
+  "weakest_top3_outsider_separation": 138,
+  "count_only_uncertified_outsider_pairs": 8,
+  "full_assignments_replayed": 900,
+  "source_order_statuses_verified": {
+    "strict_order_certified": 3,
+    "reversal_attained": 3,
+    "unresolved": 2,
+    "source_order_absent_at_alternative_anchor": 1
+  },
+  "tiny_exhaustive_assignments": 27000,
+  "known_BOT_otherness_and_USER_only_fixture": true,
+  "real_known_BOT_reaction_relations": 1,
+  "DEV_REP_CHE_reversal": {
+    "A": 34,
+    "B": 1,
+    "A0": 1135,
+    "B0": 794,
+    "attained_A": 650,
+    "attained_B": 1029,
+    "budget": 720,
+    "reporting_status": "reversal_attained"
+  }
+}

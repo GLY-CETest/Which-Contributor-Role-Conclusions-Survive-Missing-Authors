@@ -1,0 +1,177 @@
+{
+  "all_minima_attain_universal_lower_bound": true,
+  "all_minimum_witnesses_preserve_nonempty_denominator_and_existing_roles": true,
+  "base_minimum_certificates": 35,
+  "base_partition_counts": {
+    "P": {
+      "both_attained": 12,
+      "robust_majority": 70,
+      "robust_nonmajority": 15,
+      "unknown": 3
+    },
+    "R": {
+      "both_attained": 13,
+      "robust_majority": 70,
+      "robust_nonmajority": 16,
+      "unknown": 1
+    },
+    "T": {
+      "both_attained": 10,
+      "robust_majority": 70,
+      "robust_nonmajority": 15,
+      "unknown": 5
+    }
+  },
+  "checks": {
+    "69 simple majority IDs": 3,
+    "R anchor frozen counts": 400,
+    "TP anchor frozen counts": 200,
+    "TP floor frozen counts": 200,
+    "TP frozen sound bounds": 200,
+    "addendum all summary statistics": 84,
+    "addendum every incremental replay": 4,
+    "addendum exact predetermined construction": 4,
+    "addendum graph hash": 4,
+    "addendum old status actually unknown": 4,
+    "addendum retains old unknown": 4,
+    "addendum screen capacity": 4,
+    "addendum success meaning": 4,
+    "airtap only new role-bound majority": 3,
+    "all 300 unique row identities": 1,
+    "all certificate pool data": 300,
+    "all input bytes unchanged after verification": 460,
+    "all project feature fields": 300,
+    "all updated partition IDs": 1,
+    "anchor support inclusion": 300,
+    "assignment full account domain": 3726,
+    "assignment total missing domain": 3726,
+    "base witness graph hash": 35,
+    "budget reduction": 35,
+    "budget row replay fields": 735,
+    "certificate support inclusion": 552,
+    "comparison census": 100,
+    "coverage summary": 1,
+    "every deterministic pruning decision": 35,
+    "exact 35 base minimum certificates": 1,
+    "exact all-category coverage IDs and names": 1,
+    "exact four addendum certificates": 1,
+    "exact four additions selected": 1,
+    "exact graph count": 1,
+    "exhausted lattice lower formula": 729,
+    "exhausted lattice upper formula": 729,
+    "existing source pointers": 35,
+    "frozen attained extrema": 300,
+    "frozen status independently justified": 300,
+    "graph matches frozen R hash": 100,
+    "graph matches frozen TP hash": 100,
+    "independent_full_graph_replays": 3726,
+    "known BOT author witnesses otherness": 61,
+    "known authors unchanged in every replay": 100,
+    "minimum attained universal lower bound": 39,
+    "minimum certificate flips including tie": 39,
+    "minimum denominator unchanged": 39,
+    "minimum distinct recipients": 39,
+    "minimum every insertion denominator": 837,
+    "minimum every insertion minus two": 837,
+    "minimum every insertion role preservation": 837,
+    "minimum every recipient changes": 39,
+    "minimum exact margin decline": 39,
+    "minimum new role absent before": 39,
+    "minimum no role removed": 39,
+    "minimum safe direct objects": 39,
+    "minimum singleton gains one role": 39,
+    "missing census R": 100,
+    "missing census TP": 100,
+    "missing type census": 100,
+    "original ablation row": 100,
+    "original route exact increment airtap only": 1,
+    "original route no aggregate majority increment": 1,
+    "original route simple majority count": 1,
+    "pool recipient locality": 552,
+    "pool sound bounds": 552,
+    "prior recipients valid R domain": 1956,
+    "pruned exact assignment": 35,
+    "pruning passes": 35,
+    "recipient locality": 74,
+    "scientific input byte size": 459,
+    "scientific input hash": 459,
+    "screen covers every frozen unknown": 1,
+    "smallest existing pool witness tie break": 35,
+    "stored certificate all objects": 74,
+    "stored certificate all role transitions": 74,
+    "stored certificate all statistics": 74,
+    "stored certificate recipients": 74,
+    "topology authors": 100,
+    "topology comment parents": 100,
+    "topology dangling author": 100,
+    "universal two per recipient": 74,
+    "updated common sensitive IDs": 1,
+    "updated partition counts": 1,
+    "zero recipient locality": 105,
+    "zero recipient population retained": 105,
+    "zero recipient support inclusion": 105
+  },
+  "elapsed_seconds": 14.819,
+  "input_files_bound_and_unchanged": 460,
+  "input_manifests_verified": {
+    "SCIENTIFIC_INPUT_MANIFEST.json": 459
+  },
+  "known_bot_otherness_examples": 61,
+  "limitations": [
+    "Conditional admissible completions, not recovered authors or error rates.",
+    "Minimum target is D<=0 including ties; not a claim about the D<0 minimum.",
+    "Recorded original exact endpoint ranges are provenance-bound; no original optimizer is rerun.",
+    "All current majority classifications independently follow sound role bounds or explicit witnesses; unknown labels mean no classification by these certificates."
+  ],
+  "model_project_rows": 300,
+  "new_separate_minimum_certificates": 4,
+  "original_R_robust_majority_route": [
+    69,
+    0,
+    1
+  ],
+  "retrospective_robust_majority_route": [
+    69,
+    1,
+    0
+  ],
+  "scientific_manifest_files_verified": 459,
+  "scope": "Independent set-valued raw-graph evaluator; no analysis evaluator import; no optimizer or new data",
+  "source_projects": 100,
+  "status": "passed",
+  "updated_partition_counts": {
+    "P": {
+      "both_attained": 14,
+      "robust_majority": 70,
+      "robust_nonmajority": 15,
+      "unknown": 1
+    },
+    "R": {
+      "both_attained": 13,
+      "robust_majority": 70,
+      "robust_nonmajority": 16,
+      "unknown": 1
+    },
+    "T": {
+      "both_attained": 12,
+      "robust_majority": 70,
+      "robust_nonmajority": 15,
+      "unknown": 3
+    }
+  },
+  "updated_unknown_ids": {
+    "P": [
+      73
+    ],
+    "R": [
+      73
+    ],
+    "T": [
+      29,
+      66,
+      73
+    ]
+  },
+  "verifier_sha256": "a4f86e1f400d05093017240c4068f9885f5a74bb9e3ac293d528ccc7e0e28f7b",
+  "zero_profile_recipient_domain_probes": 105
+}

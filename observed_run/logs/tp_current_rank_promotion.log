@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "raw_graph_evaluation_performed": false,
+  "only_updated_bound_pair": [
+    5,
+    63
+  ],
+  "only_status_change": {
+    "model": "T",
+    "pair": [
+      5,
+      63
+    ],
+    "from": "unresolved",
+    "to": "strict_order_certified"
+  },
+  "P_remains_UNKNOWN": true,
+  "P_positive_upper_is_not_reversal": true,
+  "other_eight_rows_per_model_unchanged": true,
+  "all_legacy_rows_and_existing_witnesses_preserved": true,
+  "R_summary_unchanged_sha256": "ab1d68692c9a36b4b8128a97aee7bf6e7faf88913b08558caa5eed35ad48bfc3",
+  "baseline_sources": {
+    "T": {
+      "reference": {
+        "root": "package",
+        "path": "science/reference/baseline/ebce_next_20261010/ranking_sensitivity/T/source_order_reporting.json",
+        "sha256": "e4fe9134d470947fe09e8d597f57e9113e55136c267f5a97af2a5de92c7a5a58",
+        "selector": "all rows"
+      },
+      "complete_assignments": {
+        "root": "package",
+        "path": "science/reference/baseline/ebce_next_20261010/ranking_sensitivity/T/top10_order_witnesses.json",
+        "sha256": "5d6bb193446f8509d35051a436ba1210d248df8668bc6f0094cd124165b958d2",
+        "selector": "all witnesses"
+      },
+      "fresh_verification": {
+        "root": "run",
+        "path": "majority/historical/fresh/baseline_TP/T_VERIFICATION.json",
+        "sha256": "27771a07992bc1ad6e0fc708c3e0975f324014b020f31bf0e3beee6b3b06597f",
+        "selector": "adjacent_results"
+      }
+    },
+    "P": {
+      "reference": {
+        "root": "package",
+        "path": "science/reference/baseline/ebce_next_20261010/ranking_sensitivity/P/source_order_reporting.json",
+        "sha256": "19654b97755d4ccad224c3a14d87586089b5c76011409a2c84016c489871d4fc",
+        "selector": "all rows"
+      },
+      "complete_assignments": {
+        "root": "package",
+        "path": "science/reference/baseline/ebce_next_20261010/ranking_sensitivity/P/top10_order_witnesses.json",
+        "sha256": "b68e00527db213f8fb76ea76c4a050ddde7729d0e32f1dee53ab5283865d168e",
+        "selector": "all witnesses"
+      },
+      "fresh_verification": {
+        "root": "run",
+        "path": "majority/historical/fresh/baseline_TP/P_VERIFICATION.json",
+        "sha256": "c71587623b411dc11349267826c9c9e346a8ae8997a7c859856cb02f193f9bc4",
+        "selector": "adjacent_results"
+      }
+    }
+  },
+  "resource_summary_sha256": "47392b6a138b300d593c67528cbf76c96e4b7a4ed49840b35b0d96063bae98c2",
+  "resource_certificate_sha256": "768fb73b90708c9875272c8e09a7c9d19c4e91c40e44b24c644ec6348e204459",
+  "independent_verification_sha256": "6bd3745c940438e6bf4a55ca5f9e21dc0dd1b4c46c9c37953bdc2eeed78e1eb7",
+  "producer_sha256": "86c7e617555ebcce6b4c9c685aea4cec631a1f564d92a2f5b4c132aac631546e",
+  "verifier_sha256": "d95835058f72d415720199ae2a30b6213f0524aafead0999cc5eacaa752d7fd3",
+  "promotion_source_sha256": "19504e65b77b232067d9f607ad4080757175bb8914ab99a9aa6eea5b965696ab",
+  "summary_hashes": {
+    "PRE_RESOURCE_T_ADJACENT_NINE.json": "b9c502ac2356257d48a89cbcbeaa368657e4b831171d21a74b99288d502e9cbf",
+    "CURRENT_T_ADJACENT_NINE.json": "d053906caf5fee7bc7e46580395f55d15ef99173836fc94a4fdfbfe926ee91bb",
+    "PRE_RESOURCE_P_ADJACENT_NINE.json": "dc830434a39dde1f14394ef5cc77d4c463610fe00c7da115c112b39bab0cc583",
+    "CURRENT_P_ADJACENT_NINE.json": "b29b73efc768115379d9afcade156e3ddbb6703bc2e58dedc2f03a77f80af861"
+  },
+  "status_counts": {
+    "T": {
+      "strict_order_certified": 4,
+      "reversal_attained": 3,
+      "unresolved": 1,
+      "source_order_absent_at_alternative_anchor": 1
+    },
+    "P": {
+      "strict_order_certified": 3,
+      "reversal_attained": 2,
+      "unresolved": 2,
+      "source_order_absent_at_alternative_anchor": 2
+    }
+  },
+  "sharpness_claimed": false,
+  "minimum_ranking_budget_claimed": false
+}

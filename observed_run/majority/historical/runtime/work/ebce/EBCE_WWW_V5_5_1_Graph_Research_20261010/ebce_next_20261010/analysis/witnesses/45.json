@@ -1,0 +1,16 @@
+{
+  "project": "waud/waud",
+  "source_sha256": "1d11739afc42369a837282d701900ba80f3f6f64a90b5b85caccf047af029e7c",
+  "minimum_candidate": {},
+  "maximum_candidate": {},
+  "minimum_stats": {
+    "Q": 22,
+    "N": 26,
+    "U": 26
+  },
+  "maximum_stats": {
+    "Q": 22,
+    "N": 26,
+    "U": 26
+  }
+}
