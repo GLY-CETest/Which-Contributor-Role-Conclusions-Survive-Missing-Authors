@@ -21,4 +21,4 @@ See LICENSES.md for the scope of the bundled notices.
 
 The local artifact is prepared for anonymous review. The hosting service,
 repository account, commit metadata and actual access URL are outside this
-file inventory; no deployed review endpoint is asserted here.
+file inventory. The anonymous review URL is provided in the README and manuscript.

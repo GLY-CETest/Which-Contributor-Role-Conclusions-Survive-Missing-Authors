@@ -1,12 +1,13 @@
-# Which Contributor-Role Conclusions Survive Missing Authors?
+# Missing Authors and Contributor-Role Conclusions: A Fixed-Account Audit
 
 ## Anonymous review artifact
 
 This repository accompanies the current WWW 2027 manuscript in `paper.pdf`.
 Its SHA256 identity is recorded in `RELEASE_MANIFEST.json`. It contains the
 R/T/P role evaluators, retained empirical results, complete author assignments,
-matching and resource certificates, manuscript sources, and the separate
-646-graph synthetic overlap validation. See [CLAIM_MAP.md](CLAIM_MAP.md) for
+matching and resource certificates, manuscript sources, the separate
+646-graph synthetic overlap validation, and author-domain sensitivity checks.
+See [CLAIM_MAP.md](CLAIM_MAP.md) for
 the correspondence between paper claims and executable evidence.
 
 This is a **code-plus-pins** release. The original 100 graph snapshots and
@@ -62,10 +63,37 @@ python -B verification/check_paper_results.py --run ../run-with-figures
 ```
 
 This mode has 20 stages and 133 checks. The additional five checks concern
-figure data; numerical checks remain required in both modes. Figure 2 is
-generated from checked results. Figure 1 is a constructed illustration in the
-manuscript sources. Installing plotting dependencies is separate from the
-scientific pipeline.
+historical figure data; numerical checks remain required in both modes. The
+pipeline retains the earlier sufficient 808-object ranking witness and its
+figure. The current Figure 2 uses the new minimum 803-object witness through
+the separate command below. Figure 1 is constructed in the manuscript sources.
+Installing plotting dependencies is separate from the scientific pipeline.
+
+## Reproduce the new domain sensitivity and current Figure 2
+
+After acquiring the same pinned graph inputs, run:
+
+```sh
+python -B revision_validation/domain_sensitivity/budget/check_ranking_budget.py --package-root . --graphs science/inputs/graphs --out ../new-ranking-budget-run
+python -B revision_validation/domain_sensitivity/population/audit_open_population.py --package-root . --graphs science/inputs/graphs --out ../new-population-run
+python -B revision_validation/domain_sensitivity/compare_results.py --experiment budget --actual ../new-ranking-budget-run
+python -B revision_validation/domain_sensitivity/compare_results.py --experiment population --actual ../new-population-run
+python -B revision_validation/rank_figure/render_rank_figure.py --package-root . --out ../new-rank-figure
+```
+
+The first two checks use only Python's standard library. The last command needs
+the optional Matplotlib dependency and renders from the distributed verified
+results; it does not rerun the graph analyses. Each output directory must be new
+and outside the repository. See the [domain instructions](revision_validation/domain_sensitivity/README.md)
+and [figure instructions](revision_validation/rank_figure/README.txt).
+
+These separate checks establish minimum fourth/fifth tie/reversal budgets
+802/803 in R, a Commit-only maximum difference of -85, and the 70/17/13
+majority classification in the stated new-account domain for each R/T/P model.
+A completion adds 2,493 DEV-only accounts, making DEV fourth and attaining
+87 majority projects. These are conditional constructions, not recovered
+historical authors or probabilities. The ordinary 133-target checker covers
+the retained pipeline; the new checks and JSON comparisons cover these results.
 
 ## Reproduce the synthetic overlap validation
 
@@ -94,8 +122,14 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 TeX Live with the ACM class and its dependencies is required. Local font maps
 are optional; compilation never installs system packages. TeX/font versions
 may change pagination. The supplied PDF is the version bound by the release
-manifest. Anonymous access details in the manuscript remain pending until
-an actual review endpoint is established; this README does not claim a URL.
+manifest. Anonymous review access is available at
+https://anonymous.4open.science/r/ebce-reproducibility/.
+
+The earlier 26 October presentation revision is recorded in
+`verification/PRESENTATION_REVISION_20261026.json`. The subsequent domain
+revision adds the exact ranking budgets, Commit-only restriction and finite
+new-account analysis, while preserving the historical pipeline and receipts.
+Its scope is recorded in `verification/DOMAIN_REVISION_20261026.json`.
 
 The retained empirical run completed 20 stages on 2026-10-23 in its recorded
 Linux environment. Its historical f738 paper binding remains in the original

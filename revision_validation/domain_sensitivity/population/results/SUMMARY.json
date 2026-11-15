@@ -1,0 +1,2736 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "domain": "R extended with one distinct, previously uncounted USER per missing unmerged Commit; all other missing objects external",
+  "interpretation": "One attainable completion of the explicitly enlarged domain; not an empirical author reconstruction, probability estimate, rank bound, or evidence of actual new authors.",
+  "graphs": 100,
+  "source_sha256": "a988ec28400804162e3bdbe8ebee2213fee036576366fa07175e58211d12b1b5",
+  "input_manifest_sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
+  "evaluator_sha256": "44d9383b78043317723bb72424e6ca21b65d4631ee20ccac3cf926cfbd9f47a1",
+  "missing_object_types": {
+    "COMMENT": 226,
+    "COMMIT": 2668,
+    "ISSUE": 106,
+    "PULL": 18,
+    "REVIEW": 19
+  },
+  "missing_merged_commits": 175,
+  "fresh_accounts": 2493,
+  "all_old_account_roles_unchanged": true,
+  "anchor_population": 28368,
+  "extended_population": 30861,
+  "anchor_majority_projects": 84,
+  "extended_majority_projects": 87,
+  "new_majority_projects": [
+    "IgniteUI/ignite-ui",
+    "canonical-web-and-design/vanilla-framework",
+    "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+  ],
+  "lost_majority_projects": [],
+  "open_domain_majority_certificates": {
+    "domain": "For each graph add m fresh USER slots, where m is its number of missing objects. They have no other observed edges. Each missing object is assigned once to an old account, one of these slots, or external. Unused slots remain roleless. Old graph relations are fixed. This represents all finite new-author partitions because at most m fresh accounts can receive an object.",
+    "reason": "Extend the anchor with zero-role new accounts. Each changed object has one recipient and each q contribution remains in {-1,0,1}, hence |D-D0| <= 2m. Airtap strengthens its lower bound because every missing object supplies only DEV.",
+    "coarse_always_positive": 69,
+    "airtap_additional_D_lower": 8,
+    "always_positive_projects": [
+      "75lb/command-line-args",
+      "Annihil/github-spray",
+      "ModelDepot/tfjs-yolo-tiny",
+      "Rob--/memoryjs",
+      "afc163/fanyi",
+      "airtap/airtap",
+      "angular-translate/angular-translate",
+      "ankeetmaini/react-infinite-scroll-component",
+      "dalenguyen/firestore-backup-restore",
+      "filamentgroup/tablesaw",
+      "flexdinesh/npm-module-boilerplate",
+      "imsnif/synp",
+      "kenshinji/yddict",
+      "lucagrulla/node-tail",
+      "mysticatea/cpx",
+      "mysticatea/eslint-plugin-node",
+      "mysticatea/npm-run-all",
+      "netlify/netlify-cms",
+      "ngx-translate/core",
+      "niieani/hashids.js",
+      "nikhilk/node-tensorflow",
+      "nobrainr/typescript-webpack-starter",
+      "ocombe/ocLazyLoad",
+      "pastelsky/bundlephobia",
+      "reactopt/reactopt",
+      "sandoche/Darkmode.js",
+      "shelfio/jest-mongodb",
+      "shuiRong/vue-drag-tree",
+      "sindresorhus/alfred-emoj",
+      "sindresorhus/alfred-npms",
+      "sindresorhus/bitbar",
+      "sindresorhus/capture-website",
+      "sindresorhus/electron-better-ipc",
+      "sindresorhus/electron-reloader",
+      "sindresorhus/electron-serve",
+      "sindresorhus/electron-store",
+      "sindresorhus/emittery",
+      "sindresorhus/fast-cli",
+      "sindresorhus/figures",
+      "sindresorhus/got",
+      "sindresorhus/grunt-php",
+      "sindresorhus/is",
+      "sindresorhus/ky",
+      "sindresorhus/modern-normalize",
+      "sindresorhus/negative-array",
+      "sindresorhus/normalize-url",
+      "sindresorhus/np",
+      "sindresorhus/on-change",
+      "sindresorhus/ow",
+      "sindresorhus/p-queue",
+      "sindresorhus/pageres-cli",
+      "sindresorhus/pretty-ms",
+      "sindresorhus/query-string",
+      "sindresorhus/react-extras",
+      "sindresorhus/react-router-util",
+      "sindresorhus/sindresorhus-cli",
+      "sindresorhus/slugify",
+      "sindresorhus/speed-test",
+      "sindresorhus/strip-json-comments",
+      "sindresorhus/term-img",
+      "sindresorhus/terminal-image",
+      "sindresorhus/trash",
+      "sindresorhus/type-fest",
+      "teenyicons/teenyicons",
+      "tinify/tinify-nodejs",
+      "vuejs/eslint-plugin-vue",
+      "waud/waud",
+      "wcoder/highlightjs-line-numbers.js",
+      "yeoman/update-notifier",
+      "ziyasal/scientist.js"
+    ],
+    "same_70_as_retained_fixed_R_domain": true,
+    "coarse_always_nonpositive_projects": [
+      "bokub/chalk-animation",
+      "sindresorhus/electron-util",
+      "sindresorhus/node-module-boilerplate",
+      "nastyox/Rando.js",
+      "sindresorhus/capture-website-cli",
+      "sindresorhus/crypto-hash",
+      "sindresorhus/ky-universal",
+      "sindresorhus/eslint-formatter-pretty",
+      "sindresorhus/conduct",
+      "sindresorhus/electron-timber",
+      "sindresorhus/terminal-link",
+      "sindresorhus/class-names",
+      "crewdevio/Trex"
+    ],
+    "new_positive_witnesses_for_fixed_domain_nonpositive": [
+      "IgniteUI/ignite-ui",
+      "canonical-web-and-design/vanilla-framework",
+      "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules"
+    ],
+    "classification_combining_retained_fixed_domain_countermodels": {
+      "always_positive": 70,
+      "variable": 17,
+      "always_nonpositive": 13
+    },
+    "countermodel_dependency": "The existing 14 variable fixed-domain queries retain both witnesses because the fixed domain embeds in the open domain. The three new positive witnesses are replayed here; their nonpositive all-external anchors are also replayed here.",
+    "retained_current_table_sha256": "30f2222032e7d0977fd5a2580f4fa59e936431a2ddc065d336f44073ec28d35e"
+  },
+  "anchor_configuration_ranking": [
+    {
+      "configuration": "CHE",
+      "count": 11759,
+      "rank": 1
+    },
+    {
+      "configuration": "REP",
+      "count": 4988,
+      "rank": 2
+    },
+    {
+      "configuration": "COM",
+      "count": 3565,
+      "rank": 3
+    },
+    {
+      "configuration": "CHE-COM",
+      "count": 1900,
+      "rank": 4
+    },
+    {
+      "configuration": "CHE-REP",
+      "count": 1093,
+      "rank": 5
+    },
+    {
+      "configuration": "DEV",
+      "count": 800,
+      "rank": 6
+    },
+    {
+      "configuration": "CHE-COM-REP",
+      "count": 519,
+      "rank": 7
+    },
+    {
+      "configuration": "COM-REP",
+      "count": 510,
+      "rank": 8
+    },
+    {
+      "configuration": "DEV-MER",
+      "count": 464,
+      "rank": 9
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER-REP-REV",
+      "count": 184,
+      "rank": 10
+    },
+    {
+      "configuration": "DEV-REP",
+      "count": 180,
+      "rank": 11
+    },
+    {
+      "configuration": "COM-DEV",
+      "count": 145,
+      "rank": 12
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER-REV",
+      "count": 115,
+      "rank": 13
+    },
+    {
+      "configuration": "CHE-DEV-MER",
+      "count": 108,
+      "rank": 14
+    },
+    {
+      "configuration": "CHE-DEV",
+      "count": 103,
+      "rank": 15
+    },
+    {
+      "configuration": "DEV-MER-REP",
+      "count": 102,
+      "rank": 16
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER",
+      "count": 96,
+      "rank": 17
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER-REP",
+      "count": 96,
+      "rank": 17
+    },
+    {
+      "configuration": "COM-DEV-MER",
+      "count": 83,
+      "rank": 19
+    },
+    {
+      "configuration": "CHE-COM-DEV",
+      "count": 80,
+      "rank": 20
+    },
+    {
+      "configuration": "DEV-MER-REV",
+      "count": 63,
+      "rank": 21
+    },
+    {
+      "configuration": "CHE-COM-DEV-REP",
+      "count": 60,
+      "rank": 22
+    },
+    {
+      "configuration": "CHE-DEV-REP",
+      "count": 56,
+      "rank": 23
+    },
+    {
+      "configuration": "CHE-DEV-MER-REV",
+      "count": 55,
+      "rank": 24
+    },
+    {
+      "configuration": "COM-DEV-REP",
+      "count": 55,
+      "rank": 24
+    },
+    {
+      "configuration": "CHE-DEV-MER-REP",
+      "count": 53,
+      "rank": 26
+    },
+    {
+      "configuration": "CHE-COM-DEV-REP-REV",
+      "count": 44,
+      "rank": 27
+    },
+    {
+      "configuration": "REV",
+      "count": 43,
+      "rank": 28
+    },
+    {
+      "configuration": "CHE-COM-REV",
+      "count": 42,
+      "rank": 29
+    },
+    {
+      "configuration": "COM-DEV-MER-REP",
+      "count": 42,
+      "rank": 29
+    },
+    {
+      "configuration": "COM-DEV-MER-REP-REV",
+      "count": 38,
+      "rank": 31
+    },
+    {
+      "configuration": "COM-DEV-MER-REV",
+      "count": 36,
+      "rank": 32
+    },
+    {
+      "configuration": "COM-DEV-REP-REV",
+      "count": 35,
+      "rank": 33
+    },
+    {
+      "configuration": "DEV-MER-REP-REV",
+      "count": 30,
+      "rank": 34
+    },
+    {
+      "configuration": "DEV-REV",
+      "count": 29,
+      "rank": 35
+    },
+    {
+      "configuration": "CHE-COM-DEV-REV",
+      "count": 26,
+      "rank": 36
+    },
+    {
+      "configuration": "COM-DEV-REV",
+      "count": 26,
+      "rank": 36
+    },
+    {
+      "configuration": "CHE-DEV-MER-REP-REV",
+      "count": 24,
+      "rank": 38
+    },
+    {
+      "configuration": "CHE-DEV-REV",
+      "count": 21,
+      "rank": 39
+    },
+    {
+      "configuration": "CHE-REV",
+      "count": 21,
+      "rank": 39
+    },
+    {
+      "configuration": "DEV-REP-REV",
+      "count": 21,
+      "rank": 39
+    },
+    {
+      "configuration": "CHE-COM-REP-REV",
+      "count": 17,
+      "rank": 42
+    },
+    {
+      "configuration": "CHE-DEV-REP-REV",
+      "count": 16,
+      "rank": 43
+    },
+    {
+      "configuration": "COM-REV",
+      "count": 16,
+      "rank": 43
+    },
+    {
+      "configuration": "COM-REP-REV",
+      "count": 10,
+      "rank": 45
+    },
+    {
+      "configuration": "CHE-REP-REV",
+      "count": 6,
+      "rank": 46
+    },
+    {
+      "configuration": "REP-REV",
+      "count": 3,
+      "rank": 47
+    },
+    {
+      "configuration": "MER",
+      "count": 2,
+      "rank": 48
+    },
+    {
+      "configuration": "MER-REP-REV",
+      "count": 1,
+      "rank": 49
+    }
+  ],
+  "extended_configuration_ranking": [
+    {
+      "configuration": "CHE",
+      "count": 11759,
+      "rank": 1
+    },
+    {
+      "configuration": "REP",
+      "count": 4988,
+      "rank": 2
+    },
+    {
+      "configuration": "COM",
+      "count": 3565,
+      "rank": 3
+    },
+    {
+      "configuration": "DEV",
+      "count": 3293,
+      "rank": 4
+    },
+    {
+      "configuration": "CHE-COM",
+      "count": 1900,
+      "rank": 5
+    },
+    {
+      "configuration": "CHE-REP",
+      "count": 1093,
+      "rank": 6
+    },
+    {
+      "configuration": "CHE-COM-REP",
+      "count": 519,
+      "rank": 7
+    },
+    {
+      "configuration": "COM-REP",
+      "count": 510,
+      "rank": 8
+    },
+    {
+      "configuration": "DEV-MER",
+      "count": 464,
+      "rank": 9
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER-REP-REV",
+      "count": 184,
+      "rank": 10
+    },
+    {
+      "configuration": "DEV-REP",
+      "count": 180,
+      "rank": 11
+    },
+    {
+      "configuration": "COM-DEV",
+      "count": 145,
+      "rank": 12
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER-REV",
+      "count": 115,
+      "rank": 13
+    },
+    {
+      "configuration": "CHE-DEV-MER",
+      "count": 108,
+      "rank": 14
+    },
+    {
+      "configuration": "CHE-DEV",
+      "count": 103,
+      "rank": 15
+    },
+    {
+      "configuration": "DEV-MER-REP",
+      "count": 102,
+      "rank": 16
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER",
+      "count": 96,
+      "rank": 17
+    },
+    {
+      "configuration": "CHE-COM-DEV-MER-REP",
+      "count": 96,
+      "rank": 17
+    },
+    {
+      "configuration": "COM-DEV-MER",
+      "count": 83,
+      "rank": 19
+    },
+    {
+      "configuration": "CHE-COM-DEV",
+      "count": 80,
+      "rank": 20
+    },
+    {
+      "configuration": "DEV-MER-REV",
+      "count": 63,
+      "rank": 21
+    },
+    {
+      "configuration": "CHE-COM-DEV-REP",
+      "count": 60,
+      "rank": 22
+    },
+    {
+      "configuration": "CHE-DEV-REP",
+      "count": 56,
+      "rank": 23
+    },
+    {
+      "configuration": "CHE-DEV-MER-REV",
+      "count": 55,
+      "rank": 24
+    },
+    {
+      "configuration": "COM-DEV-REP",
+      "count": 55,
+      "rank": 24
+    },
+    {
+      "configuration": "CHE-DEV-MER-REP",
+      "count": 53,
+      "rank": 26
+    },
+    {
+      "configuration": "CHE-COM-DEV-REP-REV",
+      "count": 44,
+      "rank": 27
+    },
+    {
+      "configuration": "REV",
+      "count": 43,
+      "rank": 28
+    },
+    {
+      "configuration": "CHE-COM-REV",
+      "count": 42,
+      "rank": 29
+    },
+    {
+      "configuration": "COM-DEV-MER-REP",
+      "count": 42,
+      "rank": 29
+    },
+    {
+      "configuration": "COM-DEV-MER-REP-REV",
+      "count": 38,
+      "rank": 31
+    },
+    {
+      "configuration": "COM-DEV-MER-REV",
+      "count": 36,
+      "rank": 32
+    },
+    {
+      "configuration": "COM-DEV-REP-REV",
+      "count": 35,
+      "rank": 33
+    },
+    {
+      "configuration": "DEV-MER-REP-REV",
+      "count": 30,
+      "rank": 34
+    },
+    {
+      "configuration": "DEV-REV",
+      "count": 29,
+      "rank": 35
+    },
+    {
+      "configuration": "CHE-COM-DEV-REV",
+      "count": 26,
+      "rank": 36
+    },
+    {
+      "configuration": "COM-DEV-REV",
+      "count": 26,
+      "rank": 36
+    },
+    {
+      "configuration": "CHE-DEV-MER-REP-REV",
+      "count": 24,
+      "rank": 38
+    },
+    {
+      "configuration": "CHE-DEV-REV",
+      "count": 21,
+      "rank": 39
+    },
+    {
+      "configuration": "CHE-REV",
+      "count": 21,
+      "rank": 39
+    },
+    {
+      "configuration": "DEV-REP-REV",
+      "count": 21,
+      "rank": 39
+    },
+    {
+      "configuration": "CHE-COM-REP-REV",
+      "count": 17,
+      "rank": 42
+    },
+    {
+      "configuration": "CHE-DEV-REP-REV",
+      "count": 16,
+      "rank": 43
+    },
+    {
+      "configuration": "COM-REV",
+      "count": 16,
+      "rank": 43
+    },
+    {
+      "configuration": "COM-REP-REV",
+      "count": 10,
+      "rank": 45
+    },
+    {
+      "configuration": "CHE-REP-REV",
+      "count": 6,
+      "rank": 46
+    },
+    {
+      "configuration": "REP-REV",
+      "count": 3,
+      "rank": 47
+    },
+    {
+      "configuration": "MER",
+      "count": 2,
+      "rank": 48
+    },
+    {
+      "configuration": "MER-REP-REV",
+      "count": 1,
+      "rank": 49
+    }
+  ],
+  "raw_field_inventory": {
+    "graph": {
+      "edges": 100,
+      "nodes": 100,
+      "sortedNodeAddresses": 100
+    },
+    "node": {
+      "description": 198274,
+      "index": 198274,
+      "timestampMs": 198274
+    },
+    "edge": {
+      "address": 440641,
+      "dstIndex": 440641,
+      "srcIndex": 440641,
+      "timestampMs": 440641
+    }
+  },
+  "field_interpretation": "Graph nodes have descriptions, indices and timestamps; edges encode graph relations. No dedicated author/committer email/header, missingness-cause label, deleted-account flag or historical email-account mapping field appears. Free-text descriptions and addresses are not mechanism annotations.",
+  "all_models": {
+    "R": {
+      "anchor_majority_projects": 84,
+      "witness_majority_projects": 87,
+      "coarse_positive_projects": [
+        "75lb/command-line-args",
+        "Annihil/github-spray",
+        "ModelDepot/tfjs-yolo-tiny",
+        "Rob--/memoryjs",
+        "afc163/fanyi",
+        "angular-translate/angular-translate",
+        "ankeetmaini/react-infinite-scroll-component",
+        "dalenguyen/firestore-backup-restore",
+        "filamentgroup/tablesaw",
+        "flexdinesh/npm-module-boilerplate",
+        "imsnif/synp",
+        "kenshinji/yddict",
+        "lucagrulla/node-tail",
+        "mysticatea/cpx",
+        "mysticatea/eslint-plugin-node",
+        "mysticatea/npm-run-all",
+        "netlify/netlify-cms",
+        "ngx-translate/core",
+        "niieani/hashids.js",
+        "nikhilk/node-tensorflow",
+        "nobrainr/typescript-webpack-starter",
+        "ocombe/ocLazyLoad",
+        "pastelsky/bundlephobia",
+        "reactopt/reactopt",
+        "sandoche/Darkmode.js",
+        "shelfio/jest-mongodb",
+        "shuiRong/vue-drag-tree",
+        "sindresorhus/alfred-emoj",
+        "sindresorhus/alfred-npms",
+        "sindresorhus/bitbar",
+        "sindresorhus/capture-website",
+        "sindresorhus/electron-better-ipc",
+        "sindresorhus/electron-reloader",
+        "sindresorhus/electron-serve",
+        "sindresorhus/electron-store",
+        "sindresorhus/emittery",
+        "sindresorhus/fast-cli",
+        "sindresorhus/figures",
+        "sindresorhus/got",
+        "sindresorhus/grunt-php",
+        "sindresorhus/is",
+        "sindresorhus/ky",
+        "sindresorhus/modern-normalize",
+        "sindresorhus/negative-array",
+        "sindresorhus/normalize-url",
+        "sindresorhus/np",
+        "sindresorhus/on-change",
+        "sindresorhus/ow",
+        "sindresorhus/p-queue",
+        "sindresorhus/pageres-cli",
+        "sindresorhus/pretty-ms",
+        "sindresorhus/query-string",
+        "sindresorhus/react-extras",
+        "sindresorhus/react-router-util",
+        "sindresorhus/sindresorhus-cli",
+        "sindresorhus/slugify",
+        "sindresorhus/speed-test",
+        "sindresorhus/strip-json-comments",
+        "sindresorhus/term-img",
+        "sindresorhus/terminal-image",
+        "sindresorhus/trash",
+        "sindresorhus/type-fest",
+        "teenyicons/teenyicons",
+        "tinify/tinify-nodejs",
+        "vuejs/eslint-plugin-vue",
+        "waud/waud",
+        "wcoder/highlightjs-line-numbers.js",
+        "yeoman/update-notifier",
+        "ziyasal/scientist.js"
+      ],
+      "airtap_additional_D_lower": 8,
+      "always_positive_projects": [
+        "75lb/command-line-args",
+        "Annihil/github-spray",
+        "ModelDepot/tfjs-yolo-tiny",
+        "Rob--/memoryjs",
+        "afc163/fanyi",
+        "airtap/airtap",
+        "angular-translate/angular-translate",
+        "ankeetmaini/react-infinite-scroll-component",
+        "dalenguyen/firestore-backup-restore",
+        "filamentgroup/tablesaw",
+        "flexdinesh/npm-module-boilerplate",
+        "imsnif/synp",
+        "kenshinji/yddict",
+        "lucagrulla/node-tail",
+        "mysticatea/cpx",
+        "mysticatea/eslint-plugin-node",
+        "mysticatea/npm-run-all",
+        "netlify/netlify-cms",
+        "ngx-translate/core",
+        "niieani/hashids.js",
+        "nikhilk/node-tensorflow",
+        "nobrainr/typescript-webpack-starter",
+        "ocombe/ocLazyLoad",
+        "pastelsky/bundlephobia",
+        "reactopt/reactopt",
+        "sandoche/Darkmode.js",
+        "shelfio/jest-mongodb",
+        "shuiRong/vue-drag-tree",
+        "sindresorhus/alfred-emoj",
+        "sindresorhus/alfred-npms",
+        "sindresorhus/bitbar",
+        "sindresorhus/capture-website",
+        "sindresorhus/electron-better-ipc",
+        "sindresorhus/electron-reloader",
+        "sindresorhus/electron-serve",
+        "sindresorhus/electron-store",
+        "sindresorhus/emittery",
+        "sindresorhus/fast-cli",
+        "sindresorhus/figures",
+        "sindresorhus/got",
+        "sindresorhus/grunt-php",
+        "sindresorhus/is",
+        "sindresorhus/ky",
+        "sindresorhus/modern-normalize",
+        "sindresorhus/negative-array",
+        "sindresorhus/normalize-url",
+        "sindresorhus/np",
+        "sindresorhus/on-change",
+        "sindresorhus/ow",
+        "sindresorhus/p-queue",
+        "sindresorhus/pageres-cli",
+        "sindresorhus/pretty-ms",
+        "sindresorhus/query-string",
+        "sindresorhus/react-extras",
+        "sindresorhus/react-router-util",
+        "sindresorhus/sindresorhus-cli",
+        "sindresorhus/slugify",
+        "sindresorhus/speed-test",
+        "sindresorhus/strip-json-comments",
+        "sindresorhus/term-img",
+        "sindresorhus/terminal-image",
+        "sindresorhus/trash",
+        "sindresorhus/type-fest",
+        "teenyicons/teenyicons",
+        "tinify/tinify-nodejs",
+        "vuejs/eslint-plugin-vue",
+        "waud/waud",
+        "wcoder/highlightjs-line-numbers.js",
+        "yeoman/update-notifier",
+        "ziyasal/scientist.js"
+      ],
+      "coarse_always_nonpositive_projects": [
+        "bokub/chalk-animation",
+        "crewdevio/Trex",
+        "nastyox/Rando.js",
+        "sindresorhus/capture-website-cli",
+        "sindresorhus/class-names",
+        "sindresorhus/conduct",
+        "sindresorhus/crypto-hash",
+        "sindresorhus/electron-timber",
+        "sindresorhus/electron-util",
+        "sindresorhus/eslint-formatter-pretty",
+        "sindresorhus/ky-universal",
+        "sindresorhus/node-module-boilerplate",
+        "sindresorhus/terminal-link"
+      ],
+      "old_variable_projects_embedded": [
+        "Klemen1337/node-thermal-printer",
+        "cloudinary/cloudinary_npm",
+        "darlanrod/input-range-scss",
+        "fulls1z3/ngx-meta",
+        "jkrup/meteor-now",
+        "kabirvirji/singlespotify",
+        "madlabsinc/mevn-cli",
+        "sierra-library/sierra",
+        "sindresorhus/conf",
+        "squirrellyjs/squirrelly",
+        "styfle/packagephobia",
+        "susam/texme",
+        "tulios/kafkajs",
+        "wasmerio/wasmer-js"
+      ],
+      "new_variable_projects_with_replayed_witnesses": [
+        {
+          "repo": "IgniteUI/ignite-ui",
+          "anchor_D": -21,
+          "witness_D": 484,
+          "fresh_accounts": 505
+        },
+        {
+          "repo": "canonical-web-and-design/vanilla-framework",
+          "anchor_D": -9,
+          "witness_D": 341,
+          "fresh_accounts": 350
+        },
+        {
+          "repo": "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+          "anchor_D": 0,
+          "witness_D": 2,
+          "fresh_accounts": 2
+        }
+      ],
+      "complete_classification": {
+        "always_positive": 70,
+        "variable": 17,
+        "always_nonpositive": 13
+      },
+      "anchor_configuration_ranking": [
+        {
+          "configuration": "CHE",
+          "count": 11759,
+          "rank": 1
+        },
+        {
+          "configuration": "REP",
+          "count": 4988,
+          "rank": 2
+        },
+        {
+          "configuration": "COM",
+          "count": 3565,
+          "rank": 3
+        },
+        {
+          "configuration": "CHE-COM",
+          "count": 1900,
+          "rank": 4
+        },
+        {
+          "configuration": "CHE-REP",
+          "count": 1093,
+          "rank": 5
+        },
+        {
+          "configuration": "DEV",
+          "count": 800,
+          "rank": 6
+        },
+        {
+          "configuration": "CHE-COM-REP",
+          "count": 519,
+          "rank": 7
+        },
+        {
+          "configuration": "COM-REP",
+          "count": 510,
+          "rank": 8
+        },
+        {
+          "configuration": "DEV-MER",
+          "count": 464,
+          "rank": 9
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP-REV",
+          "count": 184,
+          "rank": 10
+        },
+        {
+          "configuration": "DEV-REP",
+          "count": 180,
+          "rank": 11
+        },
+        {
+          "configuration": "COM-DEV",
+          "count": 145,
+          "rank": 12
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REV",
+          "count": 115,
+          "rank": 13
+        },
+        {
+          "configuration": "CHE-DEV-MER",
+          "count": 108,
+          "rank": 14
+        },
+        {
+          "configuration": "CHE-DEV",
+          "count": 103,
+          "rank": 15
+        },
+        {
+          "configuration": "DEV-MER-REP",
+          "count": 102,
+          "rank": 16
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER",
+          "count": 96,
+          "rank": 17
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP",
+          "count": 96,
+          "rank": 17
+        },
+        {
+          "configuration": "COM-DEV-MER",
+          "count": 83,
+          "rank": 19
+        },
+        {
+          "configuration": "CHE-COM-DEV",
+          "count": 80,
+          "rank": 20
+        },
+        {
+          "configuration": "DEV-MER-REV",
+          "count": 63,
+          "rank": 21
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP",
+          "count": 60,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-DEV-REP",
+          "count": 56,
+          "rank": 23
+        },
+        {
+          "configuration": "CHE-DEV-MER-REV",
+          "count": 55,
+          "rank": 24
+        },
+        {
+          "configuration": "COM-DEV-REP",
+          "count": 55,
+          "rank": 24
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP",
+          "count": 53,
+          "rank": 26
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP-REV",
+          "count": 44,
+          "rank": 27
+        },
+        {
+          "configuration": "REV",
+          "count": 43,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-COM-REV",
+          "count": 42,
+          "rank": 29
+        },
+        {
+          "configuration": "COM-DEV-MER-REP",
+          "count": 42,
+          "rank": 29
+        },
+        {
+          "configuration": "COM-DEV-MER-REP-REV",
+          "count": 38,
+          "rank": 31
+        },
+        {
+          "configuration": "COM-DEV-MER-REV",
+          "count": 36,
+          "rank": 32
+        },
+        {
+          "configuration": "COM-DEV-REP-REV",
+          "count": 35,
+          "rank": 33
+        },
+        {
+          "configuration": "DEV-MER-REP-REV",
+          "count": 30,
+          "rank": 34
+        },
+        {
+          "configuration": "DEV-REV",
+          "count": 29,
+          "rank": 35
+        },
+        {
+          "configuration": "CHE-COM-DEV-REV",
+          "count": 26,
+          "rank": 36
+        },
+        {
+          "configuration": "COM-DEV-REV",
+          "count": 26,
+          "rank": 36
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP-REV",
+          "count": 24,
+          "rank": 38
+        },
+        {
+          "configuration": "CHE-DEV-REV",
+          "count": 21,
+          "rank": 39
+        },
+        {
+          "configuration": "CHE-REV",
+          "count": 21,
+          "rank": 39
+        },
+        {
+          "configuration": "DEV-REP-REV",
+          "count": 21,
+          "rank": 39
+        },
+        {
+          "configuration": "CHE-COM-REP-REV",
+          "count": 17,
+          "rank": 42
+        },
+        {
+          "configuration": "CHE-DEV-REP-REV",
+          "count": 16,
+          "rank": 43
+        },
+        {
+          "configuration": "COM-REV",
+          "count": 16,
+          "rank": 43
+        },
+        {
+          "configuration": "COM-REP-REV",
+          "count": 10,
+          "rank": 45
+        },
+        {
+          "configuration": "CHE-REP-REV",
+          "count": 6,
+          "rank": 46
+        },
+        {
+          "configuration": "REP-REV",
+          "count": 3,
+          "rank": 47
+        },
+        {
+          "configuration": "MER",
+          "count": 2,
+          "rank": 48
+        },
+        {
+          "configuration": "MER-REP-REV",
+          "count": 1,
+          "rank": 49
+        }
+      ],
+      "witness_configuration_ranking": [
+        {
+          "configuration": "CHE",
+          "count": 11759,
+          "rank": 1
+        },
+        {
+          "configuration": "REP",
+          "count": 4988,
+          "rank": 2
+        },
+        {
+          "configuration": "COM",
+          "count": 3565,
+          "rank": 3
+        },
+        {
+          "configuration": "DEV",
+          "count": 3293,
+          "rank": 4
+        },
+        {
+          "configuration": "CHE-COM",
+          "count": 1900,
+          "rank": 5
+        },
+        {
+          "configuration": "CHE-REP",
+          "count": 1093,
+          "rank": 6
+        },
+        {
+          "configuration": "CHE-COM-REP",
+          "count": 519,
+          "rank": 7
+        },
+        {
+          "configuration": "COM-REP",
+          "count": 510,
+          "rank": 8
+        },
+        {
+          "configuration": "DEV-MER",
+          "count": 464,
+          "rank": 9
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP-REV",
+          "count": 184,
+          "rank": 10
+        },
+        {
+          "configuration": "DEV-REP",
+          "count": 180,
+          "rank": 11
+        },
+        {
+          "configuration": "COM-DEV",
+          "count": 145,
+          "rank": 12
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REV",
+          "count": 115,
+          "rank": 13
+        },
+        {
+          "configuration": "CHE-DEV-MER",
+          "count": 108,
+          "rank": 14
+        },
+        {
+          "configuration": "CHE-DEV",
+          "count": 103,
+          "rank": 15
+        },
+        {
+          "configuration": "DEV-MER-REP",
+          "count": 102,
+          "rank": 16
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER",
+          "count": 96,
+          "rank": 17
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP",
+          "count": 96,
+          "rank": 17
+        },
+        {
+          "configuration": "COM-DEV-MER",
+          "count": 83,
+          "rank": 19
+        },
+        {
+          "configuration": "CHE-COM-DEV",
+          "count": 80,
+          "rank": 20
+        },
+        {
+          "configuration": "DEV-MER-REV",
+          "count": 63,
+          "rank": 21
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP",
+          "count": 60,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-DEV-REP",
+          "count": 56,
+          "rank": 23
+        },
+        {
+          "configuration": "CHE-DEV-MER-REV",
+          "count": 55,
+          "rank": 24
+        },
+        {
+          "configuration": "COM-DEV-REP",
+          "count": 55,
+          "rank": 24
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP",
+          "count": 53,
+          "rank": 26
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP-REV",
+          "count": 44,
+          "rank": 27
+        },
+        {
+          "configuration": "REV",
+          "count": 43,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-COM-REV",
+          "count": 42,
+          "rank": 29
+        },
+        {
+          "configuration": "COM-DEV-MER-REP",
+          "count": 42,
+          "rank": 29
+        },
+        {
+          "configuration": "COM-DEV-MER-REP-REV",
+          "count": 38,
+          "rank": 31
+        },
+        {
+          "configuration": "COM-DEV-MER-REV",
+          "count": 36,
+          "rank": 32
+        },
+        {
+          "configuration": "COM-DEV-REP-REV",
+          "count": 35,
+          "rank": 33
+        },
+        {
+          "configuration": "DEV-MER-REP-REV",
+          "count": 30,
+          "rank": 34
+        },
+        {
+          "configuration": "DEV-REV",
+          "count": 29,
+          "rank": 35
+        },
+        {
+          "configuration": "CHE-COM-DEV-REV",
+          "count": 26,
+          "rank": 36
+        },
+        {
+          "configuration": "COM-DEV-REV",
+          "count": 26,
+          "rank": 36
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP-REV",
+          "count": 24,
+          "rank": 38
+        },
+        {
+          "configuration": "CHE-DEV-REV",
+          "count": 21,
+          "rank": 39
+        },
+        {
+          "configuration": "CHE-REV",
+          "count": 21,
+          "rank": 39
+        },
+        {
+          "configuration": "DEV-REP-REV",
+          "count": 21,
+          "rank": 39
+        },
+        {
+          "configuration": "CHE-COM-REP-REV",
+          "count": 17,
+          "rank": 42
+        },
+        {
+          "configuration": "CHE-DEV-REP-REV",
+          "count": 16,
+          "rank": 43
+        },
+        {
+          "configuration": "COM-REV",
+          "count": 16,
+          "rank": 43
+        },
+        {
+          "configuration": "COM-REP-REV",
+          "count": 10,
+          "rank": 45
+        },
+        {
+          "configuration": "CHE-REP-REV",
+          "count": 6,
+          "rank": 46
+        },
+        {
+          "configuration": "REP-REV",
+          "count": 3,
+          "rank": 47
+        },
+        {
+          "configuration": "MER",
+          "count": 2,
+          "rank": 48
+        },
+        {
+          "configuration": "MER-REP-REV",
+          "count": 1,
+          "rank": 49
+        }
+      ]
+    },
+    "T": {
+      "anchor_majority_projects": 85,
+      "witness_majority_projects": 87,
+      "coarse_positive_projects": [
+        "75lb/command-line-args",
+        "Annihil/github-spray",
+        "ModelDepot/tfjs-yolo-tiny",
+        "Rob--/memoryjs",
+        "afc163/fanyi",
+        "angular-translate/angular-translate",
+        "ankeetmaini/react-infinite-scroll-component",
+        "dalenguyen/firestore-backup-restore",
+        "filamentgroup/tablesaw",
+        "flexdinesh/npm-module-boilerplate",
+        "imsnif/synp",
+        "kenshinji/yddict",
+        "lucagrulla/node-tail",
+        "mysticatea/cpx",
+        "mysticatea/eslint-plugin-node",
+        "mysticatea/npm-run-all",
+        "netlify/netlify-cms",
+        "ngx-translate/core",
+        "niieani/hashids.js",
+        "nikhilk/node-tensorflow",
+        "nobrainr/typescript-webpack-starter",
+        "ocombe/ocLazyLoad",
+        "pastelsky/bundlephobia",
+        "reactopt/reactopt",
+        "sandoche/Darkmode.js",
+        "shelfio/jest-mongodb",
+        "shuiRong/vue-drag-tree",
+        "sindresorhus/alfred-emoj",
+        "sindresorhus/alfred-npms",
+        "sindresorhus/bitbar",
+        "sindresorhus/capture-website",
+        "sindresorhus/electron-better-ipc",
+        "sindresorhus/electron-reloader",
+        "sindresorhus/electron-serve",
+        "sindresorhus/electron-store",
+        "sindresorhus/emittery",
+        "sindresorhus/fast-cli",
+        "sindresorhus/figures",
+        "sindresorhus/got",
+        "sindresorhus/grunt-php",
+        "sindresorhus/is",
+        "sindresorhus/ky",
+        "sindresorhus/modern-normalize",
+        "sindresorhus/negative-array",
+        "sindresorhus/normalize-url",
+        "sindresorhus/np",
+        "sindresorhus/on-change",
+        "sindresorhus/ow",
+        "sindresorhus/p-queue",
+        "sindresorhus/pageres-cli",
+        "sindresorhus/pretty-ms",
+        "sindresorhus/query-string",
+        "sindresorhus/react-extras",
+        "sindresorhus/react-router-util",
+        "sindresorhus/sindresorhus-cli",
+        "sindresorhus/slugify",
+        "sindresorhus/speed-test",
+        "sindresorhus/strip-json-comments",
+        "sindresorhus/term-img",
+        "sindresorhus/terminal-image",
+        "sindresorhus/trash",
+        "sindresorhus/type-fest",
+        "teenyicons/teenyicons",
+        "tinify/tinify-nodejs",
+        "vuejs/eslint-plugin-vue",
+        "waud/waud",
+        "wcoder/highlightjs-line-numbers.js",
+        "yeoman/update-notifier",
+        "ziyasal/scientist.js"
+      ],
+      "airtap_additional_D_lower": 9,
+      "always_positive_projects": [
+        "75lb/command-line-args",
+        "Annihil/github-spray",
+        "ModelDepot/tfjs-yolo-tiny",
+        "Rob--/memoryjs",
+        "afc163/fanyi",
+        "airtap/airtap",
+        "angular-translate/angular-translate",
+        "ankeetmaini/react-infinite-scroll-component",
+        "dalenguyen/firestore-backup-restore",
+        "filamentgroup/tablesaw",
+        "flexdinesh/npm-module-boilerplate",
+        "imsnif/synp",
+        "kenshinji/yddict",
+        "lucagrulla/node-tail",
+        "mysticatea/cpx",
+        "mysticatea/eslint-plugin-node",
+        "mysticatea/npm-run-all",
+        "netlify/netlify-cms",
+        "ngx-translate/core",
+        "niieani/hashids.js",
+        "nikhilk/node-tensorflow",
+        "nobrainr/typescript-webpack-starter",
+        "ocombe/ocLazyLoad",
+        "pastelsky/bundlephobia",
+        "reactopt/reactopt",
+        "sandoche/Darkmode.js",
+        "shelfio/jest-mongodb",
+        "shuiRong/vue-drag-tree",
+        "sindresorhus/alfred-emoj",
+        "sindresorhus/alfred-npms",
+        "sindresorhus/bitbar",
+        "sindresorhus/capture-website",
+        "sindresorhus/electron-better-ipc",
+        "sindresorhus/electron-reloader",
+        "sindresorhus/electron-serve",
+        "sindresorhus/electron-store",
+        "sindresorhus/emittery",
+        "sindresorhus/fast-cli",
+        "sindresorhus/figures",
+        "sindresorhus/got",
+        "sindresorhus/grunt-php",
+        "sindresorhus/is",
+        "sindresorhus/ky",
+        "sindresorhus/modern-normalize",
+        "sindresorhus/negative-array",
+        "sindresorhus/normalize-url",
+        "sindresorhus/np",
+        "sindresorhus/on-change",
+        "sindresorhus/ow",
+        "sindresorhus/p-queue",
+        "sindresorhus/pageres-cli",
+        "sindresorhus/pretty-ms",
+        "sindresorhus/query-string",
+        "sindresorhus/react-extras",
+        "sindresorhus/react-router-util",
+        "sindresorhus/sindresorhus-cli",
+        "sindresorhus/slugify",
+        "sindresorhus/speed-test",
+        "sindresorhus/strip-json-comments",
+        "sindresorhus/term-img",
+        "sindresorhus/terminal-image",
+        "sindresorhus/trash",
+        "sindresorhus/type-fest",
+        "teenyicons/teenyicons",
+        "tinify/tinify-nodejs",
+        "vuejs/eslint-plugin-vue",
+        "waud/waud",
+        "wcoder/highlightjs-line-numbers.js",
+        "yeoman/update-notifier",
+        "ziyasal/scientist.js"
+      ],
+      "coarse_always_nonpositive_projects": [
+        "bokub/chalk-animation",
+        "crewdevio/Trex",
+        "nastyox/Rando.js",
+        "sindresorhus/capture-website-cli",
+        "sindresorhus/class-names",
+        "sindresorhus/conduct",
+        "sindresorhus/crypto-hash",
+        "sindresorhus/electron-timber",
+        "sindresorhus/electron-util",
+        "sindresorhus/eslint-formatter-pretty",
+        "sindresorhus/ky-universal",
+        "sindresorhus/node-module-boilerplate",
+        "sindresorhus/terminal-link"
+      ],
+      "old_variable_projects_embedded": [
+        "Klemen1337/node-thermal-printer",
+        "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+        "cloudinary/cloudinary_npm",
+        "darlanrod/input-range-scss",
+        "fulls1z3/ngx-meta",
+        "jkrup/meteor-now",
+        "kabirvirji/singlespotify",
+        "madlabsinc/mevn-cli",
+        "sierra-library/sierra",
+        "sindresorhus/conf",
+        "squirrellyjs/squirrelly",
+        "styfle/packagephobia",
+        "susam/texme",
+        "tulios/kafkajs",
+        "wasmerio/wasmer-js"
+      ],
+      "new_variable_projects_with_replayed_witnesses": [
+        {
+          "repo": "IgniteUI/ignite-ui",
+          "anchor_D": -23,
+          "witness_D": 482,
+          "fresh_accounts": 505
+        },
+        {
+          "repo": "canonical-web-and-design/vanilla-framework",
+          "anchor_D": -11,
+          "witness_D": 339,
+          "fresh_accounts": 350
+        }
+      ],
+      "complete_classification": {
+        "always_positive": 70,
+        "variable": 17,
+        "always_nonpositive": 13
+      },
+      "anchor_configuration_ranking": [
+        {
+          "configuration": "CHE",
+          "count": 11913,
+          "rank": 1
+        },
+        {
+          "configuration": "REP",
+          "count": 5032,
+          "rank": 2
+        },
+        {
+          "configuration": "COM",
+          "count": 3339,
+          "rank": 3
+        },
+        {
+          "configuration": "CHE-COM",
+          "count": 1746,
+          "rank": 4
+        },
+        {
+          "configuration": "CHE-REP",
+          "count": 1135,
+          "rank": 5
+        },
+        {
+          "configuration": "DEV",
+          "count": 794,
+          "rank": 6
+        },
+        {
+          "configuration": "CHE-COM-REP",
+          "count": 477,
+          "rank": 7
+        },
+        {
+          "configuration": "DEV-MER",
+          "count": 473,
+          "rank": 8
+        },
+        {
+          "configuration": "COM-REP",
+          "count": 466,
+          "rank": 9
+        },
+        {
+          "configuration": "DEV-REP",
+          "count": 182,
+          "rank": 10
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP-REV",
+          "count": 177,
+          "rank": 11
+        },
+        {
+          "configuration": "COM-DEV",
+          "count": 127,
+          "rank": 12
+        },
+        {
+          "configuration": "CHE-DEV",
+          "count": 116,
+          "rank": 13
+        },
+        {
+          "configuration": "CHE-DEV-MER",
+          "count": 112,
+          "rank": 14
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REV",
+          "count": 107,
+          "rank": 15
+        },
+        {
+          "configuration": "DEV-MER-REP",
+          "count": 106,
+          "rank": 16
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER",
+          "count": 92,
+          "rank": 17
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP",
+          "count": 86,
+          "rank": 18
+        },
+        {
+          "configuration": "COM-DEV-MER",
+          "count": 68,
+          "rank": 19
+        },
+        {
+          "configuration": "CHE-COM-DEV",
+          "count": 67,
+          "rank": 20
+        },
+        {
+          "configuration": "DEV-MER-REV",
+          "count": 67,
+          "rank": 20
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP",
+          "count": 63,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-DEV-MER-REV",
+          "count": 63,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-DEV-REP",
+          "count": 63,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP",
+          "count": 53,
+          "rank": 25
+        },
+        {
+          "configuration": "REV",
+          "count": 51,
+          "rank": 26
+        },
+        {
+          "configuration": "COM-DEV-REP",
+          "count": 50,
+          "rank": 27
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP-REV",
+          "count": 41,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-REV",
+          "count": 39,
+          "rank": 29
+        },
+        {
+          "configuration": "COM-DEV-MER-REP",
+          "count": 37,
+          "rank": 30
+        },
+        {
+          "configuration": "COM-DEV-MER-REP-REV",
+          "count": 36,
+          "rank": 31
+        },
+        {
+          "configuration": "DEV-REV",
+          "count": 35,
+          "rank": 32
+        },
+        {
+          "configuration": "COM-DEV-MER-REV",
+          "count": 32,
+          "rank": 33
+        },
+        {
+          "configuration": "COM-DEV-REP-REV",
+          "count": 32,
+          "rank": 33
+        },
+        {
+          "configuration": "DEV-MER-REP-REV",
+          "count": 32,
+          "rank": 33
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP-REV",
+          "count": 31,
+          "rank": 36
+        },
+        {
+          "configuration": "CHE-DEV-REV",
+          "count": 26,
+          "rank": 37
+        },
+        {
+          "configuration": "CHE-COM-REV",
+          "count": 24,
+          "rank": 38
+        },
+        {
+          "configuration": "DEV-REP-REV",
+          "count": 24,
+          "rank": 38
+        },
+        {
+          "configuration": "CHE-COM-DEV-REV",
+          "count": 21,
+          "rank": 40
+        },
+        {
+          "configuration": "COM-DEV-REV",
+          "count": 20,
+          "rank": 41
+        },
+        {
+          "configuration": "CHE-DEV-REP-REV",
+          "count": 19,
+          "rank": 42
+        },
+        {
+          "configuration": "CHE-REP-REV",
+          "count": 12,
+          "rank": 43
+        },
+        {
+          "configuration": "CHE-COM-REP-REV",
+          "count": 11,
+          "rank": 44
+        },
+        {
+          "configuration": "COM-REV",
+          "count": 8,
+          "rank": 45
+        },
+        {
+          "configuration": "REP-REV",
+          "count": 8,
+          "rank": 45
+        },
+        {
+          "configuration": "COM-REP-REV",
+          "count": 5,
+          "rank": 47
+        },
+        {
+          "configuration": "MER",
+          "count": 2,
+          "rank": 48
+        },
+        {
+          "configuration": "MER-REP-REV",
+          "count": 1,
+          "rank": 49
+        }
+      ],
+      "witness_configuration_ranking": [
+        {
+          "configuration": "CHE",
+          "count": 11913,
+          "rank": 1
+        },
+        {
+          "configuration": "REP",
+          "count": 5032,
+          "rank": 2
+        },
+        {
+          "configuration": "COM",
+          "count": 3339,
+          "rank": 3
+        },
+        {
+          "configuration": "DEV",
+          "count": 3287,
+          "rank": 4
+        },
+        {
+          "configuration": "CHE-COM",
+          "count": 1746,
+          "rank": 5
+        },
+        {
+          "configuration": "CHE-REP",
+          "count": 1135,
+          "rank": 6
+        },
+        {
+          "configuration": "CHE-COM-REP",
+          "count": 477,
+          "rank": 7
+        },
+        {
+          "configuration": "DEV-MER",
+          "count": 473,
+          "rank": 8
+        },
+        {
+          "configuration": "COM-REP",
+          "count": 466,
+          "rank": 9
+        },
+        {
+          "configuration": "DEV-REP",
+          "count": 182,
+          "rank": 10
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP-REV",
+          "count": 177,
+          "rank": 11
+        },
+        {
+          "configuration": "COM-DEV",
+          "count": 127,
+          "rank": 12
+        },
+        {
+          "configuration": "CHE-DEV",
+          "count": 116,
+          "rank": 13
+        },
+        {
+          "configuration": "CHE-DEV-MER",
+          "count": 112,
+          "rank": 14
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REV",
+          "count": 107,
+          "rank": 15
+        },
+        {
+          "configuration": "DEV-MER-REP",
+          "count": 106,
+          "rank": 16
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER",
+          "count": 92,
+          "rank": 17
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP",
+          "count": 86,
+          "rank": 18
+        },
+        {
+          "configuration": "COM-DEV-MER",
+          "count": 68,
+          "rank": 19
+        },
+        {
+          "configuration": "CHE-COM-DEV",
+          "count": 67,
+          "rank": 20
+        },
+        {
+          "configuration": "DEV-MER-REV",
+          "count": 67,
+          "rank": 20
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP",
+          "count": 63,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-DEV-MER-REV",
+          "count": 63,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-DEV-REP",
+          "count": 63,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP",
+          "count": 53,
+          "rank": 25
+        },
+        {
+          "configuration": "REV",
+          "count": 51,
+          "rank": 26
+        },
+        {
+          "configuration": "COM-DEV-REP",
+          "count": 50,
+          "rank": 27
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP-REV",
+          "count": 41,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-REV",
+          "count": 39,
+          "rank": 29
+        },
+        {
+          "configuration": "COM-DEV-MER-REP",
+          "count": 37,
+          "rank": 30
+        },
+        {
+          "configuration": "COM-DEV-MER-REP-REV",
+          "count": 36,
+          "rank": 31
+        },
+        {
+          "configuration": "DEV-REV",
+          "count": 35,
+          "rank": 32
+        },
+        {
+          "configuration": "COM-DEV-MER-REV",
+          "count": 32,
+          "rank": 33
+        },
+        {
+          "configuration": "COM-DEV-REP-REV",
+          "count": 32,
+          "rank": 33
+        },
+        {
+          "configuration": "DEV-MER-REP-REV",
+          "count": 32,
+          "rank": 33
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP-REV",
+          "count": 31,
+          "rank": 36
+        },
+        {
+          "configuration": "CHE-DEV-REV",
+          "count": 26,
+          "rank": 37
+        },
+        {
+          "configuration": "CHE-COM-REV",
+          "count": 24,
+          "rank": 38
+        },
+        {
+          "configuration": "DEV-REP-REV",
+          "count": 24,
+          "rank": 38
+        },
+        {
+          "configuration": "CHE-COM-DEV-REV",
+          "count": 21,
+          "rank": 40
+        },
+        {
+          "configuration": "COM-DEV-REV",
+          "count": 20,
+          "rank": 41
+        },
+        {
+          "configuration": "CHE-DEV-REP-REV",
+          "count": 19,
+          "rank": 42
+        },
+        {
+          "configuration": "CHE-REP-REV",
+          "count": 12,
+          "rank": 43
+        },
+        {
+          "configuration": "CHE-COM-REP-REV",
+          "count": 11,
+          "rank": 44
+        },
+        {
+          "configuration": "COM-REV",
+          "count": 8,
+          "rank": 45
+        },
+        {
+          "configuration": "REP-REV",
+          "count": 8,
+          "rank": 45
+        },
+        {
+          "configuration": "COM-REP-REV",
+          "count": 5,
+          "rank": 47
+        },
+        {
+          "configuration": "MER",
+          "count": 2,
+          "rank": 48
+        },
+        {
+          "configuration": "MER-REP-REV",
+          "count": 1,
+          "rank": 49
+        }
+      ]
+    },
+    "P": {
+      "anchor_majority_projects": 85,
+      "witness_majority_projects": 87,
+      "coarse_positive_projects": [
+        "75lb/command-line-args",
+        "Annihil/github-spray",
+        "ModelDepot/tfjs-yolo-tiny",
+        "Rob--/memoryjs",
+        "afc163/fanyi",
+        "angular-translate/angular-translate",
+        "ankeetmaini/react-infinite-scroll-component",
+        "dalenguyen/firestore-backup-restore",
+        "filamentgroup/tablesaw",
+        "flexdinesh/npm-module-boilerplate",
+        "imsnif/synp",
+        "kenshinji/yddict",
+        "lucagrulla/node-tail",
+        "mysticatea/cpx",
+        "mysticatea/eslint-plugin-node",
+        "mysticatea/npm-run-all",
+        "netlify/netlify-cms",
+        "ngx-translate/core",
+        "niieani/hashids.js",
+        "nikhilk/node-tensorflow",
+        "nobrainr/typescript-webpack-starter",
+        "ocombe/ocLazyLoad",
+        "pastelsky/bundlephobia",
+        "reactopt/reactopt",
+        "sandoche/Darkmode.js",
+        "shelfio/jest-mongodb",
+        "shuiRong/vue-drag-tree",
+        "sindresorhus/alfred-emoj",
+        "sindresorhus/alfred-npms",
+        "sindresorhus/bitbar",
+        "sindresorhus/capture-website",
+        "sindresorhus/electron-better-ipc",
+        "sindresorhus/electron-reloader",
+        "sindresorhus/electron-serve",
+        "sindresorhus/electron-store",
+        "sindresorhus/emittery",
+        "sindresorhus/fast-cli",
+        "sindresorhus/figures",
+        "sindresorhus/got",
+        "sindresorhus/grunt-php",
+        "sindresorhus/is",
+        "sindresorhus/ky",
+        "sindresorhus/modern-normalize",
+        "sindresorhus/negative-array",
+        "sindresorhus/normalize-url",
+        "sindresorhus/np",
+        "sindresorhus/on-change",
+        "sindresorhus/ow",
+        "sindresorhus/p-queue",
+        "sindresorhus/pageres-cli",
+        "sindresorhus/pretty-ms",
+        "sindresorhus/query-string",
+        "sindresorhus/react-extras",
+        "sindresorhus/react-router-util",
+        "sindresorhus/sindresorhus-cli",
+        "sindresorhus/slugify",
+        "sindresorhus/speed-test",
+        "sindresorhus/strip-json-comments",
+        "sindresorhus/term-img",
+        "sindresorhus/terminal-image",
+        "sindresorhus/trash",
+        "sindresorhus/type-fest",
+        "teenyicons/teenyicons",
+        "tinify/tinify-nodejs",
+        "vuejs/eslint-plugin-vue",
+        "waud/waud",
+        "wcoder/highlightjs-line-numbers.js",
+        "yeoman/update-notifier",
+        "ziyasal/scientist.js"
+      ],
+      "airtap_additional_D_lower": 9,
+      "always_positive_projects": [
+        "75lb/command-line-args",
+        "Annihil/github-spray",
+        "ModelDepot/tfjs-yolo-tiny",
+        "Rob--/memoryjs",
+        "afc163/fanyi",
+        "airtap/airtap",
+        "angular-translate/angular-translate",
+        "ankeetmaini/react-infinite-scroll-component",
+        "dalenguyen/firestore-backup-restore",
+        "filamentgroup/tablesaw",
+        "flexdinesh/npm-module-boilerplate",
+        "imsnif/synp",
+        "kenshinji/yddict",
+        "lucagrulla/node-tail",
+        "mysticatea/cpx",
+        "mysticatea/eslint-plugin-node",
+        "mysticatea/npm-run-all",
+        "netlify/netlify-cms",
+        "ngx-translate/core",
+        "niieani/hashids.js",
+        "nikhilk/node-tensorflow",
+        "nobrainr/typescript-webpack-starter",
+        "ocombe/ocLazyLoad",
+        "pastelsky/bundlephobia",
+        "reactopt/reactopt",
+        "sandoche/Darkmode.js",
+        "shelfio/jest-mongodb",
+        "shuiRong/vue-drag-tree",
+        "sindresorhus/alfred-emoj",
+        "sindresorhus/alfred-npms",
+        "sindresorhus/bitbar",
+        "sindresorhus/capture-website",
+        "sindresorhus/electron-better-ipc",
+        "sindresorhus/electron-reloader",
+        "sindresorhus/electron-serve",
+        "sindresorhus/electron-store",
+        "sindresorhus/emittery",
+        "sindresorhus/fast-cli",
+        "sindresorhus/figures",
+        "sindresorhus/got",
+        "sindresorhus/grunt-php",
+        "sindresorhus/is",
+        "sindresorhus/ky",
+        "sindresorhus/modern-normalize",
+        "sindresorhus/negative-array",
+        "sindresorhus/normalize-url",
+        "sindresorhus/np",
+        "sindresorhus/on-change",
+        "sindresorhus/ow",
+        "sindresorhus/p-queue",
+        "sindresorhus/pageres-cli",
+        "sindresorhus/pretty-ms",
+        "sindresorhus/query-string",
+        "sindresorhus/react-extras",
+        "sindresorhus/react-router-util",
+        "sindresorhus/sindresorhus-cli",
+        "sindresorhus/slugify",
+        "sindresorhus/speed-test",
+        "sindresorhus/strip-json-comments",
+        "sindresorhus/term-img",
+        "sindresorhus/terminal-image",
+        "sindresorhus/trash",
+        "sindresorhus/type-fest",
+        "teenyicons/teenyicons",
+        "tinify/tinify-nodejs",
+        "vuejs/eslint-plugin-vue",
+        "waud/waud",
+        "wcoder/highlightjs-line-numbers.js",
+        "yeoman/update-notifier",
+        "ziyasal/scientist.js"
+      ],
+      "coarse_always_nonpositive_projects": [
+        "bokub/chalk-animation",
+        "crewdevio/Trex",
+        "nastyox/Rando.js",
+        "sindresorhus/capture-website-cli",
+        "sindresorhus/class-names",
+        "sindresorhus/conduct",
+        "sindresorhus/crypto-hash",
+        "sindresorhus/electron-timber",
+        "sindresorhus/electron-util",
+        "sindresorhus/eslint-formatter-pretty",
+        "sindresorhus/ky-universal",
+        "sindresorhus/node-module-boilerplate",
+        "sindresorhus/terminal-link"
+      ],
+      "old_variable_projects_embedded": [
+        "Klemen1337/node-thermal-printer",
+        "aravindnc/A-to-Z-List-of-Useful-Node.js-Modules",
+        "cloudinary/cloudinary_npm",
+        "darlanrod/input-range-scss",
+        "fulls1z3/ngx-meta",
+        "jkrup/meteor-now",
+        "kabirvirji/singlespotify",
+        "madlabsinc/mevn-cli",
+        "sierra-library/sierra",
+        "sindresorhus/conf",
+        "squirrellyjs/squirrelly",
+        "styfle/packagephobia",
+        "susam/texme",
+        "tulios/kafkajs",
+        "wasmerio/wasmer-js"
+      ],
+      "new_variable_projects_with_replayed_witnesses": [
+        {
+          "repo": "IgniteUI/ignite-ui",
+          "anchor_D": -22,
+          "witness_D": 483,
+          "fresh_accounts": 505
+        },
+        {
+          "repo": "canonical-web-and-design/vanilla-framework",
+          "anchor_D": -16,
+          "witness_D": 334,
+          "fresh_accounts": 350
+        }
+      ],
+      "complete_classification": {
+        "always_positive": 70,
+        "variable": 17,
+        "always_nonpositive": 13
+      },
+      "anchor_configuration_ranking": [
+        {
+          "configuration": "CHE",
+          "count": 11759,
+          "rank": 1
+        },
+        {
+          "configuration": "REP",
+          "count": 4988,
+          "rank": 2
+        },
+        {
+          "configuration": "COM",
+          "count": 3299,
+          "rank": 3
+        },
+        {
+          "configuration": "CHE-COM",
+          "count": 1691,
+          "rank": 4
+        },
+        {
+          "configuration": "CHE-REP",
+          "count": 1093,
+          "rank": 5
+        },
+        {
+          "configuration": "DEV",
+          "count": 776,
+          "rank": 6
+        },
+        {
+          "configuration": "DEV-MER",
+          "count": 458,
+          "rank": 7
+        },
+        {
+          "configuration": "COM-REP",
+          "count": 444,
+          "rank": 8
+        },
+        {
+          "configuration": "CHE-COM-REP",
+          "count": 426,
+          "rank": 9
+        },
+        {
+          "configuration": "REV",
+          "count": 267,
+          "rank": 10
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP-REV",
+          "count": 202,
+          "rank": 11
+        },
+        {
+          "configuration": "CHE-REV",
+          "count": 193,
+          "rank": 12
+        },
+        {
+          "configuration": "DEV-REP",
+          "count": 177,
+          "rank": 13
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REV",
+          "count": 125,
+          "rank": 14
+        },
+        {
+          "configuration": "COM-DEV",
+          "count": 118,
+          "rank": 15
+        },
+        {
+          "configuration": "CHE-DEV-MER",
+          "count": 108,
+          "rank": 16
+        },
+        {
+          "configuration": "CHE-DEV",
+          "count": 103,
+          "rank": 17
+        },
+        {
+          "configuration": "DEV-MER-REP",
+          "count": 101,
+          "rank": 18
+        },
+        {
+          "configuration": "DEV-MER-REV",
+          "count": 82,
+          "rank": 19
+        },
+        {
+          "configuration": "CHE-COM-REV",
+          "count": 79,
+          "rank": 20
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER",
+          "count": 74,
+          "rank": 21
+        },
+        {
+          "configuration": "CHE-DEV-MER-REV",
+          "count": 67,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-COM-DEV",
+          "count": 62,
+          "rank": 23
+        },
+        {
+          "configuration": "CHE-COM-REP-REV",
+          "count": 62,
+          "rank": 23
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP",
+          "count": 61,
+          "rank": 25
+        },
+        {
+          "configuration": "COM-DEV-MER",
+          "count": 60,
+          "rank": 26
+        },
+        {
+          "configuration": "CHE-DEV-REP",
+          "count": 56,
+          "rank": 27
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP-REV",
+          "count": 54,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-REP-REV",
+          "count": 54,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP",
+          "count": 53,
+          "rank": 30
+        },
+        {
+          "configuration": "DEV-REV",
+          "count": 53,
+          "rank": 30
+        },
+        {
+          "configuration": "REP-REV",
+          "count": 52,
+          "rank": 32
+        },
+        {
+          "configuration": "COM-DEV-MER-REP-REV",
+          "count": 48,
+          "rank": 33
+        },
+        {
+          "configuration": "COM-REV",
+          "count": 48,
+          "rank": 33
+        },
+        {
+          "configuration": "COM-DEV-REP",
+          "count": 44,
+          "rank": 35
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP-REV",
+          "count": 41,
+          "rank": 36
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP",
+          "count": 40,
+          "rank": 37
+        },
+        {
+          "configuration": "COM-DEV-MER-REV",
+          "count": 40,
+          "rank": 37
+        },
+        {
+          "configuration": "CHE-DEV-REV",
+          "count": 39,
+          "rank": 39
+        },
+        {
+          "configuration": "COM-DEV-REP-REV",
+          "count": 38,
+          "rank": 40
+        },
+        {
+          "configuration": "DEV-MER-REP-REV",
+          "count": 37,
+          "rank": 41
+        },
+        {
+          "configuration": "COM-DEV-REV",
+          "count": 29,
+          "rank": 42
+        },
+        {
+          "configuration": "DEV-REP-REV",
+          "count": 29,
+          "rank": 42
+        },
+        {
+          "configuration": "COM-REP-REV",
+          "count": 27,
+          "rank": 44
+        },
+        {
+          "configuration": "CHE-COM-DEV-REV",
+          "count": 26,
+          "rank": 45
+        },
+        {
+          "configuration": "CHE-DEV-REP-REV",
+          "count": 26,
+          "rank": 45
+        },
+        {
+          "configuration": "COM-DEV-MER-REP",
+          "count": 25,
+          "rank": 47
+        },
+        {
+          "configuration": "MER",
+          "count": 2,
+          "rank": 48
+        },
+        {
+          "configuration": "MER-REP-REV",
+          "count": 1,
+          "rank": 49
+        }
+      ],
+      "witness_configuration_ranking": [
+        {
+          "configuration": "CHE",
+          "count": 11759,
+          "rank": 1
+        },
+        {
+          "configuration": "REP",
+          "count": 4988,
+          "rank": 2
+        },
+        {
+          "configuration": "COM",
+          "count": 3299,
+          "rank": 3
+        },
+        {
+          "configuration": "DEV",
+          "count": 3269,
+          "rank": 4
+        },
+        {
+          "configuration": "CHE-COM",
+          "count": 1691,
+          "rank": 5
+        },
+        {
+          "configuration": "CHE-REP",
+          "count": 1093,
+          "rank": 6
+        },
+        {
+          "configuration": "DEV-MER",
+          "count": 458,
+          "rank": 7
+        },
+        {
+          "configuration": "COM-REP",
+          "count": 444,
+          "rank": 8
+        },
+        {
+          "configuration": "CHE-COM-REP",
+          "count": 426,
+          "rank": 9
+        },
+        {
+          "configuration": "REV",
+          "count": 267,
+          "rank": 10
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP-REV",
+          "count": 202,
+          "rank": 11
+        },
+        {
+          "configuration": "CHE-REV",
+          "count": 193,
+          "rank": 12
+        },
+        {
+          "configuration": "DEV-REP",
+          "count": 177,
+          "rank": 13
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REV",
+          "count": 125,
+          "rank": 14
+        },
+        {
+          "configuration": "COM-DEV",
+          "count": 118,
+          "rank": 15
+        },
+        {
+          "configuration": "CHE-DEV-MER",
+          "count": 108,
+          "rank": 16
+        },
+        {
+          "configuration": "CHE-DEV",
+          "count": 103,
+          "rank": 17
+        },
+        {
+          "configuration": "DEV-MER-REP",
+          "count": 101,
+          "rank": 18
+        },
+        {
+          "configuration": "DEV-MER-REV",
+          "count": 82,
+          "rank": 19
+        },
+        {
+          "configuration": "CHE-COM-REV",
+          "count": 79,
+          "rank": 20
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER",
+          "count": 74,
+          "rank": 21
+        },
+        {
+          "configuration": "CHE-DEV-MER-REV",
+          "count": 67,
+          "rank": 22
+        },
+        {
+          "configuration": "CHE-COM-DEV",
+          "count": 62,
+          "rank": 23
+        },
+        {
+          "configuration": "CHE-COM-REP-REV",
+          "count": 62,
+          "rank": 23
+        },
+        {
+          "configuration": "CHE-COM-DEV-MER-REP",
+          "count": 61,
+          "rank": 25
+        },
+        {
+          "configuration": "COM-DEV-MER",
+          "count": 60,
+          "rank": 26
+        },
+        {
+          "configuration": "CHE-DEV-REP",
+          "count": 56,
+          "rank": 27
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP-REV",
+          "count": 54,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-REP-REV",
+          "count": 54,
+          "rank": 28
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP",
+          "count": 53,
+          "rank": 30
+        },
+        {
+          "configuration": "DEV-REV",
+          "count": 53,
+          "rank": 30
+        },
+        {
+          "configuration": "REP-REV",
+          "count": 52,
+          "rank": 32
+        },
+        {
+          "configuration": "COM-DEV-MER-REP-REV",
+          "count": 48,
+          "rank": 33
+        },
+        {
+          "configuration": "COM-REV",
+          "count": 48,
+          "rank": 33
+        },
+        {
+          "configuration": "COM-DEV-REP",
+          "count": 44,
+          "rank": 35
+        },
+        {
+          "configuration": "CHE-DEV-MER-REP-REV",
+          "count": 41,
+          "rank": 36
+        },
+        {
+          "configuration": "CHE-COM-DEV-REP",
+          "count": 40,
+          "rank": 37
+        },
+        {
+          "configuration": "COM-DEV-MER-REV",
+          "count": 40,
+          "rank": 37
+        },
+        {
+          "configuration": "CHE-DEV-REV",
+          "count": 39,
+          "rank": 39
+        },
+        {
+          "configuration": "COM-DEV-REP-REV",
+          "count": 38,
+          "rank": 40
+        },
+        {
+          "configuration": "DEV-MER-REP-REV",
+          "count": 37,
+          "rank": 41
+        },
+        {
+          "configuration": "COM-DEV-REV",
+          "count": 29,
+          "rank": 42
+        },
+        {
+          "configuration": "DEV-REP-REV",
+          "count": 29,
+          "rank": 42
+        },
+        {
+          "configuration": "COM-REP-REV",
+          "count": 27,
+          "rank": 44
+        },
+        {
+          "configuration": "CHE-COM-DEV-REV",
+          "count": 26,
+          "rank": 45
+        },
+        {
+          "configuration": "CHE-DEV-REP-REV",
+          "count": 26,
+          "rank": 45
+        },
+        {
+          "configuration": "COM-DEV-MER-REP",
+          "count": 25,
+          "rank": 47
+        },
+        {
+          "configuration": "MER",
+          "count": 2,
+          "rank": 48
+        },
+        {
+          "configuration": "MER-REP-REV",
+          "count": 1,
+          "rank": 49
+        }
+      ]
+    }
+  },
+  "finite_open_domain": "For each graph add m fresh USER slots, where m is its number of missing objects. They have no other observed edges. Each missing object is assigned once to an old account, one of these slots, or external. Unused slots remain roleless. Old graph relations are fixed. This represents all finite new-author partitions because at most m fresh accounts can receive an object."
+}

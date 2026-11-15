@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-26",
+  "scope": "Presentation, documentation and result-checker table labels only",
+  "changes": [
+    "Majority query precedes pooled rankings; common envelopes introduced first",
+    "Conditional Web reuse and the contribution of attained endpoints clarified",
+    "Shared-author diagram, paragraph punctuation and mathematical minus signs",
+    "Three bibliographic records updated to verified formal publications",
+    "Current anonymous URL and corresponding presentation sources synchronized",
+    "Result-checker diagnostic labels follow new Tables 4 and 5; assertions unchanged"
+  ],
+  "scientific_algorithms_and_retained_results_changed": false,
+  "raw_graph_pipeline_rerun": false,
+  "validation": {
+    "pages": 12,
+    "main_text_ends_on_page": 8,
+    "appendices_start_on_page": 9,
+    "theorem_statement_display_equations_and_table_numbers_preserved": true,
+    "focused_unit_tests_passed": 42,
+    "source_zip_independently_compiled": true
+  },
+  "anonymous_url": "https://anonymous.4open.science/r/ebce-reproducibility/",
+  "provenance": "Earlier verification receipts describe their original versions; the current PDF is bound by RELEASE_MANIFEST.json."
+}

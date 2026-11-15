@@ -1,5 +1,5 @@
 \section{Certifying Community Judgments Despite Missing Authors}\label{sec:publicroles}
-C\'anovas Izquierdo and Cabot release SourceCred graphs and complete role configurations for RQ2 on specialization \cite{canovas2022,noncodingArtifact}. We audit their pooled configuration statements and a derived project-majority query. The latter's counts are ours, not literal claims of 84 or 85 project majorities in the original paper.
+C\'anovas Izquierdo and Cabot release SourceCred graphs and complete role configurations for RQ2 on specialization \cite{canovas2022,noncodingArtifact}. We audit two queries: whether single-role profiles form a strict majority within each project, and which pooled configuration rankings survive. The majority query is derived here; the ranking query tests the published table. We first define shared completions and locality, then complete the majority analysis before turning to rankings and exact REP/COM endpoints.
 
 \subsection{Six role predicates and three declared interpretations}
 The reconstruction compares 16 candidates against known released outputs. Four binary choices concern USER/BOT domains, merged-commit overlap, commenter parent types and positive evidence of other authorship. Exactly one candidate matches all 1,200 quantities and 100 configuration histograms; we call it R. The fourth choice was added after inspecting residual discrepancies. Appendix~\ref{app:candidates} defines all candidates and reports their regenerated results. This post-hoc output match does not uniquely recover the original extractor or intended semantics.
@@ -9,23 +9,23 @@ R counts present USER and BOT nodes. Two separately declared source-motivated al
 Let $A_a(o)$ be an object's valid recorded authors, or its assigned singleton author set when completed. Otherness is $O_R(u,o)\iff u\notin A_a(o)$ and $O_{T/P}(u,o)\iff u\notin A_a(o)\land A_a(o)\ne\varnothing$. Thus own membership takes precedence, and T/P require a positive different-author witness. Write $A_X$ for authoring type $X$ and $C_X^=$/$C_X^{\ne}$ for authoring a comment with a type-$X$ parent satisfying own membership/$O_J$. Types $I,L,V,K$ are ISSUE, PULL, REVIEW, COMMIT; $g$ marks an incoming PULL--\texttt{MERGED\_AS} edge. All table witnesses are existential. The role-bearing actor must be in the model's counted population; an object's other author may be outside it, including a known BOT in T/P.
 
 \begin{table}[t]
-\caption{Complete role rules. $Q^{\ne}$ is a \texttt{REACTS} edge to an Issue, Pull, Review, or Comment satisfying $O_J$. Other type/edge combinations contribute no role. Reactor is stored as \texttt{cheerleader}.}
+\caption{Complete role rules. In Comment predicates, $= / \ne$ means that the actor owns the parent / the parent satisfies $O_J$, the model's other-author test. $Q^{\ne}$ is a \texttt{REACTS} edge to an Issue, Pull, Review, or Comment satisfying $O_J$. Other type/edge combinations contribute no role. Reactor is stored as \texttt{cheerleader}.}
 \label{tab:complete-role-rules}\small
 \begin{tabularx}{\columnwidth}{@{}lX@{}}\toprule
 Role & Witness under R/T/P\\\midrule
-Developer & $A_L\vee A_K^{\neg g}\vee C_L^=$\\
-Reporter & $A_I\vee C_I^=$\\
-Merger & $A_K^g$\\
-Reviewer & $A_V\vee C_V^=$; P also admits $C_L^{\ne}$\\
-Commenter & R: $C_I^{\ne}\vee C_L^{\ne}\vee C_V^{\ne}$; T/P: $C_I^{\ne}$\\
-Reactor & $Q^{\ne}$\\\bottomrule
+Developer (DEV) & $A_L\vee A_K^{\neg g}\vee C_L^=$\\
+Reporter (REP) & $A_I\vee C_I^=$\\
+Merger (MER) & $A_K^g$\\
+Reviewer (REV) & $A_V\vee C_V^=$; P also admits $C_L^{\ne}$\\
+Commenter (COM) & R: $C_I^{\ne}\vee C_L^{\ne}\vee C_V^{\ne}$; T/P: $C_I^{\ne}$\\
+Reactor (CHE) & $Q^{\ne}$\\\bottomrule
 \end{tabularx}
 \end{table}
 
 Roles union across actions. A merged commit supplies merger rather than developer; own-Pull comments remain developer under P. Comments without qualifying parents give no authoring role; other-Review comments are unclassified in T/P. Valid edges require both endpoints present. The graphs have no multi-author or dangling-only eligible objects and at most one qualifying parent per comment, supporting action-level exclusivity. The wider implementation unions multiple-parent outputs if present. Excluding BOT actors alone removes 44 account--project instances but leaves 84 majorities under R's broad routing; the comment alternatives, not population exclusion alone, produce the 85-majority anchors in Table~\ref{tab:completion}.
 
-\subsection{Complete objects jointly and bound the query}
-Of 169,806 eligible objects in the fixed graphs, 3,037 lack authors (1.79\%), across 56 projects. Table~\ref{tab:missing-types} separates their type-specific denominators. Within the 56 affected graphs, missing counts range from 1 to 506 (median 8). This is a census of the released snapshots, not a platform missingness estimate. Each eligible object without a raw incoming \texttt{AUTHORS} edge receives one author from the fixed population $U_J$ or an external class $\bot$. Known authors, topology, types, merges, and reactions stay fixed. All affected comparisons are recomputed with this single shared assignment per object. For example, assigning an authorless issue to Ada makes every comment and reaction on that issue test against Ada; the issue cannot have a different author for each comparison. External values are uncounted and represent equivalence for account tests, not one inferred person. No history or real-person restrictions are added.
+\subsection{Shared-author completions and recipient locality}\label{sec:completion-model}
+Of 169,806 eligible objects in the fixed graphs, 3,037 lack authors (1.79\%), across 56 projects. Table~\ref{tab:missing-types} separates their type-specific denominators. Within the 56 affected graphs, missing counts range from 1 to 506 (median 8). Each eligible object without a raw incoming \texttt{AUTHORS} edge receives one author from the fixed population $U_J$ or an external class $\bot$. Known authors, topology, types, merges, and reactions stay fixed. All affected comparisons are recomputed with this single shared assignment per object. For example, assigning an authorless issue to Ada makes every comment and reaction on that issue test against Ada; the issue cannot have a different author for each comparison. The uncounted external value preserves the same own/other answers for every counted account.
 
 \begin{table}[t]
 \caption{Missing authors by eligible object type in the fixed 100 graphs. Types differ substantially in missingness and role supply.}\label{tab:missing-types}\small
@@ -40,33 +40,36 @@ Total & 169,806 & 3,037 & 1.79\\\bottomrule
 \end{tabularx}
 \end{table}
 
-For complete assignment $a$, let $R_u(a)$ be account $u$'s roles and define
+For complete assignment $a$, let $R_u(a)$ be account $u$'s full role set. The graphs contain 28,324 USER, 44 BOT and 100 REPO nodes. R counts the 28,368 USER/BOT account--project nodes, including 587 initially roleless; T/P count USER only. The original report of 28,468 users numerically matches the total including REPO, without identifying the counting program or cause. REPO nodes are excluded here. Roleless accounts remain admissible recipients and may acquire roles. The all-external assignment $a_0$ supplies a common, legal anchor for both queries. R's anchor reproduces the released configuration counts. T/P's observed-positive recounts leave missing authors unfilled and therefore differ from their completed anchors (Appendix~\ref{app:external}).
+
+\paragraph{Recipient-locality lemma}
+If $k$ missing objects are assigned inside $U_J$, only their at most $k$ recipients can change roles relative to $a_0$. For a nonrecipient $u$, its authored actions do not change. Every altered object-author set remains a nonempty singleton different from $u$, so both own/other tests, including T/P's positive-witness test, retain their answers. If a comment and parent both lack authors, the new comment can affect only its assigned actor; reactions test the comment's author, not its parent's. These statements exhaust Table~\ref{tab:complete-role-rules}. Locality is relative to this all-external anchor and these actor-local rules; an observed-positive recount or arbitrary completed anchor requires a separate argument.
+
+\paragraph{Role envelopes and shared resources}
+For each account, $L_u$ unions roles witnessed by fully fixed authorship and comparison evidence. Its ceiling $U_u$ additionally admits roles from receiving missing objects, each allowed Comment route, and existing reactions to missing-author targets (Appendix~\ref{app:envelopes}). Thus $L_u\subseteq R_u(a)\subseteq U_u$. These envelopes describe each account separately; shared objects can prevent their possibilities from being attained together. Universal bounds certify a query across all completions, whereas complete assignments demonstrate attainable answers. Table~\ref{tab:method-gains} separates these reporting effects.
+
+\input{method_gains.tex}
+
+\subsection{Project-level single-role majorities}\label{sec:majority}
+For each project and complete assignment $a$, define
 \begin{align}
 S(a)&=\sum_u\mathbf1[|R_u(a)|=1],&
 M(a)&=\sum_u\mathbf1[|R_u(a)|\ge2],\\
 N(a)&=S(a)+M(a),&D(a)&=S(a)-M(a).
 \end{align}
-Strict majority means $D>0$ among $N$ nonempty profiles. The graphs contain 28,324 USER, 44 BOT and 100 REPO nodes. R counts the 28,368 USER/BOT account--project nodes, including 587 initially roleless; T/P count USER only. The original report of 28,468 users numerically matches the total including REPO, without identifying the counting program or cause. REPO nodes are excluded here. Roleless accounts remain admissible recipients and may enter $N$. The all-external assignment $a_0$ is an attained anchor, not recovered truth. R's anchor reproduces the released configuration counts. T/P's observed-positive recounts leave missing authors unfilled and therefore differ from their completed anchors (Appendix~\ref{app:external}).
+Strict majority means $D>0$ among $N$ nonempty profiles; write $D_0=D(a_0)$ for the anchor margin.
 
-\paragraph{Recipient-locality lemma.}
-If $k$ missing objects are assigned inside $U_J$, only their at most $k$ recipients can change roles relative to $a_0$. For a nonrecipient $u$, its authored actions do not change. Every altered object-author set remains a nonempty singleton different from $u$, so both own/other tests, including T/P's positive-witness test, retain their answers. If a comment and parent both lack authors, the new comment can affect only its assigned actor; reactions test the comment's author, not its parent's. These statements exhaust Table~\ref{tab:complete-role-rules}. Since each account's margin contribution
+Each account's margin contribution
 \begin{equation}
 f(q)=\mathbf1[|q|=1]-\mathbf1[|q|\ge2]
 \end{equation}
-lies in $\{-1,0,1\}$, $|D(a)-D_0|\le2k\le2m$, where $m$ is the graph's missing-object count. Therefore a positive anchor can lose its majority only with
+lies in $\{-1,0,1\}$. Recipient locality therefore gives $|D(a)-D_0|\le2k\le2m$, where $m$ is the graph's missing-object count. Therefore a positive anchor can lose its majority only with
 \begin{equation}\label{eq:budget}
 k\ge\lceil D_0/2\rceil\quad\text{for target }D(a)\le0.
 \end{equation}
-This target includes ties; a strict multiple-role majority is different. The lemma relies on the all-external anchor and these actor-local rules. It need not hold relative to an observed-positive recount or an arbitrary completed anchor.
+This target includes ties; a strict multiple-role majority is different.
 
-We distinguish a universal bound from an attainable assignment. Role bounds can certify a query without recovering missing authors; an opposing answer requires a complete shared-author witness. For the REP/COM endpoint, the semantic compilation below additionally establishes when its exact maximum can be found by matching. An unresolved comparison means the retained bounds and witnesses do not decide it. Table~\ref{tab:method-gains} separates classification gains, sharper endpoints and attainable countermodels.
-
-\input{method_gains.tex}
-
-\input{published_conclusions.tex}
-
-\subsection{Derived majority answers for all 100 projects}
-Table~\ref{tab:completion} decides all 300 project--model majority queries. The same 70 projects are always majority-positive across R/T/P; 14 admit both answers under all three. Five additional complete assignments settle the cases left open by the safe direct-role construction: meteor-now in R/P, and kafkajs, cloudinary, and meteor-now in T. This does not settle the separate unresolved ranking comparisons.
+Table~\ref{tab:completion} decides all 300 project--model majority queries. The same 70 projects are always majority-positive across R/T/P; 14 admit both answers under all three. Five additional complete assignments settle the cases left open by the safe direct-role construction: meteor-now in R/P, and kafkajs, cloudinary, and meteor-now in T.
 
 \begin{table}[t]
 \caption{All 100 projects under each declared model. Both answers require complete witnesses; unknowns are not assigned either outcome. Counts are derived queries. The simple pooled bound sums $D_0-2m$; tighter retained bounds need not be sharp.}
@@ -83,27 +86,28 @@ Tighter retained lower bound & 11,056 & 11,254 & 10,959\\\bottomrule
 \end{tabularx}
 \end{table}
 
-\paragraph{Margins explain most stable answers.}
-In each model, the same 69 majority projects satisfy $D_0-2m>0$ and the same 13 non-majority projects satisfy $D_0+2m\le0$. The 44 complete graphs contain 34 robust majorities and ten robust non-majorities. Among the 56 missing-author graphs, R yields 36 robust majorities, 14 variable answers, and six robust non-majorities. This describes the fixed census, not a statistical classifier or cross-platform prevalence.
+\paragraph{Margins explain most stable answers}
+In each model, the same 69 majority projects satisfy $D_0-2m>0$ and the same 13 non-majority projects satisfy $D_0+2m\le0$. The 44 complete graphs contain 34 robust majorities and ten robust non-majorities. Among the 56 missing-author graphs, R yields 36 robust majorities, 14 variable answers, and six robust non-majorities.
 
-\paragraph{Role availability explains the exception.}
-Airtap has 111 missing commits, all supplying developer. In R, 33 of its 42 single-role accounts already have developer; at most nine can become multiple-role. Thus $D\ge26-2(9)=8>0$ despite the large missing count. T/P similarly give $D\ge27-18=9$. Fixed multi-role evidence proves the other direction for IgniteUI and vanilla-framework: at least 61/101 and 57/107 R accounts stay multiple-role, so even making all others single-role gives $D\le-21,-7$. A-to-Z-List's six R singletons already have developer and its other six stay multi-role; its R margin is identically zero.
+\paragraph{Role availability explains the exception}
+Airtap has 111 missing commits, all supplying developer. In R, 33 of its 42 single-role accounts already have developer; at most nine can become multiple-role, so $D\ge26-18=8>0$. T/P give $D\ge27-18=9$. IgniteUI and vanilla-framework have at least 61/101 and 57/107 R accounts permanently multiple-role. The denominators include \emph{all} counted accounts, including vanilla's two roleless accounts: even making every other account single-role gives $D\le|U|-2f=-21,-7$. A-to-Z-List's six R singletons already have developer and its other six stay multiple-role; its R margin is identically zero.
 
-The role constraints add one positive and three negative majority guarantees beyond the count-only bounds. Complete assignments settle the remaining domain-variable answers. Even the simple pooled bounds are positive: the stronger analysis refines project judgments while preserving the pooled specialization direction.
+In R, the role constraints add one positive and three negative majority guarantees beyond the count-only bounds. Complete assignments settle the remaining domain-variable answers. Even the simple pooled bounds are positive: the stronger analysis refines project judgments while preserving the pooled specialization direction.
 
 \subsection{Attaining minimum majority-loss budgets}
-All 44 sensitive project--model pairs attain (\ref{eq:budget}), certifying globally minimal assignment budgets in 15 distinct graphs. Safe direct constructions supply 39 certificates using distinct anchor singletons lacking the supplied role. Safe objects exclude Comments, missing targets of existing USER/BOT reactions, and missing Issue/Pull/Review parents of known USER/BOT-authored comments. Each complete assignment attains the lower bound; merely finding a smaller witness would establish only an upper bound.
+All 44 sensitive project--model pairs attain (\ref{eq:budget}), certifying globally minimal assignment budgets in 15 distinct graphs. Safe direct constructions supply 39 certificates using distinct anchor singletons lacking the supplied role. Safe objects exclude Comments, missing targets of existing USER/BOT reactions, and missing Issue/Pull/Review parents of known USER/BOT-authored comments. Replaying a complete assignment at the necessary lower bound certifies the minimum.
 
-\paragraph{Injective completion lemma.}
+The construction uses the full two-unit decrease allowed by locality: a recipient moves from a single-role contribution of $+1$ to a multiple-role contribution of $-1$. Distinct recipients let these decreases accumulate without cancelling one another.
+
+\paragraph{Injective completion lemma}
 The safe restriction is sufficient, not necessary. Fix the population and all-external anchor. For each account $u$, the rules in Table~\ref{tab:complete-role-rules} depend only on the fixed graph, the membership vector $[u\in A_a(o)]$, and author-set nonemptiness. Every completed missing object has a nonempty singleton in both worlds. If selected objects receive pairwise distinct counted recipients and all others remain external, each recipient's full role set equals its role set when only its own selected object is assigned internally. All other changed authors are still different from that recipient. This also covers a missing comment and parent assigned to different accounts. Nonrecipients retain their anchor roles.
 
-Build a bipartite graph joining object $o$ to recipient $u$ when its single-object replay changes $f$ from $+1$ to $-1$. Any matching of size $k$ therefore gives a complete legal assignment with $D=D_0-2k$ and unchanged $N$. A matching reaching $\lceil D_0/2\rceil$ proves a minimum budget. We use maximum-cardinality matching on these loss-two edges, then verify all roles on the full graph. This is not a general mixed-completion optimizer: failure to find enough edges proves no impossibility, and multiple objects assigned to one account can interact. Recipient-locality alone is insufficient for the lemma; the stated membership/nonemptiness dependence is essential. Appendix Table~\ref{tab:all-minimum-budgets} includes all 44 certificates.
+Build a bipartite graph joining object $o$ to recipient $u$ when its single-object replay changes $f$ from $+1$ to $-1$. Any matching of size $k$ therefore gives a complete legal assignment with $D=D_0-2k$ and unchanged $N$. A matching reaching $\lceil D_0/2\rceil$ proves a minimum budget. We use maximum-cardinality matching on these loss-two edges, then verify all roles on the full graph. The membership/nonemptiness condition makes these singleton changes separable; assigning several objects to one account can introduce interactions. A smaller matching leaves the minimum unresolved.
 
 
-Minimum budgets span 1--157 objects. Five cases require the injective extension beyond safe direct objects; Appendix Table~\ref{tab:all-minimum-budgets} retains all 44 attaining certificates. These minimum budgets concern loss of a project majority, not arbitrary ranking reversals.
+Minimum budgets span 1--157 objects. Five cases require the injective extension beyond safe direct objects; Appendix Table~\ref{tab:all-minimum-budgets} retains all 44 attaining certificates.
 
-\paragraph{What the original specialization claim retains.}
-The pooled single-role direction survives all completions in every model; 70 project-majority answers also survive. Project queries apply separate thresholds; pooled counts weight account--project instances. R's project-majority total has the attained range 70--84. Per-project assignments combine without shared-object conflicts (Appendix~\ref{app:external}). Retention of existing role positives, a project majority, and pooled specialization are different guarantees. These results do not identify actual authors, historical errors, or effects on community decisions.
+\paragraph{What the original specialization claim retains}
+The pooled single-role direction survives all completions in every model; 70 project-majority answers also survive. Project queries apply separate thresholds; pooled counts weight account--project instances. R's project-majority total has the attained range 70--84. Per-project assignments combine without shared-object conflicts (Appendix~\ref{app:external}). Separate thresholds explain why a pooled guarantee can coexist with variable project answers.
 
-\paragraph{Reporting procedure.}
-Declare the query and author domain; try count and role bounds, then seek common-object countermodels where bounds overlap. Retain unresolved answers. The companion supplies per-project results, complete assignments and input hashes.
+\input{published_conclusions.tex}

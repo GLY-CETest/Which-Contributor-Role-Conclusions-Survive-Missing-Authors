@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-26",
+  "scope": "Abstract transitions and wording only; scientific content and all other manuscript source files unchanged",
+  "changes": [
+    "State the counterexample purpose of matching selected missing objects to distinct recipients",
+    "Introduce domain sensitivity explicitly and connect the restriction and population extension with whereas",
+    "Use lowercase commits in the abstract",
+    "Condense redundant wording to preserve the 12-page total"
+  ],
+  "abstract_words": 225,
+  "pages": 12,
+  "main_text_ends_on_page": 8,
+  "appendix_starts_on_page": 9,
+  "undefined_references": false,
+  "overfull_boxes": false,
+  "visual_layout_checked": true,
+  "raw_graph_pipeline_rerun": false,
+  "provenance": "Earlier receipts retain their historical scope; RELEASE_MANIFEST.json binds the current PDF."
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-26",
+  "scope": "Two wording clarifications in the majority discussion and conclusion; no numerical, theoretical or experimental changes.",
+  "changes": [
+    "State that 803 is the minimum internal-assignment budget, not a requirement of exactly 803 for every reversal.",
+    "Qualify the one-positive/three-negative increment beyond count bounds as an R result."
+  ],
+  "pages": 12,
+  "main_text_ends_on_page": 8,
+  "appendix_starts_on_page": 9,
+  "undefined_references": false,
+  "overfull_boxes": false,
+  "visual_layout_checked": true,
+  "visual_pages_checked": [
+    3,
+    4,
+    8
+  ],
+  "abstract_and_introduction_unchanged": true,
+  "raw_graph_pipeline_rerun": false,
+  "provenance": "Earlier receipts retain their historical scope; RELEASE_MANIFEST.json binds the current PDF."
+}

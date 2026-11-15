@@ -8,11 +8,7 @@ T & 11,913 & 5,032 & 1,405 & 5,476\\
 P & 11,759 & 4,988 & 1,395 & 5,376\\
 \bottomrule\end{tabular}\end{center}
 
-COM cannot become COM--CHE because CHE cannot be acquired. Each graph's loss cap is the smaller of its missing-object count and envelope-compatible unit-gain accounts. Table~\ref{tab:weakest-decomposition} sums project caps; resources never cross graphs.
-
-
-
-The table separates object-limited losses from ngx-meta's account-limited loss. Across only the 56 missing-author graphs, the R/T/P lower gaps are 24/7/26; complete graphs add 144/131/133. Separate raw-graph evaluation checks every model; R certificates do not transfer silently to T/P.
+Table~\ref{tab:weakest-decomposition} decomposes COM/COM--CHE's project caps. The 56 missing-author graphs give R/T/P lower gaps 24/7/26; complete graphs add 144/131/133. Separate raw-graph evaluation checks each model.
 
 \subsection{Typed object supply for reporter-only versus commenter-only}\label{app:typed-supply}
 Using Equation~\ref{eq:typed}'s notation, successive per-graph restrictions give these pooled bounds:
@@ -24,29 +20,30 @@ T & $-171$ & $-250$ & $-286$\\
 P & $-179$ & $-253$ & $-286$\\\bottomrule
 \end{tabular}
 \end{center}
-Typed supply closes R's REP/COM ordering; the exact analysis attains its bound. For T/P, let $c_I,c_L$ count missing Issue/Pull Comments. In these inputs every feasible new COM-only recipient has anchor empty or CHE, never COM--CHE. Hence it needs an Issue Comment. A REP-only departure requires a Commit/Pull/Review or an Issue Comment; under P, a Pull Comment is also allowed. Its positive singleton alternatives cannot use an own-Review Comment because the known Review would already violate REP-only. Thus the refined gain cap is
+Exact analysis attains R's typed bound. For T/P, let $c_I,c_L$ count missing Issue/Pull Comments. Every feasible new COM-only recipient here starts empty or CHE, hence needs an Issue Comment. REP-only departures need a Commit/Pull/Review or Issue Comment; P also permits Pull Comments. An own-Review Comment cannot be a positive singleton: its known Review would already violate REP-only. The refined cap is
 \[
 \min\{t+c_I+\mathbf1[J=P]c_L,\ (r-f)+\min(c_I,p-b)\}.
 \]
-Adding $b-r$ and summing per graph gives $-326/-295$, equal to the exact T/P endpoints. The anchor condition was checked from the raw graphs after exact optimization, not assumed generally: a COM--CHE account could retain COM while eliminating CHE using only neutral Comments. Generic predicate-capacity allocation can express these refinements; the empirical improvement over the earlier bound comes entirely from parent-type distinctions.
+Adding $b-r$ and summing gives exact T/P endpoints $-326/-295$. The anchor condition was checked after optimization, not assumed generally: COM--CHE could lose CHE through neutral Comments. Generic predicate-capacity allocation can express these parent-type refinements, which explain all empirical improvement over the earlier bound.
 
-\subsection{A deterministic complete ranking witness}\label{app:ranking-construction}
-Order each graph's objects and accounts by \texttt{sortedNodeAddresses}; always select the first available. Start all-external. A missing non-Comment is safe if no counted account reacts to it or authors a Comment on it under Table~\ref{tab:complete-role-rules}'s qualifying types.
-
-Assign safe direct-role objects to distinct COM--CHE anchors, processing DEV, MER, REV with fixed Commit routing; then safe Issues to distinct CHE anchors. Stop each stage when objects or recipients run out. The 632 DEV Commits, 90 MER Commits, 14 Reviews and 18 Issues give a 754-object base: COM--CHE 1,164 and REP--CHE 1,111.
-
-Visit still-external Issues in each project below and assign them to unused CHE anchors whose single-Issue replay yields REP--CHE, up to the quota. Here $q$ counts available Issues, $n$ unused CHE anchors, and $d$ their minimum eligible-recipient count, measured after the base.
+\subsection{Minimum fourth/fifth exchange budget}\label{app:ranking-construction}
+Write $A=\mathrm{COM\!:\!CHE}$, $B=\mathrm{REP\!:\!CHE}$ and $F=H_B-H_A$, with $F(a_0)=-807$ under R. If recipient $u$ receives $m_u$ objects, its signed gain $d_u$ is zero for $m_u=0$ and at most $2\le m_u$ for $m_u\ge2$. For $m_u=1$, only an $A$-to-$B$ change gives $d_u=2>m_u$. Membership/nonemptiness dependence makes this change equal its singleton replay even when other objects go elsewhere. Join all singleton $A$-to-$B$ object--account pairs in a bipartite graph with maximum matching size $\nu$. Each completion's exceptional pairs form a matching in it, so
+\[
+F(a)-F(a_0)=\sum_u d_u\le\sum_u m_u+\nu=k+\nu.
+\]
+This bound covers arbitrary multi-object recipients, not just injective assignments. Raw singleton replay finds exactly five edges; their endpoints are distinct, and a five-object vertex cover certifies $\nu=5$:
 \begin{center}\small
-\begin{tabular}{@{}lrrrr@{}}\toprule
-Project & $q$ & $n$ & $d$ & Quota\\\midrule
-netlify/netlify-cms & 23 & 2518 & 2514 & 23\\
-sindresorhus/np & 2 & 323 & 323 & 2\\
-filamentgroup/tablesaw & 1 & 37 & 37 & 1\\
-pastelsky/bundlephobia & 1 & 156 & 156 & 1\\
-sindresorhus/query-string & 1 & 171 & 171 & 1\\
-angular-translate/angular-translate & 19 & 435 & 435 & 19\\
-ngx-translate/core & 8 & 3034 & 3034 & 7\\\bottomrule
+\begin{tabular}{@{}lrr@{}}\toprule
+Graph & Issue index & Account index\\\midrule
+0 netlify-cms & 25238 & 36867\\
+0 netlify-cms & 26490 & 33912\\
+7 angular-translate & 12587 & 15598\\
+9 ngx-translate/core & 6688 & 12702\\
+16 ocLazyLoad & 2864 & 3188\\\bottomrule
 \end{tabular}\end{center}
-Both $q$ and $d$ meet each quota: before selection $j$, at most $j-1$ eligible recipients are used. All 54 assignments therefore exist; injectivity preserves their singleton outcomes and nonrecipients' anchor roles.
+Node indices are zero-based \texttt{sortedNodeAddresses} positions; graph IDs are filename prefixes. Full addresses are retained. Each Issue changes a known Comment's COM route to REP while preserving CHE. Reroute these five Issues in the retained 808-object witness and release conflicts, giving 806 objects and gain 811. Releasing three unit-gain assignments yields 803 and gain 808; one more gives a tie at 802. Full replay checks all 3,037 objects and 28,368 account profiles against a separate evaluator. The strict witness has leading counts 11,691, 4,988, 3,565, 1,166, 1,165 and 800. Thus both lower budgets are attained.
 
-The 736 COM--CHE departures and 72 CHE-to-REP--CHE transitions give $1{,}900-736=1{,}164<1{,}093+72=1{,}165$. The remaining 2,229 objects stay external. Independent object-centric recomputation checks all 3,037 assignments and all account roles on all 100 graphs. The budget 808 is a sufficient upper bound, not a minimum.
+\subsection{Domain sensitivity proofs}\label{app:domain-sensitivity}
+\textbf{Commit-only.} A missing Commit adds DEV or MER, cannot create $B$, and removes $A$ when assigned to an $A$ account. In graph $i$, distinct assignments attain gain $\min(c_i,A_i)$, for $c_i$ missing Commits and $A_i$ anchor COM--CHE accounts. The caps sum to 722, so $\max F=-807+722=-85$, attained at $H_A/H_B=1178/1093$.
+
+\textbf{New accounts.} Pad each anchor with $m$ roleless USER slots. Locality still gives $|D-D_0|\le2m$, certifying the same 69 positive and 13 nonpositive projects. Airtap's new accounts can only be DEV-only, so its additional lower bound 8/9/9 survives. Previously variable projects retain both witnesses. Giving each missing unmerged Commit a fresh author raises IgniteUI's R/T/P margins from $-21/-23/-22$ to $484/482/483$, vanilla's from $-9/-11/-16$ to $341/339/334$, and A-to-Z's R margin from 0 to 2 (T/P were already variable). Hence all models classify as 70/17/13. The construction attains 87 majorities; combining projectwise nonmajority witnesses attains 70. Its DEV counts are 3293/3287/3269, each fourth. These results allow no additional unobserved actions or identity-equality constraints.

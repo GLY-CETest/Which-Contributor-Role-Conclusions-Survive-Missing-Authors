@@ -1,5 +1,13 @@
 \begin{figure}[t]
 \centering\small
+\begin{tikzpicture}[font=\small,>=Latex,
+  object/.style={draw,rounded corners=2pt,align=center,inner sep=4pt}]
+\node[object] (issue) {Issue $I$\\author: $a(I)$};
+\node[object,right=17mm of issue] (comment) {Comment $C$\\author: $a(C)$};
+\draw[->] (comment) -- node[above,font=\footnotesize]{parent} (issue);
+\node[below=2mm of issue.south west,anchor=north west,font=\footnotesize]
+  {$a(I),a(C)\in\{\mathrm{Ada},\bot\}$: one author per object; $\bot$ is external.};
+\end{tikzpicture}\par\smallskip
 \begin{tabularx}{\columnwidth}{@{}llX@{}}\toprule
 Issue author & Comment author & Roles supplied to Ada\\\midrule
 External & External & None\\
@@ -7,7 +15,7 @@ External & Ada & COM (other-Issue comment)\\
 Ada & External & REP (Issue author)\\
 Ada & Ada & REP (own Issue/comment)\\\bottomrule
 \end{tabularx}
-\caption{Shared-author coupling under all three interpretations. One Issue and its Comment lack authors; Ada has no other actions or reactions. Each row is a complete assignment. COM and REP are separately possible but cannot both be supplied by these objects. This is a constructed example, not empirical data.}
-\Description{Four assignments of an authorless Issue and Comment to Ada or an external author yield no role, commenter only, reporter only, and reporter only. No assignment supplies both roles.}
+\caption{Constructed shared-author example for all three role interpretations. The arrow is the fixed parent link; each object receives one author. Ada has no other actions or reactions. Each row is a complete assignment: commenter (COM) and reporter (REP) are separately possible, but these objects cannot jointly supply both.}
+\Description{A Comment points to its parent Issue. Each has one missing author chosen from Ada or an external class. The four assignments yield no role, commenter only, reporter only, and reporter only for Ada. No assignment supplies both roles.}
 \label{fig:toy}
 \end{figure}

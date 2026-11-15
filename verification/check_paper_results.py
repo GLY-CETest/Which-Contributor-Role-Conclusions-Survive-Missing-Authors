@@ -40,8 +40,8 @@ def main():
  census=load('population.json');eq('counted population R/T/P',[census['R'],census['T_P']],[28368,28324])
  d=load('majority/historical/fresh/tables/missing_denominators.json');eq('Table 2 eligible/missing totals',[d['eligible_total'],d['missing_total'],d['graphs_with_missing']],[169806,3037,56])
  for typ,e,m in [('COMMIT',38502,2668),('COMMENT',89484,226),('ISSUE',13941,106),('PULL',12312,18),('REVIEW',15567,19)]:eq('Table 2 '+typ,[d['by_type'][typ]['eligible'],d['by_type'][typ]['missing']],[e,m])
- rows=load('majority/current/CURRENT_MAJORITY_300.json');eq('Table 5 all graph-model rows',len(rows),300)
- for model,nv,nn in [('R',14,16),('T',15,15),('P',15,15)]:eq('Table 5 majority partition '+model,dict(Counter(x['current_status'] for x in rows if x['model']==model)),{'robust_majority':70,'both_attained':nv,'robust_nonmajority':nn})
+ rows=load('majority/current/CURRENT_MAJORITY_300.json');eq('Table 4 all graph-model rows',len(rows),300)
+ for model,nv,nn in [('R',14,16),('T',15,15),('P',15,15)]:eq('Table 4 majority partition '+model,dict(Counter(x['current_status'] for x in rows if x['model']==model)),{'robust_majority':70,'both_attained':nv,'robust_nonmajority':nn})
  mins=load('majority/current/CURRENT_MINIMUM_BUDGETS_44.json');eq('Table 7 all minimum rows',len(mins),44);eq('Table 7 distinct graphs',len({x['index'] for x in mins}),15)
  for x in mins:
   eq(f"Table 7 {x['model']}{x['index']} minimum",x['budget'],(x['D0']+1)//2)
@@ -52,7 +52,7 @@ def main():
  for mod,unc,env,typed,sep in [('R',7,89,-18,168),('T',8,-171,-286,138),('P',11,-179,-286,159)]:
   eq('Table 3 top3 '+mod,[gains['top3_membership'][mod][k] for k in ('outsider_pairs','count_only_uncertified','role_uncertified')],[180,unc,0])
   eq('Table 3 COM-REP bounds '+mod,[gains['COM_minus_REP_upper'][mod][k] for k in ('old_upper','typed_supply_upper')],[env,typed])
-  eq('Table 4 weakest separation '+mod,gains['top3_membership'][mod]['weakest_role_separation'],sep)
+  eq('Table 5 weakest separation '+mod,gains['top3_membership'][mod]['weakest_role_separation'],sep)
  er=load('exact_R_check/independent_verification_summary.json');et=load('exact_TP_check/independent_verification_summary.json');eq('Exact COM-REP endpoints',[er['totals']['exact_upper_claim'],et['models']['T']['exact_endpoint_claim'],et['models']['P']['exact_endpoint_claim']],[-18,-326,-295])
  rr=load('remaining_rank/SUMMARY.json');eq('R last comparison nonsharp bracket',[rr['attained_F'],rr['full_domain_F_upper']],[-54,-45]);eq('R last comparison attained counts',[rr['attained_DEV_MER'],rr['attained_all6']],[301,247]);eq('R sharpness is not claimed',rr['sharpness_claimed'],False)
  tp=load('tp_remaining_order/SUMMARY.json');eq('T/P last comparison upper bounds',[tp['models'][m]['full_domain_F_upper'] for m in ('T','P')],[-93,10]);eq('T/P subset bounds',tp['subset_bound_count'],12600)
@@ -73,7 +73,7 @@ def main():
  expected_candidates={'1111':[1200,100,0],'1110':[1150,88,59],'1101':[1032,29,1009],'1100':[1016,29,1037],'1011':[1099,97,6],'1010':[1049,86,65],'1001':[931,29,1015],'1000':[915,29,1043],'0111':[1104,69,44],'0110':[1053,63,105],'0101':[950,25,1028],'0100':[932,25,1057],'0011':[1039,68,48],'0010':[988,62,109],'0001':[885,25,1034],'0000':[867,25,1063]}
  eq('Table 9 complete candidate family',actual,expected_candidates)
  weak=load('majority/historical/fresh/baseline_TP/WEAKEST_DECOMPOSITION_VERIFICATION.json')
- for m,vals in [('R',[1665,1497,168]),('T',[1593,1455,138]),('P',[1608,1449,159])]:eq('Table 4 margin/loss/gap '+m,[weak[m][k] for k in ('initial_COM_minus_COM_CHE_margin','certified_margin_loss_upper_bound','certified_margin_lower_bound')],vals)
+ for m,vals in [('R',[1665,1497,168]),('T',[1593,1455,138]),('P',[1608,1449,159])]:eq('Table 5 margin/loss/gap '+m,[weak[m][k] for k in ('initial_COM_minus_COM_CHE_margin','certified_margin_loss_upper_bound','certified_margin_lower_bound')],vals)
  result={'status':'passed','paper_sha256':hashlib.sha256((Path(__file__).resolve().parents[1]/'paper.pdf').read_bytes()).hexdigest(),'numeric_targets_source_paper_sha256':'f73803c9fd7608ef0eafd6e109466f2eb0ecc257eda68b39224a4517b5587703','figures_enabled':figures_enabled,'completed_stages':len(expected_stages),'checks':checks,'source_sha256':sources,'scope':'Checks explicit manuscript numeric targets against supplied reports; does not establish a fresh graph replay, historical graph completeness, original extraction, proof validity or public access.'}
  if a.out:a.out.write_text(json.dumps(result,indent=2)+'\n')
  print(json.dumps({'status':'passed','figures_enabled':figures_enabled,'completed_stages':len(expected_stages),'checks':len(checks),'source_files':len(sources)},indent=2))

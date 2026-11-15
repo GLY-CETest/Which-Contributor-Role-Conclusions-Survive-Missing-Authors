@@ -1,0 +1,122 @@
+R fourth/fifth reversal: exact budget and Commit-only sensitivity
+
+The original anchor has A=COM-CHE=1,900 and B=REP-CHE=1,093.
+Let F(a)=H_B(a)-H_A(a), so F(a_0)=-807. Let k be the number of
+missing objects assigned to counted accounts; all other missing objects
+are external. Strict reversal requires gain F(a)-F(a_0)>=808.
+
+Budget lower bound
+------------------
+For each recipient u, let S_u be its internally assigned objects and
+Delta_u=1[R_u(a)=B]-1[R_u(a)=A] minus its anchor contribution.
+Recipient locality implies Delta_u=0 for nonrecipients. Every recipient
+has Delta_u<=2. If |S_u|>=2, then Delta_u<=|S_u|. If |S_u|=1,
+Delta_u<=|S_u| unless a single assigned object changes its profile
+directly from A to B, in which case Delta_u=|S_u|+1.
+
+Construct a bipartite graph joining missing object o and counted account
+u exactly when the singleton assignment o->u changes A into B. Because
+the role tests depend only on membership and author-set nonemptiness,
+the profile of a recipient that receives only o equals its singleton
+profile even when other objects go to other accounts. Thus all such
+one-object/two-unit recipients in a complete assignment form a matching.
+If nu is the maximum matching size, summing the inequalities gives
+
+  F(a)-F(a_0) <= k + nu.
+
+This covers multi-object recipients too; no assumption that all positive
+gains can be decomposed into singletons is needed. Negative gains only
+decrease the sum. It does not assert exact optimization for other pairs.
+
+Raw-graph calculation finds ten envelope-compatible A->B accounts.
+Complete singleton replay leaves exactly five edges. The edges have
+distinct endpoints, so the matching has size five; a five-object vertex
+cover certifies maximality. All 28,368 R account anchor/floor/ceiling
+triples were recomputed and compared with the retained independent table.
+The complete edge set with SourceCred addresses is results/DOUBLE_GAIN_EDGES.json.
+
+  graph                         object   account
+  00 netlify/netlify-cms         25238    36867
+  00 netlify/netlify-cms         26490    33912
+  07 angular-translate          12587    15598
+  09 ngx-translate/core           6688    12702
+  16 ocombe/ocLazyLoad            2864     3188
+
+All five objects are missing Issues. Each changes an existing known
+Comment from an other-Issue COM witness to an own-Issue REP witness,
+while retaining CHE. Among the other five envelope candidates, three
+require a Pull (which introduces DEV), and two lose their last CHE
+witness when the Issue becomes their own. The script does not rely on
+this informal explanation: it checks all missing-object singleton
+assignments for every envelope-compatible account.
+
+Therefore a strict reversal needs k>=808-5=803. A tie needs k>=807-5=802.
+
+Attaining construction
+----------------------
+Start with the retained 808-object deterministic full assignment, route
+the five matched Issues to the five matched accounts, and return any
+previous objects assigned to these accounts to external. Three of those
+accounts previously received an object and four matched Issues were
+already assigned internally. This creates an 806-object assignment with
+gain 811. Return three remaining one-object/unit-gain assignments to
+external to obtain 803 objects and gain 808. A fourth removal gives a
+tie at 802. Full graph replay confirms these steps and the lower bounds.
+
+The 803-object strict witness has the pooled leading configurations:
+  CHE 11,691 > REP 4,988 > COM 3,565 > REP-CHE 1,166
+      > COM-CHE 1,165 > DEV 800.
+It exchanges exactly the original fourth/fifth identities; there is no
+tie or outsider insertion. The 802-object witness has both middle counts
+1,166. The 808 witness is retained historical evidence, not overwritten.
+
+Commit-only domain
+------------------
+This is a stipulated sensitivity domain, not an inferred deletion/ghost
+mechanism: only missing Commits may be assigned inside the fixed R
+population; every other missing object is fixed external.
+
+An assigned Commit adds DEV or MER to its recipient and is not a
+qualifying own/other comparison target. It cannot add B, and it removes
+A exactly when received by an A account. Assigning it to B would only
+decrease F and is unnecessary. In graph i, the maximum gain is therefore
+min(c_i,A_i), where c_i is the missing-Commit count and A_i the anchor
+COM-CHE count. Distinct Commit/A-account assignments attain that cap;
+all remaining objects can be external. The graphwise caps sum to 722:
+
+  max F = -807 + 722 = -85.
+
+The attaining counts are COM-CHE=1,178 and REP-CHE=1,093. Hence this
+Commit-only domain does not permit the fourth/fifth pair to reverse.
+This is a statement about an explicitly restricted domain; the source
+graphs do not by themselves establish that this is the historical domain.
+
+Verification and use
+--------------------
+Command from the reproduction package root:
+  python -B revision_validation/domain_sensitivity/budget/check_ranking_budget.py --package-root . --graphs science/inputs/graphs --out ../ranking-budget-check
+All paths can be absolute; the working directory need not be the package root.
+The output directory must be new and outside the reproduction package.
+Assertions must remain enabled.
+
+The verifier checks all 100 input hashes and byte sizes, all 3,037
+missing-object addresses, and complete assignments for every graph.
+It uses a newly written actor-oriented evaluator and the retained
+object-oriented evaluator, compares all account roles for six worlds
+(anchor, retained 808, intermediate, Commit-only, strict 803, tie 802),
+recomputes account envelopes, and verifies matching/vertex-cover size.
+results/RESULTS.json records timing and source hashes; results/COMPLETE_ASSIGNMENTS.json
+contains each full assignment, per-graph caps, and histograms. The initial
+run took about 43 seconds on the local Windows/Python 3.12 environment;
+this is one verification run, not a benchmark or scalability study.
+
+Concise proof
+-------------
+For F=H_REP-CHE-H_COM-CHE, the anchor is -807. A recipient assigned at
+least two objects gains at most two, hence at most its object cost.
+A one-object recipient can exceed its cost only by changing COM-CHE
+directly to REP-CHE. These singleton double-gain pairs form a matching;
+raw replay finds exactly five compatible pairs. Thus F(a)<=-807+k+5.
+Complete assignments attain a tie with 802 objects and a strict
+fourth/fifth exchange with 803, proving both budgets minimal within the
+declared fixed-account domain.

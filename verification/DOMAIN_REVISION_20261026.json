@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-26",
+  "scope": "Exact R ranking budgets and explicit author-domain sensitivity, plus manuscript clarification",
+  "new_results": {
+    "R_fourth_fifth_minimum_tie_budget": 802,
+    "R_fourth_fifth_minimum_strict_reversal_budget": 803,
+    "Commit_only_maximum_REPCHE_minus_COMCHE": -85,
+    "new_account_majority_classification_R_T_P": [
+      70,
+      17,
+      13
+    ],
+    "new_account_majority_total_range": [
+      70,
+      87
+    ],
+    "constructed_new_DEV_accounts": 2493,
+    "constructed_R_DEV_count": 3293
+  },
+  "fresh_raw_graph_execution": {
+    "pinned_graphs": 100,
+    "budget_actor_object_evaluators_agree": true,
+    "R_T_P_new_population_construction_replayed": true,
+    "all_historical_pipeline_stages_rerun": false,
+    "retained_variable_majority_witnesses_reused": true
+  },
+  "validation": {
+    "pages": 12,
+    "main_and_references_pages": 8,
+    "focused_unit_tests": 42,
+    "retained_pipeline_targets": 133,
+    "new_JSON_comparisons": [
+      "PASS: budget, 3 JSON results agree (elapsed seconds excluded)",
+      "PASS: population, 4 JSON results agree (elapsed seconds excluded)"
+    ],
+    "source_zip_independently_compiled": true
+  },
+  "interpretation": "Conditional domains and attainable assignments; no inferred historical mechanism, probability, or human proof-review claim.",
+  "anonymous_url": "https://anonymous.4open.science/r/ebce-reproducibility/",
+  "provenance": "Historical observed_run artifacts are unchanged; RELEASE_MANIFEST.json binds the current manuscript."
+}

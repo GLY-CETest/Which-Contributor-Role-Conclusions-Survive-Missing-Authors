@@ -13,7 +13,7 @@ A new COM-only account can receive only nonharmful Comments. Existing Comment ro
 
 \textbf{Observed certificates.} The family has polynomial size; packing need not be easy. R/P have 423,520/418,863 singleton columns. T has 418,759 singleton columns and 37 size-two alternatives for one account. Forcing each alternative removes that account and its two objects before matching; a final branch leaves it unselected. These branches cover every positive selection. Equal-size matching/cover certificates bound each branch; complete assignments attain the maxima. Separate role evaluators regenerate singleton edges and check assignments. R's project maxima are negative/zero/positive in 64/8/28 graphs: pooled superiority need not hold projectwise.
 
-\textbf{Hardness and scope.} Given a three-dimensional-matching instance $(X,Y,Z,T,K)$~\cite{cygan2013packing}, create USER account $u_t$ for every triple, missing Comment $C_e$ for every element, and one known Issue owned by a further USER $w$. All Comments have that Issue as parent. A fixed unmerged Commit makes $w$ permanently DEV--REP. Account $u_t$ reacts exactly to its three element Comments. Under R/T/P it becomes COM-only precisely when it owns all three; partial receipt leaves CHE. Thus $\max F$ equals the largest disjoint triple family. The construction is polynomial and a complete author assignment is polynomially checkable, proving NP-completeness for input threshold $K$. It does not prove fixed-zero-threshold hardness in one project. For the pooled query, add a disjoint complete project with $K$ fixed REP-only accounts and no missing objects. Project-local domains give constant offset $-K$, so some pooled $F\ge0$ exists exactly when the triple instance has a size-$K$ solution; universal strict REP superiority is its coNP-complete complement. Normalizing $K\le|T|$ makes the padding polynomial. These results delimit the query, not the practical difficulty of the observed instances.
+\textbf{Hardness and scope.} Given a three-dimensional-matching instance $(X,Y,Z,T,K)$~\cite{karp1972reducibility}, create USER account $u_t$ for every triple, missing Comment $C_e$ for every element, and one known Issue owned by a further USER $w$. All Comments have that Issue as parent. A fixed unmerged Commit makes $w$ permanently DEV--REP. Account $u_t$ reacts exactly to its three element Comments. Under R/T/P it becomes COM-only precisely when it owns all three; partial receipt leaves CHE. Thus $\max F$ equals the largest disjoint triple family. The construction is polynomial and a complete author assignment is polynomially checkable, proving NP-completeness for input threshold $K$. It does not prove fixed-zero-threshold hardness in one project. For the pooled query, add a disjoint complete project with $K$ fixed REP-only accounts and no missing objects. Project-local domains give constant offset $-K$, so some pooled $F\ge0$ exists exactly when the triple instance has a size-$K$ solution; universal strict REP superiority is its coNP-complete complement. Normalizing $K\le|T|$ makes the padding polynomial. These results delimit the query, not the practical difficulty of the observed instances.
 
 \subsection{Controlled bundle-overlap validation}\label{app:overlap-check}
 For $m=1,\ldots,4$ missing Comments, enumerate every family of one to three distinct nonempty subsets, with one reacting USER per subset. The shared known Issue owner also owns an unmerged Commit and remains DEV--REP. Candidates start CHE-only and become COM-only exactly when receiving their full subset. R/T/P coincide; authors range over all counted accounts and external.
@@ -44,10 +44,10 @@ T/P split Issue and Pull Comments into separate classes. Missing COM requires an
 \begin{tabular}{@{}lrrrrr@{}}\toprule
 Project group & Missing & COM & COM--CHE & Sum of loss caps & Lower gap\\\midrule
 44 complete graphs & 0 & 290 & 146 & 0 & 144\\
-0 netlify-cms & 446 & 351 & 433 & 446 & -528\\
+0 netlify-cms & 446 & 351 & 433 & 446 & $-528$\\
 7 angular-translate & 182 & 461 & 46 & 182 & 233\\
-66 cloudinary\_npm & 157 & 86 & 36 & 157 & -107\\
-79 ngx-meta & 236 & 27 & 21 & 71 & -65\\
+66 cloudinary\_npm & 157 & 86 & 36 & 157 & $-107$\\
+79 ngx-meta & 236 & 27 & 21 & 71 & $-65$\\
 52 other missing graphs & 2016 & 2350 & 1218 & 641 & 491\\
 \midrule
 All 100 graphs & 3,037 & 3,565 & 1,900 & 1,497 & 168\\\bottomrule
@@ -57,9 +57,8 @@ All 100 graphs & 3,037 & 3,565 & 1,900 & 1,497 & 168\\\bottomrule
 \input{rank_certificate_appendix.tex}
 
 \section{Access and Reproduction Boundaries}\label{app:contract}
-Sources, input pins/URLs, interpreters, assignments, certificates, checkers and synthetic fixtures are bundled. Anonymous access details remain pending.
-% TODO(author): add the verified anonymous URL or supplementary-material locator before submission.
+Inputs, code and certificates: \url{https://anonymous.4open.science/r/ebce-reproducibility/}. From its root, run \texttt{python} \path{download_inputs.py}, then \texttt{python reproduce.py -{}-out ../out -{}-figures} with a new directory. Check with \texttt{python} \path{verification/check_paper_results.py} \texttt{-{}-run ../out}: 128 numerical targets plus five optional figure checks. Without Matplotlib, omit \texttt{-{}-figures}. TeX compilation is separate.
 
-From \path{role-reproduction/}, run \texttt{python} \path{download_inputs.py}, then \texttt{python reproduce.py -{}-out ../out -{}-figures}, with a new output directory. Omit \texttt{-{}-figures} without Matplotlib: 19 numerical stages, plus one plotting stage. Run \texttt{python} \path{verification/check_paper_results.py} \texttt{-{}-run ../out}: the recorded mode determines the required stage sequence and 128 numerical plus five optional figure checks. TeX compilation is separate; local font maps are optional.
+\path{revision_validation/} documents synthetic, budget and population reruns and the current figure renderer; the original pipeline retains its 808-object witness. Hashes and stored-result checks do not establish historical authorship or prove theorems.
 
-Synthetic validation uses \texttt{python} \path{revision_validation/bundle_overlap/check_overlap_stress.py} \texttt{-{}-package-root . -{}-out ../overlap}. Rechecking retained results is not fresh corpus execution; hashes establish file identity, not historical authorship, upstream extraction, social validity or formal proof.
+One retained 23 October execution took 376.324\,s for 20 stages on Python 3.12.14/Linux x86\_64; exact-endpoint construction/verification took 12.574/23.780\,s. This excludes downloads, initial hashing, historical solver search and later synthetic checks. CPU/RAM were not recorded; these timings are not benchmarks.

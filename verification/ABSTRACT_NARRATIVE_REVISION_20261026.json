@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-26",
+  "scope": "Abstract wording only; main text, scientific evidence and algorithms unchanged",
+  "changes": [
+    "Explain the coupling between own/other role tests",
+    "Place methods before findings and limit exact bundle endpoints to REP/COM",
+    "State the 70-project fixed-account majority result before the population extension",
+    "Retain retrospective and exploratory scope; full selection disclosures remain in the main text",
+    "End with the evidence needed for claims outside the declared author domain"
+  ],
+  "abstract_words": 226,
+  "pages": 12,
+  "main_text_ends_on_page": 8,
+  "appendix_starts_on_page": 9,
+  "undefined_references": false,
+  "overfull_boxes": false,
+  "visual_layout_checked": true,
+  "raw_graph_pipeline_rerun": false,
+  "provenance": "Earlier receipts describe historical versions; RELEASE_MANIFEST.json binds the current manuscript."
+}

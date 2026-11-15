@@ -1,0 +1,107 @@
+[
+  {
+    "graph": "00__netlify__netlify-cms__graph.json",
+    "object": 25238,
+    "object_address": [
+      "sourcecred",
+      "github",
+      "ISSUE",
+      "netlify",
+      "netlify-cms",
+      "1267"
+    ],
+    "object_type": "ISSUE",
+    "recipient": 36867,
+    "recipient_address": [
+      "sourcecred",
+      "github",
+      "USERLIKE",
+      "USER",
+      "turijs"
+    ]
+  },
+  {
+    "graph": "00__netlify__netlify-cms__graph.json",
+    "object": 26490,
+    "object_address": [
+      "sourcecred",
+      "github",
+      "ISSUE",
+      "netlify",
+      "netlify-cms",
+      "37"
+    ],
+    "object_type": "ISSUE",
+    "recipient": 33912,
+    "recipient_address": [
+      "sourcecred",
+      "github",
+      "USERLIKE",
+      "USER",
+      "cheapsteak"
+    ]
+  },
+  {
+    "graph": "07__angular-translate__angular-translate__graph.json",
+    "object": 12587,
+    "object_address": [
+      "sourcecred",
+      "github",
+      "ISSUE",
+      "angular-translate",
+      "angular-translate",
+      "1184"
+    ],
+    "object_type": "ISSUE",
+    "recipient": 15598,
+    "recipient_address": [
+      "sourcecred",
+      "github",
+      "USERLIKE",
+      "USER",
+      "laberg"
+    ]
+  },
+  {
+    "graph": "09__ngx-translate__core__graph.json",
+    "object": 6688,
+    "object_address": [
+      "sourcecred",
+      "github",
+      "ISSUE",
+      "ngx-translate",
+      "core",
+      "279"
+    ],
+    "object_type": "ISSUE",
+    "recipient": 12702,
+    "recipient_address": [
+      "sourcecred",
+      "github",
+      "USERLIKE",
+      "USER",
+      "tim545"
+    ]
+  },
+  {
+    "graph": "16__ocombe__ocLazyLoad__graph.json",
+    "object": 2864,
+    "object_address": [
+      "sourcecred",
+      "github",
+      "ISSUE",
+      "ocombe",
+      "ocLazyLoad",
+      "370"
+    ],
+    "object_type": "ISSUE",
+    "recipient": 3188,
+    "recipient_address": [
+      "sourcecred",
+      "github",
+      "USERLIKE",
+      "USER",
+      "benjaminadrom"
+    ]
+  }
+]

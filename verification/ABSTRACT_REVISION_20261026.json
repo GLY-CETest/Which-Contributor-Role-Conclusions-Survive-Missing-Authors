@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-26",
+  "scope": "Abstract narrative revision only; scientific claims, main text, analyses and data unchanged",
+  "changes": [
+    "Explain own/other coupling before the method",
+    "Place methods before findings",
+    "State the 70 fixed-account majority guarantees before the population-extension result",
+    "Retain retrospective and conditional scope; detailed selection disclosure remains in the main text",
+    "Close with the role of certificates in deciding what further evidence is needed"
+  ],
+  "abstract_words": 215,
+  "pages": 12,
+  "main_text_ends_on_page": 8,
+  "appendix_starts_on_page": 9,
+  "undefined_references": false,
+  "overfull_boxes": false,
+  "raw_graph_pipeline_rerun": false,
+  "provenance": "Earlier receipts retain their historical scope; RELEASE_MANIFEST.json binds the current PDF."
+}

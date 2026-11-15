@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-26",
+  "scope": "Introduction narrative and scope clarification only; abstract, remaining manuscript, scientific evidence and algorithms unchanged",
+  "changes": [
+    "Retain the shared-author example and replace the repeated opening",
+    "Introduce the derived nonempty-profile majority query, author domain, and three role interpretations before findings",
+    "Present certificates and counterexample constructions before empirical results",
+    "Require attaining query-specific lower bounds for minimum budgets and an all-singleton family for matching reduction",
+    "State the 70-project majority guarantee alongside ranking results and explicit domain sensitivity",
+    "Replace unexplained endpoint-validation terminology in the closing with conditional reporting implications"
+  ],
+  "word_count_method": "Whitespace tokens including LaTeX references/input token",
+  "introduction_words_before": 308,
+  "introduction_words_after": 310,
+  "pages": 12,
+  "main_text_ends_on_page": 8,
+  "appendix_starts_on_page": 9,
+  "undefined_references": false,
+  "overfull_boxes": false,
+  "visual_layout_checked": true,
+  "raw_graph_pipeline_rerun": false,
+  "provenance": "Earlier receipts retain their historical scope; RELEASE_MANIFEST.json binds the current PDF."
+}
