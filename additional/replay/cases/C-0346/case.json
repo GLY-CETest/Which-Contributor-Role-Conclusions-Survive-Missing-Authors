@@ -1,0 +1,64 @@
+{
+  "queue_index": 346,
+  "unit": "sourcecred__cred::sourcecred/docs",
+  "instance": "sourcecred__cred",
+  "repository": "sourcecred/docs",
+  "model": "T",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0346",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "sourcecred__cred",
+    "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+    "url": "https://raw.githubusercontent.com/sourcecred/cred/b24916191925bf4014d5f4748ff08424d80f26c6/output/graphs/sourcecred/github/graph",
+    "path": "inputs/sourcecred__cred.graph",
+    "bytes": 2548337,
+    "sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/054.json",
+    "sha256": "20b6c40091cf4429afefc800e5ed7d04ec9d1e1332f36a0086c6e8b3dc81d3b4",
+    "original_sha256": "3c3162f7de36eec4c70a75279122e1c9edce23279edcd7c2290e767d0719f6c1"
+  },
+  "original_input_gate": "REJECT",
+  "original_zero_natural_missing": true,
+  "population": 35,
+  "natural_missing": 0,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-2",
+  "base_N_queue_index": 163,
+  "mask_pin": {
+    "path": "inputs/masks/115.json",
+    "sha256": "5dc723e852ed8a04b2f03fa9b95f8b9a3c5535b98bb93bb28e2eaca33e2a8e48"
+  },
+  "newly_masked": 114,
+  "combined_missing": 114,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "pending_original_multi_author",
+      "bundle": "pending_original_multi_author"
+    }
+  }
+}

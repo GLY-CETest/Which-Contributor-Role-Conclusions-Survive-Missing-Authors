@@ -1,0 +1,56 @@
+{
+  "queue_index": 71,
+  "unit": "1Hive__pollen::1Hive/honeycomb-subgraph",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/honeycomb-subgraph",
+  "model": "P",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "N-0071",
+  "scenario": "N",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/023.json",
+    "sha256": "4a1e4d7772fc1f8650d9b1b0f40fc5943d9854745cf5e84c3256259d002bdc31",
+    "original_sha256": "3773b0cc7b720446192ffe391832691a8c88237c4c38f3b54f287f885081a56f"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": true,
+  "population": 3,
+  "natural_missing": 0,
+  "combined_missing": 0,
+  "oracle_domain_within_cap": true,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

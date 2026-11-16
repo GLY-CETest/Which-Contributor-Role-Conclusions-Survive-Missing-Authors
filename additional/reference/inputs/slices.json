@@ -1,0 +1,432 @@
+{
+  "schema": "ebce-portable-slice-index-v1",
+  "slices": [
+    {
+      "unit": "1Hive__pollen::1Hive/1hive-app-template",
+      "path": "inputs/slices/000.json",
+      "sha256": "9305848e4555f1a520476e31ab7b71e896a7d5ae366fda45671796a90f303ad9",
+      "original_sha256": "5b97fa34c0c64023d208c40d719311c8480a4638c2e1bde329d52ab1b33fb9ec",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/1hive-ui",
+      "path": "inputs/slices/001.json",
+      "sha256": "123ef2b84e5429abc16bfe424b6ebad10d34fa592a4322904f9f660cff87c72f",
+      "original_sha256": "a35c9758bcfe3beb4775cdd3cadba09c9c65a63685b8f02c2827160948352abe",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/apiary",
+      "path": "inputs/slices/002.json",
+      "sha256": "7c8a0a443301ebb780acbbdbbe076fb77481be46c5d33ffbd936fc825c199265",
+      "original_sha256": "1cef3f324f7c8c17f649bdc17582487fca790adb5dd16d142611873187493cdd",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/app-installer",
+      "path": "inputs/slices/003.json",
+      "sha256": "a3690e7bd3750085582d75f6c46ae5afd62d187edbd7e8ce45626a73baa63e0c",
+      "original_sha256": "131e1ebd7dd17a965b7273dcc579b3633181ae89be327210bf05e0143b61fdbc",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/assistant-bee",
+      "path": "inputs/slices/004.json",
+      "sha256": "23505a1fb662ed4783f054143ff25b05757b750fb563c87265098e9bcf2f6a48",
+      "original_sha256": "261a845ddff98314eae521da5f57e4c8d54c17f2f5e9cd9539ec61ddfccd9154",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/brightid-honey-faucet",
+      "path": "inputs/slices/005.json",
+      "sha256": "42f85731891c1c9f7bc68b774808838636324c65d7450fa84d26bfc36c0b14ed",
+      "original_sha256": "7fadd7137b04015feb455eb45ad125bb70491ef07277a7c943e4da11bcbc4f14",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/brightid-user-register",
+      "path": "inputs/slices/006.json",
+      "sha256": "b4d2fd28afc632e0cb40bad5e73448f2295e87ee3b40a4bbb619d26b096af340",
+      "original_sha256": "36ebb4308fb02063394efd4e1523c9e533d56d02bf9415ac02b45b8c2fc97ac9",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/celeste-deploy",
+      "path": "inputs/slices/007.json",
+      "sha256": "99793d356608db425529c8f89d869bd2986a781e5773d84a1119b18a226f99c4",
+      "original_sha256": "fd823b15b99a28c6ee9f95c94154b150ebbbc5812b3992feb3bacac0f653ddf5",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/connect",
+      "path": "inputs/slices/008.json",
+      "sha256": "096178c6433d746b4d26ff01d761300260ec26c3879b3439b27d3be87850cc09",
+      "original_sha256": "ea4f2585294a7f2fd33ee2fe410e1818fbabfce5ea6ecd918a86b5ccff0fac19",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/conviction-voting-app",
+      "path": "inputs/slices/009.json",
+      "sha256": "735cfd581298761385520f4025d73bc16662911c16bbd7af39d5e1aa551c1cd2",
+      "original_sha256": "d0b08056337995c86346a9a1ac98b2ceb14c94d43384c52f8182d341c04b4b2f",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/conviction-voting-cadcad",
+      "path": "inputs/slices/010.json",
+      "sha256": "193a72f45df47c656009d48885748cc38f2a2caf6f32acd298d0c663b4659677",
+      "original_sha256": "3067edf0c73748280ff3e71ae4a610d0d1fb44403f7394dc9595f5b563cff0b6",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/credao",
+      "path": "inputs/slices/011.json",
+      "sha256": "58dc4260a50c986f7e84983aa590e53d1ce45e888f528b5299e2ef2b941ef040",
+      "original_sha256": "0c81ffa50e27c7a3be737e619219b1d602ae1261a61ba835312a8cb17c75fb3a",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/dandelion-template",
+      "path": "inputs/slices/012.json",
+      "sha256": "25452d718b5ecba6fa7b0894c251525f772901170c257ba6d58dadfaa174f273",
+      "original_sha256": "cc780e085892ea6264673aa6b798ecbec782c7c12843c79134e77a20501f37c6",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/dandelion-voting-app",
+      "path": "inputs/slices/013.json",
+      "sha256": "eb74a79b280977f1b5af30adbb7d2ea10f7e0f3e62dd168a415cbac42341da73",
+      "original_sha256": "81c8880c87a8583dd0cb2062a719f754bdb88fb51cbc5503719d93b83d60e45c",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/default-token-list",
+      "path": "inputs/slices/014.json",
+      "sha256": "e8897dad605e19456c5d1e980c12805b8612ab9e635830ea1c6958fd54576fa2",
+      "original_sha256": "009ab87b2e40c45ecd47e59c67dd2491a503fbaf9a861ea1ee0d3ec6e706984a",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/delay-app",
+      "path": "inputs/slices/015.json",
+      "sha256": "43a01eca8dce7489625d4b8a56d4d97c11f6359d21b786b6a0338e6befc8a957",
+      "original_sha256": "c966bec2d58e6a3171cac4f09541b9636830d67ad4c1ad98bc07609807422027",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/deployments",
+      "path": "inputs/slices/016.json",
+      "sha256": "eb15bfb52f400ca857ca582ac0a3a0f780ceeaa4ad9152cb19dbcdecb0fb6610",
+      "original_sha256": "70fae905fb9c9ef3b3b8b1f6ca115b7e5a598e3078feb6fc5f1933a6ed9b6443",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/disputable-dandelion-voting-app",
+      "path": "inputs/slices/017.json",
+      "sha256": "1e5f48086a0c36fb299239169c6254d6d2b45b8bf74a5b2a2661f8110c8fe05a",
+      "original_sha256": "8b3616f26e35d32cab017ec993a52420488bcde9b2c748f59b7d2ae414f30921",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/disputable-delay-app",
+      "path": "inputs/slices/018.json",
+      "sha256": "86c43324b6597b44c223f51c72457b080b19694134ac2548fcaad05569de1954",
+      "original_sha256": "19cc7bba1a5386c0926a86e0dc623c6ef16356c06f8f159fd326e20c5757619e",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/flora",
+      "path": "inputs/slices/019.json",
+      "sha256": "48e21f4c02a17048cb6cd0cfb86a09685486464f618a3b1e5d76483dbf7d6c8a",
+      "original_sha256": "770496aa62b169e009db9b5d882eb3e94cad40286c2194940457c4a9e8f4fa8c",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/gardens-template",
+      "path": "inputs/slices/020.json",
+      "sha256": "fbb3189f5fdcaf7c2f68389e8aadabc16b498f77ced68b71d5bb4be910b1c294",
+      "original_sha256": "26f9b1dcb029f4daca2c444a53e0cb73db5cca3871e77167e17c298e043999d9",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honey-template",
+      "path": "inputs/slices/021.json",
+      "sha256": "365cd277d9dc947a79d059cb41d775e29a387bfda466e35bad5ac534c7a2fc28",
+      "original_sha256": "361469c6a67053a0a0a09fad3cab744aa926a04b2102f31658662fc6112761ef",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeycomb",
+      "path": "inputs/slices/022.json",
+      "sha256": "dbe5a931e4bba296396c38f17e75e6ab9c36014aff1e360d9daa3e1300516d24",
+      "original_sha256": "c81bcb90300460eeaa86f26eebfe9c5c06bb3bdaacb8c5600862f035cfb4b0ee",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeycomb-subgraph",
+      "path": "inputs/slices/023.json",
+      "sha256": "4a1e4d7772fc1f8650d9b1b0f40fc5943d9854745cf5e84c3256259d002bdc31",
+      "original_sha256": "3773b0cc7b720446192ffe391832691a8c88237c4c38f3b54f287f885081a56f",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeymaker",
+      "path": "inputs/slices/024.json",
+      "sha256": "f022486d63344335d3e833cb9ca34854574fc571d09defbca9f72557ee991adf",
+      "original_sha256": "d39a02a3bfc4fb563fdf4516c83c0726120fd92e29108dfeceaea76878431c84",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeyswap",
+      "path": "inputs/slices/025.json",
+      "sha256": "92c343c3758a72e511e769a3ee3ddb019b895aa50e0d13ba12cc67fc94c29336",
+      "original_sha256": "23fc430603594a7905e6fc310bdeb2179b84344482f1e5a05a5f9e4f6b4ab384",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeyswap-interface",
+      "path": "inputs/slices/026.json",
+      "sha256": "09d66a441e97847445732e234e3a633580e41b96c213755ee4e8254f633a8018",
+      "original_sha256": "976e4d93727a6e14efee57409f512ea04c50bad44e82c6d76f58726d859eebbb",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeyswap-landing-page",
+      "path": "inputs/slices/027.json",
+      "sha256": "669c8ea27989d88596a9b5bfde90f5700e71a64842decf89307f0ecd33c2f7ac",
+      "original_sha256": "2bead2aa1493dcae75edcaad8b1848e363a664083d92598037934dfe4cea89ac",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeyswap-sdk",
+      "path": "inputs/slices/028.json",
+      "sha256": "0a0f1fd6faa570f9952994dfc21f6eb7493ce3d903e436f16674cbbfb5b2a2fd",
+      "original_sha256": "27416a3680ee673a7811199937128f53e75fc3ea11a8bb9e18ae3e7b3837aac0",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeyswap-subgraph",
+      "path": "inputs/slices/029.json",
+      "sha256": "7a2b266f00567814bdea165a77c709e3e27a7653c52c1cbe6ed66b8944e7468d",
+      "original_sha256": "26b4810dad4ff0d08ade07209a7eeb27e4257172f79ba88c4bee4dfdcae2a4c6",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/honeyswap-v2-subgraph",
+      "path": "inputs/slices/030.json",
+      "sha256": "2a49c33bc8d373aafbb202fd5514794c2c4af6899f6b1f11978ae40e89fcfc8c",
+      "original_sha256": "88405b796826c6664e54848a1e23f655625a56d941412ae3d3554e82940e304a",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/marketplace-app",
+      "path": "inputs/slices/031.json",
+      "sha256": "b4052218461256c4d9a82080b81aab53e048823b01a6d1fc5fe0c6badd168ee8",
+      "original_sha256": "75b5d97abd6bdcd235b76224962beaf72925950ade5c0aa5bce83b8cd97564c5",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/payroll-app",
+      "path": "inputs/slices/032.json",
+      "sha256": "520bb9f444b957cf12e6edf1c5e189492cd67050436f24f488827b78c635925b",
+      "original_sha256": "4d3ca84628334b3b05e248d6cc0618cd9dfeb4ab64019c8f12aa384b11756614",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/pollen",
+      "path": "inputs/slices/033.json",
+      "sha256": "9fc78695586431c5994dd91653fda994397f40df57843aae9b55789485fcbca6",
+      "original_sha256": "d8f9a099ba4e563fecbb28c84b2e605daf018842d09dfc5e0acb7e3e3c8eebb9",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/pollen-cred-fetcher",
+      "path": "inputs/slices/034.json",
+      "sha256": "1b8a893f2627b953f9952beef210aae2e51fd6d20421a09b20d1c0141e28ab3c",
+      "original_sha256": "f4090db2ebf2780b28bf00867407fd911324beddda726bb581cea1877ddb4f51",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/pollen-onboarding",
+      "path": "inputs/slices/035.json",
+      "sha256": "2a2530d0a7b05352cef78a85cec4fc796141e64b77122bf74e8ae1fff9c6ca8b",
+      "original_sha256": "32904bb5a73eb927fe5c4475974046be1bffb3b78c92dc151de49f325b4570cb",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/price-bee",
+      "path": "inputs/slices/036.json",
+      "sha256": "8e710b55237afdbd4691504f7baa9ba20ab466f98fd9a0b61177878a0487a280",
+      "original_sha256": "1b0901155628d97abd1cbed1294564a57fd0b9c0c826ac9519743b83c3462b1d",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/radspec",
+      "path": "inputs/slices/037.json",
+      "sha256": "873eb79e7735ab3469f485c560a4b06ef349f9d50075cd97eded0a093009a3d8",
+      "original_sha256": "c75b28361c160a85f26ed9b6167ab746ae97311ec5f32a44dd4a407cb77b826f",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/redemptions-app",
+      "path": "inputs/slices/038.json",
+      "sha256": "91668474dc2c6e095f0cde6bc6e9da01743fd8cd18a27d62a6a2412fc3d93e9f",
+      "original_sha256": "9fc1379c61e02f0800f65f1bd2acb4093cf5767c6d18a31b4a3e7134aeb67232",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/stats",
+      "path": "inputs/slices/039.json",
+      "sha256": "5373df6ae5230c9a6ac890805f4cd78cfb8b76d9d0a22c12a583f318192453b6",
+      "original_sha256": "b6c1abd739bc14c15250e11674cf9f83f5f534eac53716a0279171f43da135fd",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/time-lock-app",
+      "path": "inputs/slices/040.json",
+      "sha256": "8dc191d8c2ad71388683edeb66bad1329f457a2e1bbee5407910d860e414a1d3",
+      "original_sha256": "bd4d81caef379251a215b577b2bd4f0d00c7ef6fe3edd7efc97ae1b180c1a36d",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/token-manager-app",
+      "path": "inputs/slices/041.json",
+      "sha256": "96d0ec8b9970da78dacfd9d21e2a27515fc3246dde1e8a983881ecce9a031df0",
+      "original_sha256": "595028505941890ec6e55eefec64f73b39c3e335902b72a74e25b8fd89df7f3b",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/token-oracle",
+      "path": "inputs/slices/042.json",
+      "sha256": "43a7579f1202c25dcf58374b3cd8ed540620f2c51a56791df2883e0bccfdfbd9",
+      "original_sha256": "64f2db47750d9043e51c052baae95b7b789514a553945c53474196574683d136",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/token-request-app",
+      "path": "inputs/slices/043.json",
+      "sha256": "fb09af9ffa67309a352913bb660e6fd63362a63fd2b2eeedf9faf6c08f361c4d",
+      "original_sha256": "d8bcce5c5c111735c325a2ced11050e9c4c45376e90f874a8fd1350b575d8c38",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/transactions-app",
+      "path": "inputs/slices/044.json",
+      "sha256": "10ef5468879593fefd8c27c9c553510646b23f55ae635e0e79e5868de083f479",
+      "original_sha256": "cbbdab2e0535c0d7a8d1100e0cf38ad20550d4e74538f4c8ebc53bb57eb3e6f8",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/tulip-backend",
+      "path": "inputs/slices/045.json",
+      "sha256": "8678bb1b2af24953e73c27d02797f153c6d0d0c91455f40e499923dc87fedc99",
+      "original_sha256": "39165f05c1f42f0b478f5472f2dcdf1fb473df9ef0aca07af7a12d078346f32d",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/tulip-frontend",
+      "path": "inputs/slices/046.json",
+      "sha256": "e5608b96ec05cf4377a2113ebd986e03887d9bb67cc26569a0202fa8a000c75e",
+      "original_sha256": "9cbb46aa2666c43d581302a54a4e0fa94d004eb74ef9eea5fb0d79d7ae229483",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/unipool",
+      "path": "inputs/slices/047.json",
+      "sha256": "9623406bacbc928d1938ec6149a255cfce7177302068c8e869f1bb2a409b6dc5",
+      "original_sha256": "5949aa4f9c66a5ca33fb296004e67217bc25647412417045f068d9398dbb5df9",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/uniswap-info",
+      "path": "inputs/slices/048.json",
+      "sha256": "cd50c91452f6e85dea0e8eb1e653f4fa318baed06a24ac7c688e2298e97082dd",
+      "original_sha256": "88b2ae432e1f37b2e19268077187e10960e48073a3e023a09af3307ab696cf7a",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/uniswap-interface",
+      "path": "inputs/slices/049.json",
+      "sha256": "92c9267c81a46031903ca1f5be59e9396b06d71b168f2cc0b5efd94f6760a16c",
+      "original_sha256": "be06198eeb3cbfe246e20ac5bf42a87545bd49e07394b9fd65357dceb8b22295",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/uniswap-v1-frontend",
+      "path": "inputs/slices/050.json",
+      "sha256": "d799e56895427a08e42ab81e72f5744a86c4df0b0115c8c1156006f38841cf4c",
+      "original_sha256": "d6c471437c28b72c70ca0294e336658c0504dc124f2ef14c2d65b230c85240e5",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/voting-connectors",
+      "path": "inputs/slices/051.json",
+      "sha256": "347e094257aa53cf7309dd063435602d5cf3131397f0f3f53cf2d538164bd60b",
+      "original_sha256": "816128931923912d62bdd805d1d6ed8a15389954f48dae84615bd02bb6bd1f7f",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "1Hive__pollen::1Hive/xpollinate",
+      "path": "inputs/slices/052.json",
+      "sha256": "be9e74135379d68c536449f8c832a7e2194fe1fe23a18871eba419df52a27719",
+      "original_sha256": "5d88cf83ff787b991ebd409a1e53f09fc61a12118535631f3e839842a42093dd",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/cred",
+      "path": "inputs/slices/053.json",
+      "sha256": "d923a2886f0bc313573c96301ce44beb7e2cabca72beaa555404e0720f7f008c",
+      "original_sha256": "a278b77e0f52eb57bde6a135eda4c657c5b9d586ce1fdec06dfe8f2790b28e5c",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/docs",
+      "path": "inputs/slices/054.json",
+      "sha256": "20b6c40091cf4429afefc800e5ed7d04ec9d1e1332f36a0086c6e8b3dc81d3b4",
+      "original_sha256": "3c3162f7de36eec4c70a75279122e1c9edce23279edcd7c2290e767d0719f6c1",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/example-instance",
+      "path": "inputs/slices/055.json",
+      "sha256": "7a5c4c2d7642c183dcb30a40a22e87bd303084000a3051cfbcdcd6ddafc238c8",
+      "original_sha256": "b178fd417636cad7e6081a5b659da4dcf81cd31f1a675224a8b28e08e0ebb5ed",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/github-workflow-examples",
+      "path": "inputs/slices/056.json",
+      "sha256": "2a8980b142a8679bd86cbfb0823097187916128945bd836c1f7b45553fbefa38",
+      "original_sha256": "e3396d17d715116ba3599598be73c85f3aefa45d6a8c876ba47149514c98d43b",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/research",
+      "path": "inputs/slices/057.json",
+      "sha256": "13dcdc1c095b968e20e0200e9105cc5db6a047652e1a8fc14cf02ddc033af355",
+      "original_sha256": "2d50b516b024a41bc7350897b3d5cc818e0b522e12155c4760f76ff0d2ea2d7e",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/sourcecred",
+      "path": "inputs/slices/058.json",
+      "sha256": "819a18321efaac7b3f49f01d806901cb5002f77b133b0afcda300fb7531242ee",
+      "original_sha256": "d8c9a310d1dbdbdf201b19441a90504020a010f3383bfecc9d68544414876418",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/template-instance",
+      "path": "inputs/slices/059.json",
+      "sha256": "05c73a17b97d3681c56c8c6affde04460aa2722f1d0dff8156c0632dcebfb3c9",
+      "original_sha256": "048b8cd7221f1c5e840d5fe88e8c52bee331626d57c1034ac7bc86f988fc2507",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    },
+    {
+      "unit": "sourcecred__cred::sourcecred/widgets",
+      "path": "inputs/slices/060.json",
+      "sha256": "56126f8792df34a26fb8e9e8dadd5519b08765ed149a7f45dd38a5c88ae05edf",
+      "original_sha256": "0c6d65a6077d48a91a65fce4ae2f120251856b10abd33bc71c5c9785270a07f6",
+      "only_semantic_field_change": "source_file portable location; no role, index, U, eligibility, or source-identity change"
+    }
+  ]
+}

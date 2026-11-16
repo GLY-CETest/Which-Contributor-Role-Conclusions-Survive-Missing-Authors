@@ -1,0 +1,115 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "1Hive__pollen::1Hive/voting-connectors",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-3",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    29190,
+    29285,
+    29301,
+    29339,
+    29351,
+    29415,
+    29478,
+    29481,
+    29508
+  ],
+  "U_TP_indices": [
+    29190,
+    29285,
+    29301,
+    29339,
+    29351,
+    29415,
+    29478,
+    29481,
+    29508
+  ],
+  "natural_missing_indices": [
+    23125,
+    23130,
+    23143
+  ],
+  "newly_masked_indices": [
+    23144,
+    23145,
+    23158
+  ],
+  "combined_missing_indices": [
+    23125,
+    23130,
+    23143,
+    23144,
+    23145,
+    23158
+  ],
+  "masked_AUTHORS_edge_indices": [
+    2271,
+    15502,
+    15503
+  ],
+  "selected_pairs": [],
+  "selection_groups": {
+    "COMMENT": {
+      "candidate_count": 0,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "COMMIT": {
+      "candidate_count": 71,
+      "selected_count": 3,
+      "selected_objects": [
+        23144,
+        23145,
+        23158
+      ],
+      "selected_sha256": [
+        "065b443b04b2abc2059e5188d2ba5dac39f2bdf38a12e88567428a03687decec",
+        "06c0f5a7f26c790b91b7396f619b518a25fd15dbe5dfae33dc78ee0530aac047",
+        "0723e93c68fd6bea8b23d29ecfc7e45a403e674ec9009239a5ab22f1c08873e2"
+      ]
+    },
+    "ISSUE": {
+      "candidate_count": 0,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "PULL": {
+      "candidate_count": 4,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "REVIEW": {
+      "candidate_count": 0,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    }
+  },
+  "counts": {
+    "natural_missing": 3,
+    "newly_masked": 3,
+    "combined_missing": 6,
+    "new_by_type": {
+      "COMMENT": 0,
+      "COMMIT": 3,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 0
+    },
+    "selected_pairs": 0,
+    "pair_endpoint_occurrences": 0,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 3
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

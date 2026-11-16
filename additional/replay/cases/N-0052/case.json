@@ -1,0 +1,56 @@
+{
+  "queue_index": 52,
+  "unit": "1Hive__pollen::1Hive/disputable-dandelion-voting-app",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/disputable-dandelion-voting-app",
+  "model": "T",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "N-0052",
+  "scenario": "N",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/017.json",
+    "sha256": "1e5f48086a0c36fb299239169c6254d6d2b45b8bf74a5b2a2661f8110c8fe05a",
+    "original_sha256": "8b3616f26e35d32cab017ec993a52420488bcde9b2c748f59b7d2ae414f30921"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": true,
+  "population": 6,
+  "natural_missing": 0,
+  "combined_missing": 0,
+  "oracle_domain_within_cap": true,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

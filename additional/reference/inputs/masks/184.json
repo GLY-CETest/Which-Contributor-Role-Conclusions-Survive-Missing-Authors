@@ -1,0 +1,165 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "1Hive__pollen::1Hive/1hive-ui",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-1",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    29186,
+    29190,
+    29194,
+    29203,
+    29217,
+    29219,
+    29220,
+    29227,
+    29236,
+    29264,
+    29282,
+    29293,
+    29304,
+    29312,
+    29321,
+    29322,
+    29333,
+    29338,
+    29339,
+    29344,
+    29350,
+    29358,
+    29362,
+    29376,
+    29387,
+    29392,
+    29394,
+    29396,
+    29405,
+    29410,
+    29412,
+    29415,
+    29424,
+    29432,
+    29440,
+    29446,
+    29447,
+    29458,
+    29464,
+    29481,
+    29488,
+    29493
+  ],
+  "U_TP_indices": [
+    29190,
+    29194,
+    29203,
+    29217,
+    29219,
+    29220,
+    29227,
+    29236,
+    29264,
+    29282,
+    29293,
+    29304,
+    29312,
+    29321,
+    29322,
+    29333,
+    29338,
+    29339,
+    29344,
+    29350,
+    29358,
+    29362,
+    29376,
+    29387,
+    29392,
+    29394,
+    29396,
+    29405,
+    29410,
+    29412,
+    29415,
+    29424,
+    29432,
+    29440,
+    29446,
+    29447,
+    29458,
+    29464,
+    29481,
+    29488,
+    29493
+  ],
+  "natural_missing_indices": [
+    13825,
+    18890,
+    19068,
+    19178,
+    19238,
+    19295,
+    19390
+  ],
+  "newly_masked_indices": [
+    12538,
+    28148
+  ],
+  "combined_missing_indices": [
+    12538,
+    13825,
+    18890,
+    19068,
+    19178,
+    19238,
+    19295,
+    19390,
+    28148
+  ],
+  "masked_AUTHORS_edge_indices": [
+    924,
+    1053
+  ],
+  "selected_pairs": [
+    [
+      12538,
+      28148
+    ]
+  ],
+  "selection_groups": {
+    "PAIR": {
+      "candidate_count": 27,
+      "selected_count": 1,
+      "selected_pairs": [
+        [
+          12538,
+          28148
+        ]
+      ],
+      "selected_sha256": [
+        "03279db908144517673beecae87b50500845a7e11c669dd03a1d226c5352e320"
+      ]
+    }
+  },
+  "counts": {
+    "natural_missing": 7,
+    "newly_masked": 2,
+    "combined_missing": 9,
+    "new_by_type": {
+      "COMMENT": 1,
+      "COMMIT": 0,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 1
+    },
+    "selected_pairs": 1,
+    "pair_endpoint_occurrences": 2,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 2
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

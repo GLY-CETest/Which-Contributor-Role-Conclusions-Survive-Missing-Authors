@@ -1,0 +1,237 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "1Hive__pollen::1Hive/redemptions-app",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-3",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    29188,
+    29190,
+    29223,
+    29269,
+    29275,
+    29301,
+    29304,
+    29307,
+    29350,
+    29408,
+    29453,
+    29464,
+    29478,
+    29480,
+    29494,
+    29508
+  ],
+  "U_TP_indices": [
+    29190,
+    29223,
+    29269,
+    29275,
+    29301,
+    29304,
+    29307,
+    29350,
+    29408,
+    29453,
+    29464,
+    29478,
+    29480,
+    29494,
+    29508
+  ],
+  "natural_missing_indices": [
+    14017,
+    14062,
+    14144,
+    14169,
+    14173,
+    14242,
+    14265,
+    14352,
+    26562
+  ],
+  "newly_masked_indices": [
+    11622,
+    11641,
+    11643,
+    11650,
+    11659,
+    12221,
+    12242,
+    13323,
+    13357,
+    26532,
+    26541,
+    26542,
+    26549,
+    26560,
+    27672,
+    27687,
+    28842,
+    28877
+  ],
+  "combined_missing_indices": [
+    11622,
+    11641,
+    11643,
+    11650,
+    11659,
+    12221,
+    12242,
+    13323,
+    13357,
+    14017,
+    14062,
+    14144,
+    14169,
+    14173,
+    14242,
+    14265,
+    14352,
+    26532,
+    26541,
+    26542,
+    26549,
+    26560,
+    26562,
+    27672,
+    27687,
+    28842,
+    28877
+  ],
+  "masked_AUTHORS_edge_indices": [
+    316,
+    1424,
+    3389,
+    3446,
+    3451,
+    3476,
+    6324,
+    6566,
+    6996,
+    9962,
+    9963,
+    9964,
+    9968,
+    10052,
+    10177,
+    10265,
+    14177,
+    14421
+  ],
+  "selected_pairs": [
+    [
+      11659,
+      26560
+    ],
+    [
+      11641,
+      26541
+    ],
+    [
+      11650,
+      26549
+    ],
+    [
+      12242,
+      27687
+    ],
+    [
+      11622,
+      26532
+    ],
+    [
+      13357,
+      28877
+    ],
+    [
+      13323,
+      28842
+    ],
+    [
+      11643,
+      26542
+    ],
+    [
+      12221,
+      27672
+    ]
+  ],
+  "selection_groups": {
+    "PAIR": {
+      "candidate_count": 196,
+      "selected_count": 9,
+      "selected_pairs": [
+        [
+          11659,
+          26560
+        ],
+        [
+          11641,
+          26541
+        ],
+        [
+          11650,
+          26549
+        ],
+        [
+          12242,
+          27687
+        ],
+        [
+          11622,
+          26532
+        ],
+        [
+          13357,
+          28877
+        ],
+        [
+          13323,
+          28842
+        ],
+        [
+          11643,
+          26542
+        ],
+        [
+          12221,
+          27672
+        ]
+      ],
+      "selected_sha256": [
+        "01b6315bf2bfcaa1498ab12fd79820691106f701e7745dab3f85685c9fbe5c4a",
+        "023c4fda482b647f09b8aca3b438a93f2b96c50ae3d9391de7280cf2892a0356",
+        "02f9edd944bbda43394a6c3592b82f22a627d7b84c1cb08c641a9e9d8ffe2c34",
+        "0486721e363c25430326e5fe8aa9fb4029088c26172b98486ce847f0e4ea5025",
+        "04c22d06352b46b1891fd23b84fc9d4c12bd366070b23492ff9b701c41d2c8ed",
+        "04f0083fa30ecbab1a3d2e7da9f39bae74cd994cd91ba3299e2fde487468fa68",
+        "0597683d50cd430e5424bde1a350bca47d486e4be969fa9243ce930809b5478d",
+        "07c0003ef4beb64a59af7cd03863468e50a5cb7c2fe821300c5f6c65133a293f",
+        "0ae2819b0161e2ae0bd831e8c30fbf0ce0fe054149c4176019be1a9cb85564f0"
+      ]
+    }
+  },
+  "counts": {
+    "natural_missing": 9,
+    "newly_masked": 18,
+    "combined_missing": 27,
+    "new_by_type": {
+      "COMMENT": 9,
+      "COMMIT": 0,
+      "ISSUE": 5,
+      "PULL": 2,
+      "REVIEW": 2
+    },
+    "selected_pairs": 9,
+    "pair_endpoint_occurrences": 18,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 18
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

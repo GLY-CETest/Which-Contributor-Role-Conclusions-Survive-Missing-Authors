@@ -1,0 +1,64 @@
+{
+  "queue_index": 1000,
+  "unit": "1Hive__pollen::1Hive/honeyswap-sdk",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/honeyswap-sdk",
+  "model": "T",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-1000",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/028.json",
+    "sha256": "0a0f1fd6faa570f9952994dfc21f6eb7493ce3d903e436f16674cbbfb5b2a2fd",
+    "original_sha256": "27416a3680ee673a7811199937128f53e75fc3ea11a8bb9e18ae3e7b3837aac0"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": false,
+  "population": 13,
+  "natural_missing": 65,
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-3",
+  "base_N_queue_index": 85,
+  "mask_pin": {
+    "path": "inputs/masks/333.json",
+    "sha256": "1c7299a3e7edea7052da5f257d34a30e6f4eba0c44c6a175aac470486c765f5f"
+  },
+  "newly_masked": 0,
+  "combined_missing": 65,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

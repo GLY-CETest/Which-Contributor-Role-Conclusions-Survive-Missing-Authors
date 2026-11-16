@@ -1,0 +1,64 @@
+{
+  "queue_index": 201,
+  "unit": "1Hive__pollen::1Hive/brightid-user-register",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/brightid-user-register",
+  "model": "R",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0201",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/006.json",
+    "sha256": "b4d2fd28afc632e0cb40bad5e73448f2295e87ee3b40a4bbb619d26b096af340",
+    "original_sha256": "36ebb4308fb02063394efd4e1523c9e533d56d02bf9415ac02b45b8c2fc97ac9"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": true,
+  "population": 1,
+  "natural_missing": 0,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-2",
+  "base_N_queue_index": 18,
+  "mask_pin": {
+    "path": "inputs/masks/067.json",
+    "sha256": "5b1ffa394044bc0d6dbc29fa83ab4b207299547f0eaf0764c5f95f3e73b1d837"
+  },
+  "newly_masked": 1,
+  "combined_missing": 1,
+  "oracle_domain_within_cap": true,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

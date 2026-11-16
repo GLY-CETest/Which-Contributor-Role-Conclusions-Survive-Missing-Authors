@@ -1,0 +1,32 @@
+{
+  "query_slots": 549,
+  "L0": {
+    "universal_false": 188,
+    "universal_true": 83,
+    "unresolved": 278
+  },
+  "L1": {
+    "universal_false": 354,
+    "universal_true": 123,
+    "unresolved": 72
+  },
+  "L1_new_universal": 206,
+  "typed_new_universal": 0,
+  "typed_upper_tightened": 0,
+  "bundle_new_universal": 0,
+  "bundle_upper_tightened": 0,
+  "bundle_first_variable": 13,
+  "bundle_first_upper_endpoint": 21,
+  "bundle_only_endpoint": 8,
+  "combined_after_bundle": {
+    "universal_false": 354,
+    "universal_true": 123,
+    "variable": 30,
+    "unresolved": 42
+  },
+  "real_multi_bundle_columns": 0,
+  "single_author_bundle_slots": 165,
+  "multi_author_pending_slots": 18,
+  "not_applicable_other_queries": 366,
+  "interpretation": "Same collector family, descriptive fixed-universe extension; no independent-corpus probability sample or natural multi-bundle coverage."
+}

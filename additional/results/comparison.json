@@ -1,0 +1,36 @@
+{
+  "scope": "new same-input reference replay versus historical numeric projection; different witnesses allowed; C historical numeric endpoint values not in source CSV",
+  "replayed_cases": 1281,
+  "planned_cases": 1281,
+  "query_rows": 3843,
+  "field_comparisons": 79467,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "failed_cases": [],
+  "new_final_counts": {
+    "N": {
+      "universal_false": 354,
+      "universal_true": 123,
+      "variable": 30,
+      "unresolved": 42
+    },
+    "C": {
+      "universal_false": 1964,
+      "unresolved": 699,
+      "variable": 239,
+      "universal_true": 392
+    }
+  },
+  "completion_states": [
+    {
+      "scenario": "C",
+      "all_complete": true,
+      "count": 1098
+    },
+    {
+      "scenario": "N",
+      "all_complete": true,
+      "count": 183
+    }
+  ]
+}

@@ -1,0 +1,4699 @@
+{
+  "schema": "ebce-portable-C-approved-summary-projection-v1",
+  "scope": "Aggregate and stratified results for the fixed controlled-masking cases.",
+  "planned_jobs": 1098,
+  "planned_query_slots": 3294,
+  "semantically_reviewed_jobs": 1098,
+  "semantically_reviewed_query_slots": 3294,
+  "unreviewed_accepted_jobs": 0,
+  "unreviewed_execution_metadata_jobs": 0,
+  "scientific_counts_only_semantically_reviewed": {
+    "planned_query_slots": 3294,
+    "L0": {
+      "universal_false": 537,
+      "unresolved": 2508,
+      "universal_true": 249
+    },
+    "L1": {
+      "universal_false": 1964,
+      "unresolved": 938,
+      "universal_true": 392
+    },
+    "typed": {
+      "not_applicable_other_query": 2196,
+      "universal_false": 632,
+      "unresolved": 322,
+      "pending_review": 108,
+      "universal_true": 36
+    },
+    "oracle_status": {
+      "complete": 1188,
+      "not_applicable_domain_limit": 2106
+    },
+    "oracle_evidence": {
+      "universal_false": 831,
+      "unresolved": 2106,
+      "variable": 57,
+      "universal_true": 300
+    },
+    "bundle_status": {
+      "not_applicable_other_query": 2196,
+      "verified_bundle_result": 990,
+      "pending_review": 108
+    },
+    "post_simple": {
+      "universal_false": 1964,
+      "unresolved": 938,
+      "universal_true": 392
+    },
+    "post_structure_before_oracle": {
+      "universal_false": 1964,
+      "unresolved": 938,
+      "universal_true": 392
+    },
+    "post_oracle": {
+      "universal_false": 1964,
+      "unresolved": 881,
+      "variable": 57,
+      "universal_true": 392
+    },
+    "final": {
+      "universal_false": 1964,
+      "unresolved": 699,
+      "variable": 239,
+      "universal_true": 392
+    },
+    "L1_new_universal": 1570,
+    "typed_new_universal": 0,
+    "oracle_new_universal": 0,
+    "bundle_new_universal_over_all_prior": 0,
+    "oracle_first_variable": 57,
+    "bundle_first_variable_over_saved_oracle": 182,
+    "L1_interval_tightened": 2565,
+    "L1_only_interval_tightening": 995,
+    "typed_upper_tightened": 5,
+    "typed_only_interval_tightening": 5,
+    "bundle_upper_tightened": 4,
+    "bundle_algorithmic_interval_tightening_without_new_classification": 3,
+    "oracle_complete_interval_exact": 1188,
+    "bundle_upper_endpoint_exact": 990,
+    "bundle_new_upper_endpoint_evidence_over_all_prior": 293,
+    "bundle_only_endpoint_addition": 111
+  },
+  "stratified_distributions": {
+    "scheme+seed": [
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "planned_query_slots": 549,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 468,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 326,
+          "unresolved": 170,
+          "universal_true": 53
+        },
+        "typed": {
+          "not_applicable_other_query": 366,
+          "universal_false": 105,
+          "unresolved": 54,
+          "pending_review": 18,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 153,
+          "not_applicable_domain_limit": 396
+        },
+        "oracle_evidence": {
+          "universal_false": 110,
+          "unresolved": 396,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 366,
+          "verified_bundle_result": 165,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "universal_false": 326,
+          "unresolved": 170,
+          "universal_true": 53
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 326,
+          "unresolved": 170,
+          "universal_true": 53
+        },
+        "post_oracle": {
+          "universal_false": 326,
+          "unresolved": 160,
+          "variable": 10,
+          "universal_true": 53
+        },
+        "final": {
+          "universal_false": 326,
+          "unresolved": 126,
+          "variable": 44,
+          "universal_true": 53
+        },
+        "L1_new_universal": 298,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 468,
+        "L1_only_interval_tightening": 170,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 153,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 51,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 549
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "planned_query_slots": 549,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 468,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 324,
+          "unresolved": 178,
+          "universal_true": 47
+        },
+        "typed": {
+          "not_applicable_other_query": 366,
+          "universal_false": 102,
+          "unresolved": 57,
+          "pending_review": 18,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 153,
+          "not_applicable_domain_limit": 396
+        },
+        "oracle_evidence": {
+          "universal_false": 110,
+          "unresolved": 396,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 366,
+          "verified_bundle_result": 165,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "universal_false": 324,
+          "unresolved": 178,
+          "universal_true": 47
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 324,
+          "unresolved": 178,
+          "universal_true": 47
+        },
+        "post_oracle": {
+          "universal_false": 324,
+          "unresolved": 168,
+          "variable": 10,
+          "universal_true": 47
+        },
+        "final": {
+          "universal_false": 324,
+          "unresolved": 134,
+          "variable": 44,
+          "universal_true": 47
+        },
+        "L1_new_universal": 290,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 468,
+        "L1_only_interval_tightening": 178,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 153,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 55,
+        "bundle_only_endpoint_addition": 21,
+        "semantic_review_status_counts": {
+          "reviewed": 549
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "planned_query_slots": 549,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 468,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 329,
+          "unresolved": 162,
+          "universal_true": 58
+        },
+        "typed": {
+          "not_applicable_other_query": 366,
+          "universal_false": 105,
+          "unresolved": 54,
+          "pending_review": 18,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 153,
+          "not_applicable_domain_limit": 396
+        },
+        "oracle_evidence": {
+          "universal_false": 110,
+          "unresolved": 396,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 366,
+          "verified_bundle_result": 165,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "universal_false": 329,
+          "unresolved": 162,
+          "universal_true": 58
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 329,
+          "unresolved": 162,
+          "universal_true": 58
+        },
+        "post_oracle": {
+          "universal_false": 329,
+          "unresolved": 152,
+          "variable": 10,
+          "universal_true": 58
+        },
+        "final": {
+          "universal_false": 329,
+          "unresolved": 118,
+          "variable": 44,
+          "universal_true": 58
+        },
+        "L1_new_universal": 306,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 468,
+        "L1_only_interval_tightening": 162,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 153,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 51,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 549
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "planned_query_slots": 549,
+        "L0": {
+          "universal_false": 122,
+          "universal_true": 59,
+          "unresolved": 368
+        },
+        "L1": {
+          "universal_false": 334,
+          "universal_true": 78,
+          "unresolved": 137
+        },
+        "typed": {
+          "not_applicable_other_query": 366,
+          "universal_false": 108,
+          "unresolved": 51,
+          "pending_review": 18,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 243,
+          "not_applicable_domain_limit": 306
+        },
+        "oracle_evidence": {
+          "universal_false": 167,
+          "unresolved": 306,
+          "universal_true": 67,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 366,
+          "verified_bundle_result": 165,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "universal_false": 334,
+          "universal_true": 78,
+          "unresolved": 137
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 334,
+          "universal_true": 78,
+          "unresolved": 137
+        },
+        "post_oracle": {
+          "universal_false": 334,
+          "universal_true": 78,
+          "unresolved": 128,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 334,
+          "universal_true": 78,
+          "unresolved": 101,
+          "variable": 36
+        },
+        "L1_new_universal": 231,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 27,
+        "L1_interval_tightened": 387,
+        "L1_only_interval_tightening": 156,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 243,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 18,
+        "semantic_review_status_counts": {
+          "reviewed": 549
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "planned_query_slots": 549,
+        "L0": {
+          "universal_false": 122,
+          "universal_true": 59,
+          "unresolved": 368
+        },
+        "L1": {
+          "universal_false": 321,
+          "universal_true": 78,
+          "unresolved": 150
+        },
+        "typed": {
+          "not_applicable_other_query": 366,
+          "universal_false": 107,
+          "unresolved": 52,
+          "pending_review": 18,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 243,
+          "not_applicable_domain_limit": 306
+        },
+        "oracle_evidence": {
+          "universal_false": 167,
+          "unresolved": 306,
+          "universal_true": 67,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 366,
+          "verified_bundle_result": 165,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "universal_false": 321,
+          "universal_true": 78,
+          "unresolved": 150
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 321,
+          "universal_true": 78,
+          "unresolved": 150
+        },
+        "post_oracle": {
+          "universal_false": 321,
+          "universal_true": 78,
+          "unresolved": 141,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 321,
+          "universal_true": 78,
+          "unresolved": 116,
+          "variable": 34
+        },
+        "L1_new_universal": 218,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 25,
+        "L1_interval_tightened": 387,
+        "L1_only_interval_tightening": 169,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 3,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 3,
+        "oracle_complete_interval_exact": 243,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 46,
+        "bundle_only_endpoint_addition": 21,
+        "semantic_review_status_counts": {
+          "reviewed": 549
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "planned_query_slots": 549,
+        "L0": {
+          "universal_false": 122,
+          "universal_true": 59,
+          "unresolved": 368
+        },
+        "L1": {
+          "universal_false": 330,
+          "universal_true": 78,
+          "unresolved": 141
+        },
+        "typed": {
+          "not_applicable_other_query": 366,
+          "universal_false": 105,
+          "unresolved": 54,
+          "pending_review": 18,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 243,
+          "not_applicable_domain_limit": 306
+        },
+        "oracle_evidence": {
+          "universal_false": 167,
+          "unresolved": 306,
+          "universal_true": 67,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 366,
+          "verified_bundle_result": 165,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "universal_false": 330,
+          "universal_true": 78,
+          "unresolved": 141
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 330,
+          "universal_true": 78,
+          "unresolved": 141
+        },
+        "post_oracle": {
+          "universal_false": 330,
+          "universal_true": 78,
+          "unresolved": 132,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 330,
+          "universal_true": 78,
+          "unresolved": 104,
+          "variable": 37
+        },
+        "L1_new_universal": 227,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 28,
+        "L1_interval_tightened": 387,
+        "L1_only_interval_tightening": 160,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 243,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 549
+        }
+      }
+    ],
+    "scheme+seed+model": [
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "model": "R",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 108,
+          "unresolved": 58,
+          "universal_true": 17
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 37,
+          "unresolved": 132,
+          "variable": 3,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 108,
+          "unresolved": 58,
+          "universal_true": 17
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 108,
+          "unresolved": 58,
+          "universal_true": 17
+        },
+        "post_oracle": {
+          "universal_false": 108,
+          "unresolved": 55,
+          "variable": 3,
+          "universal_true": 17
+        },
+        "final": {
+          "universal_false": 108,
+          "unresolved": 49,
+          "variable": 9,
+          "universal_true": 17
+        },
+        "L1_new_universal": 98,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 6,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 58,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 17,
+        "bundle_only_endpoint_addition": 11,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "model": "T",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 108,
+          "unresolved": 57,
+          "universal_true": 18
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 36,
+          "unresolved": 132,
+          "variable": 4,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 108,
+          "unresolved": 57,
+          "universal_true": 18
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 108,
+          "unresolved": 57,
+          "universal_true": 18
+        },
+        "post_oracle": {
+          "universal_false": 108,
+          "unresolved": 53,
+          "variable": 4,
+          "universal_true": 18
+        },
+        "final": {
+          "universal_false": 108,
+          "unresolved": 39,
+          "variable": 18,
+          "universal_true": 18
+        },
+        "L1_new_universal": 99,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 4,
+        "bundle_first_variable_over_saved_oracle": 14,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 57,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 17,
+        "bundle_only_endpoint_addition": 3,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "model": "P",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 110,
+          "unresolved": 55,
+          "universal_true": 18
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 37,
+          "unresolved": 132,
+          "variable": 3,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 110,
+          "unresolved": 55,
+          "universal_true": 18
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 110,
+          "unresolved": 55,
+          "universal_true": 18
+        },
+        "post_oracle": {
+          "universal_false": 110,
+          "unresolved": 52,
+          "variable": 3,
+          "universal_true": 18
+        },
+        "final": {
+          "universal_false": 110,
+          "unresolved": 38,
+          "variable": 17,
+          "universal_true": 18
+        },
+        "L1_new_universal": 101,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 14,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 55,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 17,
+        "bundle_only_endpoint_addition": 3,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "model": "R",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 106,
+          "unresolved": 62,
+          "universal_true": 15
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 34,
+          "unresolved": 19,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 37,
+          "unresolved": 132,
+          "variable": 3,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 106,
+          "unresolved": 62,
+          "universal_true": 15
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 106,
+          "unresolved": 62,
+          "universal_true": 15
+        },
+        "post_oracle": {
+          "universal_false": 106,
+          "unresolved": 59,
+          "variable": 3,
+          "universal_true": 15
+        },
+        "final": {
+          "universal_false": 106,
+          "unresolved": 53,
+          "variable": 9,
+          "universal_true": 15
+        },
+        "L1_new_universal": 94,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 6,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 62,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 19,
+        "bundle_only_endpoint_addition": 13,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "model": "T",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 108,
+          "unresolved": 59,
+          "universal_true": 16
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 34,
+          "unresolved": 19,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 36,
+          "unresolved": 132,
+          "variable": 4,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 108,
+          "unresolved": 59,
+          "universal_true": 16
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 108,
+          "unresolved": 59,
+          "universal_true": 16
+        },
+        "post_oracle": {
+          "universal_false": 108,
+          "unresolved": 55,
+          "variable": 4,
+          "universal_true": 16
+        },
+        "final": {
+          "universal_false": 108,
+          "unresolved": 41,
+          "variable": 18,
+          "universal_true": 16
+        },
+        "L1_new_universal": 97,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 4,
+        "bundle_first_variable_over_saved_oracle": 14,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 59,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 18,
+        "bundle_only_endpoint_addition": 4,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "model": "P",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 110,
+          "unresolved": 57,
+          "universal_true": 16
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 34,
+          "unresolved": 19,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 37,
+          "unresolved": 132,
+          "variable": 3,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 110,
+          "unresolved": 57,
+          "universal_true": 16
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 110,
+          "unresolved": 57,
+          "universal_true": 16
+        },
+        "post_oracle": {
+          "universal_false": 110,
+          "unresolved": 54,
+          "variable": 3,
+          "universal_true": 16
+        },
+        "final": {
+          "universal_false": 110,
+          "unresolved": 40,
+          "variable": 17,
+          "universal_true": 16
+        },
+        "L1_new_universal": 99,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 14,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 57,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 18,
+        "bundle_only_endpoint_addition": 4,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "model": "R",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 109,
+          "unresolved": 55,
+          "universal_true": 19
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 37,
+          "unresolved": 132,
+          "variable": 3,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 109,
+          "unresolved": 55,
+          "universal_true": 19
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 109,
+          "unresolved": 55,
+          "universal_true": 19
+        },
+        "post_oracle": {
+          "universal_false": 109,
+          "unresolved": 52,
+          "variable": 3,
+          "universal_true": 19
+        },
+        "final": {
+          "universal_false": 109,
+          "unresolved": 46,
+          "variable": 9,
+          "universal_true": 19
+        },
+        "L1_new_universal": 101,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 6,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 55,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 17,
+        "bundle_only_endpoint_addition": 11,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "model": "T",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 109,
+          "unresolved": 54,
+          "universal_true": 20
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 36,
+          "unresolved": 132,
+          "variable": 4,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 109,
+          "unresolved": 54,
+          "universal_true": 20
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 109,
+          "unresolved": 54,
+          "universal_true": 20
+        },
+        "post_oracle": {
+          "universal_false": 109,
+          "unresolved": 50,
+          "variable": 4,
+          "universal_true": 20
+        },
+        "final": {
+          "universal_false": 109,
+          "unresolved": 36,
+          "variable": 18,
+          "universal_true": 20
+        },
+        "L1_new_universal": 102,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 4,
+        "bundle_first_variable_over_saved_oracle": 14,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 54,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 17,
+        "bundle_only_endpoint_addition": 3,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "model": "P",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 19,
+          "unresolved": 156,
+          "universal_true": 8
+        },
+        "L1": {
+          "universal_false": 111,
+          "unresolved": 53,
+          "universal_true": 19
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 51,
+          "not_applicable_domain_limit": 132
+        },
+        "oracle_evidence": {
+          "universal_false": 37,
+          "unresolved": 132,
+          "variable": 3,
+          "universal_true": 11
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 111,
+          "unresolved": 53,
+          "universal_true": 19
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 111,
+          "unresolved": 53,
+          "universal_true": 19
+        },
+        "post_oracle": {
+          "universal_false": 111,
+          "unresolved": 50,
+          "variable": 3,
+          "universal_true": 19
+        },
+        "final": {
+          "universal_false": 111,
+          "unresolved": 36,
+          "variable": 17,
+          "universal_true": 19
+        },
+        "L1_new_universal": 103,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 14,
+        "L1_interval_tightened": 156,
+        "L1_only_interval_tightening": 53,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 51,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 17,
+        "bundle_only_endpoint_addition": 3,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "model": "R",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 41,
+          "universal_true": 20,
+          "unresolved": 122
+        },
+        "L1": {
+          "universal_false": 110,
+          "universal_true": 26,
+          "unresolved": 47
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 36,
+          "unresolved": 17,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 56,
+          "unresolved": 102,
+          "universal_true": 22,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 110,
+          "universal_true": 26,
+          "unresolved": 47
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 110,
+          "universal_true": 26,
+          "unresolved": 47
+        },
+        "post_oracle": {
+          "universal_false": 110,
+          "universal_true": 26,
+          "unresolved": 44,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 110,
+          "universal_true": 26,
+          "unresolved": 39,
+          "variable": 8
+        },
+        "L1_new_universal": 75,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 5,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 54,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 10,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "model": "T",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 40,
+          "universal_true": 20,
+          "unresolved": 123
+        },
+        "L1": {
+          "universal_false": 111,
+          "universal_true": 27,
+          "unresolved": 45
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 36,
+          "unresolved": 17,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 55,
+          "unresolved": 102,
+          "universal_true": 23,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 111,
+          "universal_true": 27,
+          "unresolved": 45
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 111,
+          "universal_true": 27,
+          "unresolved": 45
+        },
+        "post_oracle": {
+          "universal_false": 111,
+          "universal_true": 27,
+          "unresolved": 42,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 111,
+          "universal_true": 27,
+          "unresolved": 31,
+          "variable": 14
+        },
+        "L1_new_universal": 78,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 11,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 51,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 4,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "model": "P",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 41,
+          "universal_true": 19,
+          "unresolved": 123
+        },
+        "L1": {
+          "universal_false": 113,
+          "universal_true": 25,
+          "unresolved": 45
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 36,
+          "unresolved": 17,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 56,
+          "unresolved": 102,
+          "universal_true": 22,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 113,
+          "universal_true": 25,
+          "unresolved": 45
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 113,
+          "universal_true": 25,
+          "unresolved": 45
+        },
+        "post_oracle": {
+          "universal_false": 113,
+          "universal_true": 25,
+          "unresolved": 42,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 113,
+          "universal_true": 25,
+          "unresolved": 31,
+          "variable": 14
+        },
+        "L1_new_universal": 78,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 11,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 51,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 4,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "model": "R",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 41,
+          "universal_true": 20,
+          "unresolved": 122
+        },
+        "L1": {
+          "universal_false": 104,
+          "universal_true": 26,
+          "unresolved": 53
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 56,
+          "unresolved": 102,
+          "universal_true": 22,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 104,
+          "universal_true": 26,
+          "unresolved": 53
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 104,
+          "universal_true": 26,
+          "unresolved": 53
+        },
+        "post_oracle": {
+          "universal_false": 104,
+          "universal_true": 26,
+          "unresolved": 50,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 104,
+          "universal_true": 26,
+          "unresolved": 45,
+          "variable": 8
+        },
+        "L1_new_universal": 69,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 5,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 60,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 1,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 16,
+        "bundle_only_endpoint_addition": 11,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "model": "T",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 40,
+          "universal_true": 20,
+          "unresolved": 123
+        },
+        "L1": {
+          "universal_false": 107,
+          "universal_true": 27,
+          "unresolved": 49
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 36,
+          "unresolved": 17,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 55,
+          "unresolved": 102,
+          "universal_true": 23,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 107,
+          "universal_true": 27,
+          "unresolved": 49
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 107,
+          "universal_true": 27,
+          "unresolved": 49
+        },
+        "post_oracle": {
+          "universal_false": 107,
+          "universal_true": 27,
+          "unresolved": 46,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 107,
+          "universal_true": 27,
+          "unresolved": 36,
+          "variable": 13
+        },
+        "L1_new_universal": 74,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 10,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 55,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 1,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 5,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "model": "P",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 41,
+          "universal_true": 19,
+          "unresolved": 123
+        },
+        "L1": {
+          "universal_false": 110,
+          "universal_true": 25,
+          "unresolved": 48
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 36,
+          "unresolved": 17,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 56,
+          "unresolved": 102,
+          "universal_true": 22,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 110,
+          "universal_true": 25,
+          "unresolved": 48
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 110,
+          "universal_true": 25,
+          "unresolved": 48
+        },
+        "post_oracle": {
+          "universal_false": 110,
+          "universal_true": 25,
+          "unresolved": 45,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 110,
+          "universal_true": 25,
+          "unresolved": 35,
+          "variable": 13
+        },
+        "L1_new_universal": 75,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 10,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 54,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 1,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 5,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "model": "R",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 41,
+          "universal_true": 20,
+          "unresolved": 122
+        },
+        "L1": {
+          "universal_false": 109,
+          "universal_true": 26,
+          "unresolved": 48
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 56,
+          "unresolved": 102,
+          "universal_true": 22,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 109,
+          "universal_true": 26,
+          "unresolved": 48
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 109,
+          "universal_true": 26,
+          "unresolved": 48
+        },
+        "post_oracle": {
+          "universal_false": 109,
+          "universal_true": 26,
+          "unresolved": 45,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 109,
+          "universal_true": 26,
+          "unresolved": 39,
+          "variable": 9
+        },
+        "L1_new_universal": 74,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 6,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 55,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 9,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "model": "T",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 40,
+          "universal_true": 20,
+          "unresolved": 123
+        },
+        "L1": {
+          "universal_false": 109,
+          "universal_true": 27,
+          "unresolved": 47
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 55,
+          "unresolved": 102,
+          "universal_true": 23,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 109,
+          "universal_true": 27,
+          "unresolved": 47
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 109,
+          "universal_true": 27,
+          "unresolved": 47
+        },
+        "post_oracle": {
+          "universal_false": 109,
+          "universal_true": 27,
+          "unresolved": 44,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 109,
+          "universal_true": 27,
+          "unresolved": 33,
+          "variable": 14
+        },
+        "L1_new_universal": 76,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 11,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 53,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 4,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "model": "P",
+        "planned_query_slots": 183,
+        "L0": {
+          "universal_false": 41,
+          "universal_true": 19,
+          "unresolved": 123
+        },
+        "L1": {
+          "universal_false": 112,
+          "universal_true": 25,
+          "unresolved": 46
+        },
+        "typed": {
+          "not_applicable_other_query": 122,
+          "universal_false": 35,
+          "unresolved": 18,
+          "pending_review": 6,
+          "universal_true": 2
+        },
+        "oracle_status": {
+          "complete": 81,
+          "not_applicable_domain_limit": 102
+        },
+        "oracle_evidence": {
+          "universal_false": 56,
+          "unresolved": 102,
+          "universal_true": 22,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 122,
+          "verified_bundle_result": 55,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 112,
+          "universal_true": 25,
+          "unresolved": 46
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 112,
+          "universal_true": 25,
+          "unresolved": 46
+        },
+        "post_oracle": {
+          "universal_false": 112,
+          "universal_true": 25,
+          "unresolved": 43,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 112,
+          "universal_true": 25,
+          "unresolved": 32,
+          "variable": 14
+        },
+        "L1_new_universal": 77,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 11,
+        "L1_interval_tightened": 129,
+        "L1_only_interval_tightening": 52,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 81,
+        "bundle_upper_endpoint_exact": 55,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 15,
+        "bundle_only_endpoint_addition": 4,
+        "semantic_review_status_counts": {
+          "reviewed": 183
+        }
+      }
+    ],
+    "scheme+seed+instance": [
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "instance": "1Hive__pollen",
+        "planned_query_slots": 477,
+        "L0": {
+          "universal_false": 51,
+          "unresolved": 405,
+          "universal_true": 21
+        },
+        "L1": {
+          "universal_false": 284,
+          "unresolved": 143,
+          "universal_true": 50
+        },
+        "typed": {
+          "not_applicable_other_query": 318,
+          "universal_false": 96,
+          "unresolved": 54,
+          "pending_review": 6,
+          "universal_true": 3
+        },
+        "oracle_status": {
+          "complete": 144,
+          "not_applicable_domain_limit": 333
+        },
+        "oracle_evidence": {
+          "universal_false": 104,
+          "unresolved": 333,
+          "variable": 10,
+          "universal_true": 30
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 318,
+          "verified_bundle_result": 153,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 284,
+          "unresolved": 143,
+          "universal_true": 50
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 284,
+          "unresolved": 143,
+          "universal_true": 50
+        },
+        "post_oracle": {
+          "universal_false": 284,
+          "unresolved": 133,
+          "variable": 10,
+          "universal_true": 50
+        },
+        "final": {
+          "universal_false": 284,
+          "unresolved": 99,
+          "variable": 44,
+          "universal_true": 50
+        },
+        "L1_new_universal": 262,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 405,
+        "L1_only_interval_tightening": 143,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 144,
+        "bundle_upper_endpoint_exact": 153,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 51,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 477
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "instance": "sourcecred__cred",
+        "planned_query_slots": 72,
+        "L0": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "L1": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "typed": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "universal_true": 3,
+          "universal_false": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 63,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "verified_bundle_result": 12
+        },
+        "post_simple": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "post_oracle": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "final": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "L1_new_universal": 36,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 63,
+        "L1_only_interval_tightening": 27,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 12,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 72
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "instance": "1Hive__pollen",
+        "planned_query_slots": 477,
+        "L0": {
+          "universal_false": 51,
+          "unresolved": 405,
+          "universal_true": 21
+        },
+        "L1": {
+          "universal_false": 280,
+          "unresolved": 153,
+          "universal_true": 44
+        },
+        "typed": {
+          "not_applicable_other_query": 318,
+          "universal_false": 93,
+          "unresolved": 57,
+          "pending_review": 6,
+          "universal_true": 3
+        },
+        "oracle_status": {
+          "complete": 144,
+          "not_applicable_domain_limit": 333
+        },
+        "oracle_evidence": {
+          "universal_false": 104,
+          "unresolved": 333,
+          "variable": 10,
+          "universal_true": 30
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 318,
+          "verified_bundle_result": 153,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 280,
+          "unresolved": 153,
+          "universal_true": 44
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 280,
+          "unresolved": 153,
+          "universal_true": 44
+        },
+        "post_oracle": {
+          "universal_false": 280,
+          "unresolved": 143,
+          "variable": 10,
+          "universal_true": 44
+        },
+        "final": {
+          "universal_false": 280,
+          "unresolved": 109,
+          "variable": 44,
+          "universal_true": 44
+        },
+        "L1_new_universal": 252,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 405,
+        "L1_only_interval_tightening": 153,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 144,
+        "bundle_upper_endpoint_exact": 153,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 55,
+        "bundle_only_endpoint_addition": 21,
+        "semantic_review_status_counts": {
+          "reviewed": 477
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "instance": "sourcecred__cred",
+        "planned_query_slots": 72,
+        "L0": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "L1": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "typed": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "universal_true": 3,
+          "universal_false": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 63,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "verified_bundle_result": 12
+        },
+        "post_simple": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "post_oracle": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "final": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "L1_new_universal": 38,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 63,
+        "L1_only_interval_tightening": 25,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 12,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 72
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "instance": "1Hive__pollen",
+        "planned_query_slots": 477,
+        "L0": {
+          "universal_false": 51,
+          "unresolved": 405,
+          "universal_true": 21
+        },
+        "L1": {
+          "universal_false": 287,
+          "unresolved": 135,
+          "universal_true": 55
+        },
+        "typed": {
+          "not_applicable_other_query": 318,
+          "universal_false": 96,
+          "unresolved": 54,
+          "pending_review": 6,
+          "universal_true": 3
+        },
+        "oracle_status": {
+          "complete": 144,
+          "not_applicable_domain_limit": 333
+        },
+        "oracle_evidence": {
+          "universal_false": 104,
+          "unresolved": 333,
+          "variable": 10,
+          "universal_true": 30
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 318,
+          "verified_bundle_result": 153,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 287,
+          "unresolved": 135,
+          "universal_true": 55
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 287,
+          "unresolved": 135,
+          "universal_true": 55
+        },
+        "post_oracle": {
+          "universal_false": 287,
+          "unresolved": 125,
+          "variable": 10,
+          "universal_true": 55
+        },
+        "final": {
+          "universal_false": 287,
+          "unresolved": 91,
+          "variable": 44,
+          "universal_true": 55
+        },
+        "L1_new_universal": 270,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 405,
+        "L1_only_interval_tightening": 135,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 144,
+        "bundle_upper_endpoint_exact": 153,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 51,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 477
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "instance": "sourcecred__cred",
+        "planned_query_slots": 72,
+        "L0": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "L1": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "typed": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "universal_true": 3,
+          "universal_false": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 63,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "verified_bundle_result": 12
+        },
+        "post_simple": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "post_oracle": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "final": {
+          "universal_false": 42,
+          "unresolved": 27,
+          "universal_true": 3
+        },
+        "L1_new_universal": 36,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 63,
+        "L1_only_interval_tightening": 27,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 12,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 72
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "instance": "1Hive__pollen",
+        "planned_query_slots": 477,
+        "L0": {
+          "universal_false": 116,
+          "universal_true": 56,
+          "unresolved": 305
+        },
+        "L1": {
+          "universal_false": 290,
+          "universal_true": 75,
+          "unresolved": 112
+        },
+        "typed": {
+          "not_applicable_other_query": 318,
+          "universal_false": 99,
+          "unresolved": 51,
+          "pending_review": 6,
+          "universal_true": 3
+        },
+        "oracle_status": {
+          "complete": 234,
+          "not_applicable_domain_limit": 243
+        },
+        "oracle_evidence": {
+          "universal_false": 161,
+          "unresolved": 243,
+          "universal_true": 64,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 318,
+          "verified_bundle_result": 153,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 290,
+          "universal_true": 75,
+          "unresolved": 112
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 290,
+          "universal_true": 75,
+          "unresolved": 112
+        },
+        "post_oracle": {
+          "universal_false": 290,
+          "universal_true": 75,
+          "unresolved": 103,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 290,
+          "universal_true": 75,
+          "unresolved": 76,
+          "variable": 36
+        },
+        "L1_new_universal": 193,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 27,
+        "L1_interval_tightened": 324,
+        "L1_only_interval_tightening": 131,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 234,
+        "bundle_upper_endpoint_exact": 153,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 18,
+        "semantic_review_status_counts": {
+          "reviewed": 477
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "instance": "sourcecred__cred",
+        "planned_query_slots": 72,
+        "L0": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "L1": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "typed": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "universal_true": 3,
+          "universal_false": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 63,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "verified_bundle_result": 12
+        },
+        "post_simple": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "post_oracle": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "final": {
+          "universal_false": 44,
+          "unresolved": 25,
+          "universal_true": 3
+        },
+        "L1_new_universal": 38,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 63,
+        "L1_only_interval_tightening": 25,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 12,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 72
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "instance": "1Hive__pollen",
+        "planned_query_slots": 477,
+        "L0": {
+          "universal_false": 116,
+          "universal_true": 56,
+          "unresolved": 305
+        },
+        "L1": {
+          "universal_false": 283,
+          "universal_true": 75,
+          "unresolved": 119
+        },
+        "typed": {
+          "not_applicable_other_query": 318,
+          "universal_false": 99,
+          "unresolved": 51,
+          "pending_review": 6,
+          "universal_true": 3
+        },
+        "oracle_status": {
+          "complete": 234,
+          "not_applicable_domain_limit": 243
+        },
+        "oracle_evidence": {
+          "universal_false": 161,
+          "unresolved": 243,
+          "universal_true": 64,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 318,
+          "verified_bundle_result": 153,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 283,
+          "universal_true": 75,
+          "unresolved": 119
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 283,
+          "universal_true": 75,
+          "unresolved": 119
+        },
+        "post_oracle": {
+          "universal_false": 283,
+          "universal_true": 75,
+          "unresolved": 110,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 283,
+          "universal_true": 75,
+          "unresolved": 85,
+          "variable": 34
+        },
+        "L1_new_universal": 186,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 25,
+        "L1_interval_tightened": 324,
+        "L1_only_interval_tightening": 138,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 3,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 3,
+        "oracle_complete_interval_exact": 234,
+        "bundle_upper_endpoint_exact": 153,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 20,
+        "semantic_review_status_counts": {
+          "reviewed": 477
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "instance": "sourcecred__cred",
+        "planned_query_slots": 72,
+        "L0": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "L1": {
+          "universal_false": 38,
+          "unresolved": 31,
+          "universal_true": 3
+        },
+        "typed": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "universal_true": 3,
+          "universal_false": 8,
+          "unresolved": 1
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 63,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "verified_bundle_result": 12
+        },
+        "post_simple": {
+          "universal_false": 38,
+          "unresolved": 31,
+          "universal_true": 3
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 38,
+          "unresolved": 31,
+          "universal_true": 3
+        },
+        "post_oracle": {
+          "universal_false": 38,
+          "unresolved": 31,
+          "universal_true": 3
+        },
+        "final": {
+          "universal_false": 38,
+          "unresolved": 31,
+          "universal_true": 3
+        },
+        "L1_new_universal": 32,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 63,
+        "L1_only_interval_tightening": 31,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 12,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 1,
+        "bundle_only_endpoint_addition": 1,
+        "semantic_review_status_counts": {
+          "reviewed": 72
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "instance": "1Hive__pollen",
+        "planned_query_slots": 477,
+        "L0": {
+          "universal_false": 116,
+          "universal_true": 56,
+          "unresolved": 305
+        },
+        "L1": {
+          "universal_false": 289,
+          "universal_true": 75,
+          "unresolved": 113
+        },
+        "typed": {
+          "not_applicable_other_query": 318,
+          "universal_false": 99,
+          "unresolved": 51,
+          "pending_review": 6,
+          "universal_true": 3
+        },
+        "oracle_status": {
+          "complete": 234,
+          "not_applicable_domain_limit": 243
+        },
+        "oracle_evidence": {
+          "universal_false": 161,
+          "unresolved": 243,
+          "universal_true": 64,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 318,
+          "verified_bundle_result": 153,
+          "pending_review": 6
+        },
+        "post_simple": {
+          "universal_false": 289,
+          "universal_true": 75,
+          "unresolved": 113
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 289,
+          "universal_true": 75,
+          "unresolved": 113
+        },
+        "post_oracle": {
+          "universal_false": 289,
+          "universal_true": 75,
+          "unresolved": 104,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 289,
+          "universal_true": 75,
+          "unresolved": 76,
+          "variable": 37
+        },
+        "L1_new_universal": 192,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 28,
+        "L1_interval_tightened": 324,
+        "L1_only_interval_tightening": 132,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 234,
+        "bundle_upper_endpoint_exact": 153,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 477
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "instance": "sourcecred__cred",
+        "planned_query_slots": 72,
+        "L0": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "L1": {
+          "universal_false": 41,
+          "unresolved": 28,
+          "universal_true": 3
+        },
+        "typed": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "universal_true": 3,
+          "universal_false": 6,
+          "unresolved": 3
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 63,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 63,
+          "universal_false": 6,
+          "universal_true": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 48,
+          "pending_review": 12,
+          "verified_bundle_result": 12
+        },
+        "post_simple": {
+          "universal_false": 41,
+          "unresolved": 28,
+          "universal_true": 3
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 41,
+          "unresolved": 28,
+          "universal_true": 3
+        },
+        "post_oracle": {
+          "universal_false": 41,
+          "unresolved": 28,
+          "universal_true": 3
+        },
+        "final": {
+          "universal_false": 41,
+          "unresolved": 28,
+          "universal_true": 3
+        },
+        "L1_new_universal": 35,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 63,
+        "L1_only_interval_tightening": 28,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 12,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 72
+        }
+      }
+    ],
+    "scheme+seed+original_natural_missing_stratum": [
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "original_natural_missing_stratum": "zero",
+        "planned_query_slots": 234,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 153,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 149,
+          "unresolved": 52,
+          "universal_true": 33
+        },
+        "typed": {
+          "not_applicable_other_query": 156,
+          "universal_false": 51,
+          "unresolved": 12,
+          "universal_true": 6,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "complete": 144,
+          "not_applicable_domain_limit": 90
+        },
+        "oracle_evidence": {
+          "universal_false": 104,
+          "unresolved": 90,
+          "variable": 10,
+          "universal_true": 30
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 156,
+          "verified_bundle_result": 69,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_false": 149,
+          "unresolved": 52,
+          "universal_true": 33
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 149,
+          "unresolved": 52,
+          "universal_true": 33
+        },
+        "post_oracle": {
+          "universal_false": 149,
+          "unresolved": 42,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "final": {
+          "universal_false": 149,
+          "unresolved": 40,
+          "variable": 12,
+          "universal_true": 33
+        },
+        "L1_new_universal": 101,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 2,
+        "L1_interval_tightened": 153,
+        "L1_only_interval_tightening": 52,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 144,
+        "bundle_upper_endpoint_exact": 69,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 9,
+        "bundle_only_endpoint_addition": 7,
+        "semantic_review_status_counts": {
+          "reviewed": 234
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "original_natural_missing_stratum": "nonzero",
+        "planned_query_slots": 315,
+        "L0": {
+          "unresolved": 315
+        },
+        "L1": {
+          "unresolved": 118,
+          "universal_false": 177,
+          "universal_true": 20
+        },
+        "typed": {
+          "not_applicable_other_query": 210,
+          "universal_false": 54,
+          "unresolved": 42,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 306,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 306,
+          "universal_true": 3,
+          "universal_false": 6
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 210,
+          "verified_bundle_result": 96,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "unresolved": 118,
+          "universal_false": 177,
+          "universal_true": 20
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 118,
+          "universal_false": 177,
+          "universal_true": 20
+        },
+        "post_oracle": {
+          "unresolved": 118,
+          "universal_false": 177,
+          "universal_true": 20
+        },
+        "final": {
+          "unresolved": 86,
+          "universal_false": 177,
+          "universal_true": 20,
+          "variable": 32
+        },
+        "L1_new_universal": 197,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 32,
+        "L1_interval_tightened": 315,
+        "L1_only_interval_tightening": 118,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 96,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 42,
+        "bundle_only_endpoint_addition": 10,
+        "semantic_review_status_counts": {
+          "reviewed": 315
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "original_natural_missing_stratum": "zero",
+        "planned_query_slots": 234,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 153,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 150,
+          "unresolved": 51,
+          "universal_true": 33
+        },
+        "typed": {
+          "not_applicable_other_query": 156,
+          "universal_false": 51,
+          "unresolved": 12,
+          "universal_true": 6,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "complete": 144,
+          "not_applicable_domain_limit": 90
+        },
+        "oracle_evidence": {
+          "universal_false": 104,
+          "unresolved": 90,
+          "variable": 10,
+          "universal_true": 30
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 156,
+          "verified_bundle_result": 69,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_false": 150,
+          "unresolved": 51,
+          "universal_true": 33
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 150,
+          "unresolved": 51,
+          "universal_true": 33
+        },
+        "post_oracle": {
+          "universal_false": 150,
+          "unresolved": 41,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "final": {
+          "universal_false": 150,
+          "unresolved": 39,
+          "variable": 12,
+          "universal_true": 33
+        },
+        "L1_new_universal": 102,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 2,
+        "L1_interval_tightened": 153,
+        "L1_only_interval_tightening": 51,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 144,
+        "bundle_upper_endpoint_exact": 69,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 9,
+        "bundle_only_endpoint_addition": 7,
+        "semantic_review_status_counts": {
+          "reviewed": 234
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "original_natural_missing_stratum": "nonzero",
+        "planned_query_slots": 315,
+        "L0": {
+          "unresolved": 315
+        },
+        "L1": {
+          "unresolved": 127,
+          "universal_false": 174,
+          "universal_true": 14
+        },
+        "typed": {
+          "not_applicable_other_query": 210,
+          "universal_false": 51,
+          "unresolved": 45,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 306,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 306,
+          "universal_true": 3,
+          "universal_false": 6
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 210,
+          "verified_bundle_result": 96,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "unresolved": 127,
+          "universal_false": 174,
+          "universal_true": 14
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 127,
+          "universal_false": 174,
+          "universal_true": 14
+        },
+        "post_oracle": {
+          "unresolved": 127,
+          "universal_false": 174,
+          "universal_true": 14
+        },
+        "final": {
+          "unresolved": 95,
+          "universal_false": 174,
+          "variable": 32,
+          "universal_true": 14
+        },
+        "L1_new_universal": 188,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 32,
+        "L1_interval_tightened": 315,
+        "L1_only_interval_tightening": 127,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 96,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 46,
+        "bundle_only_endpoint_addition": 14,
+        "semantic_review_status_counts": {
+          "reviewed": 315
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "original_natural_missing_stratum": "zero",
+        "planned_query_slots": 234,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 153,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 149,
+          "unresolved": 52,
+          "universal_true": 33
+        },
+        "typed": {
+          "not_applicable_other_query": 156,
+          "universal_false": 51,
+          "unresolved": 12,
+          "universal_true": 6,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "complete": 144,
+          "not_applicable_domain_limit": 90
+        },
+        "oracle_evidence": {
+          "universal_false": 104,
+          "unresolved": 90,
+          "variable": 10,
+          "universal_true": 30
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 156,
+          "verified_bundle_result": 69,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_false": 149,
+          "unresolved": 52,
+          "universal_true": 33
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 149,
+          "unresolved": 52,
+          "universal_true": 33
+        },
+        "post_oracle": {
+          "universal_false": 149,
+          "unresolved": 42,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "final": {
+          "universal_false": 149,
+          "unresolved": 40,
+          "variable": 12,
+          "universal_true": 33
+        },
+        "L1_new_universal": 101,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 2,
+        "L1_interval_tightened": 153,
+        "L1_only_interval_tightening": 52,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 144,
+        "bundle_upper_endpoint_exact": 69,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 9,
+        "bundle_only_endpoint_addition": 7,
+        "semantic_review_status_counts": {
+          "reviewed": 234
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "original_natural_missing_stratum": "nonzero",
+        "planned_query_slots": 315,
+        "L0": {
+          "unresolved": 315
+        },
+        "L1": {
+          "unresolved": 110,
+          "universal_false": 180,
+          "universal_true": 25
+        },
+        "typed": {
+          "not_applicable_other_query": 210,
+          "universal_false": 54,
+          "unresolved": 42,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 306,
+          "complete": 9
+        },
+        "oracle_evidence": {
+          "unresolved": 306,
+          "universal_true": 3,
+          "universal_false": 6
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 210,
+          "verified_bundle_result": 96,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "unresolved": 110,
+          "universal_false": 180,
+          "universal_true": 25
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 110,
+          "universal_false": 180,
+          "universal_true": 25
+        },
+        "post_oracle": {
+          "unresolved": 110,
+          "universal_false": 180,
+          "universal_true": 25
+        },
+        "final": {
+          "unresolved": 78,
+          "universal_false": 180,
+          "variable": 32,
+          "universal_true": 25
+        },
+        "L1_new_universal": 205,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 32,
+        "L1_interval_tightened": 315,
+        "L1_only_interval_tightening": 110,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 9,
+        "bundle_upper_endpoint_exact": 96,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 42,
+        "bundle_only_endpoint_addition": 10,
+        "semantic_review_status_counts": {
+          "reviewed": 315
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "original_natural_missing_stratum": "zero",
+        "planned_query_slots": 234,
+        "L0": {
+          "universal_false": 119,
+          "unresolved": 72,
+          "universal_true": 43
+        },
+        "L1": {
+          "universal_false": 154,
+          "unresolved": 37,
+          "universal_true": 43
+        },
+        "typed": {
+          "not_applicable_other_query": 156,
+          "universal_false": 54,
+          "unresolved": 9,
+          "universal_true": 6,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "complete": 171,
+          "not_applicable_domain_limit": 63
+        },
+        "oracle_evidence": {
+          "universal_false": 125,
+          "unresolved": 63,
+          "universal_true": 43,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 156,
+          "verified_bundle_result": 69,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_false": 154,
+          "unresolved": 37,
+          "universal_true": 43
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 154,
+          "unresolved": 37,
+          "universal_true": 43
+        },
+        "post_oracle": {
+          "universal_false": 154,
+          "unresolved": 34,
+          "universal_true": 43,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 154,
+          "unresolved": 32,
+          "universal_true": 43,
+          "variable": 5
+        },
+        "L1_new_universal": 35,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 2,
+        "L1_interval_tightened": 72,
+        "L1_only_interval_tightening": 37,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 171,
+        "bundle_upper_endpoint_exact": 69,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 9,
+        "bundle_only_endpoint_addition": 7,
+        "semantic_review_status_counts": {
+          "reviewed": 234
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "original_natural_missing_stratum": "nonzero",
+        "planned_query_slots": 315,
+        "L0": {
+          "universal_true": 16,
+          "unresolved": 296,
+          "universal_false": 3
+        },
+        "L1": {
+          "universal_true": 35,
+          "universal_false": 180,
+          "unresolved": 100
+        },
+        "typed": {
+          "not_applicable_other_query": 210,
+          "universal_false": 54,
+          "unresolved": 42,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 243,
+          "complete": 72
+        },
+        "oracle_evidence": {
+          "unresolved": 243,
+          "universal_true": 24,
+          "universal_false": 42,
+          "variable": 6
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 210,
+          "verified_bundle_result": 96,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_true": 35,
+          "universal_false": 180,
+          "unresolved": 100
+        },
+        "post_structure_before_oracle": {
+          "universal_true": 35,
+          "universal_false": 180,
+          "unresolved": 100
+        },
+        "post_oracle": {
+          "universal_true": 35,
+          "universal_false": 180,
+          "unresolved": 94,
+          "variable": 6
+        },
+        "final": {
+          "universal_true": 35,
+          "universal_false": 180,
+          "variable": 31,
+          "unresolved": 69
+        },
+        "L1_new_universal": 196,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 6,
+        "bundle_first_variable_over_saved_oracle": 25,
+        "L1_interval_tightened": 315,
+        "L1_only_interval_tightening": 119,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 72,
+        "bundle_upper_endpoint_exact": 96,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 36,
+        "bundle_only_endpoint_addition": 11,
+        "semantic_review_status_counts": {
+          "reviewed": 315
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "original_natural_missing_stratum": "zero",
+        "planned_query_slots": 234,
+        "L0": {
+          "universal_false": 119,
+          "unresolved": 72,
+          "universal_true": 43
+        },
+        "L1": {
+          "universal_false": 148,
+          "unresolved": 43,
+          "universal_true": 43
+        },
+        "typed": {
+          "not_applicable_other_query": 156,
+          "universal_false": 54,
+          "unresolved": 9,
+          "universal_true": 6,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "complete": 171,
+          "not_applicable_domain_limit": 63
+        },
+        "oracle_evidence": {
+          "universal_false": 125,
+          "unresolved": 63,
+          "universal_true": 43,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 156,
+          "verified_bundle_result": 69,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_false": 148,
+          "unresolved": 43,
+          "universal_true": 43
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 148,
+          "unresolved": 43,
+          "universal_true": 43
+        },
+        "post_oracle": {
+          "universal_false": 148,
+          "unresolved": 40,
+          "universal_true": 43,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 148,
+          "unresolved": 38,
+          "universal_true": 43,
+          "variable": 5
+        },
+        "L1_new_universal": 29,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 2,
+        "L1_interval_tightened": 72,
+        "L1_only_interval_tightening": 43,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 171,
+        "bundle_upper_endpoint_exact": 69,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 9,
+        "bundle_only_endpoint_addition": 7,
+        "semantic_review_status_counts": {
+          "reviewed": 234
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "original_natural_missing_stratum": "nonzero",
+        "planned_query_slots": 315,
+        "L0": {
+          "universal_true": 16,
+          "unresolved": 296,
+          "universal_false": 3
+        },
+        "L1": {
+          "universal_true": 35,
+          "universal_false": 173,
+          "unresolved": 107
+        },
+        "typed": {
+          "not_applicable_other_query": 210,
+          "universal_false": 53,
+          "unresolved": 43,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 243,
+          "complete": 72
+        },
+        "oracle_evidence": {
+          "unresolved": 243,
+          "universal_true": 24,
+          "universal_false": 42,
+          "variable": 6
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 210,
+          "verified_bundle_result": 96,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_true": 35,
+          "universal_false": 173,
+          "unresolved": 107
+        },
+        "post_structure_before_oracle": {
+          "universal_true": 35,
+          "universal_false": 173,
+          "unresolved": 107
+        },
+        "post_oracle": {
+          "universal_true": 35,
+          "universal_false": 173,
+          "unresolved": 101,
+          "variable": 6
+        },
+        "final": {
+          "universal_true": 35,
+          "universal_false": 173,
+          "unresolved": 78,
+          "variable": 29
+        },
+        "L1_new_universal": 189,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 6,
+        "bundle_first_variable_over_saved_oracle": 23,
+        "L1_interval_tightened": 315,
+        "L1_only_interval_tightening": 126,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 3,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 3,
+        "oracle_complete_interval_exact": 72,
+        "bundle_upper_endpoint_exact": 96,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 37,
+        "bundle_only_endpoint_addition": 14,
+        "semantic_review_status_counts": {
+          "reviewed": 315
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "original_natural_missing_stratum": "zero",
+        "planned_query_slots": 234,
+        "L0": {
+          "universal_false": 119,
+          "unresolved": 72,
+          "universal_true": 43
+        },
+        "L1": {
+          "universal_false": 154,
+          "unresolved": 37,
+          "universal_true": 43
+        },
+        "typed": {
+          "not_applicable_other_query": 156,
+          "universal_false": 54,
+          "unresolved": 9,
+          "universal_true": 6,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "complete": 171,
+          "not_applicable_domain_limit": 63
+        },
+        "oracle_evidence": {
+          "universal_false": 125,
+          "unresolved": 63,
+          "universal_true": 43,
+          "variable": 3
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 156,
+          "verified_bundle_result": 69,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_false": 154,
+          "unresolved": 37,
+          "universal_true": 43
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 154,
+          "unresolved": 37,
+          "universal_true": 43
+        },
+        "post_oracle": {
+          "universal_false": 154,
+          "unresolved": 34,
+          "universal_true": 43,
+          "variable": 3
+        },
+        "final": {
+          "universal_false": 154,
+          "unresolved": 32,
+          "universal_true": 43,
+          "variable": 5
+        },
+        "L1_new_universal": 35,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 3,
+        "bundle_first_variable_over_saved_oracle": 2,
+        "L1_interval_tightened": 72,
+        "L1_only_interval_tightening": 37,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 171,
+        "bundle_upper_endpoint_exact": 69,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 9,
+        "bundle_only_endpoint_addition": 7,
+        "semantic_review_status_counts": {
+          "reviewed": 234
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "original_natural_missing_stratum": "nonzero",
+        "planned_query_slots": 315,
+        "L0": {
+          "universal_true": 16,
+          "unresolved": 296,
+          "universal_false": 3
+        },
+        "L1": {
+          "universal_true": 35,
+          "universal_false": 176,
+          "unresolved": 104
+        },
+        "typed": {
+          "not_applicable_other_query": 210,
+          "universal_false": 51,
+          "unresolved": 45,
+          "pending_review": 9
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 243,
+          "complete": 72
+        },
+        "oracle_evidence": {
+          "unresolved": 243,
+          "universal_true": 24,
+          "universal_false": 42,
+          "variable": 6
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 210,
+          "verified_bundle_result": 96,
+          "pending_review": 9
+        },
+        "post_simple": {
+          "universal_true": 35,
+          "universal_false": 176,
+          "unresolved": 104
+        },
+        "post_structure_before_oracle": {
+          "universal_true": 35,
+          "universal_false": 176,
+          "unresolved": 104
+        },
+        "post_oracle": {
+          "universal_true": 35,
+          "universal_false": 176,
+          "unresolved": 98,
+          "variable": 6
+        },
+        "final": {
+          "universal_true": 35,
+          "universal_false": 176,
+          "variable": 32,
+          "unresolved": 72
+        },
+        "L1_new_universal": 192,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 6,
+        "bundle_first_variable_over_saved_oracle": 26,
+        "L1_interval_tightened": 315,
+        "L1_only_interval_tightening": 123,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 72,
+        "bundle_upper_endpoint_exact": 96,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 36,
+        "bundle_only_endpoint_addition": 10,
+        "semantic_review_status_counts": {
+          "reviewed": 315
+        }
+      }
+    ],
+    "scheme+seed+original_gate": [
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "original_gate": "INPUT_PRECONDITIONS_PASS",
+        "planned_query_slots": 495,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 414,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 305,
+          "unresolved": 137,
+          "universal_true": 53
+        },
+        "typed": {
+          "not_applicable_other_query": 330,
+          "universal_false": 105,
+          "unresolved": 54,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 153,
+          "not_applicable_domain_limit": 342
+        },
+        "oracle_evidence": {
+          "universal_false": 110,
+          "unresolved": 342,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 330,
+          "verified_bundle_result": 165
+        },
+        "post_simple": {
+          "universal_false": 305,
+          "unresolved": 137,
+          "universal_true": 53
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 305,
+          "unresolved": 137,
+          "universal_true": 53
+        },
+        "post_oracle": {
+          "universal_false": 305,
+          "unresolved": 127,
+          "variable": 10,
+          "universal_true": 53
+        },
+        "final": {
+          "universal_false": 305,
+          "unresolved": 93,
+          "variable": 44,
+          "universal_true": 53
+        },
+        "L1_new_universal": 277,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 414,
+        "L1_only_interval_tightening": 137,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 153,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 51,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 495
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-1",
+        "original_gate": "REJECT",
+        "planned_query_slots": 54,
+        "L0": {
+          "unresolved": 54
+        },
+        "L1": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "typed": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 54
+        },
+        "oracle_evidence": {
+          "unresolved": 54
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "post_oracle": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "final": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "L1_new_universal": 21,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 54,
+        "L1_only_interval_tightening": 33,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 0,
+        "bundle_upper_endpoint_exact": 0,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 54
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "original_gate": "INPUT_PRECONDITIONS_PASS",
+        "planned_query_slots": 495,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 414,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 301,
+          "unresolved": 147,
+          "universal_true": 47
+        },
+        "typed": {
+          "not_applicable_other_query": 330,
+          "universal_false": 102,
+          "unresolved": 57,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 153,
+          "not_applicable_domain_limit": 342
+        },
+        "oracle_evidence": {
+          "universal_false": 110,
+          "unresolved": 342,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 330,
+          "verified_bundle_result": 165
+        },
+        "post_simple": {
+          "universal_false": 301,
+          "unresolved": 147,
+          "universal_true": 47
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 301,
+          "unresolved": 147,
+          "universal_true": 47
+        },
+        "post_oracle": {
+          "universal_false": 301,
+          "unresolved": 137,
+          "variable": 10,
+          "universal_true": 47
+        },
+        "final": {
+          "universal_false": 301,
+          "unresolved": 103,
+          "variable": 44,
+          "universal_true": 47
+        },
+        "L1_new_universal": 267,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 414,
+        "L1_only_interval_tightening": 147,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 153,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 55,
+        "bundle_only_endpoint_addition": 21,
+        "semantic_review_status_counts": {
+          "reviewed": 495
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-2",
+        "original_gate": "REJECT",
+        "planned_query_slots": 54,
+        "L0": {
+          "unresolved": 54
+        },
+        "L1": {
+          "unresolved": 31,
+          "universal_false": 23
+        },
+        "typed": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 54
+        },
+        "oracle_evidence": {
+          "unresolved": 54
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "unresolved": 31,
+          "universal_false": 23
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 31,
+          "universal_false": 23
+        },
+        "post_oracle": {
+          "unresolved": 31,
+          "universal_false": 23
+        },
+        "final": {
+          "unresolved": 31,
+          "universal_false": 23
+        },
+        "L1_new_universal": 23,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 54,
+        "L1_only_interval_tightening": 31,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 0,
+        "bundle_upper_endpoint_exact": 0,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 54
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "original_gate": "INPUT_PRECONDITIONS_PASS",
+        "planned_query_slots": 495,
+        "L0": {
+          "universal_false": 57,
+          "unresolved": 414,
+          "universal_true": 24
+        },
+        "L1": {
+          "universal_false": 308,
+          "unresolved": 129,
+          "universal_true": 58
+        },
+        "typed": {
+          "not_applicable_other_query": 330,
+          "universal_false": 105,
+          "unresolved": 54,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 153,
+          "not_applicable_domain_limit": 342
+        },
+        "oracle_evidence": {
+          "universal_false": 110,
+          "unresolved": 342,
+          "variable": 10,
+          "universal_true": 33
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 330,
+          "verified_bundle_result": 165
+        },
+        "post_simple": {
+          "universal_false": 308,
+          "unresolved": 129,
+          "universal_true": 58
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 308,
+          "unresolved": 129,
+          "universal_true": 58
+        },
+        "post_oracle": {
+          "universal_false": 308,
+          "unresolved": 119,
+          "variable": 10,
+          "universal_true": 58
+        },
+        "final": {
+          "universal_false": 308,
+          "unresolved": 85,
+          "variable": 44,
+          "universal_true": 58
+        },
+        "L1_new_universal": 285,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 10,
+        "bundle_first_variable_over_saved_oracle": 34,
+        "L1_interval_tightened": 414,
+        "L1_only_interval_tightening": 129,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 153,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 51,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 495
+        }
+      },
+      {
+        "scheme": "C-object",
+        "seed": "EBCE-expansion-v1-3",
+        "original_gate": "REJECT",
+        "planned_query_slots": 54,
+        "L0": {
+          "unresolved": 54
+        },
+        "L1": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "typed": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 54
+        },
+        "oracle_evidence": {
+          "unresolved": 54
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "post_oracle": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "final": {
+          "unresolved": 33,
+          "universal_false": 21
+        },
+        "L1_new_universal": 21,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 54,
+        "L1_only_interval_tightening": 33,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 0,
+        "bundle_upper_endpoint_exact": 0,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 54
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "original_gate": "INPUT_PRECONDITIONS_PASS",
+        "planned_query_slots": 495,
+        "L0": {
+          "universal_false": 122,
+          "universal_true": 59,
+          "unresolved": 314
+        },
+        "L1": {
+          "universal_false": 311,
+          "universal_true": 77,
+          "unresolved": 107
+        },
+        "typed": {
+          "not_applicable_other_query": 330,
+          "universal_false": 108,
+          "unresolved": 51,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 243,
+          "not_applicable_domain_limit": 252
+        },
+        "oracle_evidence": {
+          "universal_false": 167,
+          "unresolved": 252,
+          "universal_true": 67,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 330,
+          "verified_bundle_result": 165
+        },
+        "post_simple": {
+          "universal_false": 311,
+          "universal_true": 77,
+          "unresolved": 107
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 311,
+          "universal_true": 77,
+          "unresolved": 107
+        },
+        "post_oracle": {
+          "universal_false": 311,
+          "universal_true": 77,
+          "unresolved": 98,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 311,
+          "universal_true": 77,
+          "unresolved": 71,
+          "variable": 36
+        },
+        "L1_new_universal": 207,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 27,
+        "L1_interval_tightened": 333,
+        "L1_only_interval_tightening": 126,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 243,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 18,
+        "semantic_review_status_counts": {
+          "reviewed": 495
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-1",
+        "original_gate": "REJECT",
+        "planned_query_slots": 54,
+        "L0": {
+          "unresolved": 54
+        },
+        "L1": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "typed": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 54
+        },
+        "oracle_evidence": {
+          "unresolved": 54
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "post_oracle": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "final": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "L1_new_universal": 24,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 54,
+        "L1_only_interval_tightening": 30,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 0,
+        "bundle_upper_endpoint_exact": 0,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 54
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "original_gate": "INPUT_PRECONDITIONS_PASS",
+        "planned_query_slots": 495,
+        "L0": {
+          "universal_false": 122,
+          "universal_true": 59,
+          "unresolved": 314
+        },
+        "L1": {
+          "universal_false": 303,
+          "universal_true": 77,
+          "unresolved": 115
+        },
+        "typed": {
+          "not_applicable_other_query": 330,
+          "universal_false": 107,
+          "unresolved": 52,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 243,
+          "not_applicable_domain_limit": 252
+        },
+        "oracle_evidence": {
+          "universal_false": 167,
+          "unresolved": 252,
+          "universal_true": 67,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 330,
+          "verified_bundle_result": 165
+        },
+        "post_simple": {
+          "universal_false": 303,
+          "universal_true": 77,
+          "unresolved": 115
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 303,
+          "universal_true": 77,
+          "unresolved": 115
+        },
+        "post_oracle": {
+          "universal_false": 303,
+          "universal_true": 77,
+          "unresolved": 106,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 303,
+          "universal_true": 77,
+          "unresolved": 81,
+          "variable": 34
+        },
+        "L1_new_universal": 199,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 25,
+        "L1_interval_tightened": 333,
+        "L1_only_interval_tightening": 134,
+        "typed_upper_tightened": 1,
+        "typed_only_interval_tightening": 1,
+        "bundle_upper_tightened": 3,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 3,
+        "oracle_complete_interval_exact": 243,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 46,
+        "bundle_only_endpoint_addition": 21,
+        "semantic_review_status_counts": {
+          "reviewed": 495
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-2",
+        "original_gate": "REJECT",
+        "planned_query_slots": 54,
+        "L0": {
+          "unresolved": 54
+        },
+        "L1": {
+          "unresolved": 35,
+          "universal_true": 1,
+          "universal_false": 18
+        },
+        "typed": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 54
+        },
+        "oracle_evidence": {
+          "unresolved": 54
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "unresolved": 35,
+          "universal_true": 1,
+          "universal_false": 18
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 35,
+          "universal_true": 1,
+          "universal_false": 18
+        },
+        "post_oracle": {
+          "unresolved": 35,
+          "universal_true": 1,
+          "universal_false": 18
+        },
+        "final": {
+          "unresolved": 35,
+          "universal_true": 1,
+          "universal_false": 18
+        },
+        "L1_new_universal": 19,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 54,
+        "L1_only_interval_tightening": 35,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 0,
+        "bundle_upper_endpoint_exact": 0,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 54
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "original_gate": "INPUT_PRECONDITIONS_PASS",
+        "planned_query_slots": 495,
+        "L0": {
+          "universal_false": 122,
+          "universal_true": 59,
+          "unresolved": 314
+        },
+        "L1": {
+          "universal_false": 307,
+          "universal_true": 77,
+          "unresolved": 111
+        },
+        "typed": {
+          "not_applicable_other_query": 330,
+          "universal_false": 105,
+          "unresolved": 54,
+          "universal_true": 6
+        },
+        "oracle_status": {
+          "complete": 243,
+          "not_applicable_domain_limit": 252
+        },
+        "oracle_evidence": {
+          "universal_false": 167,
+          "unresolved": 252,
+          "universal_true": 67,
+          "variable": 9
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 330,
+          "verified_bundle_result": 165
+        },
+        "post_simple": {
+          "universal_false": 307,
+          "universal_true": 77,
+          "unresolved": 111
+        },
+        "post_structure_before_oracle": {
+          "universal_false": 307,
+          "universal_true": 77,
+          "unresolved": 111
+        },
+        "post_oracle": {
+          "universal_false": 307,
+          "universal_true": 77,
+          "unresolved": 102,
+          "variable": 9
+        },
+        "final": {
+          "universal_false": 307,
+          "universal_true": 77,
+          "unresolved": 74,
+          "variable": 37
+        },
+        "L1_new_universal": 203,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 9,
+        "bundle_first_variable_over_saved_oracle": 28,
+        "L1_interval_tightened": 333,
+        "L1_only_interval_tightening": 130,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 1,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 243,
+        "bundle_upper_endpoint_exact": 165,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 45,
+        "bundle_only_endpoint_addition": 17,
+        "semantic_review_status_counts": {
+          "reviewed": 495
+        }
+      },
+      {
+        "scheme": "C-pair",
+        "seed": "EBCE-expansion-v1-3",
+        "original_gate": "REJECT",
+        "planned_query_slots": 54,
+        "L0": {
+          "unresolved": 54
+        },
+        "L1": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "typed": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "oracle_status": {
+          "not_applicable_domain_limit": 54
+        },
+        "oracle_evidence": {
+          "unresolved": 54
+        },
+        "bundle_status": {
+          "not_applicable_other_query": 36,
+          "pending_review": 18
+        },
+        "post_simple": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "post_structure_before_oracle": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "post_oracle": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "final": {
+          "unresolved": 30,
+          "universal_true": 1,
+          "universal_false": 23
+        },
+        "L1_new_universal": 24,
+        "typed_new_universal": 0,
+        "oracle_new_universal": 0,
+        "bundle_new_universal_over_all_prior": 0,
+        "oracle_first_variable": 0,
+        "bundle_first_variable_over_saved_oracle": 0,
+        "L1_interval_tightened": 54,
+        "L1_only_interval_tightening": 30,
+        "typed_upper_tightened": 0,
+        "typed_only_interval_tightening": 0,
+        "bundle_upper_tightened": 0,
+        "bundle_algorithmic_interval_tightening_without_new_classification": 0,
+        "oracle_complete_interval_exact": 0,
+        "bundle_upper_endpoint_exact": 0,
+        "bundle_new_upper_endpoint_evidence_over_all_prior": 0,
+        "bundle_only_endpoint_addition": 0,
+        "semantic_review_status_counts": {
+          "reviewed": 54
+        }
+      }
+    ]
+  },
+  "interpretation": [
+    "N and C are separate; six masks are not six independent natural samples.",
+    "Simple/typed/bundle safe bounds, replayed dual-truth witnesses, and exact upper endpoints are distinct.",
+    "Complete oracle already proves its actual max even if below typed upper; no later first scientific endpoint increment is counted.",
+    "Not-run, timeout, original multi-author pending, domain N/A and unreviewed are not zero gain.",
+    "Algorithmic safe-bound tightening can occur without previously unknown scientific knowledge."
+  ],
+  "no_private_holdout_or_raw_graph_read": true,
+  "no_new_method_or_oracle_execution": true
+}

@@ -1,0 +1,64 @@
+{
+  "queue_index": 747,
+  "unit": "1Hive__pollen::1Hive/brightid-honey-faucet",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/brightid-honey-faucet",
+  "model": "R",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0747",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/005.json",
+    "sha256": "42f85731891c1c9f7bc68b774808838636324c65d7450fa84d26bfc36c0b14ed",
+    "original_sha256": "7fadd7137b04015feb455eb45ad125bb70491ef07277a7c943e4da11bcbc4f14"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": false,
+  "population": 16,
+  "natural_missing": 3,
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-2",
+  "base_N_queue_index": 15,
+  "mask_pin": {
+    "path": "inputs/masks/249.json",
+    "sha256": "39153a64e53ee7d73e7166c6b7ba56e0d382b06d6efe1038bc8d9f6592d1da49"
+  },
+  "newly_masked": 14,
+  "combined_missing": 17,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

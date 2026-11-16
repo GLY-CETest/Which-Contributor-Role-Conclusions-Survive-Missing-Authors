@@ -1,0 +1,546 @@
+{
+  "status": "reference_case_finished",
+  "schedule": "one_case_one_pass_reference_not_historical_full_queue",
+  "model": "P",
+  "scenario": "C",
+  "simple": {
+    "status": "verified_simple",
+    "anchor_replay": "pass",
+    "typed": {
+      "status": "verified_typed_bound",
+      "query": "REP_only_gt_COM_only",
+      "formula": "b-r+min(t+c,(r-f)+min(c,p-b))",
+      "parameters": {
+        "r": 1,
+        "b": 0,
+        "f": 0,
+        "p": 0,
+        "c": 2,
+        "t": 29
+      },
+      "capacities": {
+        "non_issue_object_supply": 31,
+        "REP_departure_capacity": 1,
+        "new_COM_capacity": 0,
+        "combined_recipient_capacity": 1,
+        "positive_gain_cap": 1
+      },
+      "typed_upper": 0,
+      "L1_lower": -1,
+      "L1_upper": 0,
+      "lower": -1,
+      "upper": 0,
+      "classification": "unresolved",
+      "new_universal_classification": false,
+      "upper_tightened": false,
+      "tightened_without_new_classification": false,
+      "exact": false,
+      "witness": "not_constructed_by_typed_formula"
+    },
+    "typed_checker": {
+      "status": "pass",
+      "oracle_checked": false,
+      "independence": "64-mask role compatibility; separate capacity arithmetic; immutable previous raw oracle"
+    },
+    "masked_supplies": {
+      "COMMENT": 2,
+      "COMMIT": 27,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 2
+    },
+    "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+    "cache_state": "none; original-source fixed-U reconstruction per job/pass",
+    "audit": {
+      "population": 30,
+      "missing": 31,
+      "queries": {
+        "strict_single_role_majority": {
+          "anchor": 22,
+          "L0": {
+            "lower": -30,
+            "upper": 30,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -30,
+            "upper": 22,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "CHE_only_gt_REP_only": {
+          "anchor": 1,
+          "L0": {
+            "lower": -30,
+            "upper": 30,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": 0,
+            "upper": 1,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "REP_only_gt_COM_only": {
+          "anchor": -1,
+          "L0": {
+            "lower": -30,
+            "upper": 30,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -1,
+            "upper": 0,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        }
+      }
+    }
+  },
+  "oracle": {
+    "status": "not_applicable_domain_limit",
+    "exact": false,
+    "assignment_limit": 200000,
+    "assignments_checked": 0,
+    "query_evidence": {},
+    "enumeration_fraction_of_available_phase": 0.8,
+    "new_assignments_shared_by_three_queries": 0
+  },
+  "bundle": {
+    "status": "verified_bundle_result",
+    "query": "REP_only_gt_COM_only",
+    "anchor_F": -1,
+    "lower": -1,
+    "upper": 0,
+    "prior_typed_upper": 0,
+    "classification": "unresolved",
+    "new_universal_classification": false,
+    "upper_tightened": false,
+    "tightened_without_new_classification": false,
+    "upper_endpoint_lower": 0,
+    "upper_endpoint_upper": 0,
+    "upper_endpoint_exact": true,
+    "search_complete": true,
+    "interval_exact": false,
+    "minimization_status": "not_optimized; retains prior L1/typed lower",
+    "attains_prior_safe_upper": true,
+    "prior_upper_already_attained": false,
+    "new_upper_attainment_evidence": true,
+    "existing_oracle_complete_checked": false,
+    "upper_matches_existing_oracle_max": false,
+    "new_upper_sharpness_over_typed": false,
+    "counterexample_to_universal_REP_gt_COM": true,
+    "both_truth_values_have_witnesses": true,
+    "new_oracle_assignments": 0,
+    "family_count": 29,
+    "multi_bundle_recipients": 0,
+    "family_sha256": "5d8e8c53d7727a326a8461b3376d886e355c21f3d6ea1f570827373b3357fa9e",
+    "packing_status": "complete",
+    "packing_stats": {
+      "visited_nodes": 1,
+      "recorded_nodes": 1,
+      "multi_recipients": 0,
+      "elapsed_seconds": 0.000490790998810553
+    },
+    "phase_timings_seconds": {
+      "complete_family_compilation_seconds": 0.0005515079992619576,
+      "independent_family_regeneration_seconds": 0.0017911589984578313,
+      "packing_search_seconds": 0.0004991799996787449,
+      "packing_certificate_verification_seconds": 0.00019070899907092098,
+      "complete_raw_witness_replay_seconds": 0.0005610180014627986
+    },
+    "independent_family_check": {
+      "status": "pass",
+      "family_count": 29,
+      "regeneration": "raw local-role sets, independent of production compiler"
+    },
+    "packing_certificate_check": {
+      "status": "pass",
+      "family_sha256": "5d8e8c53d7727a326a8461b3376d886e355c21f3d6ea1f570827373b3357fa9e",
+      "lower": 1,
+      "upper": 1,
+      "exact": true,
+      "checked_nodes": 1,
+      "pending_nodes": 0,
+      "scope": "packing over supplied families; no graph semantics claimed"
+    },
+    "C_partial_oracle_crosscheck": {
+      "status": "not_applicable_no_accepted_partial_extrema"
+    },
+    "both_truth_values_all_saved_witnesses": true,
+    "C_prior_upper_already_attained_all_saved": false,
+    "C_new_upper_attainment_evidence": true,
+    "C_prior_both_truth_values_witnessed": false,
+    "C_new_variable_over_saved_oracle": true,
+    "C_increment_policy": "Use C_ fields for increments; legacy N-kernel fields ignore partial oracle"
+  },
+  "certificate": {
+    "problem": {
+      "query": "REP_only_gt_COM_only",
+      "model": "P",
+      "population": [
+        29190,
+        29194,
+        29203,
+        29219,
+        29223,
+        29238,
+        29241,
+        29249,
+        29293,
+        29301,
+        29304,
+        29329,
+        29339,
+        29350,
+        29351,
+        29367,
+        29376,
+        29385,
+        29399,
+        29408,
+        29412,
+        29415,
+        29440,
+        29442,
+        29456,
+        29478,
+        29481,
+        29508,
+        29510,
+        29515
+      ],
+      "missing": [
+        13456,
+        13471,
+        16907,
+        16908,
+        16915,
+        16939,
+        16943,
+        16945,
+        16969,
+        16972,
+        16981,
+        16986,
+        17014,
+        17041,
+        17050,
+        17052,
+        17079,
+        17094,
+        17101,
+        17108,
+        17122,
+        17141,
+        17222,
+        17227,
+        17247,
+        17256,
+        17258,
+        17268,
+        17275,
+        28951,
+        28964
+      ],
+      "anchor_F": -1,
+      "families": {
+        "29190": [],
+        "29194": [],
+        "29203": [],
+        "29219": [],
+        "29223": [],
+        "29238": [],
+        "29241": [],
+        "29249": [],
+        "29293": [],
+        "29301": [],
+        "29304": [],
+        "29329": [],
+        "29339": [],
+        "29350": [],
+        "29351": [],
+        "29367": [],
+        "29376": [],
+        "29385": [],
+        "29399": [],
+        "29408": [
+          [
+            16907
+          ],
+          [
+            16908
+          ],
+          [
+            16915
+          ],
+          [
+            16939
+          ],
+          [
+            16943
+          ],
+          [
+            16945
+          ],
+          [
+            16969
+          ],
+          [
+            16972
+          ],
+          [
+            16981
+          ],
+          [
+            16986
+          ],
+          [
+            17014
+          ],
+          [
+            17041
+          ],
+          [
+            17050
+          ],
+          [
+            17052
+          ],
+          [
+            17079
+          ],
+          [
+            17094
+          ],
+          [
+            17101
+          ],
+          [
+            17108
+          ],
+          [
+            17122
+          ],
+          [
+            17141
+          ],
+          [
+            17222
+          ],
+          [
+            17227
+          ],
+          [
+            17247
+          ],
+          [
+            17256
+          ],
+          [
+            17258
+          ],
+          [
+            17268
+          ],
+          [
+            17275
+          ],
+          [
+            28951
+          ],
+          [
+            28964
+          ]
+        ],
+        "29412": [],
+        "29415": [],
+        "29440": [],
+        "29442": [],
+        "29456": [],
+        "29478": [],
+        "29481": [],
+        "29508": [],
+        "29510": [],
+        "29515": []
+      },
+      "family_reasons": {
+        "29190": "anchor cannot have positive REP/COM gain",
+        "29194": "anchor cannot have positive REP/COM gain",
+        "29203": "anchor cannot have positive REP/COM gain",
+        "29219": "anchor cannot have positive REP/COM gain",
+        "29223": "anchor cannot have positive REP/COM gain",
+        "29238": "anchor cannot have positive REP/COM gain",
+        "29241": "anchor cannot have positive REP/COM gain",
+        "29249": "anchor cannot have positive REP/COM gain",
+        "29293": "anchor cannot have positive REP/COM gain",
+        "29301": "anchor cannot have positive REP/COM gain",
+        "29304": "anchor cannot have positive REP/COM gain",
+        "29329": "anchor cannot have positive REP/COM gain",
+        "29339": "anchor cannot have positive REP/COM gain",
+        "29350": "anchor cannot have positive REP/COM gain",
+        "29351": "anchor cannot have positive REP/COM gain",
+        "29367": "anchor cannot have positive REP/COM gain",
+        "29376": "anchor cannot have positive REP/COM gain",
+        "29385": "anchor cannot have positive REP/COM gain",
+        "29399": "anchor cannot have positive REP/COM gain",
+        "29408": "REP-only departure: all positive singletons",
+        "29412": "anchor cannot have positive REP/COM gain",
+        "29415": "anchor cannot have positive REP/COM gain",
+        "29440": "anchor cannot have positive REP/COM gain",
+        "29442": "anchor cannot have positive REP/COM gain",
+        "29456": "anchor cannot have positive REP/COM gain",
+        "29478": "anchor cannot have positive REP/COM gain",
+        "29481": "anchor cannot have positive REP/COM gain",
+        "29508": "anchor cannot have positive REP/COM gain",
+        "29510": "anchor cannot have positive REP/COM gain",
+        "29515": "anchor cannot have positive REP/COM gain"
+      },
+      "complete_under_theorem_preconditions": true,
+      "family_count": 29,
+      "multi_bundle_recipients": 0
+    },
+    "packing": {
+      "status": "complete",
+      "exact": true,
+      "lower": 1,
+      "upper": 1,
+      "selection": [
+        {
+          "recipient": 29408,
+          "bundle": [
+            16907
+          ]
+        }
+      ],
+      "family_sha256": "5d8e8c53d7727a326a8461b3376d886e355c21f3d6ea1f570827373b3357fa9e",
+      "certificate": {
+        "kind": "general_multi_recipient_branching_with_matching_covers",
+        "root": 0,
+        "nodes": [
+          {
+            "id": 0,
+            "parent": null,
+            "decision": null,
+            "status": "singleton_leaf",
+            "bound": {
+              "matching": [
+                [
+                  29408,
+                  16907
+                ]
+              ],
+              "cover_recipients": [
+                29408
+              ],
+              "cover_objects": []
+            },
+            "upper": 1
+          }
+        ]
+      },
+      "stats": {
+        "visited_nodes": 1,
+        "recorded_nodes": 1,
+        "multi_recipients": 0,
+        "elapsed_seconds": 0.000490790998810553
+      }
+    },
+    "replay": {
+      "status": "pass",
+      "assignment": {
+        "13456": -1,
+        "13471": -1,
+        "16907": 29408,
+        "16908": -1,
+        "16915": -1,
+        "16939": -1,
+        "16943": -1,
+        "16945": -1,
+        "16969": -1,
+        "16972": -1,
+        "16981": -1,
+        "16986": -1,
+        "17014": -1,
+        "17041": -1,
+        "17050": -1,
+        "17052": -1,
+        "17079": -1,
+        "17094": -1,
+        "17101": -1,
+        "17108": -1,
+        "17122": -1,
+        "17141": -1,
+        "17222": -1,
+        "17227": -1,
+        "17247": -1,
+        "17256": -1,
+        "17258": -1,
+        "17268": -1,
+        "17275": -1,
+        "28951": -1,
+        "28964": -1
+      },
+      "F": 0,
+      "positive_recipients": 1,
+      "shared_complete_domain": true,
+      "raw_replayed": true
+    }
+  },
+  "timings": {
+    "structure_seconds": 1.5856290459996671,
+    "oracle_seconds": 0.00016219600001932122,
+    "reference_wall_seconds": 1.5750999259998935,
+    "pinned_input_IO_seconds": 0.009676000001491047,
+    "final_payload_encoding_seconds": 0.000508273999002995
+  },
+  "raw_source_redistributed": false,
+  "individual_role_profiles_included": false,
+  "all_applicable_stages_complete": true,
+  "all_applicable_stages_complete_is_not_whole_interval_exact": true,
+  "resource_receipt": {
+    "finished_monotonic": 12176.468030421,
+    "structure_seconds_including_final_encoding": 1.5856290459996671,
+    "oracle_seconds": 0.00016219600001932122,
+    "oracle_accepted": true,
+    "final_payload_encoding_seconds": 0.000508273999002995,
+    "worker_maximum_rss_bytes": 284450816
+  },
+  "case_id": "C-0674",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "slice_sha256": "96d0ec8b9970da78dacfd9d21e2a27515fc3246dde1e8a983881ecce9a031df0",
+  "maximum_sampled_worker_rss_bytes": 284516352,
+  "rss_poll_seconds": 0.05,
+  "rss_overshoot_possible": true,
+  "historical_run_reproduced": false
+}

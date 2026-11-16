@@ -1,0 +1,56 @@
+{
+  "queue_index": 174,
+  "unit": "sourcecred__cred::sourcecred/sourcecred",
+  "instance": "sourcecred__cred",
+  "repository": "sourcecred/sourcecred",
+  "model": "R",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "N-0174",
+  "scenario": "N",
+  "source_pin": {
+    "instance": "sourcecred__cred",
+    "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+    "url": "https://raw.githubusercontent.com/sourcecred/cred/b24916191925bf4014d5f4748ff08424d80f26c6/output/graphs/sourcecred/github/graph",
+    "path": "inputs/sourcecred__cred.graph",
+    "bytes": 2548337,
+    "sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/058.json",
+    "sha256": "819a18321efaac7b3f49f01d806901cb5002f77b133b0afcda300fb7531242ee",
+    "original_sha256": "d8c9a310d1dbdbdf201b19441a90504020a010f3383bfecc9d68544414876418"
+  },
+  "original_input_gate": "REJECT",
+  "original_zero_natural_missing": false,
+  "population": 121,
+  "natural_missing": 14,
+  "combined_missing": 14,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "pending_original_multi_author",
+      "bundle": "pending_original_multi_author"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "Saved-record migration checks only; no raw-graph evaluation or new optimizer run",
+  "rows": 44,
+  "projects": 15,
+  "by_model": {
+    "R": 14,
+    "T": 15,
+    "P": 15
+  },
+  "construction_types": {
+    "direct": 39,
+    "matching": 5
+  },
+  "all_assignment_sizes_and_internal_budgets_match": true,
+  "all_expected_record_paths_exist": true,
+  "source_sha256": "63e9e5a521dd7adf6afe8579a72e986db1cc95838415b3c019a606267647fe38",
+  "manuscript_sha256": "ee080eb2054a227981395a58aa9b8819b265ace94a7565cbdb0df9e9f1837955",
+  "all_44_tex_rows_equal": true
+}

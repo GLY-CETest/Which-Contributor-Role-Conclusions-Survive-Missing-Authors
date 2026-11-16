@@ -1,0 +1,131 @@
+{
+  "status": "reference_case_finished",
+  "schedule": "one_case_one_pass_reference_not_historical_full_queue",
+  "model": "T",
+  "scenario": "N",
+  "simple": {
+    "status": "verified_simple",
+    "typed": {
+      "status": "pending_review",
+      "reason": "Known multi-author layer proof not approved for typed supply"
+    },
+    "typed_checker": {
+      "status": "not_applicable_unreviewed_premise",
+      "oracle_checked": false
+    },
+    "anchor_replay": "pass",
+    "audit": {
+      "population": 8,
+      "missing": 53,
+      "queries": {
+        "strict_single_role_majority": {
+          "anchor": 0,
+          "L0": {
+            "lower": -8,
+            "upper": 8,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "computed_pending_independent_check"
+          },
+          "L1": {
+            "lower": 0,
+            "upper": 0,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "computed_pending_independent_check"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "CHE_only_gt_REP_only": {
+          "anchor": 0,
+          "L0": {
+            "lower": -8,
+            "upper": 8,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "computed_pending_independent_check"
+          },
+          "L1": {
+            "lower": 0,
+            "upper": 0,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "computed_pending_independent_check"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "REP_only_gt_COM_only": {
+          "anchor": 0,
+          "L0": {
+            "lower": -8,
+            "upper": 8,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "computed_pending_independent_check"
+          },
+          "L1": {
+            "lower": 0,
+            "upper": 0,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "computed_pending_independent_check"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        }
+      }
+    }
+  },
+  "oracle": {
+    "status": "not_applicable_domain_limit",
+    "exact": false,
+    "assignment_limit": 200000,
+    "assignments_checked": 0,
+    "query_evidence": {}
+  },
+  "bundle": {
+    "status": "pending_review",
+    "reason": "Original multi-author gate retained"
+  },
+  "certificate": null,
+  "timings": {
+    "structure_seconds": 1.0258529580023605,
+    "oracle_seconds": 7.163899863371626e-05,
+    "reference_wall_seconds": 1.0165745090016571,
+    "pinned_input_IO_seconds": 0.008936100000937586,
+    "final_payload_encoding_seconds": 0.00025083800028369296
+  },
+  "raw_source_redistributed": false,
+  "individual_role_profiles_included": false,
+  "all_applicable_stages_complete": true,
+  "all_applicable_stages_complete_is_not_whole_interval_exact": true,
+  "resource_receipt": {
+    "finished_monotonic": 9893.366932784,
+    "structure_seconds_including_final_encoding": 1.0258529580023605,
+    "oracle_seconds": 7.163899863371626e-05,
+    "oracle_accepted": true,
+    "final_payload_encoding_seconds": 0.00025083800028369296,
+    "worker_maximum_rss_bytes": 235601920
+  },
+  "case_id": "N-0100",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "slice_sha256": "9fc78695586431c5994dd91653fda994397f40df57843aae9b55789485fcbca6",
+  "maximum_sampled_worker_rss_bytes": 235741184,
+  "rss_poll_seconds": 0.05,
+  "rss_overshoot_possible": true,
+  "historical_run_reproduced": false
+}

@@ -1,0 +1,64 @@
+{
+  "queue_index": 622,
+  "unit": "1Hive__pollen::1Hive/honeymaker",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/honeymaker",
+  "model": "T",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0622",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/024.json",
+    "sha256": "f022486d63344335d3e833cb9ca34854574fc571d09defbca9f72557ee991adf",
+    "original_sha256": "d39a02a3bfc4fb563fdf4516c83c0726120fd92e29108dfeceaea76878431c84"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": true,
+  "population": 2,
+  "natural_missing": 0,
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-1",
+  "base_N_queue_index": 73,
+  "mask_pin": {
+    "path": "inputs/masks/207.json",
+    "sha256": "1b7ad6d8c0c91aba5343cca216927fbe4b85cc83b4b8aa571133bc8a8857b9d9"
+  },
+  "newly_masked": 0,
+  "combined_missing": 0,
+  "oracle_domain_within_cap": true,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

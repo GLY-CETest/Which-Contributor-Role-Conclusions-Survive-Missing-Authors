@@ -1,0 +1,64 @@
+{
+  "queue_index": 364,
+  "unit": "sourcecred__cred::sourcecred/widgets",
+  "instance": "sourcecred__cred",
+  "repository": "sourcecred/widgets",
+  "model": "T",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0364",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "sourcecred__cred",
+    "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+    "url": "https://raw.githubusercontent.com/sourcecred/cred/b24916191925bf4014d5f4748ff08424d80f26c6/output/graphs/sourcecred/github/graph",
+    "path": "inputs/sourcecred__cred.graph",
+    "bytes": 2548337,
+    "sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/060.json",
+    "sha256": "56126f8792df34a26fb8e9e8dadd5519b08765ed149a7f45dd38a5c88ae05edf",
+    "original_sha256": "0c6d65a6077d48a91a65fce4ae2f120251856b10abd33bc71c5c9785270a07f6"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": false,
+  "population": 5,
+  "natural_missing": 1,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-2",
+  "base_N_queue_index": 181,
+  "mask_pin": {
+    "path": "inputs/masks/121.json",
+    "sha256": "1b50b3ceecb6ad9ec79ea63ea0e1d0b994632487e397abcd8da75a3faba50fbe"
+  },
+  "newly_masked": 13,
+  "combined_missing": 14,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

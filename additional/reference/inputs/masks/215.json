@@ -1,0 +1,196 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "1Hive__pollen::1Hive/payroll-app",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-1",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    29190,
+    29241,
+    29301,
+    29304,
+    29322,
+    29329,
+    29350,
+    29351,
+    29355,
+    29376,
+    29399,
+    29408,
+    29410,
+    29464,
+    29478,
+    29479,
+    29481,
+    29505,
+    29508
+  ],
+  "U_TP_indices": [
+    29190,
+    29241,
+    29301,
+    29304,
+    29322,
+    29329,
+    29350,
+    29351,
+    29355,
+    29376,
+    29399,
+    29408,
+    29410,
+    29464,
+    29478,
+    29479,
+    29481,
+    29505,
+    29508
+  ],
+  "natural_missing_indices": [
+    16768,
+    16810,
+    16829
+  ],
+  "newly_masked_indices": [
+    11521,
+    11525,
+    11538,
+    11558,
+    13253,
+    13294,
+    13302,
+    26473,
+    26474,
+    26476,
+    28781,
+    28814
+  ],
+  "combined_missing_indices": [
+    11521,
+    11525,
+    11538,
+    11558,
+    13253,
+    13294,
+    13302,
+    16768,
+    16810,
+    16829,
+    26473,
+    26474,
+    26476,
+    28781,
+    28814
+  ],
+  "masked_AUTHORS_edge_indices": [
+    6852,
+    6972,
+    7394,
+    7402,
+    8374,
+    9950,
+    10155,
+    10163,
+    13896,
+    13897,
+    16564,
+    16812
+  ],
+  "selected_pairs": [
+    [
+      13253,
+      28781
+    ],
+    [
+      13294,
+      28814
+    ],
+    [
+      11521,
+      26473
+    ],
+    [
+      13302,
+      28814
+    ],
+    [
+      11558,
+      26476
+    ],
+    [
+      11538,
+      26474
+    ],
+    [
+      11525,
+      26473
+    ]
+  ],
+  "selection_groups": {
+    "PAIR": {
+      "candidate_count": 159,
+      "selected_count": 7,
+      "selected_pairs": [
+        [
+          13253,
+          28781
+        ],
+        [
+          13294,
+          28814
+        ],
+        [
+          11521,
+          26473
+        ],
+        [
+          13302,
+          28814
+        ],
+        [
+          11558,
+          26476
+        ],
+        [
+          11538,
+          26474
+        ],
+        [
+          11525,
+          26473
+        ]
+      ],
+      "selected_sha256": [
+        "003c36a5d1c20f0fa9248da7c615542551293032c40cad71c0d833630c001b0e",
+        "00d8ace44500317e956ba52bb89e509eabae68d5d98061860ff21ae49ad53c19",
+        "03404a08b8d7e53b46991b8d48e2fcf24376eeb3cc520a453660d6bcaee314d9",
+        "03c433c5a3a17eee5b163469495058e6fe520fef20909a6944ec78f25607031b",
+        "048d20491f569300fcd5d398b0c40bfc6b37310c29bf31198ec22c2550c0069c",
+        "057558726803c7c2085425cf99738bc6c9257a56c1d420bc50c3dcb0a00b9f3d",
+        "06021dd6d360a16406b37d1e418b739012c9d7fb1805317b02d2a8a32c5e5689"
+      ]
+    }
+  },
+  "counts": {
+    "natural_missing": 3,
+    "newly_masked": 12,
+    "combined_missing": 15,
+    "new_by_type": {
+      "COMMENT": 7,
+      "COMMIT": 0,
+      "ISSUE": 3,
+      "PULL": 0,
+      "REVIEW": 2
+    },
+    "selected_pairs": 7,
+    "pair_endpoint_occurrences": 14,
+    "pair_endpoint_duplicates_removed": 2,
+    "masked_AUTHORS_edges": 12
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

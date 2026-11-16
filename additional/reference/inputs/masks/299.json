@@ -1,0 +1,53 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "sourcecred__cred::sourcecred/example-instance",
+  "source_sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d",
+  "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-2",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    27925,
+    27948,
+    27984,
+    27995
+  ],
+  "U_TP_indices": [
+    27948,
+    27984,
+    27995
+  ],
+  "natural_missing_indices": [],
+  "newly_masked_indices": [],
+  "combined_missing_indices": [],
+  "masked_AUTHORS_edge_indices": [],
+  "selected_pairs": [],
+  "selection_groups": {
+    "PAIR": {
+      "candidate_count": 12,
+      "selected_count": 0,
+      "selected_pairs": [],
+      "selected_sha256": []
+    }
+  },
+  "counts": {
+    "natural_missing": 0,
+    "newly_masked": 0,
+    "combined_missing": 0,
+    "new_by_type": {
+      "COMMENT": 0,
+      "COMMIT": 0,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 0
+    },
+    "selected_pairs": 0,
+    "pair_endpoint_occurrences": 0,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 0
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

@@ -1,0 +1,161 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "sourcecred__cred::sourcecred/widgets",
+  "source_sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d",
+  "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-1",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    27925,
+    27928,
+    27932,
+    27984,
+    28030,
+    28061,
+    28063
+  ],
+  "U_TP_indices": [
+    27932,
+    27984,
+    28030,
+    28061,
+    28063
+  ],
+  "natural_missing_indices": [
+    16391
+  ],
+  "newly_masked_indices": [
+    4971,
+    7425,
+    7448,
+    7479,
+    7506,
+    7514,
+    13651,
+    13652,
+    13656,
+    16367,
+    21687,
+    21702,
+    27906
+  ],
+  "combined_missing_indices": [
+    4971,
+    7425,
+    7448,
+    7479,
+    7506,
+    7514,
+    13651,
+    13652,
+    13656,
+    16367,
+    16391,
+    21687,
+    21702,
+    27906
+  ],
+  "masked_AUTHORS_edge_indices": [
+    1506,
+    1563,
+    1587,
+    1812,
+    2119,
+    3256,
+    3273,
+    4041,
+    16904,
+    19510,
+    19711,
+    20010,
+    20011
+  ],
+  "selected_pairs": [],
+  "selection_groups": {
+    "COMMENT": {
+      "candidate_count": 191,
+      "selected_count": 9,
+      "selected_objects": [
+        7514,
+        7425,
+        7506,
+        7448,
+        7479,
+        13656,
+        13651,
+        4971,
+        13652
+      ],
+      "selected_sha256": [
+        "01b23f16302e91ac14e8328a1e7d22064b61ca0c6e6250390ab2024b09d820bc",
+        "028cd809afced6dd079fb5b2ea0a63891319ecfce78362e569fe53cd7d626540",
+        "042ef960d70af05a5a35973a8cb42286507c8b26ba2798a539982242195f1748",
+        "0577e21860ee07915f4a923fd8ee27145626120e7d72b267968f5c0acf29dcef",
+        "060d9252b6fef16e7d3bf9fa72e662ea4fa5086e2962f6d8a6d22ce0b7f25d13",
+        "0762e1aa8f64f7cece71f4d7e28540783be68d7103d873e5fb069b05bc929904",
+        "09ff8e421e65f8de05e2c9be01948882e5d00948ff835fbd918114cc7c02ef82",
+        "0a6effc8babc6f93673e7bd63eb7a66750e8ed1bbb653d5fc62c572f5e1c1a46",
+        "0b84b79a9458463e33966db1c231ef9a77dff71bcc00954da1b2c48da327f8bb"
+      ]
+    },
+    "COMMIT": {
+      "candidate_count": 32,
+      "selected_count": 1,
+      "selected_objects": [
+        16367
+      ],
+      "selected_sha256": [
+        "07e025a9c373e8f501d9856365bb38fdb0b69e7aebfa19d1fd531194bf850235"
+      ]
+    },
+    "ISSUE": {
+      "candidate_count": 19,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "PULL": {
+      "candidate_count": 43,
+      "selected_count": 2,
+      "selected_objects": [
+        21687,
+        21702
+      ],
+      "selected_sha256": [
+        "016bdd1a48136dff308997f23c0ff471552249a68ec6f43b9d8fed213b7684aa",
+        "092b82521ba8131f5c3517077f51b88d16f344fa97200f901f203760abd41400"
+      ]
+    },
+    "REVIEW": {
+      "candidate_count": 22,
+      "selected_count": 1,
+      "selected_objects": [
+        27906
+      ],
+      "selected_sha256": [
+        "2205b2fb67980d11f1d9828e35ad3ed6777533ae497806159d1f2299bb25a7c0"
+      ]
+    }
+  },
+  "counts": {
+    "natural_missing": 1,
+    "newly_masked": 13,
+    "combined_missing": 14,
+    "new_by_type": {
+      "COMMENT": 9,
+      "COMMIT": 1,
+      "ISSUE": 0,
+      "PULL": 2,
+      "REVIEW": 1
+    },
+    "selected_pairs": 0,
+    "pair_endpoint_occurrences": 0,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 13
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

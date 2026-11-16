@@ -1,0 +1,27 @@
+{
+  "full_reference_replay_cases": 1281,
+  "independent_raw_audit_passed": 1281,
+  "independent_raw_audit_failed": 0,
+  "complete_assignments_replayed": 4287,
+  "bundle_certificates_verified": 1155,
+  "comparison_fields_checked": 79467,
+  "comparison_mismatches": 0,
+  "public_package_checks": {
+    "original_tests_passed": 86,
+    "merged_final_index_rows_checked": 3843,
+    "public_wrapper_empirical_entry_check": {
+      "case": "N-0031",
+      "all_applicable_stages_complete": true,
+      "anchor_F": -1,
+      "attained_F": 0,
+      "bounds_only_classification": "unresolved",
+      "both_answers_witnessed": true,
+      "merged_final_classification": "variable"
+    },
+    "byte_identical_modules_and_tests": 19,
+    "preflight_functions_unchanged_including_parse_and_check": true,
+    "unused_preflight_cli_removed": true,
+    "nonfunctional_module_labels_removed": 2
+  },
+  "scope": "Fixed-input verification, not new samples; public wrapper changes only package validation, not scientific methods. The hardened queue wrapper has two-case clean-output validation, not a second full-queue run."
+}

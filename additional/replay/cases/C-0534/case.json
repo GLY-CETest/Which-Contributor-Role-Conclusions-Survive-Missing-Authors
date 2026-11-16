@@ -1,0 +1,64 @@
+{
+  "queue_index": 534,
+  "unit": "sourcecred__cred::sourcecred/github-workflow-examples",
+  "instance": "sourcecred__cred",
+  "repository": "sourcecred/github-workflow-examples",
+  "model": "R",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0534",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "sourcecred__cred",
+    "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+    "url": "https://raw.githubusercontent.com/sourcecred/cred/b24916191925bf4014d5f4748ff08424d80f26c6/output/graphs/sourcecred/github/graph",
+    "path": "inputs/sourcecred__cred.graph",
+    "bytes": 2548337,
+    "sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/056.json",
+    "sha256": "2a8980b142a8679bd86cbfb0823097187916128945bd836c1f7b45553fbefa38",
+    "original_sha256": "e3396d17d715116ba3599598be73c85f3aefa45d6a8c876ba47149514c98d43b"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": false,
+  "population": 5,
+  "natural_missing": 22,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-3",
+  "base_N_queue_index": 168,
+  "mask_pin": {
+    "path": "inputs/masks/178.json",
+    "sha256": "88a2f6f7f7d43d4dff043ebd54b175142c7efb182e2fcba68ebac77c68246920"
+  },
+  "newly_masked": 7,
+  "combined_missing": 29,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

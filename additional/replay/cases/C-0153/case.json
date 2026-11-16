@@ -1,0 +1,64 @@
+{
+  "queue_index": 153,
+  "unit": "1Hive__pollen::1Hive/voting-connectors",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/voting-connectors",
+  "model": "R",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0153",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/051.json",
+    "sha256": "347e094257aa53cf7309dd063435602d5cf3131397f0f3f53cf2d538164bd60b",
+    "original_sha256": "816128931923912d62bdd805d1d6ed8a15389954f48dae84615bd02bb6bd1f7f"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": false,
+  "population": 9,
+  "natural_missing": 3,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-1",
+  "base_N_queue_index": 153,
+  "mask_pin": {
+    "path": "inputs/masks/051.json",
+    "sha256": "e799417c4ab852668eb8eb42c54f3a21c17b58a20e2280685b16c8e0a03c816c"
+  },
+  "newly_masked": 3,
+  "combined_missing": 6,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

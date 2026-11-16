@@ -1,0 +1,35 @@
+{
+  "scope": "new frozen-input reference replay; no historical assignment identity claim",
+  "totals": {
+    "N": {
+      "cases": 183,
+      "oracle_complete": 126,
+      "oracle_assignments_checked": 230727,
+      "oracle_endpoint_assignment_count": 756,
+      "complete_bundle_assignments": 165,
+      "exact_maxF": 165,
+      "bundle_first_variable": 13,
+      "bundle_new_upper_endpoint": 21,
+      "bundle_endpoint_only": 8,
+      "bundle_upper_tightened": 0,
+      "bundle_new_universal": 0,
+      "L1_new_universal": 206,
+      "original_gate_pending": 18
+    },
+    "C": {
+      "cases": 1098,
+      "oracle_complete": 396,
+      "oracle_assignments_checked": 644913,
+      "oracle_endpoint_assignment_count": 2376,
+      "original_gate_pending": 108,
+      "L1_new_universal": 1570,
+      "complete_bundle_assignments": 990,
+      "exact_maxF": 990,
+      "bundle_first_variable": 182,
+      "bundle_new_upper_endpoint": 293,
+      "bundle_endpoint_only": 111,
+      "bundle_upper_tightened": 4,
+      "bundle_new_universal": 0
+    }
+  }
+}

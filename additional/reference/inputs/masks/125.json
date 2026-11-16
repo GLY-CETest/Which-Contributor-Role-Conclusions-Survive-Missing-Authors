@@ -1,0 +1,101 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "1Hive__pollen::1Hive/app-installer",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-3",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    29186,
+    29190,
+    29334,
+    29340,
+    29350,
+    29390
+  ],
+  "U_TP_indices": [
+    29190,
+    29334,
+    29340,
+    29350,
+    29390
+  ],
+  "natural_missing_indices": [],
+  "newly_masked_indices": [
+    17360,
+    17372,
+    17375
+  ],
+  "combined_missing_indices": [
+    17360,
+    17372,
+    17375
+  ],
+  "masked_AUTHORS_edge_indices": [
+    5906,
+    5918,
+    5921
+  ],
+  "selected_pairs": [],
+  "selection_groups": {
+    "COMMENT": {
+      "candidate_count": 4,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "COMMIT": {
+      "candidate_count": 71,
+      "selected_count": 3,
+      "selected_objects": [
+        17375,
+        17360,
+        17372
+      ],
+      "selected_sha256": [
+        "025733b9f2018fb355dea04f6edfcded4b660b956385a7ad10749c3d9ca55a6d",
+        "062f7140f8a5945b73479134e4602a3f082f9ceb657c2d8cf97a1cd8bae8863e",
+        "084ad224f18ba83f0e35dcb622ba92dfad1917abb9f2f2bfae8583061e0bf865"
+      ]
+    },
+    "ISSUE": {
+      "candidate_count": 2,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "PULL": {
+      "candidate_count": 18,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    },
+    "REVIEW": {
+      "candidate_count": 1,
+      "selected_count": 0,
+      "selected_objects": [],
+      "selected_sha256": []
+    }
+  },
+  "counts": {
+    "natural_missing": 0,
+    "newly_masked": 3,
+    "combined_missing": 3,
+    "new_by_type": {
+      "COMMENT": 0,
+      "COMMIT": 3,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 0
+    },
+    "selected_pairs": 0,
+    "pair_endpoint_occurrences": 0,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 3
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

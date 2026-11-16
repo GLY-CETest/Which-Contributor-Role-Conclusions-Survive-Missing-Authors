@@ -1,6 +1,8 @@
-# Current manuscript to executable evidence
+# Historical npm manuscript to executable evidence
 
-The current manuscript hash is recorded in `RELEASE_MANIFEST.json`. Earlier targets remain valid; the current paper additionally includes the separate author-domain analyses below. Paths are relative to a newly generated run unless prefixed `package:`. `observed_run/` is the retained historical result set. The root command runs 20 stages with figures or 19 without; stored results are not a new execution. Revision provenance is in `verification/`, including `DOMAIN_REVISION_20261026.json` for the new results.
+This is the evidence map for the earlier npm/WWW manuscript identified by `RELEASE_MANIFEST.json`, not the current ESE paper. Table/figure labels and the words "current", "new" and "fresh" in the retained table below refer to that historical revision. For the ESE manuscript, use the [RQ1–RQ4 evidence map](docs/rq-evidence-map.md), [results catalog](docs/results-catalog.md) and `ESE_RELEASE_MANIFEST.json`. The former complete 44-row appendix table is now available in the [budget catalog](docs/data/majority-loss-budgets.md).
+
+Paths in the historical table are relative to a generated npm run unless prefixed `package:`. `observed_run/` is the retained result set. The root command runs 20 stages with figures or 19 without; stored results are not a new execution. Revision provenance is in `verification/`, including `DOMAIN_REVISION_20261026.json`. See [archive boundaries](docs/historical-archives.md) before using historical instructions.
 
 | Manuscript item | Evidence and execution route | Limit |
 |---|---|---|
@@ -26,6 +28,6 @@ The current manuscript hash is recorded in `RELEASE_MANIFEST.json`. Earlier targ
 | T upper−93, P upper+10, 12,600 subset inequalities | `tp_remaining_order/`, independent `tp_remaining_order_check/`; `ranking/TP_RESOURCE_PROMOTION.json` | T certified only after verifier/promotion; P UNKNOWN, not an attained reversal. |
 | R dedicated noncoding sharp range 22,838–24,459 | `majority/historical/fresh/tables/NC_per_graph.csv` and `SUPPLEMENTARY_VERIFICATION.json` | Conditional on fixed domain and parent assumptions; T/P outer intervals are not sharp. |
 
-`verification/check_paper_results.py` checks the 128 numerical and five optional figure targets of the historical pipeline. The separate domain scripts replay new claims, and `revision_validation/domain_sensitivity/compare_results.py` compares all seven new JSON outputs (excluding elapsed seconds). The figure renderer checks its new data bindings. Result comparisons do not replace raw graph evaluation or proofs.
+The historical `verification/check_paper_results.py` binds numerical targets to an old `paper.pdf` that is not included in this release. For the current package, run `python -B verification/check_results.py --run observed_run`, or pass a fresh npm output directory as `--run`; it checks 128 numerical targets and five optional figure targets without that PDF dependency. The separate domain scripts and `revision_validation/domain_sensitivity/compare_results.py` check the dedicated budget/population outputs (excluding elapsed seconds). Follow the [current reproduction instructions](docs/reproduction.md) for their commands. Result comparisons do not replace raw graph evaluation or proofs.
 
-Historical weighted-resource/joint-LP exploratory results are outside the current paper's claims and are not required by this reproduction contract. The package does not recover the historical extractor, unknown authors or the original optimizer search, and does not assert a deployed hosting endpoint.
+Historical weighted-resource/joint-LP exploratory results are outside this historical map's reproduction contract. Current ESE evidence is identified in the linked RQ map. The package does not recover the historical extractor, unknown authors or the original optimizer search; a local file inventory does not establish online availability.

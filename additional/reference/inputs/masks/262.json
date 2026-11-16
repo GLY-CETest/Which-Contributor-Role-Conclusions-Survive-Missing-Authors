@@ -1,0 +1,121 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "1Hive__pollen::1Hive/disputable-delay-app",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-2",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    29190,
+    29219,
+    29307,
+    29350,
+    29351,
+    29408,
+    29464,
+    29508
+  ],
+  "U_TP_indices": [
+    29190,
+    29219,
+    29307,
+    29350,
+    29351,
+    29408,
+    29464,
+    29508
+  ],
+  "natural_missing_indices": [
+    18459,
+    18463,
+    18479,
+    18494,
+    18515,
+    18521,
+    18528,
+    18588,
+    18593,
+    18608,
+    18631
+  ],
+  "newly_masked_indices": [
+    13172,
+    13178,
+    28698,
+    28699
+  ],
+  "combined_missing_indices": [
+    13172,
+    13178,
+    18459,
+    18463,
+    18479,
+    18494,
+    18515,
+    18521,
+    18528,
+    18588,
+    18593,
+    18608,
+    18631,
+    28698,
+    28699
+  ],
+  "masked_AUTHORS_edge_indices": [
+    6822,
+    7345,
+    14163,
+    14393
+  ],
+  "selected_pairs": [
+    [
+      13172,
+      28698
+    ],
+    [
+      13178,
+      28699
+    ]
+  ],
+  "selection_groups": {
+    "PAIR": {
+      "candidate_count": 41,
+      "selected_count": 2,
+      "selected_pairs": [
+        [
+          13172,
+          28698
+        ],
+        [
+          13178,
+          28699
+        ]
+      ],
+      "selected_sha256": [
+        "10bbfc278a0bb70fb3c9d67ef3ed24406b9e032bbb8aa61e04277034cce436f2",
+        "174885586d8e3990e14dbcc310a8c427b2373cfa8b5e6cb6e7f8a73714f8c64c"
+      ]
+    }
+  },
+  "counts": {
+    "natural_missing": 11,
+    "newly_masked": 4,
+    "combined_missing": 15,
+    "new_by_type": {
+      "COMMENT": 2,
+      "COMMIT": 0,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 2
+    },
+    "selected_pairs": 2,
+    "pair_endpoint_occurrences": 4,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 4
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

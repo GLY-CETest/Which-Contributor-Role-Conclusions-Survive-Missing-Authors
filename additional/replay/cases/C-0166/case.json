@@ -1,0 +1,64 @@
+{
+  "queue_index": 166,
+  "unit": "sourcecred__cred::sourcecred/example-instance",
+  "instance": "sourcecred__cred",
+  "repository": "sourcecred/example-instance",
+  "model": "T",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0166",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "sourcecred__cred",
+    "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+    "url": "https://raw.githubusercontent.com/sourcecred/cred/b24916191925bf4014d5f4748ff08424d80f26c6/output/graphs/sourcecred/github/graph",
+    "path": "inputs/sourcecred__cred.graph",
+    "bytes": 2548337,
+    "sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/055.json",
+    "sha256": "7a5c4c2d7642c183dcb30a40a22e87bd303084000a3051cfbcdcd6ddafc238c8",
+    "original_sha256": "b178fd417636cad7e6081a5b659da4dcf81cd31f1a675224a8b28e08e0ebb5ed"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": true,
+  "population": 3,
+  "natural_missing": 0,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-1",
+  "base_N_queue_index": 166,
+  "mask_pin": {
+    "path": "inputs/masks/055.json",
+    "sha256": "e98fdb3e40eb328300859129ee37d10e5fa848ee1770fa16ece42efc4f9e1ae1"
+  },
+  "newly_masked": 0,
+  "combined_missing": 0,
+  "oracle_domain_within_cap": true,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

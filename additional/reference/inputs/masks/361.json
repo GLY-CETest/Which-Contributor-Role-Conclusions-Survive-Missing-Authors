@@ -1,0 +1,136 @@
+{
+  "schema": "ebce-C-mask-manifest-v1.2",
+  "unit": "sourcecred__cred::sourcecred/github-workflow-examples",
+  "source_sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d",
+  "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-3",
+  "serialization": "canonical-json-array-v1.2",
+  "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "U_R_indices": [
+    27927,
+    27932,
+    27972,
+    27984,
+    28061
+  ],
+  "U_TP_indices": [
+    27932,
+    27972,
+    27984,
+    28061
+  ],
+  "natural_missing_indices": [
+    16402,
+    16411,
+    16420,
+    16425,
+    16426,
+    16427,
+    16430,
+    16432,
+    16436,
+    16438,
+    16448,
+    16455,
+    16456,
+    16457,
+    16465,
+    16466,
+    16467,
+    16469,
+    16480,
+    16482,
+    16484,
+    16488
+  ],
+  "newly_masked_indices": [
+    5340,
+    5346,
+    18840,
+    18843
+  ],
+  "combined_missing_indices": [
+    5340,
+    5346,
+    16402,
+    16411,
+    16420,
+    16425,
+    16426,
+    16427,
+    16430,
+    16432,
+    16436,
+    16438,
+    16448,
+    16455,
+    16456,
+    16457,
+    16465,
+    16466,
+    16467,
+    16469,
+    16480,
+    16482,
+    16484,
+    16488,
+    18840,
+    18843
+  ],
+  "masked_AUTHORS_edge_indices": [
+    2964,
+    19268,
+    19269,
+    19622
+  ],
+  "selected_pairs": [
+    [
+      5340,
+      18840
+    ],
+    [
+      5346,
+      18843
+    ]
+  ],
+  "selection_groups": {
+    "PAIR": {
+      "candidate_count": 55,
+      "selected_count": 2,
+      "selected_pairs": [
+        [
+          5340,
+          18840
+        ],
+        [
+          5346,
+          18843
+        ]
+      ],
+      "selected_sha256": [
+        "005e515fd907a622c6ff5729198290bd1c2a1d905e13390a26e9f076cc2f203c",
+        "04caa78fdae8c21430037656fdaedef3343a912ac547b28653a25d252d4a1739"
+      ]
+    }
+  },
+  "counts": {
+    "natural_missing": 22,
+    "newly_masked": 4,
+    "combined_missing": 26,
+    "new_by_type": {
+      "COMMENT": 2,
+      "COMMIT": 0,
+      "ISSUE": 0,
+      "PULL": 2,
+      "REVIEW": 0
+    },
+    "selected_pairs": 2,
+    "pair_endpoint_occurrences": 4,
+    "pair_endpoint_duplicates_removed": 0,
+    "masked_AUTHORS_edges": 4
+  },
+  "fixed_population_before_masking": true,
+  "non_AUTHORS_edges_unchanged": true,
+  "method_execution_enabled": false
+}

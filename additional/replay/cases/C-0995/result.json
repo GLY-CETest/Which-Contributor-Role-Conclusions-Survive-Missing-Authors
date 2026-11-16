@@ -1,0 +1,2135 @@
+{
+  "status": "reference_case_finished",
+  "schedule": "one_case_one_pass_reference_not_historical_full_queue",
+  "model": "P",
+  "scenario": "C",
+  "simple": {
+    "status": "verified_simple",
+    "anchor_replay": "pass",
+    "typed": {
+      "status": "verified_typed_bound",
+      "query": "REP_only_gt_COM_only",
+      "formula": "b-r+min(t+c,(r-f)+min(c,p-b))",
+      "parameters": {
+        "r": 2,
+        "b": 2,
+        "f": 0,
+        "p": 2,
+        "c": 3,
+        "t": 200
+      },
+      "capacities": {
+        "non_issue_object_supply": 203,
+        "REP_departure_capacity": 2,
+        "new_COM_capacity": 0,
+        "combined_recipient_capacity": 2,
+        "positive_gain_cap": 2
+      },
+      "typed_upper": 2,
+      "L1_lower": -2,
+      "L1_upper": 2,
+      "lower": -2,
+      "upper": 2,
+      "classification": "unresolved",
+      "new_universal_classification": false,
+      "upper_tightened": false,
+      "tightened_without_new_classification": false,
+      "exact": false,
+      "witness": "not_constructed_by_typed_formula"
+    },
+    "typed_checker": {
+      "status": "pass",
+      "oracle_checked": false,
+      "independence": "64-mask role compatibility; separate capacity arithmetic; immutable previous raw oracle"
+    },
+    "masked_supplies": {
+      "COMMENT": 3,
+      "COMMIT": 197,
+      "ISSUE": 0,
+      "PULL": 3,
+      "REVIEW": 0
+    },
+    "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+    "cache_state": "none; original-source fixed-U reconstruction per job/pass",
+    "audit": {
+      "population": 64,
+      "missing": 203,
+      "queries": {
+        "strict_single_role_majority": {
+          "anchor": 46,
+          "L0": {
+            "lower": -64,
+            "upper": 64,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -64,
+            "upper": 46,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "CHE_only_gt_REP_only": {
+          "anchor": 2,
+          "L0": {
+            "lower": -64,
+            "upper": 64,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": 0,
+            "upper": 2,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "REP_only_gt_COM_only": {
+          "anchor": 0,
+          "L0": {
+            "lower": -64,
+            "upper": 64,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -2,
+            "upper": 2,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        }
+      }
+    }
+  },
+  "oracle": {
+    "status": "not_applicable_domain_limit",
+    "exact": false,
+    "assignment_limit": 200000,
+    "assignments_checked": 0,
+    "query_evidence": {},
+    "enumeration_fraction_of_available_phase": 0.8,
+    "new_assignments_shared_by_three_queries": 0
+  },
+  "bundle": {
+    "status": "verified_bundle_result",
+    "query": "REP_only_gt_COM_only",
+    "anchor_F": 0,
+    "lower": -2,
+    "upper": 2,
+    "prior_typed_upper": 2,
+    "classification": "unresolved",
+    "new_universal_classification": false,
+    "upper_tightened": false,
+    "tightened_without_new_classification": false,
+    "upper_endpoint_lower": 2,
+    "upper_endpoint_upper": 2,
+    "upper_endpoint_exact": true,
+    "search_complete": true,
+    "interval_exact": false,
+    "minimization_status": "not_optimized; retains prior L1/typed lower",
+    "attains_prior_safe_upper": true,
+    "prior_upper_already_attained": false,
+    "new_upper_attainment_evidence": true,
+    "existing_oracle_complete_checked": false,
+    "upper_matches_existing_oracle_max": false,
+    "new_upper_sharpness_over_typed": false,
+    "counterexample_to_universal_REP_gt_COM": true,
+    "both_truth_values_have_witnesses": false,
+    "new_oracle_assignments": 0,
+    "family_count": 406,
+    "multi_bundle_recipients": 0,
+    "family_sha256": "22f769557870c91888803aa48a325d12da33ff55268162e932daee96377b3341",
+    "packing_status": "complete",
+    "packing_stats": {
+      "visited_nodes": 1,
+      "recorded_nodes": 1,
+      "multi_recipients": 0,
+      "elapsed_seconds": 0.0007699819998379098
+    },
+    "phase_timings_seconds": {
+      "complete_family_compilation_seconds": 0.0012823119996028254,
+      "independent_family_regeneration_seconds": 0.0027694749987858813,
+      "packing_search_seconds": 0.0007804469987604534,
+      "packing_certificate_verification_seconds": 0.0014202870006556623,
+      "complete_raw_witness_replay_seconds": 0.0010912590005318634
+    },
+    "independent_family_check": {
+      "status": "pass",
+      "family_count": 406,
+      "regeneration": "raw local-role sets, independent of production compiler"
+    },
+    "packing_certificate_check": {
+      "status": "pass",
+      "family_sha256": "22f769557870c91888803aa48a325d12da33ff55268162e932daee96377b3341",
+      "lower": 2,
+      "upper": 2,
+      "exact": true,
+      "checked_nodes": 1,
+      "pending_nodes": 0,
+      "scope": "packing over supplied families; no graph semantics claimed"
+    },
+    "C_partial_oracle_crosscheck": {
+      "status": "not_applicable_no_accepted_partial_extrema"
+    },
+    "both_truth_values_all_saved_witnesses": false,
+    "C_prior_upper_already_attained_all_saved": false,
+    "C_new_upper_attainment_evidence": true,
+    "C_prior_both_truth_values_witnessed": false,
+    "C_new_variable_over_saved_oracle": false,
+    "C_increment_policy": "Use C_ fields for increments; legacy N-kernel fields ignore partial oracle"
+  },
+  "certificate": {
+    "problem": {
+      "query": "REP_only_gt_COM_only",
+      "model": "P",
+      "population": [
+        29190,
+        29191,
+        29201,
+        29212,
+        29214,
+        29225,
+        29240,
+        29245,
+        29251,
+        29259,
+        29260,
+        29262,
+        29265,
+        29277,
+        29284,
+        29286,
+        29289,
+        29292,
+        29297,
+        29305,
+        29306,
+        29308,
+        29311,
+        29316,
+        29322,
+        29330,
+        29331,
+        29346,
+        29347,
+        29350,
+        29354,
+        29363,
+        29365,
+        29366,
+        29368,
+        29371,
+        29372,
+        29378,
+        29386,
+        29388,
+        29395,
+        29398,
+        29406,
+        29414,
+        29417,
+        29421,
+        29422,
+        29425,
+        29427,
+        29428,
+        29440,
+        29445,
+        29446,
+        29449,
+        29462,
+        29474,
+        29476,
+        29478,
+        29495,
+        29496,
+        29508,
+        29509,
+        29512,
+        29517
+      ],
+      "missing": [
+        12124,
+        12132,
+        12136,
+        24136,
+        24151,
+        24165,
+        24176,
+        24193,
+        24194,
+        24196,
+        24197,
+        24200,
+        24202,
+        24209,
+        24210,
+        24216,
+        24221,
+        24227,
+        24259,
+        24273,
+        24286,
+        24287,
+        24295,
+        24296,
+        24298,
+        24299,
+        24304,
+        24306,
+        24309,
+        24313,
+        24325,
+        24332,
+        24335,
+        24336,
+        24338,
+        24351,
+        24352,
+        24368,
+        24374,
+        24376,
+        24390,
+        24403,
+        24411,
+        24422,
+        24426,
+        24433,
+        24439,
+        24442,
+        24444,
+        24471,
+        24481,
+        24483,
+        24520,
+        24523,
+        24524,
+        24535,
+        24536,
+        24539,
+        24540,
+        24564,
+        24568,
+        24572,
+        24576,
+        24580,
+        24584,
+        24587,
+        24593,
+        24602,
+        24610,
+        24613,
+        24626,
+        24630,
+        24634,
+        24640,
+        24651,
+        24654,
+        24662,
+        24667,
+        24668,
+        24673,
+        24681,
+        24698,
+        24704,
+        24705,
+        24706,
+        24713,
+        24716,
+        24721,
+        24736,
+        24737,
+        24742,
+        24747,
+        24753,
+        24756,
+        24758,
+        24760,
+        24763,
+        24771,
+        24778,
+        24790,
+        24792,
+        24796,
+        24797,
+        24838,
+        24844,
+        24847,
+        24852,
+        24862,
+        24865,
+        24879,
+        24897,
+        24904,
+        24907,
+        24908,
+        24912,
+        24914,
+        24922,
+        24924,
+        24927,
+        24942,
+        24952,
+        24957,
+        24958,
+        24966,
+        24970,
+        24980,
+        24982,
+        24993,
+        24994,
+        25001,
+        25008,
+        25011,
+        25012,
+        25018,
+        25032,
+        25047,
+        25055,
+        25056,
+        25057,
+        25062,
+        25064,
+        25067,
+        25068,
+        25085,
+        25095,
+        25099,
+        25111,
+        25115,
+        25119,
+        25124,
+        25134,
+        25135,
+        25136,
+        25139,
+        25141,
+        25145,
+        25168,
+        25175,
+        25181,
+        25187,
+        25213,
+        25230,
+        25253,
+        25254,
+        25257,
+        25266,
+        25270,
+        25275,
+        25277,
+        25284,
+        25286,
+        25289,
+        25299,
+        25306,
+        25312,
+        25325,
+        25337,
+        25339,
+        25340,
+        25345,
+        25350,
+        25352,
+        25356,
+        25365,
+        25367,
+        25396,
+        25397,
+        25429,
+        25433,
+        25437,
+        25443,
+        25457,
+        25492,
+        25494,
+        25495,
+        25498,
+        25499,
+        25500,
+        25513,
+        25516,
+        27401,
+        27408,
+        27412
+      ],
+      "anchor_F": 0,
+      "families": {
+        "29190": [],
+        "29191": [],
+        "29201": [],
+        "29212": [],
+        "29214": [],
+        "29225": [],
+        "29240": [],
+        "29245": [],
+        "29251": [],
+        "29259": [],
+        "29260": [],
+        "29262": [],
+        "29265": [],
+        "29277": [],
+        "29284": [],
+        "29286": [],
+        "29289": [
+          [
+            12124
+          ],
+          [
+            12132
+          ],
+          [
+            12136
+          ],
+          [
+            24136
+          ],
+          [
+            24151
+          ],
+          [
+            24165
+          ],
+          [
+            24176
+          ],
+          [
+            24193
+          ],
+          [
+            24194
+          ],
+          [
+            24196
+          ],
+          [
+            24197
+          ],
+          [
+            24200
+          ],
+          [
+            24202
+          ],
+          [
+            24209
+          ],
+          [
+            24210
+          ],
+          [
+            24216
+          ],
+          [
+            24221
+          ],
+          [
+            24227
+          ],
+          [
+            24259
+          ],
+          [
+            24273
+          ],
+          [
+            24286
+          ],
+          [
+            24287
+          ],
+          [
+            24295
+          ],
+          [
+            24296
+          ],
+          [
+            24298
+          ],
+          [
+            24299
+          ],
+          [
+            24304
+          ],
+          [
+            24306
+          ],
+          [
+            24309
+          ],
+          [
+            24313
+          ],
+          [
+            24325
+          ],
+          [
+            24332
+          ],
+          [
+            24335
+          ],
+          [
+            24336
+          ],
+          [
+            24338
+          ],
+          [
+            24351
+          ],
+          [
+            24352
+          ],
+          [
+            24368
+          ],
+          [
+            24374
+          ],
+          [
+            24376
+          ],
+          [
+            24390
+          ],
+          [
+            24403
+          ],
+          [
+            24411
+          ],
+          [
+            24422
+          ],
+          [
+            24426
+          ],
+          [
+            24433
+          ],
+          [
+            24439
+          ],
+          [
+            24442
+          ],
+          [
+            24444
+          ],
+          [
+            24471
+          ],
+          [
+            24481
+          ],
+          [
+            24483
+          ],
+          [
+            24520
+          ],
+          [
+            24523
+          ],
+          [
+            24524
+          ],
+          [
+            24535
+          ],
+          [
+            24536
+          ],
+          [
+            24539
+          ],
+          [
+            24540
+          ],
+          [
+            24564
+          ],
+          [
+            24568
+          ],
+          [
+            24572
+          ],
+          [
+            24576
+          ],
+          [
+            24580
+          ],
+          [
+            24584
+          ],
+          [
+            24587
+          ],
+          [
+            24593
+          ],
+          [
+            24602
+          ],
+          [
+            24610
+          ],
+          [
+            24613
+          ],
+          [
+            24626
+          ],
+          [
+            24630
+          ],
+          [
+            24634
+          ],
+          [
+            24640
+          ],
+          [
+            24651
+          ],
+          [
+            24654
+          ],
+          [
+            24662
+          ],
+          [
+            24667
+          ],
+          [
+            24668
+          ],
+          [
+            24673
+          ],
+          [
+            24681
+          ],
+          [
+            24698
+          ],
+          [
+            24704
+          ],
+          [
+            24705
+          ],
+          [
+            24706
+          ],
+          [
+            24713
+          ],
+          [
+            24716
+          ],
+          [
+            24721
+          ],
+          [
+            24736
+          ],
+          [
+            24737
+          ],
+          [
+            24742
+          ],
+          [
+            24747
+          ],
+          [
+            24753
+          ],
+          [
+            24756
+          ],
+          [
+            24758
+          ],
+          [
+            24760
+          ],
+          [
+            24763
+          ],
+          [
+            24771
+          ],
+          [
+            24778
+          ],
+          [
+            24790
+          ],
+          [
+            24792
+          ],
+          [
+            24796
+          ],
+          [
+            24797
+          ],
+          [
+            24838
+          ],
+          [
+            24844
+          ],
+          [
+            24847
+          ],
+          [
+            24852
+          ],
+          [
+            24862
+          ],
+          [
+            24865
+          ],
+          [
+            24879
+          ],
+          [
+            24897
+          ],
+          [
+            24904
+          ],
+          [
+            24907
+          ],
+          [
+            24908
+          ],
+          [
+            24912
+          ],
+          [
+            24914
+          ],
+          [
+            24922
+          ],
+          [
+            24924
+          ],
+          [
+            24927
+          ],
+          [
+            24942
+          ],
+          [
+            24952
+          ],
+          [
+            24957
+          ],
+          [
+            24958
+          ],
+          [
+            24966
+          ],
+          [
+            24970
+          ],
+          [
+            24980
+          ],
+          [
+            24982
+          ],
+          [
+            24993
+          ],
+          [
+            24994
+          ],
+          [
+            25001
+          ],
+          [
+            25008
+          ],
+          [
+            25011
+          ],
+          [
+            25012
+          ],
+          [
+            25018
+          ],
+          [
+            25032
+          ],
+          [
+            25047
+          ],
+          [
+            25055
+          ],
+          [
+            25056
+          ],
+          [
+            25057
+          ],
+          [
+            25062
+          ],
+          [
+            25064
+          ],
+          [
+            25067
+          ],
+          [
+            25068
+          ],
+          [
+            25085
+          ],
+          [
+            25095
+          ],
+          [
+            25099
+          ],
+          [
+            25111
+          ],
+          [
+            25115
+          ],
+          [
+            25119
+          ],
+          [
+            25124
+          ],
+          [
+            25134
+          ],
+          [
+            25135
+          ],
+          [
+            25136
+          ],
+          [
+            25139
+          ],
+          [
+            25141
+          ],
+          [
+            25145
+          ],
+          [
+            25168
+          ],
+          [
+            25175
+          ],
+          [
+            25181
+          ],
+          [
+            25187
+          ],
+          [
+            25213
+          ],
+          [
+            25230
+          ],
+          [
+            25253
+          ],
+          [
+            25254
+          ],
+          [
+            25257
+          ],
+          [
+            25266
+          ],
+          [
+            25270
+          ],
+          [
+            25275
+          ],
+          [
+            25277
+          ],
+          [
+            25284
+          ],
+          [
+            25286
+          ],
+          [
+            25289
+          ],
+          [
+            25299
+          ],
+          [
+            25306
+          ],
+          [
+            25312
+          ],
+          [
+            25325
+          ],
+          [
+            25337
+          ],
+          [
+            25339
+          ],
+          [
+            25340
+          ],
+          [
+            25345
+          ],
+          [
+            25350
+          ],
+          [
+            25352
+          ],
+          [
+            25356
+          ],
+          [
+            25365
+          ],
+          [
+            25367
+          ],
+          [
+            25396
+          ],
+          [
+            25397
+          ],
+          [
+            25429
+          ],
+          [
+            25433
+          ],
+          [
+            25437
+          ],
+          [
+            25443
+          ],
+          [
+            25457
+          ],
+          [
+            25492
+          ],
+          [
+            25494
+          ],
+          [
+            25495
+          ],
+          [
+            25498
+          ],
+          [
+            25499
+          ],
+          [
+            25500
+          ],
+          [
+            25513
+          ],
+          [
+            25516
+          ],
+          [
+            27401
+          ],
+          [
+            27408
+          ],
+          [
+            27412
+          ]
+        ],
+        "29292": [],
+        "29297": [],
+        "29305": [],
+        "29306": [],
+        "29308": [],
+        "29311": [],
+        "29316": [],
+        "29322": [],
+        "29330": [],
+        "29331": [],
+        "29346": [],
+        "29347": [],
+        "29350": [],
+        "29354": [],
+        "29363": [],
+        "29365": [],
+        "29366": [],
+        "29368": [],
+        "29371": [],
+        "29372": [],
+        "29378": [],
+        "29386": [],
+        "29388": [],
+        "29395": [],
+        "29398": [],
+        "29406": [],
+        "29414": [],
+        "29417": [],
+        "29421": [],
+        "29422": [],
+        "29425": [],
+        "29427": [],
+        "29428": [
+          [
+            12124
+          ],
+          [
+            12132
+          ],
+          [
+            12136
+          ],
+          [
+            24136
+          ],
+          [
+            24151
+          ],
+          [
+            24165
+          ],
+          [
+            24176
+          ],
+          [
+            24193
+          ],
+          [
+            24194
+          ],
+          [
+            24196
+          ],
+          [
+            24197
+          ],
+          [
+            24200
+          ],
+          [
+            24202
+          ],
+          [
+            24209
+          ],
+          [
+            24210
+          ],
+          [
+            24216
+          ],
+          [
+            24221
+          ],
+          [
+            24227
+          ],
+          [
+            24259
+          ],
+          [
+            24273
+          ],
+          [
+            24286
+          ],
+          [
+            24287
+          ],
+          [
+            24295
+          ],
+          [
+            24296
+          ],
+          [
+            24298
+          ],
+          [
+            24299
+          ],
+          [
+            24304
+          ],
+          [
+            24306
+          ],
+          [
+            24309
+          ],
+          [
+            24313
+          ],
+          [
+            24325
+          ],
+          [
+            24332
+          ],
+          [
+            24335
+          ],
+          [
+            24336
+          ],
+          [
+            24338
+          ],
+          [
+            24351
+          ],
+          [
+            24352
+          ],
+          [
+            24368
+          ],
+          [
+            24374
+          ],
+          [
+            24376
+          ],
+          [
+            24390
+          ],
+          [
+            24403
+          ],
+          [
+            24411
+          ],
+          [
+            24422
+          ],
+          [
+            24426
+          ],
+          [
+            24433
+          ],
+          [
+            24439
+          ],
+          [
+            24442
+          ],
+          [
+            24444
+          ],
+          [
+            24471
+          ],
+          [
+            24481
+          ],
+          [
+            24483
+          ],
+          [
+            24520
+          ],
+          [
+            24523
+          ],
+          [
+            24524
+          ],
+          [
+            24535
+          ],
+          [
+            24536
+          ],
+          [
+            24539
+          ],
+          [
+            24540
+          ],
+          [
+            24564
+          ],
+          [
+            24568
+          ],
+          [
+            24572
+          ],
+          [
+            24576
+          ],
+          [
+            24580
+          ],
+          [
+            24584
+          ],
+          [
+            24587
+          ],
+          [
+            24593
+          ],
+          [
+            24602
+          ],
+          [
+            24610
+          ],
+          [
+            24613
+          ],
+          [
+            24626
+          ],
+          [
+            24630
+          ],
+          [
+            24634
+          ],
+          [
+            24640
+          ],
+          [
+            24651
+          ],
+          [
+            24654
+          ],
+          [
+            24662
+          ],
+          [
+            24667
+          ],
+          [
+            24668
+          ],
+          [
+            24673
+          ],
+          [
+            24681
+          ],
+          [
+            24698
+          ],
+          [
+            24704
+          ],
+          [
+            24705
+          ],
+          [
+            24706
+          ],
+          [
+            24713
+          ],
+          [
+            24716
+          ],
+          [
+            24721
+          ],
+          [
+            24736
+          ],
+          [
+            24737
+          ],
+          [
+            24742
+          ],
+          [
+            24747
+          ],
+          [
+            24753
+          ],
+          [
+            24756
+          ],
+          [
+            24758
+          ],
+          [
+            24760
+          ],
+          [
+            24763
+          ],
+          [
+            24771
+          ],
+          [
+            24778
+          ],
+          [
+            24790
+          ],
+          [
+            24792
+          ],
+          [
+            24796
+          ],
+          [
+            24797
+          ],
+          [
+            24838
+          ],
+          [
+            24844
+          ],
+          [
+            24847
+          ],
+          [
+            24852
+          ],
+          [
+            24862
+          ],
+          [
+            24865
+          ],
+          [
+            24879
+          ],
+          [
+            24897
+          ],
+          [
+            24904
+          ],
+          [
+            24907
+          ],
+          [
+            24908
+          ],
+          [
+            24912
+          ],
+          [
+            24914
+          ],
+          [
+            24922
+          ],
+          [
+            24924
+          ],
+          [
+            24927
+          ],
+          [
+            24942
+          ],
+          [
+            24952
+          ],
+          [
+            24957
+          ],
+          [
+            24958
+          ],
+          [
+            24966
+          ],
+          [
+            24970
+          ],
+          [
+            24980
+          ],
+          [
+            24982
+          ],
+          [
+            24993
+          ],
+          [
+            24994
+          ],
+          [
+            25001
+          ],
+          [
+            25008
+          ],
+          [
+            25011
+          ],
+          [
+            25012
+          ],
+          [
+            25018
+          ],
+          [
+            25032
+          ],
+          [
+            25047
+          ],
+          [
+            25055
+          ],
+          [
+            25056
+          ],
+          [
+            25057
+          ],
+          [
+            25062
+          ],
+          [
+            25064
+          ],
+          [
+            25067
+          ],
+          [
+            25068
+          ],
+          [
+            25085
+          ],
+          [
+            25095
+          ],
+          [
+            25099
+          ],
+          [
+            25111
+          ],
+          [
+            25115
+          ],
+          [
+            25119
+          ],
+          [
+            25124
+          ],
+          [
+            25134
+          ],
+          [
+            25135
+          ],
+          [
+            25136
+          ],
+          [
+            25139
+          ],
+          [
+            25141
+          ],
+          [
+            25145
+          ],
+          [
+            25168
+          ],
+          [
+            25175
+          ],
+          [
+            25181
+          ],
+          [
+            25187
+          ],
+          [
+            25213
+          ],
+          [
+            25230
+          ],
+          [
+            25253
+          ],
+          [
+            25254
+          ],
+          [
+            25257
+          ],
+          [
+            25266
+          ],
+          [
+            25270
+          ],
+          [
+            25275
+          ],
+          [
+            25277
+          ],
+          [
+            25284
+          ],
+          [
+            25286
+          ],
+          [
+            25289
+          ],
+          [
+            25299
+          ],
+          [
+            25306
+          ],
+          [
+            25312
+          ],
+          [
+            25325
+          ],
+          [
+            25337
+          ],
+          [
+            25339
+          ],
+          [
+            25340
+          ],
+          [
+            25345
+          ],
+          [
+            25350
+          ],
+          [
+            25352
+          ],
+          [
+            25356
+          ],
+          [
+            25365
+          ],
+          [
+            25367
+          ],
+          [
+            25396
+          ],
+          [
+            25397
+          ],
+          [
+            25429
+          ],
+          [
+            25433
+          ],
+          [
+            25437
+          ],
+          [
+            25443
+          ],
+          [
+            25457
+          ],
+          [
+            25492
+          ],
+          [
+            25494
+          ],
+          [
+            25495
+          ],
+          [
+            25498
+          ],
+          [
+            25499
+          ],
+          [
+            25500
+          ],
+          [
+            25513
+          ],
+          [
+            25516
+          ],
+          [
+            27401
+          ],
+          [
+            27408
+          ],
+          [
+            27412
+          ]
+        ],
+        "29440": [],
+        "29445": [],
+        "29446": [],
+        "29449": [],
+        "29462": [],
+        "29474": [],
+        "29476": [],
+        "29478": [],
+        "29495": [],
+        "29496": [],
+        "29508": [],
+        "29509": [],
+        "29512": [],
+        "29517": []
+      },
+      "family_reasons": {
+        "29190": "anchor cannot have positive REP/COM gain",
+        "29191": "anchor cannot have positive REP/COM gain",
+        "29201": "anchor cannot have positive REP/COM gain",
+        "29212": "anchor cannot have positive REP/COM gain",
+        "29214": "anchor cannot have positive REP/COM gain",
+        "29225": "anchor cannot have positive REP/COM gain",
+        "29240": "anchor cannot have positive REP/COM gain",
+        "29245": "anchor cannot have positive REP/COM gain",
+        "29251": "anchor cannot have positive REP/COM gain",
+        "29259": "anchor cannot have positive REP/COM gain",
+        "29260": "anchor cannot have positive REP/COM gain",
+        "29262": "anchor cannot have positive REP/COM gain",
+        "29265": "anchor cannot have positive REP/COM gain",
+        "29277": "anchor cannot have positive REP/COM gain",
+        "29284": "anchor cannot have positive REP/COM gain",
+        "29286": "anchor cannot have positive REP/COM gain",
+        "29289": "REP-only departure: all positive singletons",
+        "29292": "anchor cannot have positive REP/COM gain",
+        "29297": "anchor cannot have positive REP/COM gain",
+        "29305": "anchor cannot have positive REP/COM gain",
+        "29306": "anchor cannot have positive REP/COM gain",
+        "29308": "anchor cannot have positive REP/COM gain",
+        "29311": "anchor cannot have positive REP/COM gain",
+        "29316": "anchor cannot have positive REP/COM gain",
+        "29322": "anchor cannot have positive REP/COM gain",
+        "29330": "anchor cannot have positive REP/COM gain",
+        "29331": "anchor cannot have positive REP/COM gain",
+        "29346": "anchor cannot have positive REP/COM gain",
+        "29347": "anchor cannot have positive REP/COM gain",
+        "29350": "anchor cannot have positive REP/COM gain",
+        "29354": "anchor cannot have positive REP/COM gain",
+        "29363": "anchor cannot have positive REP/COM gain",
+        "29365": "anchor cannot have positive REP/COM gain",
+        "29366": "anchor cannot have positive REP/COM gain",
+        "29368": "anchor cannot have positive REP/COM gain",
+        "29371": "anchor cannot have positive REP/COM gain",
+        "29372": "anchor cannot have positive REP/COM gain",
+        "29378": "anchor cannot have positive REP/COM gain",
+        "29386": "anchor cannot have positive REP/COM gain",
+        "29388": "anchor cannot have positive REP/COM gain",
+        "29395": "anchor cannot have positive REP/COM gain",
+        "29398": "anchor cannot have positive REP/COM gain",
+        "29406": "anchor cannot have positive REP/COM gain",
+        "29414": "anchor cannot have positive REP/COM gain",
+        "29417": "anchor cannot have positive REP/COM gain",
+        "29421": "anchor cannot have positive REP/COM gain",
+        "29422": "anchor cannot have positive REP/COM gain",
+        "29425": "anchor cannot have positive REP/COM gain",
+        "29427": "anchor cannot have positive REP/COM gain",
+        "29428": "REP-only departure: all positive singletons",
+        "29440": "anchor cannot have positive REP/COM gain",
+        "29445": "anchor cannot have positive REP/COM gain",
+        "29446": "anchor cannot have positive REP/COM gain",
+        "29449": "anchor cannot have positive REP/COM gain",
+        "29462": "anchor cannot have positive REP/COM gain",
+        "29474": "anchor cannot have positive REP/COM gain",
+        "29476": "anchor cannot have positive REP/COM gain",
+        "29478": "anchor cannot have positive REP/COM gain",
+        "29495": "anchor cannot have positive REP/COM gain",
+        "29496": "anchor cannot have positive REP/COM gain",
+        "29508": "anchor cannot have positive REP/COM gain",
+        "29509": "anchor cannot have positive REP/COM gain",
+        "29512": "anchor cannot have positive REP/COM gain",
+        "29517": "anchor cannot have positive REP/COM gain"
+      },
+      "complete_under_theorem_preconditions": true,
+      "family_count": 406,
+      "multi_bundle_recipients": 0
+    },
+    "packing": {
+      "status": "complete",
+      "exact": true,
+      "lower": 2,
+      "upper": 2,
+      "selection": [
+        {
+          "recipient": 29289,
+          "bundle": [
+            12124
+          ]
+        },
+        {
+          "recipient": 29428,
+          "bundle": [
+            12132
+          ]
+        }
+      ],
+      "family_sha256": "22f769557870c91888803aa48a325d12da33ff55268162e932daee96377b3341",
+      "certificate": {
+        "kind": "general_multi_recipient_branching_with_matching_covers",
+        "root": 0,
+        "nodes": [
+          {
+            "id": 0,
+            "parent": null,
+            "decision": null,
+            "status": "singleton_leaf",
+            "bound": {
+              "matching": [
+                [
+                  29289,
+                  12124
+                ],
+                [
+                  29428,
+                  12132
+                ]
+              ],
+              "cover_recipients": [
+                29289,
+                29428
+              ],
+              "cover_objects": []
+            },
+            "upper": 2
+          }
+        ]
+      },
+      "stats": {
+        "visited_nodes": 1,
+        "recorded_nodes": 1,
+        "multi_recipients": 0,
+        "elapsed_seconds": 0.0007699819998379098
+      }
+    },
+    "replay": {
+      "status": "pass",
+      "assignment": {
+        "12124": 29289,
+        "12132": 29428,
+        "12136": -1,
+        "24136": -1,
+        "24151": -1,
+        "24165": -1,
+        "24176": -1,
+        "24193": -1,
+        "24194": -1,
+        "24196": -1,
+        "24197": -1,
+        "24200": -1,
+        "24202": -1,
+        "24209": -1,
+        "24210": -1,
+        "24216": -1,
+        "24221": -1,
+        "24227": -1,
+        "24259": -1,
+        "24273": -1,
+        "24286": -1,
+        "24287": -1,
+        "24295": -1,
+        "24296": -1,
+        "24298": -1,
+        "24299": -1,
+        "24304": -1,
+        "24306": -1,
+        "24309": -1,
+        "24313": -1,
+        "24325": -1,
+        "24332": -1,
+        "24335": -1,
+        "24336": -1,
+        "24338": -1,
+        "24351": -1,
+        "24352": -1,
+        "24368": -1,
+        "24374": -1,
+        "24376": -1,
+        "24390": -1,
+        "24403": -1,
+        "24411": -1,
+        "24422": -1,
+        "24426": -1,
+        "24433": -1,
+        "24439": -1,
+        "24442": -1,
+        "24444": -1,
+        "24471": -1,
+        "24481": -1,
+        "24483": -1,
+        "24520": -1,
+        "24523": -1,
+        "24524": -1,
+        "24535": -1,
+        "24536": -1,
+        "24539": -1,
+        "24540": -1,
+        "24564": -1,
+        "24568": -1,
+        "24572": -1,
+        "24576": -1,
+        "24580": -1,
+        "24584": -1,
+        "24587": -1,
+        "24593": -1,
+        "24602": -1,
+        "24610": -1,
+        "24613": -1,
+        "24626": -1,
+        "24630": -1,
+        "24634": -1,
+        "24640": -1,
+        "24651": -1,
+        "24654": -1,
+        "24662": -1,
+        "24667": -1,
+        "24668": -1,
+        "24673": -1,
+        "24681": -1,
+        "24698": -1,
+        "24704": -1,
+        "24705": -1,
+        "24706": -1,
+        "24713": -1,
+        "24716": -1,
+        "24721": -1,
+        "24736": -1,
+        "24737": -1,
+        "24742": -1,
+        "24747": -1,
+        "24753": -1,
+        "24756": -1,
+        "24758": -1,
+        "24760": -1,
+        "24763": -1,
+        "24771": -1,
+        "24778": -1,
+        "24790": -1,
+        "24792": -1,
+        "24796": -1,
+        "24797": -1,
+        "24838": -1,
+        "24844": -1,
+        "24847": -1,
+        "24852": -1,
+        "24862": -1,
+        "24865": -1,
+        "24879": -1,
+        "24897": -1,
+        "24904": -1,
+        "24907": -1,
+        "24908": -1,
+        "24912": -1,
+        "24914": -1,
+        "24922": -1,
+        "24924": -1,
+        "24927": -1,
+        "24942": -1,
+        "24952": -1,
+        "24957": -1,
+        "24958": -1,
+        "24966": -1,
+        "24970": -1,
+        "24980": -1,
+        "24982": -1,
+        "24993": -1,
+        "24994": -1,
+        "25001": -1,
+        "25008": -1,
+        "25011": -1,
+        "25012": -1,
+        "25018": -1,
+        "25032": -1,
+        "25047": -1,
+        "25055": -1,
+        "25056": -1,
+        "25057": -1,
+        "25062": -1,
+        "25064": -1,
+        "25067": -1,
+        "25068": -1,
+        "25085": -1,
+        "25095": -1,
+        "25099": -1,
+        "25111": -1,
+        "25115": -1,
+        "25119": -1,
+        "25124": -1,
+        "25134": -1,
+        "25135": -1,
+        "25136": -1,
+        "25139": -1,
+        "25141": -1,
+        "25145": -1,
+        "25168": -1,
+        "25175": -1,
+        "25181": -1,
+        "25187": -1,
+        "25213": -1,
+        "25230": -1,
+        "25253": -1,
+        "25254": -1,
+        "25257": -1,
+        "25266": -1,
+        "25270": -1,
+        "25275": -1,
+        "25277": -1,
+        "25284": -1,
+        "25286": -1,
+        "25289": -1,
+        "25299": -1,
+        "25306": -1,
+        "25312": -1,
+        "25325": -1,
+        "25337": -1,
+        "25339": -1,
+        "25340": -1,
+        "25345": -1,
+        "25350": -1,
+        "25352": -1,
+        "25356": -1,
+        "25365": -1,
+        "25367": -1,
+        "25396": -1,
+        "25397": -1,
+        "25429": -1,
+        "25433": -1,
+        "25437": -1,
+        "25443": -1,
+        "25457": -1,
+        "25492": -1,
+        "25494": -1,
+        "25495": -1,
+        "25498": -1,
+        "25499": -1,
+        "25500": -1,
+        "25513": -1,
+        "25516": -1,
+        "27401": -1,
+        "27408": -1,
+        "27412": -1
+      },
+      "F": 2,
+      "positive_recipients": 2,
+      "shared_complete_domain": true,
+      "raw_replayed": true
+    }
+  },
+  "timings": {
+    "structure_seconds": 1.647622575999776,
+    "oracle_seconds": 7.549499969172757e-05,
+    "reference_wall_seconds": 1.6337166819994309,
+    "pinned_input_IO_seconds": 0.010445386998981121,
+    "final_payload_encoding_seconds": 0.0011319690001982963
+  },
+  "raw_source_redistributed": false,
+  "individual_role_profiles_included": false,
+  "all_applicable_stages_complete": true,
+  "all_applicable_stages_complete_is_not_whole_interval_exact": true,
+  "resource_receipt": {
+    "finished_monotonic": 13478.935809219,
+    "structure_seconds_including_final_encoding": 1.647622575999776,
+    "oracle_seconds": 7.549499969172757e-05,
+    "oracle_accepted": true,
+    "final_payload_encoding_seconds": 0.0011319690001982963,
+    "worker_maximum_rss_bytes": 277667840
+  },
+  "case_id": "C-0995",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "slice_sha256": "09d66a441e97847445732e234e3a633580e41b96c213755ee4e8254f633a8018",
+  "maximum_sampled_worker_rss_bytes": 277762048,
+  "rss_poll_seconds": 0.05,
+  "rss_overshoot_possible": true,
+  "historical_run_reproduced": false
+}

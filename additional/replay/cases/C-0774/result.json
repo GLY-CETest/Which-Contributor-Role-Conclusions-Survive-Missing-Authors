@@ -1,0 +1,142 @@
+{
+  "status": "reference_case_finished",
+  "schedule": "one_case_one_pass_reference_not_historical_full_queue",
+  "model": "R",
+  "scenario": "C",
+  "simple": {
+    "status": "verified_simple",
+    "anchor_replay": "pass",
+    "typed": {
+      "status": "pending_review",
+      "reason": "Known multi-author layer proof not approved for typed supply"
+    },
+    "typed_checker": {
+      "status": "not_applicable_unreviewed_premise",
+      "oracle_checked": false
+    },
+    "masked_supplies": {
+      "COMMENT": 3,
+      "COMMIT": 111,
+      "ISSUE": 3,
+      "PULL": 0,
+      "REVIEW": 0
+    },
+    "original_exact_input_gate": "REJECT",
+    "cache_state": "none; original-source fixed-U reconstruction per job/pass",
+    "audit": {
+      "population": 95,
+      "missing": 117,
+      "queries": {
+        "strict_single_role_majority": {
+          "anchor": 59,
+          "L0": {
+            "lower": -95,
+            "upper": 95,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -95,
+            "upper": 63,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "CHE_only_gt_REP_only": {
+          "anchor": 56,
+          "L0": {
+            "lower": -95,
+            "upper": 95,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -2,
+            "upper": 59,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "REP_only_gt_COM_only": {
+          "anchor": -57,
+          "L0": {
+            "lower": -95,
+            "upper": 95,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -59,
+            "upper": 2,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        }
+      }
+    }
+  },
+  "oracle": {
+    "status": "not_applicable_domain_limit",
+    "exact": false,
+    "assignment_limit": 200000,
+    "assignments_checked": 0,
+    "query_evidence": {},
+    "enumeration_fraction_of_available_phase": 0.8,
+    "new_assignments_shared_by_three_queries": 0
+  },
+  "bundle": {
+    "status": "pending_review",
+    "reason": "Original multi-author gate retained"
+  },
+  "certificate": null,
+  "timings": {
+    "structure_seconds": 1.614845994999996,
+    "oracle_seconds": 0.0004414710001583444,
+    "reference_wall_seconds": 1.60599873800129,
+    "pinned_input_IO_seconds": 0.008803115000773687,
+    "final_payload_encoding_seconds": 0.00023122099992178846
+  },
+  "raw_source_redistributed": false,
+  "individual_role_profiles_included": false,
+  "all_applicable_stages_complete": true,
+  "all_applicable_stages_complete_is_not_whole_interval_exact": true,
+  "resource_receipt": {
+    "finished_monotonic": 12643.821121036,
+    "structure_seconds_including_final_encoding": 1.614845994999996,
+    "oracle_seconds": 0.0004414710001583444,
+    "oracle_accepted": true,
+    "final_payload_encoding_seconds": 0.00023122099992178846,
+    "worker_maximum_rss_bytes": 284545024
+  },
+  "case_id": "C-0774",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "slice_sha256": "e8897dad605e19456c5d1e980c12805b8612ab9e635830ea1c6958fd54576fa2",
+  "maximum_sampled_worker_rss_bytes": 284631040,
+  "rss_poll_seconds": 0.05,
+  "rss_overshoot_possible": true,
+  "historical_run_reproduced": false
+}

@@ -1,0 +1,88 @@
+{
+  "schema": "ebce-external-parameters-v1",
+  "models": [
+    "R",
+    "T",
+    "P"
+  ],
+  "queries": [
+    {
+      "id": "strict_single_role_majority",
+      "predicate": "D > 0",
+      "objective": "D=S-M"
+    },
+    {
+      "id": "CHE_only_gt_REP_only",
+      "predicate": "H_CHE-H_REP > 0",
+      "objective": "H_REP-H_CHE"
+    },
+    {
+      "id": "REP_only_gt_COM_only",
+      "predicate": "H_REP-H_COM > 0",
+      "objective": "H_COM-H_REP",
+      "request_max_endpoint": true
+    }
+  ],
+  "fixed_repositories": 61,
+  "sources": {
+    "1Hive__pollen": 53,
+    "sourcecred__cred": 8
+  },
+  "single_author_eligible": 55,
+  "original_multi_author_pending": 6,
+  "zero_natural_missing_repositories": 26,
+  "positive_natural_missing_repositories": 35,
+  "mask": {
+    "fraction": "1/20",
+    "schemes": [
+      "C-object",
+      "C-pair"
+    ],
+    "seeds": [
+      "EBCE-expansion-v1-1",
+      "EBCE-expansion-v1-2",
+      "EBCE-expansion-v1-3"
+    ],
+    "serialization": "UTF-8 json.dumps(value,ensure_ascii=False,separators=(\",\",\":\"),allow_nan=False), no newline",
+    "object_payload": "[seed, fixed_commit, native_repo_address, native_object_address]",
+    "pair_payload": "[seed, fixed_commit, native_repo_address, [native_comment_address,native_parent_address]]",
+    "sorting": "SHA256(payload) bytes ascending; tie by canonical native identity bytes",
+    "object_selection": "Within each repository and each original known-single object type, floor(count/20).",
+    "pair_selection": "Original known-single COMMENT->ISSUE/PULL/REVIEW pairs, distinct ordered native identities, floor(count/20); union selected endpoints.",
+    "U": "Fixed from original unmasked graph; never recompute after masking.",
+    "M": "Natural M union new mask; all AUTHORS representations of a selected slot hidden; all other edges preserved.",
+    "gate": "Original single-author eligibility retained, including six pending repositories."
+  },
+  "limits": {
+    "structure_seconds": 60,
+    "oracle_seconds": 60,
+    "oracle_assignments": 200000,
+    "rss_bytes": 4294967296,
+    "rss_poll_seconds": 0.05,
+    "workers": 1,
+    "packing_max_nodes": 50000,
+    "oracle_enumeration_fraction": 0.8,
+    "independent_review_reserve_seconds": 600,
+    "terminal_evidence_reserve_seconds": 2
+  },
+  "historical_budget": {
+    "N_total_envelope_seconds": 7200,
+    "C_total_including_mask_methods_review_seconds": 6765.79541721,
+    "C_method_wall_limit_seconds": 5819.184352652985,
+    "C_review_reserved_seconds": 600
+  },
+  "C_historical_scheduling": "Two complete fixed passes; first simple+typed+shared oracle, then all eligible bundle slots, deducting prior per-case structure time.",
+  "portable_reference_scheduling": "Explicit one-case, one-process composition; not the historical two-pass full-queue schedule, timing, recovery or budget reproduction.",
+  "exactness": "Bundle proves maximum REP/COM F only; lower endpoint retained, whole interval not newly exact.",
+  "status_distinctions": [
+    "complete",
+    "pending_review",
+    "not_applicable_query",
+    "not_applicable_domain_limit",
+    "timeout",
+    "not_run_budget",
+    "not_run_prerequisite",
+    "unreviewed",
+    "error"
+  ]
+}

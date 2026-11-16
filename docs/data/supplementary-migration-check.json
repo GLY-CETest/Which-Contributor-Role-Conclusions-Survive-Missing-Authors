@@ -1,0 +1,25 @@
+{
+  "scope": "Saved-record cross-checks during appendix migration; no fresh raw-graph evaluation or optimization",
+  "R_graphs": 100,
+  "R_anchor_minimum_maximum": [
+    24334,
+    22838,
+    24459
+  ],
+  "R_persistent_identities": 2876,
+  "R_project_presence_partition": [
+    89,
+    10,
+    1
+  ],
+  "T_P_conservative_intervals_match": true,
+  "293_294_assignment_sizes_and_saved_counts_match": true,
+  "source_sha256": {
+    "observed_run/majority/historical/fresh/baseline_R/INDEPENDENT_R_ROWS.json": "8f94f2ff428810459caa9894717d3b58da888fe339724ee101fba01a3aca7dd1",
+    "observed_run/majority/historical/fresh/tables/NC_per_graph.csv": "576b36e4183feec14ab39d61d6b1c7aff9a4b562e43e4c3cf2714128faa39df4",
+    "observed_run/majority/historical/fresh/baseline_TP/WEAKEST_DECOMPOSITION_VERIFICATION.json": "d20bc1e29a0b04812e0ecfb1d41da77935352acc45c124699ad2930a59722f0f",
+    "observed_run/majority/historical/fresh/baseline_R/ORDER_BOUND_VERIFICATION.json": "a79d54f51a1c760bca4ec254d8e914a7e33e9247755fabfff030f1676986eca2",
+    "science/reference/baseline/ebce_next_20261010/analysis/ranking_293_assignments.json": "7f97532cbf9af8d603294dbabca5f7d51d2e2bb28058aa4dea75e5fd7571176c",
+    "science/reference/baseline/ebce_next_20261010/analysis/ranking_294_assignments.json": "57bb8b773341369189993ae53fcf607d264d590fb11c3440585f008963e206af"
+  }
+}

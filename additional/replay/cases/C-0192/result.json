@@ -1,0 +1,404 @@
+{
+  "status": "reference_case_finished",
+  "schedule": "one_case_one_pass_reference_not_historical_full_queue",
+  "model": "R",
+  "scenario": "C",
+  "simple": {
+    "status": "verified_simple",
+    "anchor_replay": "pass",
+    "typed": {
+      "status": "verified_typed_bound",
+      "query": "REP_only_gt_COM_only",
+      "formula": "b-r+min(t+c,(r-f)+min(c,p-b))",
+      "parameters": {
+        "r": 1,
+        "b": 1,
+        "f": 0,
+        "p": 1,
+        "c": 0,
+        "t": 3
+      },
+      "capacities": {
+        "non_issue_object_supply": 3,
+        "REP_departure_capacity": 1,
+        "new_COM_capacity": 0,
+        "combined_recipient_capacity": 1,
+        "positive_gain_cap": 1
+      },
+      "typed_upper": 1,
+      "L1_lower": -1,
+      "L1_upper": 1,
+      "lower": -1,
+      "upper": 1,
+      "classification": "unresolved",
+      "new_universal_classification": false,
+      "upper_tightened": false,
+      "tightened_without_new_classification": false,
+      "exact": false,
+      "witness": "not_constructed_by_typed_formula"
+    },
+    "typed_checker": {
+      "status": "pass",
+      "oracle_checked": false,
+      "independence": "64-mask role compatibility; separate capacity arithmetic; immutable previous raw oracle"
+    },
+    "masked_supplies": {
+      "COMMENT": 0,
+      "COMMIT": 3,
+      "ISSUE": 0,
+      "PULL": 0,
+      "REVIEW": 0
+    },
+    "original_exact_input_gate": "INPUT_PRECONDITIONS_PASS",
+    "cache_state": "none; original-source fixed-U reconstruction per job/pass",
+    "audit": {
+      "population": 6,
+      "missing": 3,
+      "queries": {
+        "strict_single_role_majority": {
+          "anchor": 0,
+          "L0": {
+            "lower": -6,
+            "upper": 6,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -6,
+            "upper": 0,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "CHE_only_gt_REP_only": {
+          "anchor": 1,
+          "L0": {
+            "lower": -3,
+            "upper": 4,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": 0,
+            "upper": 1,
+            "classification": "universal_false",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        },
+        "REP_only_gt_COM_only": {
+          "anchor": 0,
+          "L0": {
+            "lower": -4,
+            "upper": 4,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L1": {
+            "lower": -1,
+            "upper": 1,
+            "classification": "unresolved",
+            "exact": false,
+            "status": "masked_anchor_independently_replayed"
+          },
+          "L2": {
+            "status": "not_implemented"
+          },
+          "L3": {
+            "status": "not_implemented"
+          }
+        }
+      }
+    }
+  },
+  "oracle": {
+    "status": "complete",
+    "exact": true,
+    "domain_size": 343,
+    "assignments_checked": 343,
+    "extrema": {
+      "strict_single_role_majority": {
+        "min": -6,
+        "max": 0,
+        "min_assignment": {
+          "17352": 29340,
+          "17360": 29186,
+          "17366": 29390
+        },
+        "max_assignment": {
+          "17352": -1,
+          "17360": -1,
+          "17366": -1
+        }
+      },
+      "CHE_only_gt_REP_only": {
+        "min": 0,
+        "max": 1,
+        "min_assignment": {
+          "17352": -1,
+          "17360": -1,
+          "17366": 29340
+        },
+        "max_assignment": {
+          "17352": -1,
+          "17360": -1,
+          "17366": -1
+        }
+      },
+      "REP_only_gt_COM_only": {
+        "min": -1,
+        "max": 1,
+        "min_assignment": {
+          "17352": -1,
+          "17360": -1,
+          "17366": 29390
+        },
+        "max_assignment": {
+          "17352": -1,
+          "17360": -1,
+          "17366": 29340
+        }
+      }
+    },
+    "seconds": 0.04728189500019653,
+    "query_evidence": {
+      "strict_single_role_majority": {
+        "both_boolean_answers_witnessed": false,
+        "classification": "universal_false",
+        "exact_interval": true,
+        "complete_raw_endpoint_replay": "pass"
+      },
+      "CHE_only_gt_REP_only": {
+        "both_boolean_answers_witnessed": false,
+        "classification": "universal_false",
+        "exact_interval": true,
+        "complete_raw_endpoint_replay": "pass"
+      },
+      "REP_only_gt_COM_only": {
+        "both_boolean_answers_witnessed": true,
+        "classification": "variable",
+        "exact_interval": true,
+        "complete_raw_endpoint_replay": "pass"
+      }
+    },
+    "enumeration_fraction_of_available_phase": 0.8,
+    "new_assignments_shared_by_three_queries": 343
+  },
+  "bundle": {
+    "status": "verified_bundle_result",
+    "query": "REP_only_gt_COM_only",
+    "anchor_F": 0,
+    "lower": -1,
+    "upper": 1,
+    "prior_typed_upper": 1,
+    "classification": "unresolved",
+    "new_universal_classification": false,
+    "upper_tightened": false,
+    "tightened_without_new_classification": false,
+    "upper_endpoint_lower": 1,
+    "upper_endpoint_upper": 1,
+    "upper_endpoint_exact": true,
+    "search_complete": true,
+    "interval_exact": false,
+    "minimization_status": "not_optimized; retains prior L1/typed lower",
+    "attains_prior_safe_upper": true,
+    "prior_upper_already_attained": true,
+    "new_upper_attainment_evidence": false,
+    "existing_oracle_complete_checked": true,
+    "upper_matches_existing_oracle_max": true,
+    "new_upper_sharpness_over_typed": false,
+    "counterexample_to_universal_REP_gt_COM": true,
+    "both_truth_values_have_witnesses": true,
+    "new_oracle_assignments": 0,
+    "family_count": 3,
+    "multi_bundle_recipients": 0,
+    "family_sha256": "7e5b662b2ded501f7202db7f05c1ead0fc8ce4cee0a2ce1065692a06f32d4341",
+    "packing_status": "complete",
+    "packing_stats": {
+      "visited_nodes": 1,
+      "recorded_nodes": 1,
+      "multi_recipients": 0,
+      "elapsed_seconds": 0.0002509759997337824
+    },
+    "phase_timings_seconds": {
+      "complete_family_compilation_seconds": 0.00011730200094461907,
+      "independent_family_regeneration_seconds": 0.0002233239993074676,
+      "packing_search_seconds": 0.00025642800028435886,
+      "packing_certificate_verification_seconds": 7.846500011510216e-05,
+      "complete_raw_witness_replay_seconds": 5.2303999837022275e-05
+    },
+    "independent_family_check": {
+      "status": "pass",
+      "family_count": 3,
+      "regeneration": "raw local-role sets, independent of production compiler"
+    },
+    "packing_certificate_check": {
+      "status": "pass",
+      "family_sha256": "7e5b662b2ded501f7202db7f05c1ead0fc8ce4cee0a2ce1065692a06f32d4341",
+      "lower": 1,
+      "upper": 1,
+      "exact": true,
+      "checked_nodes": 1,
+      "pending_nodes": 0,
+      "scope": "packing over supplied families; no graph semantics claimed"
+    },
+    "C_partial_oracle_crosscheck": {
+      "status": "not_applicable_no_accepted_partial_extrema"
+    },
+    "both_truth_values_all_saved_witnesses": true,
+    "C_prior_upper_already_attained_all_saved": true,
+    "C_new_upper_attainment_evidence": false,
+    "C_prior_both_truth_values_witnessed": true,
+    "C_new_variable_over_saved_oracle": false,
+    "C_increment_policy": "Use C_ fields for increments; legacy N-kernel fields ignore partial oracle"
+  },
+  "certificate": {
+    "problem": {
+      "query": "REP_only_gt_COM_only",
+      "model": "R",
+      "population": [
+        29186,
+        29190,
+        29334,
+        29340,
+        29350,
+        29390
+      ],
+      "missing": [
+        17352,
+        17360,
+        17366
+      ],
+      "anchor_F": 0,
+      "families": {
+        "29186": [],
+        "29190": [],
+        "29334": [],
+        "29340": [
+          [
+            17352
+          ],
+          [
+            17360
+          ],
+          [
+            17366
+          ]
+        ],
+        "29350": [],
+        "29390": []
+      },
+      "family_reasons": {
+        "29186": "anchor cannot have positive REP/COM gain",
+        "29190": "anchor cannot have positive REP/COM gain",
+        "29334": "anchor cannot have positive REP/COM gain",
+        "29340": "REP-only departure: all positive singletons",
+        "29350": "anchor cannot have positive REP/COM gain",
+        "29390": "anchor cannot have positive REP/COM gain"
+      },
+      "complete_under_theorem_preconditions": true,
+      "family_count": 3,
+      "multi_bundle_recipients": 0
+    },
+    "packing": {
+      "status": "complete",
+      "exact": true,
+      "lower": 1,
+      "upper": 1,
+      "selection": [
+        {
+          "recipient": 29340,
+          "bundle": [
+            17352
+          ]
+        }
+      ],
+      "family_sha256": "7e5b662b2ded501f7202db7f05c1ead0fc8ce4cee0a2ce1065692a06f32d4341",
+      "certificate": {
+        "kind": "general_multi_recipient_branching_with_matching_covers",
+        "root": 0,
+        "nodes": [
+          {
+            "id": 0,
+            "parent": null,
+            "decision": null,
+            "status": "singleton_leaf",
+            "bound": {
+              "matching": [
+                [
+                  29340,
+                  17352
+                ]
+              ],
+              "cover_recipients": [
+                29340
+              ],
+              "cover_objects": []
+            },
+            "upper": 1
+          }
+        ]
+      },
+      "stats": {
+        "visited_nodes": 1,
+        "recorded_nodes": 1,
+        "multi_recipients": 0,
+        "elapsed_seconds": 0.0002509759997337824
+      }
+    },
+    "replay": {
+      "status": "pass",
+      "assignment": {
+        "17352": 29340,
+        "17360": -1,
+        "17366": -1
+      },
+      "F": 1,
+      "positive_recipients": 1,
+      "shared_complete_domain": true,
+      "raw_replayed": true
+    }
+  },
+  "timings": {
+    "structure_seconds": 1.7476318949993583,
+    "oracle_seconds": 0.04796591699960118,
+    "reference_wall_seconds": 1.777503594999871,
+    "pinned_input_IO_seconds": 0.01717841400022735,
+    "final_payload_encoding_seconds": 0.0005746650003857212
+  },
+  "raw_source_redistributed": false,
+  "individual_role_profiles_included": false,
+  "all_applicable_stages_complete": true,
+  "all_applicable_stages_complete_is_not_whole_interval_exact": true,
+  "resource_receipt": {
+    "finished_monotonic": 10695.600112247,
+    "structure_seconds_including_final_encoding": 1.7476318949993583,
+    "oracle_seconds": 0.04796591699960118,
+    "oracle_accepted": true,
+    "final_payload_encoding_seconds": 0.0005746650003857212,
+    "worker_maximum_rss_bytes": 284319744
+  },
+  "case_id": "C-0192",
+  "source_sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017",
+  "slice_sha256": "a3690e7bd3750085582d75f6c46ae5afd62d187edbd7e8ce45626a73baa63e0c",
+  "maximum_sampled_worker_rss_bytes": 284360704,
+  "rss_poll_seconds": 0.05,
+  "rss_overshoot_possible": true,
+  "historical_run_reproduced": false
+}

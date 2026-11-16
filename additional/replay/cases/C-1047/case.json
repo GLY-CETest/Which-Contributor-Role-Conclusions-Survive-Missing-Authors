@@ -1,0 +1,64 @@
+{
+  "queue_index": 1047,
+  "unit": "1Hive__pollen::1Hive/transactions-app",
+  "instance": "1Hive__pollen",
+  "repository": "1Hive/transactions-app",
+  "model": "R",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-1047",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "1Hive__pollen",
+    "commit": "32b9e66d6b8207e2b700d275b86ca029fe33c628",
+    "url": "https://raw.githubusercontent.com/1Hive/pollen/32b9e66d6b8207e2b700d275b86ca029fe33c628/output/graphs/sourcecred/github/graph",
+    "path": "inputs/1Hive__pollen.graph",
+    "bytes": 3061357,
+    "sha256": "69733148711e6a43b4e96a994cac39b087388cd4c519d505a06ae7cbd8549017"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/044.json",
+    "sha256": "10ef5468879593fefd8c27c9c553510646b23f55ae635e0e79e5868de083f479",
+    "original_sha256": "cbbdab2e0535c0d7a8d1100e0cf38ad20550d4e74538f4c8ebc53bb57eb3e6f8"
+  },
+  "original_input_gate": "INPUT_PRECONDITIONS_PASS",
+  "original_zero_natural_missing": true,
+  "population": 7,
+  "natural_missing": 0,
+  "scheme": "C-pair",
+  "seed": "EBCE-expansion-v1-3",
+  "base_N_queue_index": 132,
+  "mask_pin": {
+    "path": "inputs/masks/349.json",
+    "sha256": "4379b1a32680195bc1407000b7625502afb22cda3fe16aee4f4cd3d17c85e604"
+  },
+  "newly_masked": 0,
+  "combined_missing": 0,
+  "oracle_domain_within_cap": true,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "eligible_bounded_execution",
+      "typed": "applicable",
+      "bundle": "applicable"
+    }
+  }
+}

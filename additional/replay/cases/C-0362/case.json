@@ -1,0 +1,64 @@
+{
+  "queue_index": 362,
+  "unit": "sourcecred__cred::sourcecred/template-instance",
+  "instance": "sourcecred__cred",
+  "repository": "sourcecred/template-instance",
+  "model": "P",
+  "queries": [
+    "strict_single_role_majority",
+    "CHE_only_gt_REP_only",
+    "REP_only_gt_COM_only"
+  ],
+  "case_id": "C-0362",
+  "scenario": "C",
+  "source_pin": {
+    "instance": "sourcecred__cred",
+    "commit": "b24916191925bf4014d5f4748ff08424d80f26c6",
+    "url": "https://raw.githubusercontent.com/sourcecred/cred/b24916191925bf4014d5f4748ff08424d80f26c6/output/graphs/sourcecred/github/graph",
+    "path": "inputs/sourcecred__cred.graph",
+    "bytes": 2548337,
+    "sha256": "a6ef2e4e6b0ee48c49894b5f55840a48a25ca9c7bc6321522c454b45d316de9d"
+  },
+  "slice_pin": {
+    "path": "inputs/slices/059.json",
+    "sha256": "05c73a17b97d3681c56c8c6affde04460aa2722f1d0dff8156c0632dcebfb3c9",
+    "original_sha256": "048b8cd7221f1c5e840d5fe88e8c52bee331626d57c1034ac7bc86f988fc2507"
+  },
+  "original_input_gate": "REJECT",
+  "original_zero_natural_missing": true,
+  "population": 23,
+  "natural_missing": 0,
+  "scheme": "C-object",
+  "seed": "EBCE-expansion-v1-2",
+  "base_N_queue_index": 179,
+  "mask_pin": {
+    "path": "inputs/masks/120.json",
+    "sha256": "7687e7bbfd01d730abbabaf600ee2850eab341158b35da8c7ec3fd96ee291d58"
+  },
+  "newly_masked": 15,
+  "combined_missing": 15,
+  "oracle_domain_within_cap": false,
+  "layer_applicability": {
+    "strict_single_role_majority": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "CHE_only_gt_REP_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "not_applicable_query",
+      "bundle": "not_applicable_query"
+    },
+    "REP_only_gt_COM_only": {
+      "L0": "applicable",
+      "L1": "applicable",
+      "oracle": "not_applicable_domain_limit",
+      "typed": "pending_original_multi_author",
+      "bundle": "pending_original_multi_author"
+    }
+  }
+}

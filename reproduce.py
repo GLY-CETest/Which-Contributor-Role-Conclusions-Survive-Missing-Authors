@@ -8,7 +8,10 @@ def main():
  if sys.version_info<(3,10) or not __debug__ or os.environ.get('PYTHONOPTIMIZE'):ap.error('Python >=3.10 and assertions required')
  out=a.out.resolve()
  if out.exists() or out==ROOT or ROOT in out.parents:ap.error('Output must be new and outside package')
- manifest=json.loads((ROOT/'MANIFEST.json').read_text())['files']
+ # The integrated ESE snapshot has its own inventory; retain the historical one.
+ manifest_path=ROOT/'ESE_RELEASE_MANIFEST.json'
+ if not manifest_path.is_file():manifest_path=ROOT/'MANIFEST.json'
+ manifest=json.loads(manifest_path.read_text())['files']
  for n,x in manifest.items():
   f=ROOT/n
   if not f.is_file() or hashlib.sha256(f.read_bytes()).hexdigest()!=x['sha256']:raise RuntimeError('Integrity mismatch: '+n)

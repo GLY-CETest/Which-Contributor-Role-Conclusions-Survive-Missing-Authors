@@ -1,0 +1,29 @@
+{
+  "schema": "ebce-external-frozen-science-v1",
+  "all_listed_files_byte_identical_to_empirical_science_or_original_synthetic_tests": false,
+  "sha256": {
+    "science/minimal_methods.py": "0e4a9927c71f07734ad36e70fb9bec863bc0e23dbb1e6342d9a2f0d3b746a088",
+    "science/independent_raw.py": "d11e6ad19686c619572019cc14723f4735141baca5009f7c7933b8609b5385d3",
+    "science/typed_bounds.py": "924a54d8b26fefcc82d984c6c54f70628f50f8fdbf27e5bc9f99061ae412fb40",
+    "science/typed_checker.py": "a17a55b1def51546fb0b87b0565865bfbc85b01311bc95b91263eba78ef1bf65",
+    "science/bundle_compiler.py": "2c0c3a63438edfce20fa8e8143e775ca004f79bc5a636cda98e5dbee66e18b6b",
+    "science/bundle_checker.py": "da0791cbe91d4f6462ec322582b9a89e7be1fe4a61fab2bccd5995ed61dd6352",
+    "science/bundle_packing.py": "865699c692f0c015a12fc0f02586280ed80b02562de08243901a2f6fa66adbf8",
+    "science/bundle_method.py": "5cb2a7c71823574eb141edd2e33ea93d1c4ad3ae7720f61ab2955d2b70702758",
+    "science/masked_production.py": "38cece7698f27d58ae7e75b1138a4cb1bd9ff2f15aaaa3a55121e9dcd70204d2",
+    "science/masked_raw.py": "ebbe84b7b35abdb100d41e1abd8a7ccb2de2acc9c03a1e43f4224e4304fbad7d",
+    "science/c_method_core.py": "0306db455c71c476f66a020ed0cdbfbda81115bc15e31b814da4b5c0338b4ebf",
+    "science/mask_generator.py": "a86b838ff8fcd4de51639821719bff05c1e75747e8d8e1160f590b7f57a88f3e",
+    "science/mask_checker.py": "0041951af72afaa979ef7f26c4916f7e5c4b1ade3ed8e64238ac5f70bf79b4e0",
+    "science/preflight.py": "f043d92de043b9aa706d817e8e7216c77d4a12976594c646b617373bb8bd28d3",
+    "tests/test_minimal_methods.py": "62f4140477bff5411cfdfbccaa7d9a6ddb281daf9270598a1dbb8213d7899acf",
+    "tests/test_typed_bounds.py": "b439b33dc59efe50228b6f5497b012c1144d9bfb9073a87cbdf60df413be6e04",
+    "tests/test_bundle_compiler.py": "da7664dfb758bcb2198c18f69c660450597b2acede6fa8b459947d58f9779cac",
+    "tests/test_bundle_method.py": "101961d92c1c286d7f25194181a1347e8c3e4bebdf8f913fe56a0a15baa690b7",
+    "tests/test_bundle_packing.py": "773eea72fc6ea6e80221efbedcf9eceba7f875d397d87ab1cea5ff0f8b269f5e",
+    "tests/test_masked_adapters.py": "e4be20ff6aab03f0e0282ac193047abd0036d3bca386b77db392566de31ff1bb",
+    "tests/test_c_method_core.py": "230e6cdab8a6eb8a748a7e1ed59ea51d0f5f393a198a26db18ddfabeb3c26c58",
+    "tests/test_mask_generation.py": "ae4a3c5a482e0847124f38a3027f023f46e18d682d89ee569d673d8a27bbca06"
+  },
+  "scope": "Scientific functions and results unchanged; unused local preflight CLI and non-functional module labels removed. Digests identify distributed source files."
+}
