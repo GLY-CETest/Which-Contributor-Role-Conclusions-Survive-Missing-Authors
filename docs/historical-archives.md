@@ -13,7 +13,7 @@ The current ESE entry points are the [repository README](../README.md), [RQ1–R
 | [science/PACKAGE_MANIFEST.json](../science/PACKAGE_MANIFEST.json) and nested scientific inventories | Fixed scientific dependencies and reference evidence | Still enforced by scientific runners. These files and their protected dependencies remain unchanged. |
 | [additional/reference/](../additional/reference/) | Frozen N/C implementation, registry, pins and historical reference results | Its internal manifest and scientific files remain unchanged. New navigation and component licensing notices live outside this directory. |
 
-The old anonymous address ending in `ebce-reproducibility/` remains in `manuscript/main.tex`, `manuscript/appendix.tex`, `verification/PRESENTATION_REVISION_20261026.json` and `verification/DOMAIN_REVISION_20261026.json`. Those occurrences record the earlier version. The current repository address is [B452](https://anonymous.4open.science/r/ebce-reproducibility-materials-B452/); local preparation is not evidence that the new files have been uploaded there.
+The old anonymous address ending in `ebce-reproducibility/` remains in `manuscript/main.tex`, `manuscript/appendix.tex`, `verification/PRESENTATION_REVISION_20261026.json` and `verification/DOMAIN_REVISION_20261026.json`. Those occurrences record the earlier version. The current entry point is the [anonymous replication repository](https://anonymous.4open.science/r/Which-Contributor-Role-Conclusions-Survive-Missing-Authors/), which supersedes the former B452 address. Historical sources and verification receipts retain their original URLs and identities.
 
 ## Corrections to frozen scientific documentation
 

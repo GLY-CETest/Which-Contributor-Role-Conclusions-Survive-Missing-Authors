@@ -1,8 +1,8 @@
 # Missing Authors and Contributor-Role Conclusions: Reproduction Materials
 
-This checkout contains the published-npm audit and the additional natural-missingness (N) and controlled-masking (C) evaluation. The accompanying ESE snapshot is identified as **`ese-appendix-2026-11-16`**, with documentation revision **`docs-2026-11-16-1`**. Its release inventory is `ESE_RELEASE_MANIFEST.json`; the inventory records the corresponding manuscript identity without requiring a bundled PDF for numerical checks.
+This checkout contains the published-npm audit and the additional natural-missingness (N) and controlled-masking (C) evaluation. Scientific snapshot **`ese-appendix-2026-11-16`** supplies the evidence for the manuscript checked on 2026-12-10. Documentation revision **`docs-2026-12-10-1`** aligns the evidence navigation with that manuscript. The [release inventory](ESE_RELEASE_MANIFEST.json) identifies the separately supplied manuscript source and PDF by SHA256 and records the preceding documentation revision.
 
-The public code repository is [the anonymous B452 repository](https://anonymous.4open.science/r/ebce-reproducibility-materials-B452/). The appendix migration and additional module were prepared in this local checkout. Preparation does not establish that these new files have already been uploaded to that public URL.
+The public entry point is the [anonymous replication repository](https://anonymous.4open.science/r/Which-Contributor-Role-Conclusions-Survive-Missing-Authors/). This package provides analysis code, retained results, complete author assignments, certificates, validation materials, and supplementary technical documentation. Raw graph snapshots and source aggregate tables are acquired separately from the pinned sources described in the [input contract](docs/input-contract.md).
 
 ## Start here
 
@@ -42,7 +42,7 @@ The original `additional/reference/reproduce.py verify-package` command is avail
 
 Use the ESE inventory for this combined release. Legacy root inventories no longer match edited navigation documents and newly integrated materials; the old `verification/verify_current.py` and `verification/check_paper_results.py` also require a historical `paper.pdf` that is not distributed here. They are not current verification commands. In contrast, internal scientific inventories, including `science/PACKAGE_MANIFEST.json` and `additional/reference/MANIFEST.json`, remain unchanged and their checks still apply. A mismatch in a frozen scientific file must be investigated, not dismissed as a documentation change. See the [archive boundaries and corrections](docs/historical-archives.md).
 
-The ESE inventory and provenance distinguish retained records from newly performed checks. The migration adds documentation, evidence navigation and the additional package; it does not imply a rerun of the full scientific pipelines, recovery of historical authors, or public availability of unuploaded files.
+The ESE inventory and provenance distinguish retained records from newly performed checks. This documentation revision updates the repository entry points, manuscript identities, and figure/table references. Scientific code and retained evidence are unchanged; the revision does not constitute a new scientific execution or recovery of historical authors.
 
 Keep `.gitattributes` to preserve bytes covered by SHA256 manifests. Use a short checkout path on Windows because some historical evidence paths are long. Downloaded inputs, caches and new run directories must stay outside the release inventory. Additional empirical execution requires Linux with `/proc`; see the reproduction guide for separate package/input/output directories.
 

@@ -2,7 +2,7 @@
 
 This catalog connects the ESE manuscript to full result lists and retained certificates. It consolidates details migrated from former Appendices A, D, and E. Reading these materials does not require rerunning experiments. Scientific values retain their original domains, units and execution scopes; migration checks are not new raw-graph experiments.
 
-The [RQ1–RQ4 evidence map](rq-evidence-map.md) relates these files to the current result subsections, Tables 7–16, Figure 3 and Appendices A–C, and identifies the appropriate checker and its scope for each branch.
+The [RQ1–RQ4 evidence map](rq-evidence-map.md) relates these files to the current result subsections, Tables 7–14, Figures 3–4 and Appendices A–C, and identifies the appropriate checker and its scope for each branch.
 
 ## npm minimum majority-loss budgets
 
@@ -33,7 +33,7 @@ The 35 original pruned witnesses and four direct addendum constructions remain a
 | Query or analysis | Complete result / evidence location | Interpretation |
 |---|---|---|
 | Pooled top-three separation (RQ1a; Table 7 and Appendix C.1/Table C2) | [Per-project decomposition and checks](../observed_run/majority/historical/fresh/baseline_TP/WEAKEST_DECOMPOSITION_VERIFICATION.json), [leading-versus-outsider comparisons](../observed_run/majority/historical/fresh/tables/ranking_outsider_pairs.csv), [global object identity receipt](../observed_run/identity/RECEIPT.json) | Project-specific caps are taken before pooling; negative project gaps remain. The shared ordered top three do not imply that every project has that ranking. |
-| Published adjacent top-ten states (RQ1a; Figure 3) | Final adjacent-state files [R](../observed_run/ranking/CURRENT_R_ADJACENT_NINE.json), [T](../observed_run/ranking/CURRENT_T_ADJACENT_NINE.json), [P](../observed_run/ranking/CURRENT_P_ADJACENT_NINE.json); [ranking extension receipt](../observed_run/ranking/RANKING_EXTENSION_RECEIPT.json) | Different counterexample rows can use different complete assignments. Anchor differences, proved invariance, variability/countermodels and unresolved comparisons are not interchangeable. |
+| Published adjacent top-ten states (RQ1a; Table 8) | Final adjacent-state files [R](../observed_run/ranking/CURRENT_R_ADJACENT_NINE.json), [T](../observed_run/ranking/CURRENT_T_ADJACENT_NINE.json), [P](../observed_run/ranking/CURRENT_P_ADJACENT_NINE.json); [ranking extension receipt](../observed_run/ranking/RANKING_EXTENSION_RECEIPT.json) | Different counterexample rows can use different complete assignments. Anchor differences, proved invariance, variability/countermodels and unresolved comparisons are not interchangeable. |
 | All 300 project-model majority answers | [CURRENT_MAJORITY_300.json](../observed_run/majority/current/CURRENT_MAJORITY_300.json) and [current replay receipt](../observed_run/majority/current/CURRENT_REPLAY_RECEIPT.json) | R 70/14/16; T and P 70/15/15, in always-majority / variable / always-nonmajority order; none unresolved |
 | Candidate reconstruction | [16-row matrix](../observed_run/majority/historical/fresh/candidates/candidate_factor_matrix.csv), [19,200 quantity rows](../observed_run/majority/historical/fresh/candidates/variant_comparisons.csv), [1,600 histogram rows](../observed_run/majority/historical/fresh/candidates/variant_groups.csv), [replay record](../observed_run/majority/historical/fresh/candidates/CANDIDATE_REPLAY.json) | Post-hoc candidate compatibility, not original extractor recovery |
 | R exact REP/COM maximum | [complete assignments](../observed_run/exact_R/complete_author_assignments.json), [matching/cover certificates](../observed_run/exact_R/matching_vertex_cover_certificates.json) | Maximum is −18; no claim of a complete attainable interval |
@@ -72,14 +72,16 @@ The full source-specific records and scenario accounting remain in:
 | Query slots (three per case) | 549 | 3,294 |
 | Final universal / variable / unresolved | 477 / 30 / 42 | 2,356 / 239 / 699 |
 | Applicable REP/COM slots | 165 | 990 |
-| Multi-author pending REP/COM slots | 18 | 108 |
+| REP/COM slots outside the typed/bundle scope | 18 | 108 |
 | Other query slots outside typed/bundle query scope | 366 | 2,196 |
 
-The 35 naturally missing repositories yield 315 query slots, with 243/30/42 universal/variable/unresolved answers. The 26 zero-missingness repositories contribute 234 universal slots. Typed/bundle methods admit 55 repositories (51 from 1Hive/pollen and four from sourcecred/cred); six remain pending. The zero-missingness split is 23 applicable / three pending repositories (69/nine REP/COM slots); the positive-missingness split is 32/three (96/nine slots). Both sources contain pending repositories, so these subsets do not establish full-source pooled bundle conclusions.
+The 35 naturally missing repositories yield 315 query slots, with 243/30/42 universal/variable/unresolved answers. The 26 zero-missingness repositories contribute 234 universal slots. Typed/bundle methods admit 55 repositories (51 from 1Hive/pollen and four from sourcecred/cred); six with fixed multi-author objects are outside their scope and retain L0/L1 results. The zero-missingness split is 23 applicable / three outside-scope repositories (69/nine REP/COM slots); the positive-missingness split is 32/three (96/nine slots). Both sources contain repositories outside the typed/bundle scope, so these subsets do not establish full-source pooled bundle conclusions. The frozen records' `pending_review` status denotes this applicability gate here, not a final query classification.
 
 Every C scenario retains the same applicability gate and the original natural-missingness strata. C-object has 11 repositories per scenario with no newly masked object; C-pair has 30. Zero-selection repositories are retained. N and C share topologies and may share objects; their repeated slots are not independent natural samples. The two 5% schemes use different selection units and do not constitute equal-object-budget causal comparisons.
 
 ### Evidence increments and exact endpoints
+
+Figure 4 (`fig:evidence-attribution`) shows final classification attribution for the 315 positive-natural-missingness slots and the 3,294 repeated masked slots. The 234 zero-missingness natural slots remain in the full census in Table 12 (`tab:additional-census`). Endpoint-only additions and numerical tightening are separate measures reported in the text of §§5.4.1–5.4.2 and below; they are not additional segments in Figure 4.
 
 | Evidence contribution | N | C |
 |---|---:|---:|
@@ -88,7 +90,7 @@ Every C scenario retains the same applicability gate and the original natural-mi
 | L1 further intervals tightened without classification change | 109 | 995 |
 | First variable answers from exhaustive enumeration beyond bounds | 17 | 57 |
 | New endpoint attestations from bundle/matching, beyond same-view enumeration and anchor evidence | 21 = 13 first variable + 8 endpoint-only | 293 = 182 first variable + 111 endpoint-only |
-| Typed upper-bound tightenings | No separate new classification attributed | 5, no new universal classification |
+| Typed upper-bound tightenings | No new classification or upper-bound tightening | 5, no new universal classification |
 | Bundle upper-bound tightenings | No separate new classification attributed | 4, no new universal classification |
 
 The 21 N endpoint additions occur in seven 1Hive/pollen repositories under all three interpretations. The 13 variable additions occur in six of those repositories, distributed R/T/P = 1/6/6. Sourcecred contributes no bundle-layer endpoint or variability increment. Of all 165 exact applicable N maxima, 117 were already established by exhaustive enumeration, 27 by the anchor without enumeration, and 21 gained bundle endpoint evidence.

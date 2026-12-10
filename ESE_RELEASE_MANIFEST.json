@@ -2,43 +2,35 @@
   "schema": "ese-accompanying-snapshot-v1",
   "release_id": "ese-appendix-2026-11-16",
   "prepared_date": "2026-11-16",
-  "scope": "Local accompanying snapshot prepared for appendix migration and documentation clarification. No repository push or new full scientific execution is implied.",
+  "scope": "Combined ESE replication snapshot with current manuscript and evidence navigation. This documentation revision preserves the scientific implementation and retained evidence; it does not constitute a new scientific execution.",
   "base_repository_commit": "adc400f4febd5a72e38869bd408a3aca2398e8ff",
   "manuscript": {
     "title": "Which Contributor-Role Conclusions Survive Missing Authors?",
-    "base_paper_commit": "0160baad4d144a2d6fa1cb4d8d138914f5467516",
-    "before_source_sha256": "ee080eb2054a227981395a58aa9b8819b265ace94a7565cbdb0df9e9f1837955",
-    "source_sha256": "ada1e080b1f9a2026d38a7448d195e119c295520b5ac61bcc56ba0bfa34eefd5",
-    "pdf_sha256": "8cc56d2e2d828c4475e5f065a601f3324a0f0026bf16fd7139ff860cceefde06",
-    "note": "Manuscript files accompany the submission separately; the legacy manuscript directory is historical."
+    "base_paper_commit": "58f97ce1ff644de82005d77fa5bc4ecd89bce493",
+    "before_source_sha256": "673ba7b9af25f593c1ee636e60ea7441e1763145fed6dcdb26e5cc721898238b",
+    "source_sha256": "589074aff7464366b5e5b05f9bde87e5dabc0c7f4cecafeba536294099aa1397",
+    "pdf_sha256": "ec851bb547557035ebddfc95e05271baa165512af27a3dfb601ebea7c515a970",
+    "note": "The source and PDF hashes identify the separately supplied working-tree manuscript checked on this date, including any changes after base_paper_commit. The legacy manuscript directory is historical.",
+    "checked_date": "2026-12-10"
   },
   "integrity_scope": "Tracked and unignored distributed files, excluding this self-describing manifest. Raw inputs are acquired separately. Historical manifests retain their historical scope.",
   "documentation_revision": {
-    "id": "docs-2026-11-16-1",
-    "date": "2026-11-16",
-    "previous_inventory_sha256": "b8ba5a1c3ef21948bd59d3e13967d531c777c19ba3fa8dfd4a2416e67371233f",
-    "scope": "ESE/historical archive boundaries, inherited additional software license, source attribution, verification acceptance criteria and RQ evidence navigation. Scientific code, frozen references, retained evidence and manuscript bytes are unchanged from the previous inventory.",
+    "id": "docs-2026-12-10-1",
+    "date": "2026-12-10",
+    "previous_id": "docs-2026-11-20-1",
+    "previous_repository_commit": "6d7d187756daef95a0258136d20ec9dcee63f015",
+    "previous_inventory_sha256": "9467206f4254b70aa3958d6b8a1e1f43912ff1bd201f48bbdf88cdd3a9e8aa46",
+    "previous_revision_note": "The preceding documentation revision was an uncommitted working-tree update based on previous_repository_commit; its inventory is identified by previous_inventory_sha256.",
+    "scope": "Update the anonymous repository entry point, bind the current manuscript source and PDF, synchronize figure/table references and query-evidence navigation, and clarify classification versus endpoint/tightening evidence. Scientific files and historical records are unchanged.",
     "changed_documents": [
-      "CLAIM_MAP.md",
-      "DATA_RIGHTS.md",
-      "LICENSES.md",
       "README.md",
-      "additional/README.md",
-      "additional/tools/README.md",
-      "docs/artifact-index.md",
-      "docs/reproduction.md",
-      "docs/results-catalog.md",
-      "docs/verification.md",
-      "manuscript/README.md"
-    ],
-    "added_documents_and_notices": [
-      "additional/LICENSE",
-      "additional/LICENSE_SCOPE.md",
       "docs/historical-archives.md",
+      "docs/results-catalog.md",
       "docs/rq-evidence-map.md",
-      "verification/README.md"
+      "manuscript/README.md"
     ]
   },
+  "public_repository_url": "https://anonymous.4open.science/r/Which-Contributor-Role-Conclusions-Survive-Missing-Authors/",
   "files": {
     ".gitattributes": {
       "sha256": "b7a18c7dfa0c1f6b306c975747fbbdf02cd2b04920353befe080216f9b3b3e7a",
@@ -73,8 +65,8 @@
       "bytes": 271584
     },
     "README.md": {
-      "sha256": "f9fe17fe21d4650f8c2002efa70eb2dbe4bfc1dc4065b937e7e17b6d2cf05ced",
-      "bytes": 6294
+      "sha256": "fe648d8a19711140c54e3bb2945bd0598d06e585fddef3ce71abd72887d20f4e",
+      "bytes": 6590
     },
     "RELEASE_MANIFEST.json": {
       "sha256": "43660717d05febdce5fd5b9e82029edeae53476b51cf054a83ba963cbf76186c",
@@ -12313,8 +12305,8 @@
       "bytes": 5945
     },
     "docs/historical-archives.md": {
-      "sha256": "6221995a3f8e7497586bed590237234a98a61ef809bf1054e8047936941d05ca",
-      "bytes": 6092
+      "sha256": "1cacb1ae7091643cdf7e0b452b97f1e946a62c5be28b91f4d6c17fb368a4633e",
+      "bytes": 6191
     },
     "docs/input-contract.md": {
       "sha256": "956f81ffd9156b1cba32a3d9e7c47c0fd5bf9faabde8667bf2c8561c95ceb592",
@@ -12329,12 +12321,12 @@
       "bytes": 13921
     },
     "docs/results-catalog.md": {
-      "sha256": "cd6e504cc8dbcc3ea70ab641f4facc50d4f18e434f5100bfa93c72d79e0f934c",
-      "bytes": 16110
+      "sha256": "ca4c5027b8ba9579dee53b1d2f48c8cf338b3e857b44d8eaacf71588b98ba868",
+      "bytes": 16777
     },
     "docs/rq-evidence-map.md": {
-      "sha256": "0f4de233b889edd9e85ef9a162d15c498575320863bed02da5c3e7215a2cba3d",
-      "bytes": 23373
+      "sha256": "eb698742a0bc9c9e7d79b4d7b84874f81fa4a8166ecd0cb27dfd3d2705e8a1ed",
+      "bytes": 23601
     },
     "docs/supplementary-analysis.md": {
       "sha256": "8900022896a15b30342667c57b3b2eebe67039ccd557b0592c169d5cd43c4a41",
@@ -12373,8 +12365,8 @@
       "bytes": 94292
     },
     "manuscript/README.md": {
-      "sha256": "f2055c1d20693962bb9d4161c9064cd45b2fa7d8abfde582ffc87c7faeebd841",
-      "bytes": 2318
+      "sha256": "93209daaf6368971abd79ba9f9a991512b8cda966517072781ace7563156f91a",
+      "bytes": 2372
     },
     "manuscript/abstract.tex": {
       "sha256": "94e0152e22b0680d62e2740eed93a4687a52e5591bf9fb8224536cb7d994fcc1",
