@@ -6,31 +6,33 @@
   "base_repository_commit": "adc400f4febd5a72e38869bd408a3aca2398e8ff",
   "manuscript": {
     "title": "Which Contributor-Role Conclusions Survive Missing Authors?",
-    "base_paper_commit": "58f97ce1ff644de82005d77fa5bc4ecd89bce493",
-    "before_source_sha256": "673ba7b9af25f593c1ee636e60ea7441e1763145fed6dcdb26e5cc721898238b",
-    "source_sha256": "589074aff7464366b5e5b05f9bde87e5dabc0c7f4cecafeba536294099aa1397",
-    "pdf_sha256": "ec851bb547557035ebddfc95e05271baa165512af27a3dfb601ebea7c515a970",
-    "note": "The source and PDF hashes identify the separately supplied working-tree manuscript checked on this date, including any changes after base_paper_commit. The legacy manuscript directory is historical.",
-    "checked_date": "2026-12-10"
+    "base_paper_commit": "cf09322c47584db10841fde699600307878b71c5",
+    "before_source_sha256": "b91f1180dfe549e8de55e921ee9ea152af02030cabb70134dab5da680fb8fd25",
+    "source_sha256": "3707cef211e02d57e298e815baa1293b1ba26e65ec9f440ac06be41d9a8595c6",
+    "pdf_sha256": "1c9fd877ca7e98596f89cf1c922f1c8d3166831f391d5cea4e68ed5fe6457baf",
+    "note": "The hashes cover the separately supplied main.tex and main.pdf as checked on this date. The manuscript directory in this repository contains historical sources.",
+    "checked_date": "2026-12-13"
   },
   "integrity_scope": "Tracked and unignored distributed files, excluding this self-describing manifest. Raw inputs are acquired separately. Historical manifests retain their historical scope.",
   "documentation_revision": {
-    "id": "docs-2026-12-10-1",
-    "date": "2026-12-10",
-    "previous_id": "docs-2026-11-20-1",
-    "previous_repository_commit": "6d7d187756daef95a0258136d20ec9dcee63f015",
-    "previous_inventory_sha256": "9467206f4254b70aa3958d6b8a1e1f43912ff1bd201f48bbdf88cdd3a9e8aa46",
-    "previous_revision_note": "The preceding documentation revision was an uncommitted working-tree update based on previous_repository_commit; its inventory is identified by previous_inventory_sha256.",
-    "scope": "Update the anonymous repository entry point, bind the current manuscript source and PDF, synchronize figure/table references and query-evidence navigation, and clarify classification versus endpoint/tightening evidence. Scientific files and historical records are unchanged.",
+    "id": "docs-2026-12-13-1",
+    "date": "2026-12-13",
+    "previous_id": "docs-2026-12-10-2",
+    "previous_repository_commit": "364c21a1eb7301e0e463631cc6e005b08387a32c",
+    "previous_inventory_sha256": "04c0f31ed9603b5ea9169cc6bd43e5b42ca35c1b410ac48c520d47fe400ce635",
+    "previous_revision_note": "The preceding documentation revision was an uncommitted working-tree update based on previous_repository_commit. Its inventory is identified by previous_inventory_sha256.",
+    "scope": "Use the public GitHub repository for current access and refresh the manuscript source and PDF hashes. The scientific snapshot and archived records are unchanged.",
     "changed_documents": [
+      "DATA_RIGHTS.md",
+      "LICENSES.md",
       "README.md",
+      "docs/execution-scope.md",
       "docs/historical-archives.md",
-      "docs/results-catalog.md",
       "docs/rq-evidence-map.md",
       "manuscript/README.md"
     ]
   },
-  "public_repository_url": "https://anonymous.4open.science/r/Which-Contributor-Role-Conclusions-Survive-Missing-Authors/",
+  "public_repository_url": "https://github.com/GLY-CETest/Which-Contributor-Role-Conclusions-Survive-Missing-Authors",
   "files": {
     ".gitattributes": {
       "sha256": "b7a18c7dfa0c1f6b306c975747fbbdf02cd2b04920353befe080216f9b3b3e7a",
@@ -45,8 +47,8 @@
       "bytes": 7661
     },
     "DATA_RIGHTS.md": {
-      "sha256": "c7096d55448b7dcc993a609dae29b047275921b726a67bed0a50c71e4cf39f57",
-      "bytes": 4201
+      "sha256": "9c70a6d3d228b85f2cbe2151b71a368cc4633995a840a3ecda9b8812082cebba",
+      "bytes": 3995
     },
     "EXPECTED_SCIENTIFIC_INPUTS.json": {
       "sha256": "795d686373c1fe5738ad6261542d71722234ee122ecd493192dddd85ee45135b",
@@ -57,16 +59,16 @@
       "bytes": 49705
     },
     "LICENSES.md": {
-      "sha256": "c1ceacac4a01d6f235b1db2ccbf0f4b1d609d839a74d74317bebe693c4b92d17",
-      "bytes": 1901
+      "sha256": "0c5b5941e525c14889dd32c775c4bd4e0d3c7c0504d37b1a4fc2c1ad7a53ddc4",
+      "bytes": 1885
     },
     "MANIFEST.json": {
       "sha256": "f609dc151e90d7aebc4f131bc4450cb1188cbb4ee8fc6a63d6f1707f9c18ae92",
       "bytes": 271584
     },
     "README.md": {
-      "sha256": "fe648d8a19711140c54e3bb2945bd0598d06e585fddef3ce71abd72887d20f4e",
-      "bytes": 6590
+      "sha256": "1cd4c246f267845f19ceb3517ed34f824fb1ac1a29c573ad83083f957fdc5fcc",
+      "bytes": 6500
     },
     "RELEASE_MANIFEST.json": {
       "sha256": "43660717d05febdce5fd5b9e82029edeae53476b51cf054a83ba963cbf76186c",
@@ -12301,12 +12303,12 @@
       "bytes": 1381
     },
     "docs/execution-scope.md": {
-      "sha256": "7d332e7132f066e17e42698c70464e91833912aca70faab62f724101b5b04bb2",
-      "bytes": 5945
+      "sha256": "87a9e54905fa6a95d861635ab0de6886102bf61d286a24a76d108bd99d9afb45",
+      "bytes": 5868
     },
     "docs/historical-archives.md": {
-      "sha256": "1cacb1ae7091643cdf7e0b452b97f1e946a62c5be28b91f4d6c17fb368a4633e",
-      "bytes": 6191
+      "sha256": "2f63840e485cf137f4b02e78cf794d842a463437b741a75759ce6b232263ac4b",
+      "bytes": 6046
     },
     "docs/input-contract.md": {
       "sha256": "956f81ffd9156b1cba32a3d9e7c47c0fd5bf9faabde8667bf2c8561c95ceb592",
@@ -12325,8 +12327,8 @@
       "bytes": 16777
     },
     "docs/rq-evidence-map.md": {
-      "sha256": "eb698742a0bc9c9e7d79b4d7b84874f81fa4a8166ecd0cb27dfd3d2705e8a1ed",
-      "bytes": 23601
+      "sha256": "d19a1928b79af68706a7c280dffa79bedd2ad5abf74f48766a15e81c20789c3e",
+      "bytes": 23609
     },
     "docs/supplementary-analysis.md": {
       "sha256": "8900022896a15b30342667c57b3b2eebe67039ccd557b0592c169d5cd43c4a41",
@@ -12365,8 +12367,8 @@
       "bytes": 94292
     },
     "manuscript/README.md": {
-      "sha256": "93209daaf6368971abd79ba9f9a991512b8cda966517072781ace7563156f91a",
-      "bytes": 2372
+      "sha256": "5fbfd5a088eeb672ad758b62f8e0388f9e226651ed3ebc9d848cc286e0e68aea",
+      "bytes": 2270
     },
     "manuscript/abstract.tex": {
       "sha256": "94e0152e22b0680d62e2740eed93a4687a52e5591bf9fb8224536cb7d994fcc1",

@@ -1,6 +1,6 @@
 # Execution and provenance scope
 
-This document separates preserved scientific records from the local preparation of snapshot `ese-appendix-2026-11-16`. A documentation change, file copy, hash check or retained-result comparison is not a fresh empirical method run. The public B452 URL is the user-provided code repository; newly prepared local files are not claimed to have been uploaded by this migration.
+This document describes the empirical runs recorded in snapshot `ese-appendix-2026-11-16`. Documentation updates, file copies, hash checks and comparisons of retained results do not constitute new empirical runs. See the [repository README](../README.md) for the current public GitHub repository.
 
 ## Published-npm component
 

@@ -1,8 +1,8 @@
 # Missing Authors and Contributor-Role Conclusions: Reproduction Materials
 
-This checkout contains the published-npm audit and the additional natural-missingness (N) and controlled-masking (C) evaluation. Scientific snapshot **`ese-appendix-2026-11-16`** supplies the evidence for the manuscript checked on 2026-12-10. Documentation revision **`docs-2026-12-10-1`** aligns the evidence navigation with that manuscript. The [release inventory](ESE_RELEASE_MANIFEST.json) identifies the separately supplied manuscript source and PDF by SHA256 and records the preceding documentation revision.
+This checkout contains the published-npm audit and the additional natural-missingness (N) and controlled-masking (C) evaluation. Scientific snapshot **`ese-appendix-2026-11-16`** supplies the evidence for the manuscript checked on 2026-12-13. Documentation revision **`docs-2026-12-13-1`** links the materials to that manuscript. The [release inventory](ESE_RELEASE_MANIFEST.json) records the SHA256 hashes of the manuscript files and identifies the preceding documentation revision.
 
-The public entry point is the [anonymous replication repository](https://anonymous.4open.science/r/Which-Contributor-Role-Conclusions-Survive-Missing-Authors/). This package provides analysis code, retained results, complete author assignments, certificates, validation materials, and supplementary technical documentation. Raw graph snapshots and source aggregate tables are acquired separately from the pinned sources described in the [input contract](docs/input-contract.md).
+The [public GitHub repository](https://github.com/GLY-CETest/Which-Contributor-Role-Conclusions-Survive-Missing-Authors) provides analysis code, retained results, complete author assignments, certificates, validation materials, and supplementary technical documentation. Obtain raw graph snapshots and source aggregate tables separately from the pinned sources described in the [input contract](docs/input-contract.md).
 
 ## Start here
 

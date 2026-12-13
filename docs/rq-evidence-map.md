@@ -1,8 +1,8 @@
 # Research questions and evidence map
 
-This map follows the ESE manuscript as of 2026-12-10, with Appendices A–C. The manuscript source (`main.tex`) has SHA256 `589074aff7464366b5e5b05f9bde87e5dabc0c7f4cecafeba536294099aa1397`. The section, figure, table, and equation references use the numbering in the current `main.aux`. The LaTeX labels identify the cited results.
+This map follows the ESE manuscript checked on 2026-12-13, including Appendices A–C. The manuscript source (`main.tex`) has SHA256 `3707cef211e02d57e298e815baa1293b1ba26e65ec9f440ac06be41d9a8595c6`. The section, figure, table, and equation references use the numbering in the current `main.aux`. The LaTeX labels identify the cited results.
 
-Scientific snapshot `ese-appendix-2026-11-16` supplies the evidence for this manuscript. Local documentation revision `docs-2026-12-10-1` updates the manuscript binding and result navigation; the scientific evidence is unchanged. The [release inventory](../ESE_RELEASE_MANIFEST.json) records the revision history and file identities. For the scope of retained evidence and checking procedures, see the [execution scope](execution-scope.md), [verification levels](verification.md), and [historical archives](historical-archives.md).
+Scientific snapshot `ese-appendix-2026-11-16` supplies the evidence for this manuscript. Documentation revision `docs-2026-12-13-1` updates the public repository link and manuscript hashes. The scientific evidence is unchanged. The [release inventory](../ESE_RELEASE_MANIFEST.json) records the revision history and file identities. For the scope of retained evidence and checking procedures, see the [execution scope](execution-scope.md), [verification levels](verification.md), and [historical archives](historical-archives.md).
 
 ## Four main questions and their answers
 

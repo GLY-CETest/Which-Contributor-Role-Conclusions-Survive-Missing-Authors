@@ -10,7 +10,7 @@ This imported notice is not a new license for the older npm module, third-party 
 
 ## Historical manuscript and other third-party material
 
-The ACM LaTeX class and bibliography style retained with the historical manuscript keep their original copyright, author and license notices. These notices identify the third-party template and are not a statement of this manuscript's anonymous authors or its current submission venue. Existing notices elsewhere in the bundled source remain applicable.
+The ACM LaTeX class and bibliography style retained with the historical manuscript keep their original copyright, author and license notices. These notices refer to the third-party template and do not identify the authors or publication venue of the current manuscript. Existing notices elsewhere in the bundled source remain applicable.
 
 ## Data and evidence
 

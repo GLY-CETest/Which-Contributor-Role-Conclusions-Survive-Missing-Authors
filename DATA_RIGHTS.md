@@ -1,6 +1,6 @@
 # Data sources and distribution scope
 
-This anonymous-review artifact contains the published-npm audit and the additional natural-missingness (N) / controlled-masking (C) evaluation. It follows the existing code-plus-pins distribution: raw upstream graphs and original source tables are obtained separately, while fixed input identities, code, retained results and verification evidence are provided.
+This replication package covers the published-npm audit and the additional natural-missingness (N) and controlled-masking (C) evaluation. It provides fixed input identities, code, retained results and verification evidence. Obtain raw upstream graphs and original source tables separately.
 
 ## Fixed upstream sources
 
@@ -26,4 +26,4 @@ Analysis outputs and complete certificates retain public repository/account iden
 
 Source attribution and existing third-party notices are retained. The additional module's imported software license has the scope stated in [additional/LICENSE_SCOPE.md](additional/LICENSE_SCOPE.md); the older npm files retain their existing notices. Numerical outputs, source datasets and assignment/certificate datasets are not automatically licensed as software. This integration grants no new blanket data-redistribution permission or upstream rights; the source terms remain applicable when obtaining the pinned inputs. See [LICENSES.md](LICENSES.md).
 
-The current anonymous repository address is listed in [README.md](README.md). Preparing this local inventory or its documentation does not itself publish files to the hosting service; historical manuscript URLs remain provenance rather than the current access instruction.
+The [repository README](README.md) links to the current public GitHub repository. Links in archived manuscripts document earlier releases.
